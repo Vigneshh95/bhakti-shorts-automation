@@ -163,7 +163,7 @@ style = "periyava"
 line_gap_ms = 1100                    # a calm stop between thoughts (each line also keeps its own trailing-off)
 lead_in_ms = 500
 tail_ms = 1800
-kaggle_timeout_min = 30
+kaggle_timeout_min = 45                # room for extra takes when a take speaks words not in its line
 
 [video.voice.styles.periyava]
 speaker = "male"                      # only used by the fastpitch alternative

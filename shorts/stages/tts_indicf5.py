@@ -22,7 +22,7 @@ from shorts.log import log
 from shorts.stages import kaggle_talk
 from shorts.stages.tts import LineAudio, Word, _snap_first_word_to_onset
 
-VERSION = "1"
+VERSION = "2"   # 2: takes with words not in the line are refused (Dec 2026)
 RUNNER = ROOT / "shorts" / "vendor" / "kaggle_indicf5.py"
 KERNEL_SLUG = "periyava-voice"
 MAX_REF_S = 15  # IndicF5 copies the voice from the first seconds; a longer reference only slows it
@@ -99,8 +99,11 @@ def _speak_on_kaggle(lines: list[str], ref: Path, ref_text: str, cfg: dict, work
     subprocess.run([str(cfg["paths"]["ffmpeg"]), "-y", "-loglevel", "error", "-i", str(ref), "-t", str(MAX_REF_S),
                     "-af", af + "loudnorm=I=-20:TP=-2", "-ac", "1", "-ar", "24000", "-c:a", "flac", str(flac)],
                    check=True)
+    import time as _time
+
+    # a new seed every run: if a run can't find a clean take of a line, the next start tries others
     inputs = {"ref.flac": base64.b64encode(flac.read_bytes()).decode(), "ref_text": ref_text, "lines": lines,
-              **_options(cfg)}
+              "seed": int(_time.time()) % 1_000_000 * 10, **_options(cfg)}
     from autopilot.settings import api_key
 
     token = api_key("HF_TOKEN")  # a line HF_TOKEN=... in .env; goes only into your PRIVATE Kaggle notebook.

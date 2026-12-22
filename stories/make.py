@@ -178,13 +178,29 @@ def _shape(line: LineAudio, style: dict, ffmpeg: Path, cache: Cache) -> LineAudi
     return LineAudio(line.text, out, line.sample_rate, duration, words)
 
 
-def _hear_back(spoken: list, settings: dict, V) -> None:
+def voice_gender(speaker: str, script: dict) -> str | None:
+    """"man" or "woman" for a grown-up speaker (whose voice must sound like one), None for children,
+    Murugan and clips with several speakers."""
+    if speaker in ("narrator", "paatti"):
+        return "woman"
+    if speaker == "person":
+        return "woman" if "woman" in S.person_kind(script) else "man"
+    kind = {t.get("id"): t.get("kind") for t in script.get("tale_cast", [])}.get(speaker)
+    if kind in ("man", "old_man"):
+        return "man"
+    if kind in ("woman", "old_woman"):
+        return "woman"
+    return None
+
+
+def _hear_back(spoken: list, settings: dict, V, expect: list | None = None) -> None:
     """Before a story counts as made, every clip is heard back by a listening model that is NOT told
     what to expect (it writes down what it hears). A clip with any English in it (directions read
     aloud, a remark, an English accent heard as English words) is thrown away and spoken again on
     the next run. Clips already heard clean are not heard again."""
     from stories import audit
 
+    want = {id(la): g for la, g in zip(spoken, expect or [])}
     todo = [la for la in spoken if not Path(la.wav_path).with_suffix(".heard").exists()]
     if not todo:
         return
@@ -194,8 +210,20 @@ def _hear_back(spoken: list, settings: dict, V) -> None:
     for la, r in zip(todo, reports):
         if r["heard"] is None:
             continue                                   # not heard this time: heard again on the next run
-        if audit.has_english(r["heard"]):
-            log.warning("  English heard in a clip, it will be spoken again: %s", r["heard"][:120])
+        g, heard_as = want.get(id(la)), r.get("voice")
+        wrong_voice = g and heard_as in ("man", "woman") and heard_as != g
+        retried = Path(la.wav_path).with_suffix(".revoiced")
+        if wrong_voice and retried.exists():
+            # spoken again once already and still heard so: the listener may be wrong; keep it
+            log.warning("  a %s's line still sounds like a %s after one re-take; kept: %s", g, heard_as, r["heard"][:80])
+            wrong_voice = False
+        if audit.has_english(r["heard"]) or wrong_voice:
+            if wrong_voice:
+                # Dec 2026: a woman's lines were spoken in a man's voice; such a clip is made again
+                log.warning("  a %s's line was spoken in a %s's voice, it will be spoken again: %s", g, heard_as, r["heard"][:80])
+                retried.touch()
+            else:
+                log.warning("  English heard in a clip, it will be spoken again: %s", r["heard"][:120])
             Path(la.wav_path).unlink(missing_ok=True)
             Path(la.wav_path).with_suffix(".words.json").unlink(missing_ok=True)
             Path(la.wav_path).with_suffix(".checked").unlink(missing_ok=True)
@@ -215,7 +243,7 @@ def _cast_voices(script: dict, voices: dict, home: set[str]) -> tuple[dict[str, 
     roles, names, taken = {}, {}, set()
     order = list(dict.fromkeys(l["speaker"] for sc in script["scenes"] for l in sc["lines"]))
     for n, sp in enumerate(order):
-        role = dict(S.voice_for(sp, script.get("tale_cast"), voices, home))
+        role = dict(S.voice_for(sp, script.get("tale_cast"), voices, home, script))
         for alt in [role["voice"], *role.get("alts", [])]:
             if alt not in taken:
                 role["voice"] = alt
@@ -317,7 +345,7 @@ def make(folder: Path, settings: dict) -> Path:
                 else:
                     turns.append([line])
             for turn in turns:
-                role = S.voice_for(turn[0]["speaker"], script.get("tale_cast"), acting["voices"], home)
+                role = S.voice_for(turn[0]["speaker"], script.get("tale_cast"), acting["voices"], home, script)
                 if len(turn) > 1 and all(actor.made(l["text"], role, l["tone"]) for l in turn):
                     parts = [(l["text"], l["tone"]) for l in turn]          # spoken one by one on an earlier run
                 elif len(turn) > 1:
@@ -339,13 +367,13 @@ def make(folder: Path, settings: dict) -> Path:
             log.info("  scene %d of %d spoken (%d of %d lines)", i + 1, len(script["scenes"]), done, total)
         if missing:
             raise V.VoiceLimit(f"{missing} line(s) still need a clean take")
-        _hear_back(spoken, settings, V)
+        _hear_back(spoken, settings, V, [voice_gender(sp, script) if sp != "several" else None for sp in speakers])
         voice = None
     else:
         voice = tts.FastPitchVoice(cfg["paths"]["checkpoints"], int(cfg["run"]["threads"]))
         for i, scene in enumerate(script["scenes"]):
             for line in scene["lines"]:
-                style = S.voice_for(line["speaker"], script.get("tale_cast"), settings["voices"], home)
+                style = S.voice_for(line["speaker"], script.get("tale_cast"), settings["voices"], home, script)
                 raw = tts.synthesize_lines([line["text"]], style["speaker"], voice, cache)[0]
                 spoken.append(_shape(raw, style, ff, cache))
                 scene_of.append(i)

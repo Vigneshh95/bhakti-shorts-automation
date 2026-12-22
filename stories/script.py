@@ -66,6 +66,7 @@ SCHEMA = {
         "source_number": {"type": "integer"},
         "source_line_ta": {"type": "string"}, "source_name_ta": {"type": "string"}, "source_meaning_ta": {"type": "string"},
         "person_look": {"type": "string"},
+        "person_kind": {"type": "string", "enum": ["man", "woman", "old_man", "old_woman", "none"]},
         "tale_cast": {"type": "array", "items": {
             "type": "object",
             "properties": {"id": {"type": "string", "enum": TALE_IDS},
@@ -88,7 +89,7 @@ SCHEMA = {
         "hashtags": {"type": "array", "items": {"type": "string"}}, "tags": {"type": "array", "items": {"type": "string"}},
     },
     "required": ["title_ta", "title_en", "lesson_ta", "source_number", "source_line_ta", "source_name_ta", "source_meaning_ta",
-                 "person_look", "tale_cast", "scenes", "action_ta", "question_ta", "youtube_title", "youtube_description",
+                 "person_look", "person_kind", "tale_cast", "scenes", "action_ta", "question_ta", "youtube_title", "youtube_description",
                  "hashtags", "tags"],
     "additionalProperties": False,
 }
@@ -156,7 +157,8 @@ Shape, {smin}-{smax} scenes in all:
 youtube_title must say in Tamil that it is a story for children, in this shape:
 "<the Aathichoodi line> | குழந்தைகளுக்கான குட்டி முருகன் கதை | Kids Moral Story".
 Very simple words and short sentences. Warm and a little funny. Nothing frightening, no violence,
-no punishment, nobody is shamed: the child is good and is learning. person_look: empty string.
+no punishment, nobody is shamed: the child is good and is learning. person_look: empty string,
+person_kind: "none".
 Never use speaker "person" in this series: anyone else in the children's day (a neighbour, the
 house helper, a shopkeeper, a teacher...) is listed in tale_cast with an id, kind, name and look,
 like the people of Murugan's tale.
@@ -173,6 +175,8 @@ adult, with features a painter cannot mistake for a child (e.g. "Karthik, a 24-y
 tall, with a short beard and moustache, ..."). Beside baby Murugan the person must still look
 their age: Murugan is the only child in those pictures. person_look holds ONLY what never
 changes (age, build, hair, face, clothes): no objects in the hand, no mood, no pose.
+person_kind says whether the person is a man, woman, old_man or old_woman: it chooses their voice
+(a woman always speaks with a woman's voice), so it must agree with person_look.
 Anyone else who is in more than one picture (the person's child, wife, mother, a friend...) is also
 listed in tale_cast with an id, kind, name and fixed look, and that id is in the scene's characters,
 exactly like the people of Murugan's tale. The people of the tale and of the person's own life are
@@ -311,6 +315,11 @@ def validate(data: dict, settings: dict) -> list[str]:
     if "person" in seen and not data.get("person_look", "").strip():
         errors.append('"person" is used but person_look is empty: give every other person an id in tale_cast '
                       "(kind, name, look) and use that id instead")
+    if "person" in seen and data.get("person_look", "").strip() and data.get("person_kind") in ("man", "woman", "old_man", "old_woman"):
+        said = person_kind(data.get("person_look", ""))
+        if ("woman" in said) != ("woman" in data["person_kind"]):
+            errors.append(f"person_kind is {data['person_kind']!r} but person_look describes a "
+                          f"{'woman' if 'woman' in said else 'man'}: make them agree")
     unknown = sorted(str(w) for w in seen - set(CAST) if w)
     if unknown:
         errors.append(f"unknown speakers or characters {unknown}: use only {sorted(CAST)}")
@@ -334,13 +343,36 @@ def home_people(scenes: list[dict]) -> set[str]:
     return home
 
 
-def voice_for(speaker: str, tale_cast: list[dict] | None, voices: dict, home: set[str] | None = None) -> dict:
+_WOMAN = re.compile(r"\b(woman|women|mother|girl|wife|lady|daughter|aunt|sister|widow|she|her|grandmother|"
+                    r"homemaker|housewife|mrs|madam|amma)\b", re.I)
+
+
+def person_kind(script_or_look) -> str:
+    """man / woman / old_man / old_woman for the person of the story: the script's person_kind if
+    it has one, else read from person_look (scripts written before person_kind existed)."""
+    if isinstance(script_or_look, dict):
+        kind = script_or_look.get("person_kind")
+        if kind in ("man", "woman", "old_man", "old_woman"):
+            return kind
+        script_or_look = script_or_look.get("person_look", "")
+    # read from the look: only man or woman (a story already half voiced keeps the same voices)
+    return "woman" if _WOMAN.search(script_or_look or "") else "man"
+
+
+def voice_for(speaker: str, tale_cast: list[dict] | None, voices: dict, home: set[str] | None = None,
+              person_look=None) -> dict:
+    """person_look: the script (or its person_look) when the speaker may be "person"."""
     """The voice settings for a speaker: the cast's own, or for a person in the tale the voice of
     their kind, shifted a little by their id so two of a kind differ."""
     tale = {t.get("id"): t for t in tale_cast or []}
     home = home or set()
-    if speaker == "person" and "person" in home and "home_man" in voices:
-        return voices["home_man"]
+    if speaker == "person":
+        # Before Dec 2026 the person always had a man's voice, also when she was a woman
+        # ("Kavitha", adults-2026-11-27). Their kind decides: person_kind, else person_look.
+        kind = person_kind(person_look if person_look is not None else "")
+        name = {"man": "home_man", "woman": "home_woman", "old_man": "old_man", "old_woman": "paatti"}[kind]
+        if name in voices:
+            return voices[name]
     if speaker in tale:
         kind = tale[speaker].get("kind")
         if speaker in home and HOME_KINDS.get(kind) in voices:

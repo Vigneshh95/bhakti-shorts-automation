@@ -22,11 +22,14 @@ given the line the actor was supposed to say. Listen to the clip and report:
   said twice, or a different sentence. false only if it is just the expected line (small
   differences of pronunciation or one changed word do not count).
 - where: "start", "end", "both", "middle" or "none": where the extra speech is.
-- missing: true if part of the expected line was not spoken."""
+- missing: true if part of the expected line was not spoken.
+- voice: what the speaking voice sounds like, judged only by its sound: "man", "woman", "child", or
+  "mixed" when both a man and a woman speak in the clip."""
 LISTEN_SCHEMA = {"type": "object", "properties": {"clips": {"type": "array", "items": {
     "type": "object", "properties": {"n": {"type": "integer"}, "heard": {"type": "string"}, "extra": {"type": "boolean"},
-                                     "where": {"type": "string"}, "missing": {"type": "boolean"}},
-    "required": ["n", "heard", "extra", "where", "missing"]}}},
+                                     "where": {"type": "string"}, "missing": {"type": "boolean"},
+                                     "voice": {"type": "string", "enum": ["man", "woman", "child", "mixed"]}},
+    "required": ["n", "heard", "extra", "where", "missing", "voice"]}}},
     "required": ["clips"]}
 _LATIN = re.compile(r"[A-Za-z]{3,}")
 

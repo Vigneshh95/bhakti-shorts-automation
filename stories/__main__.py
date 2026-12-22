@@ -43,6 +43,36 @@ def _records(settings: dict, series: str) -> list[dict]:
     return out
 
 
+# Where today's story happens: villages and towns and cities in turn, so the stories show all of
+# Tamil life in India (the user's wish, Dec 2026). Each entry: what the place really looks like.
+SETTINGS = {
+    "rural": [
+        "a farming village in the Cauvery delta: paddy fields, a canal, a temple tank, a tea shop, a bus twice a day",
+        "a dry village near Ramanathapuram or Sivaganga: palmyra trees, a well, goats, a small kirana shop",
+        "a hill village near Kodaikanal or the Nilgiris: tea gardens, mist, steep paths, a small school",
+        "a coastal fishing village near Nagapattinam or Thoothukudi: boats, nets, the sea, the market at dawn",
+        "a village near Madurai: jasmine fields, a banyan tree, the panchayat office, a village festival",
+        "a small town near Salem or Dharmapuri: a weekly market, a bus stand, a mill, mango groves",
+    ],
+    "urban": [
+        "a flat in Chennai: lifts and parking, traffic, office trains, a corner temple, the beach on Sunday",
+        "a house in Coimbatore: textile and IT jobs, two-wheelers, a busy main road, a Murugan temple on the hill",
+        "a rented home in Madurai city: crowded streets near the Meenakshi temple, shops, autos",
+        "a Tamil family in Bengaluru: an IT job, an apartment complex, long commutes, grandparents far away",
+        "a Tamil family in Mumbai or Delhi: a small city flat, a different language outside, Tamil at home",
+        "a new house in Tiruchirappalli or Tirunelveli: a growing town, a factory job, an online class",
+    ],
+}
+
+
+def _setting(series: str, records: list[dict]) -> str:
+    """Villages and cities in turn; within each, the place told longest ago."""
+    told = [r["script"].get("setting", "") for r in records if r["script"]]
+    kind = "urban" if sum(t in SETTINGS["rural"] for t in told) > sum(t in SETTINGS["urban"] for t in told) else "rural"
+    places = SETTINGS[kind]
+    return min(places, key=lambda p: max([i for i, t in enumerate(told) if t == p], default=-1))
+
+
 def _used_lines(settings: dict, series: str) -> set[int]:
     """Aathichoodi numbers this series has told, and the other series' last six (so the two channels
     don't tell the same line in the same weeks). When all 109 are used, the oldest come free again."""
@@ -151,7 +181,9 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
         topic = _next_topic(settings, series, records)
         log.info("▶ writing a new %s story: %s", series, topic)
         titles = [r["script"]["title_ta"] for r in records if r["script"]]
-        script = writer.write(series, topic, settings, titles, _used_lines(settings, series))
+        setting = _setting(series, records)
+        log.info("  where: %s", setting)
+        script = writer.write(series, topic, settings, titles, _used_lines(settings, series), setting)
         script["voice_per"] = settings.get("acting", {}).get("per", "turn")
         (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
         log.info("  \"%s\" (%d scenes)", script["title_ta"], len(script["scenes"]))

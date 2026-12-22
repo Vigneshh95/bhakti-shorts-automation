@@ -169,3 +169,42 @@ def test_corrected_script_replaces_the_old_copy(tmp_path, monkeypatch):
     sync._merge_state()
     got = _json.loads((root / "story_episodes/kids-2026-12-05/script.json").read_text(encoding="utf-8"))
     assert got["who"] == "clone"
+
+
+def test_a_woman_person_gets_a_womans_voice():
+    from stories import script as S
+    from stories import writer
+
+    voices = writer.load_settings()["acting"]["voices"]
+    kavitha = {"person_look": "Kavitha, a 28-year-old grown woman with short black hair", "tale_cast": []}
+    assert S.voice_for("person", [], voices, {"person"}, kavitha) == voices["home_woman"]
+    ravi = {"person_look": "Ravi, a 35-year-old grown man with a moustache", "tale_cast": []}
+    assert S.voice_for("person", [], voices, {"person"}, ravi) == voices["home_man"]
+    assert S.voice_for("person", [], voices, {"person"}, {"person_kind": "old_woman", "person_look": ""}) == voices["paatti"]
+
+
+def test_person_kind_must_agree_with_the_look():
+    from stories import script as S
+    from stories import writer
+
+    s = _tiny_script(person_look="Kavitha, a 28-year-old grown woman", person_kind="man")
+    assert any("person_kind" in p for p in S.validate(s, writer.load_settings()))
+
+
+def test_settings_take_villages_and_cities_in_turn():
+    from stories import __main__ as M
+
+    told, records = [], []
+    for _ in range(6):
+        place = M._setting("adults", records)
+        told.append(place in M.SETTINGS["rural"])
+        records.append({"script": {"setting": place}})
+    assert told == [True, False, True, False, True, False]
+    assert len({r["script"]["setting"] for r in records}) == 6
+
+
+def test_the_voice_notebook_refuses_extra_words():
+    from pathlib import Path
+
+    text = (Path(__file__).resolve().parent.parent / "shorts/vendor/kaggle_indicf5.py").read_text(encoding="utf-8")
+    assert "def extra_speech" in text and "max_extra_letters" in text

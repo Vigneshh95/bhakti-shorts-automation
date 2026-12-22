@@ -39,13 +39,17 @@ def ask(settings: dict, system: str, user: str, schema: dict, images: list | Non
 
 
 def write(series: str, topic: str, settings: dict, recent_titles: list[str] | None = None,
-          used_lines: set[int] | None = None) -> dict:
+          used_lines: set[int] | None = None, setting: str = "") -> dict:
     """used_lines: Aathichoodi numbers already told (a line is never told twice in a series; Nov-Dec
     2026 several were, because only the last titles were shown to the writer)."""
     system = S.system_prompt(series, settings, topic)
     user = "Write today's episode.\n\n" + S.source_list()
     if recent_titles:
         user += "\nEarlier episodes (tell a different story with a different source line):\n- " + "\n- ".join(recent_titles[-12:])
+    if setting:
+        user += ("\nWHERE TODAY'S STORY HAPPENS: " + setting + ". Show this place truly in the pictures, the "
+                 "people's work, money, problems and the way they speak (a village is not a city with fields painted "
+                 "in). Murugan's own tale inside the story may stay in old times.")
     used_lines = set(used_lines or ())
     if used_lines:
         user += ("\nAathichoodi lines already told (NEVER choose these numbers again): "
@@ -66,7 +70,7 @@ def write(series: str, topic: str, settings: dict, recent_titles: list[str] | No
         if not problems:
             review = ask(settings, S.REVIEW.format(audience=audience), json.dumps(data, ensure_ascii=False, indent=1), S.REVIEW_SCHEMA)
             if review.get("ok"):
-                data["series"], data["topic"] = series, topic
+                data["series"], data["topic"], data["setting"] = series, topic, setting
                 return data
             problems = review.get("issues") or ["the reviewer rejected the script"]
             log.warning("  review rejected the draft: %s", "; ".join(problems)[:400])

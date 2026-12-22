@@ -124,6 +124,59 @@ def word_times(wav, sr, words):
     return out, float(np.mean(scores)) if scores else 0.0
 
 
+LABELS = bundle.get_labels(star=None)
+
+
+def heard_roman(wav, sr, with_times=False):
+    """What the aligner model itself hears (romanised letters, greedy decoding): used to catch words
+    that were spoken but are not in the line. with_times: also each letter's time in seconds."""
+    wave = torch.from_numpy(wav).unsqueeze(0)
+    if sr != bundle.sample_rate:
+        wave = torchaudio.functional.resample(wave, sr, bundle.sample_rate)
+    with torch.inference_mode():
+        emission, _ = aligner(wave.to("cuda"))
+    per_frame = wave.shape[1] / emission.shape[1] / bundle.sample_rate
+    ids = emission[0].argmax(-1).tolist()
+    out, times, last = [], [], None
+    for f, i in enumerate(ids):
+        if i != last and i != 0 and LABELS[i].isalpha():
+            out.append(LABELS[i])
+            times.append(f * per_frame)
+        last = i
+    return ("".join(out), times) if with_times else "".join(out)
+
+
+def own_span(wav, sr, text):
+    """(start, end) seconds of the line's own words, from where what is heard first and last
+    matches the line: extra words spoken before or after it fall outside."""
+    import difflib
+
+    want = "".join(romanise(w.strip(".,;:!?")) for w in text.split())
+    got, times = heard_roman(wav, sr, with_times=True)
+    blocks = [b for b in difflib.SequenceMatcher(None, want, got, autojunk=False).get_matching_blocks() if b.size >= 4]
+    # the line's first letters (a stray match inside the extra words is not its start)
+    first = next((b for b in blocks if b.a <= 6), None)
+    last = next((b for b in reversed(blocks) if b.a + b.size >= len(want) - 6), None)
+    if not first or not last or last.b + last.size <= first.b:
+        return None
+    return times[first.b], times[last.b + last.size - 1]
+
+
+def extra_speech(wav, sr, text):
+    """Letters heard that the line doesn't have, in the longest run. IndicF5 sometimes speaks the
+    end of its reference recording inside a line ("இந்த பிள்ளையார் சிறப்புதான் எனக்கு தோண்றது" was
+    heard in most Periyava Shorts, Oct-Dec 2026): a take with such a run is not used."""
+    import difflib
+
+    want = "".join(romanise(w.strip(".,;:!?")) for w in text.split())
+    got = heard_roman(wav, sr)
+    worst = 0
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, want, got, autojunk=False).get_opcodes():
+        if op == "insert" or (op == "replace" and (j2 - j1) > (i2 - i1)):
+            worst = max(worst, (j2 - j1) - (i2 - i1 if op == "replace" else 0))
+    return worst, got
+
+
 def fill_gaps(times, words, total):
     """Words the aligner couldn't place share the time between their aligned neighbours."""
     times = list(times)
@@ -192,19 +245,46 @@ except Exception as e:  # noqa: BLE001 -- wrapper changed: use it as published (
 
 folder = "/tmp/voice"
 os.makedirs(folder, exist_ok=True)
+LEAK = int(INPUTS.get("max_extra_letters", 4))     # more letters than this heard beyond the line = words not in it
+leaks = 0
 for n, text in enumerate(INPUTS["lines"], 1):
     t = time.time()
     words = text.split()
     best = None
-    for take in range(TAKES):
-        wav = np.asarray(speak(text, 1000 * n + take))
+    take = 0
+    while take < TAKES or (best[4] > LEAK and take < TAKES + 5):   # up to 5 more takes for a clean one
+        wav = np.asarray(speak(text, int(INPUTS.get("seed", 0)) + 1000 * n + take))   # each run its own takes
         if wav.dtype == np.int16:
             wav = wav.astype(np.float32) / 32768.0
         wav = trim(wav.astype(np.float32).squeeze(), 24000)
         times, score = word_times(wav, 24000, [w.strip(".,;:!?") for w in words])
-        if best is None or score > best[2]:
-            best = (wav, times, score, take)
-    wav, times, score, take = best
+        extra, got = extra_speech(wav, 24000, text)
+        span = own_span(wav, 24000, text) if extra > 2 else None
+        if span:
+            # extra words before or after the line (most often the end of the reference recording
+            # spoken again at the start): keep only the line's own words, then judge it again
+            a_, b_ = max(0, int((span[0] - 0.12) * 24000)), min(len(wav), int((span[1] + 0.45) * 24000))
+            cut = wav[a_:b_].copy()
+            fade = min(len(cut), int(0.12 * 24000))
+            cut[-fade:] *= np.linspace(1.0, 0.0, fade) ** 2
+            cut_extra, cut_got = extra_speech(cut, 24000, text)
+            if cut_extra < extra:
+                log(f"line {n} take {take + 1}: cut to its own words ({len(wav) / 24000:.1f} s -> {len(cut) / 24000:.1f} s), "
+                    f"extra letters {extra} -> {cut_extra}")
+                wav, extra, got = cut, cut_extra, cut_got
+                times, score = word_times(wav, 24000, [w.strip(".,;:!?") for w in words])
+        if extra > LEAK:
+            log(f"line {n} take {take + 1}: {extra} letters not in the line were spoken ({got[:80]}); not used")
+        # a clean take always beats one with extra words; among equals the clearest wins
+        key = (extra <= LEAK, score)
+        if best is None or key > (best[4] <= LEAK, best[2]):
+            best = (wav, times, score, take, extra)
+        take += 1
+    wav, times, score, take, extra = best
+    if extra > LEAK:
+        leaks += 1
+        log(f"LEAK: line {n} still has extra words after {take} takes")
+    log(f"line {n}: extra letters {extra} (heard {extra_speech(wav, 24000, text)[1][:90]})")
     times = fill_gaps(times, words, len(wav) / 24000)
     sf.write(os.path.join(folder, f"line_{n:02d}.wav"), wav, 24000, subtype="PCM_16")
     with open(os.path.join(folder, f"line_{n:02d}.json"), "w", encoding="utf-8") as f:
@@ -216,4 +296,8 @@ for n, text in enumerate(INPUTS["lines"], 1):
 with zipfile.ZipFile(os.path.join(OUT, "voice.zip"), "w", zipfile.ZIP_DEFLATED) as z:
     for name in sorted(os.listdir(folder)):
         z.write(os.path.join(folder, name), name)
+if leaks:
+    # no voice.zip: the Short is not made with words Periyava's script doesn't have
+    os.remove(os.path.join(OUT, "voice.zip"))
+    raise SystemExit(f"{leaks} line(s) kept speaking words that are not in the script")
 log(f"done in {time.time() - T0:.0f} s")
