@@ -39,7 +39,7 @@ def ask(settings: dict, system: str, user: str, schema: dict, images: list | Non
 
 
 def write(series: str, topic: str, settings: dict, recent_titles: list[str] | None = None,
-          used_lines: set[int] | None = None, setting: str = "") -> dict:
+          used_lines: set[int] | None = None, setting: str = "", kind: str = "") -> dict:
     """used_lines: Aathichoodi numbers already told (a line is never told twice in a series; Nov-Dec
     2026 several were, because only the last titles were shown to the writer)."""
     system = S.system_prompt(series, settings, topic)
@@ -47,9 +47,15 @@ def write(series: str, topic: str, settings: dict, recent_titles: list[str] | No
     if recent_titles:
         user += "\nEarlier episodes (tell a different story with a different source line):\n- " + "\n- ".join(recent_titles[-12:])
     if setting:
-        user += ("\nWHERE TODAY'S STORY HAPPENS: " + setting + ". Show this place truly in the pictures, the "
-                 "people's work, money, problems and the way they speak (a village is not a city with fields painted "
-                 "in). Murugan's own tale inside the story may stay in old times.")
+        side = {"rural": "village and small-town India", "urban": "city India"}.get(kind, "India")
+        user += ("\nWHERE TODAY'S STORY HAPPENS: " + setting + ". Today's problem is a REAL problem of " + side
+                 + " today. Show it the way the people living it see it: its real causes, what it costs the family "
+                 "(money, health, dignity, relationships), the people around who make it better or worse, and the "
+                 "way people of this place work and speak. Do not shrink it into a small personal habit. Show the "
+                 "place truly in the pictures (a village is not a city with fields painted in). If this place does not "
+                 "fit the problem (a fisherman in the hills), choose another real place of the same kind that does. "
+                 "Murugan's own tale "
+                 "inside the story may stay in old times.")
     used_lines = set(used_lines or ())
     if used_lines:
         user += ("\nAathichoodi lines already told (NEVER choose these numbers again): "
@@ -70,7 +76,7 @@ def write(series: str, topic: str, settings: dict, recent_titles: list[str] | No
         if not problems:
             review = ask(settings, S.REVIEW.format(audience=audience), json.dumps(data, ensure_ascii=False, indent=1), S.REVIEW_SCHEMA)
             if review.get("ok"):
-                data["series"], data["topic"], data["setting"] = series, topic, setting
+                data["series"], data["topic"], data["setting"], data["setting_kind"] = series, topic, setting, kind
                 return data
             problems = review.get("issues") or ["the reviewer rejected the script"]
             log.warning("  review rejected the draft: %s", "; ".join(problems)[:400])

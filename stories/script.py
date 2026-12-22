@@ -147,6 +147,9 @@ the peacock. Every episode is a story of this BROTHER AND SISTER together: child
 are in the opening moment and in the ending; their bond is part of the story every time (they tease,
 help, share, quarrel and make up, stand up for each other), and Kuzhali speaks in at least three
 scenes. Today's problem may belong to either of them, and the other one has a real part in it.
+Where they are today is given with the request: Paatti's village (where they live or stay for the
+holidays) or their home in a town or city. Today's problem is a real part of a child's life in
+that place, seen through a child's eyes.
 Shape, {smin}-{smax} scenes in all:
 1. A real moment from a child's day where today's problem shows itself (2-3 scenes).
 2. Murugan and the peacock arrive, playful and kind (1-2 scenes).
@@ -204,11 +207,16 @@ carried by what people say and do). Let lines breathe: short sentences, a comma 
 pauses, three dots where a thought trails off, real questions that get real answers, and sometimes
 no answer at all.
 Shape, {smin}-{smax} scenes in all:
-1. The moment (3-4 scenes): the viewer thinks "that is me".
-2. Murugan turns up where nobody expects a god: on the bus seat, at the tea shop, on the office
-   stairs (2-3 scenes). The person is not sure what to make of him.
-3. The tale, with its turn (6-8 scenes).
-4. Back to today: the person tries one small thing, and it is not easy (3-4 scenes).
+1. The problem, fully (4-5 scenes): today's real problem as it is lived in this village or city:
+   what caused it, what it costs this family (money, health, dignity, the people they love), and
+   the people around who make it better or worse. The viewer thinks "that is us" or "that is our
+   village / our street".
+2. Murugan turns up where nobody expects a god: on the bus seat, at the tea shop, at the field's
+   edge, on the office stairs (2-3 scenes). The person is not sure what to make of him.
+3. The tale, with its turn (5-7 scenes): it shows the way out of THIS kind of problem.
+4. Back to today: the person takes one realistic step that people in their place really can take
+   (speaking up, asking the right person or office for help, saying no, joining others, starting
+   small again), and it is not easy (3-4 scenes). The problem is not magically gone; there is hope.
 5. The Aathichoodi line and its meaning in one sentence; one thing to try today; one question to
    carry (1-2 scenes).
 The tone to aim for (an example of the voice only: never reuse its people, places, tea or words):
@@ -219,6 +227,10 @@ The tone to aim for (an example of the voice only: never reuse its people, place
 and an ending that shows instead of telling: he makes tea for the first time; she says only
 "சர்க்கரை ஜாஸ்தி"; he answers "ஆமா... நேத்து என் வார்த்தையும் ஜாஸ்தி". She does not smile, but she stays.
 No medical, legal or financial advice; no blaming of any group; nothing about caste.
+Heavy problems (drinking, debt, early marriage, scams, illness) are told honestly but gently: no
+violence, no one hurt on screen, no despair without a way forward; NEVER suicide, self-harm or
+death by one's own hand, not even hinted. Help comes from real people and places of the person's
+world (family, neighbours, a self-help group, the panchayat, a teacher, a doctor), never a miracle.
 Today's problem: {topic}."""
 
 REVIEW = """You are a careful Tamil editor and a parent. Check this story episode and return

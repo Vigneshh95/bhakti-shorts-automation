@@ -208,3 +208,21 @@ def test_the_voice_notebook_refuses_extra_words():
 
     text = (Path(__file__).resolve().parent.parent / "shorts/vendor/kaggle_indicf5.py").read_text(encoding="utf-8")
     assert "def extra_speech" in text and "max_extra_letters" in text
+
+
+def test_village_and_city_problems_take_turns():
+    from stories import __main__ as M
+    from stories import writer
+
+    st = writer.load_settings()
+    records, kinds = [], []
+    for _ in range(4):
+        kind = M._kind(records)
+        topic = M._next_topic(st, "adults", records, kind)
+        assert topic in st["topics"][f"adults_{kind}"]
+        kinds.append(kind)
+        records.append({"script": {"topic": topic, "setting": M._setting("adults", records, kind), "setting_kind": kind}})
+    assert kinds == ["rural", "urban", "rural", "urban"]
+    for series in ("adults", "kids"):
+        for kind in ("rural", "urban"):
+            assert st["topics"][f"{series}_{kind}"], f"{series}_{kind} has no topics"

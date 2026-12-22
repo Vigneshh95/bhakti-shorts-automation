@@ -65,10 +65,17 @@ SETTINGS = {
 }
 
 
-def _setting(series: str, records: list[dict]) -> str:
-    """Villages and cities in turn; within each, the place told longest ago."""
+def _kind(records: list[dict]) -> str:
+    """"rural" or "urban": villages and cities in turn (the side told less often goes next)."""
+    told = [r["script"].get("setting_kind") for r in records if r["script"]]
+    return "urban" if told.count("rural") > told.count("urban") else "rural"
+
+
+def _setting(series: str, records: list[dict], kind: str | None = None) -> str:
+    """A place of that kind (village / town, or city); within it, the place told longest ago."""
     told = [r["script"].get("setting", "") for r in records if r["script"]]
-    kind = "urban" if sum(t in SETTINGS["rural"] for t in told) > sum(t in SETTINGS["urban"] for t in told) else "rural"
+    if kind is None:
+        kind = "urban" if sum(t in SETTINGS["rural"] for t in told) > sum(t in SETTINGS["urban"] for t in told) else "rural"
     places = SETTINGS[kind]
     return min(places, key=lambda p: max([i for i, t in enumerate(told) if t == p], default=-1))
 
@@ -90,9 +97,10 @@ def _used_lines(settings: dict, series: str) -> set[int]:
     return set(mine) | set(other)
 
 
-def _next_topic(settings: dict, series: str, records: list[dict]) -> str:
-    """The first topic of the list not told yet; when all are told, the one told longest ago."""
-    topics = settings["topics"][series]
+def _next_topic(settings: dict, series: str, records: list[dict], kind: str | None = None) -> str:
+    """The first topic of the list not told yet; when all are told, the one told longest ago.
+    kind: "rural" / "urban" takes the series' list of village or city problems."""
+    topics = settings["topics"].get(f"{series}_{kind}") or settings["topics"][series]
     used = [r["script"]["topic"] for r in records if r["script"] and r["script"].get("topic")]
     fresh = [t for t in topics if t not in used]
     if fresh:
@@ -178,12 +186,13 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
     if not (folder / "maker.json").exists():
         (folder / "maker.json").write_text(json.dumps({"where": _here()}), encoding="utf-8")
     if not (folder / "script.json").exists():
-        topic = _next_topic(settings, series, records)
+        kind = _kind(records)
+        topic = _next_topic(settings, series, records, kind)
         log.info("▶ writing a new %s story: %s", series, topic)
         titles = [r["script"]["title_ta"] for r in records if r["script"]]
-        setting = _setting(series, records)
-        log.info("  where: %s", setting)
-        script = writer.write(series, topic, settings, titles, _used_lines(settings, series), setting)
+        setting = _setting(series, records, kind)
+        log.info("  where (%s): %s", kind, setting)
+        script = writer.write(series, topic, settings, titles, _used_lines(settings, series), setting, kind)
         script["voice_per"] = settings.get("acting", {}).get("per", "turn")
         (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
         log.info("  \"%s\" (%d scenes)", script["title_ta"], len(script["scenes"]))
