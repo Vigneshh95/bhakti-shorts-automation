@@ -100,6 +100,8 @@ def _ease(p: float) -> float:
 
 
 def _warp(seg: Segment, t: float, W: int, H: int) -> np.ndarray:
+    if hasattr(seg, "draw"):   # a shot with its own camera (stories/cinema.py)
+        return seg.draw(t)
     span = max(seg.end - seg.start, 1e-6)
     raw = min(max((t - seg.start) / span, 0.0), 1.0)
     p = 0.5 - 0.5 * np.cos(2 * np.pi * raw) if seg.loop else _ease(raw)  # loop: 0 -> 1 -> 0, smooth at both ends

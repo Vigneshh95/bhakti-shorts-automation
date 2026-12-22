@@ -81,3 +81,41 @@ def test_teasers_go_out_after_the_story():
     times = teaser.slots("2027-01-08T19:00:00+05:30")
     assert [t.strftime("%a %H:%M") for t in times] == ["Sat 07:00", "Mon 07:00", "Wed 07:00"]
     assert all(t > datetime.fromisoformat("2027-01-08T19:00:00+05:30") for t in times)
+
+
+def test_epics_come_every_second_friday_and_wait_for_approval():
+    from datetime import datetime
+    from stories import publish as P
+
+    cfg = writer.load_settings()["youtube"]["epics"]
+    assert cfg["review_first"] is True
+    now = datetime(2027, 1, 6, 12, 0, tzinfo=P.IST)
+    first = P.next_slot(cfg, [], now)
+    assert first.strftime("%a %d") == "Fri 08" and P.next_slot(cfg, [first.isoformat()], now).strftime("%a %d") == "Fri 22"
+
+
+def test_the_mix_has_sound_everywhere_and_never_clips(tmp_path):
+    import numpy as np
+    import soundfile as sf
+    from stories import soundtrack as T
+
+    t = np.arange(T.SR * 12) / T.SR
+    voice = (0.3 * np.sin(2 * np.pi * 200 * t) * ((t % 4) < 2.5)).astype(np.float32)
+    sf.write(tmp_path / "v.wav", voice, T.SR)
+    scenes = [{"mood": "wrath", "ambience": "fire"}, {"mood": "silence", "ambience": "night"}]
+    out = T.mix(tmp_path / "v.wav", scenes, [0, 6, 12], [("thunder", 5.0), ("riser", 1.0)], 3, tmp_path / "m.wav", [(0, 2)])
+    x, _ = sf.read(out)
+    assert x.shape == (len(t), 2) and np.isfinite(x).all() and 0.1 < np.abs(x).max() <= 0.98
+    assert np.abs(x[int(3.0 * T.SR):int(3.5 * T.SR)]).max() > 0.005      # music between the lines
+
+
+def test_near_things_move_more_than_far_ones():
+    import numpy as np
+    from stories import cinema as C
+
+    W, H = 320, 180
+    depth = np.zeros((202, 358), np.float32)
+    depth[:, 179:] = 1
+    s = C.Shot(np.zeros((202, 358, 3), np.uint8), depth, 0, 10, {"camera": "pan_left", "fx": "none"}, W, H, 1)
+    assert s.shift[90, 300] > s.shift[90, 10] + 30
+    assert s.draw(5.0).shape == (H, W, 3)

@@ -133,6 +133,26 @@ for i, job in enumerate(JOBS[1:], 2):
     image.save(os.path.join(folder, job["name"] + ".png"))
     log(f"{i}/{len(JOBS)} {job['name']} ({time.time() - t:.0f} s)")
 
+# Wide story pictures also get a depth map (<name>.depth.png, near = white; Depth Anything V2 Small,
+# Apache-2.0): the video moves its camera through the picture with it (stories/cinema.py).
+if WIDTH > HEIGHT:
+    try:
+        import gc
+
+        from PIL import Image
+        from transformers import pipeline as hf_pipeline
+
+        paint = None
+        gc.collect()
+        torch.cuda.empty_cache()
+        estimate = hf_pipeline("depth-estimation", model="depth-anything/Depth-Anything-V2-Small-hf", device="cpu")
+        for n in sorted(os.listdir(folder)):
+            estimate(Image.open(os.path.join(folder, n)).convert("RGB"))["depth"].convert("L").save(
+                os.path.join(folder, n[:-4] + ".depth.png"))
+        log("depth maps ready")
+    except Exception as e:  # noqa: BLE001 -- the video then only zooms
+        log(f"no depth maps: {str(e)[:300]}")
+
 with zipfile.ZipFile(os.path.join(OUT, "pictures.zip"), "w", zipfile.ZIP_STORED) as z:
     for name in sorted(os.listdir(folder)):
         z.write(os.path.join(folder, name), name)

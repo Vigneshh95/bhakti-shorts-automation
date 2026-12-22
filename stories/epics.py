@@ -20,8 +20,10 @@ import json
 import re
 
 from shorts.log import log
+from stories import cinema
 from stories import epic_sources as E
 from stories import script as S
+from stories import soundtrack
 
 SERIES_NAMES = {"secret": "இதிகாச ரகசியங்கள்", "untold": "சொல்லப்படாத இதிகாசம்"}
 EPIC_TA = {"mahabharata": "வியாசர் மகாபாரதம்", "ramayana": "வால்மீகி ராமாயணம்"}
@@ -112,7 +114,7 @@ CANON = {
     "sugriva": ("சுக்ரீவன்", "man", "Sugriva, the monkey king, golden-furred with a gold crown and a red silk sash", "epic_warrior"),
     "vibhishan": ("விபீஷணன்", "man", "Vibhishana, Ravana's younger brother, a dignified dark-skinned prince in white and gold, gentle eyes", "epic_sage_king"),
     "indra": ("இந்திரன்", "man", "Indra, king of the gods, fair and splendid in jewelled armour and a tall crown, holding the thunderbolt", "epic_warrior"),
-    "yama": ("யமன்", "man", "Yama, god of death and justice, dark green skin, calm stern face, crown, holding a noose, with a buffalo", "epic_yama"),
+    "yama": ("யமன்", "man", "Yama, a mighty Hindu god of justice with dark green skin, a thick black moustache, a calm stern face, a tall golden crown, crimson silk robes and heavy gold ornaments", "epic_yama"),
     "brahma": ("பிரம்மா", "old_man", "Lord Brahma, four-faced creator god with a golden beard, seated on a lotus", "epic_elder"),
     "shiva": ("சிவபெருமான்", "man", "Lord Shiva, ash-smeared, blue-throated, with matted hair, the crescent moon and a trident", "epic_yama"),
 }
@@ -147,12 +149,17 @@ SCHEMA = {
             "properties": {
                 "picture": {"type": "string"},
                 "characters": {"type": "array", "items": {"type": "string", "enum": CAST_IDS}},
+                "mood": {"type": "string", "enum": soundtrack.MOODS},
+                "ambience": {"type": "string", "enum": soundtrack.AMBIENCES},
+                "hit": {"type": "string", "enum": soundtrack.HITS}, "hit_line": {"type": "integer"},
+                "fx": {"type": "string", "enum": cinema.FX}, "camera": {"type": "string", "enum": cinema.CAMERAS},
                 "lines": {"type": "array", "items": {
                     "type": "object",
                     "properties": {"speaker": {"type": "string", "enum": SPEAKERS}, "text": {"type": "string"}},
                     "required": ["speaker", "text"], "additionalProperties": False}},
             },
-            "required": ["picture", "characters", "lines"], "additionalProperties": False}},
+            "required": ["picture", "characters", "mood", "ambience", "hit", "hit_line", "fx", "camera", "lines"],
+            "additionalProperties": False}},
         "events": {"type": "array", "items": {"type": "string"}},
         "teasers": {"type": "array", "items": {
             "type": "object",
@@ -171,7 +178,7 @@ SCHEMA = {
 SYSTEM = """You are a master Tamil storyteller writing one episode of an illustrated YouTube series on the
 spiritual channel "BrahmaNadagam": the little-known stories of {epic_ta} ({epic_en_full}), told
 from the book itself. Viewers are Tamil families from 15 to 80 who think they know the epics; each
-episode should make them say "I never knew this!" and wait for next Friday.
+episode should make them say "I never knew this!" and wait for the next one.
 
 TODAY'S STORY: {about}
 THE SOURCE: the chapters given below, from {translation}. Tell ONLY what happens in them.
@@ -179,22 +186,27 @@ FAITHFUL: every event, who did what, why, and how it ended, exactly as the chapt
 may give people lively spoken lines that express what the text says they said or felt, and describe
 faces, light and places; you may never add an event, a person, a cause, a miracle or an ending that
 the chapters do not have, or change their order of cause and effect. If the chapters leave
-something unknown, leave it unknown. List the story's events, in order, in "events", each with the
+something unknown, leave it unknown. SMALL facts count as much as big ones: "a little insect" is not
+"a grasshopper", "a long time" is not "the next day", stolen "booty" is not "the king's treasure". List the story's events, in order, in "events", each with the
 chapter it comes from ("MBH 1.107" / "RAM 1.9").
 
 HOW IT IS TOLD, {smin}-{smax} scenes (about 8-10 minutes):
 1. The hook (1-2 scenes): open on the most striking moment or question of the story (a curse
    spoken, a god in disguise, an impossible demand) before going back to how it began. The first
-   two lines must make a viewer stop scrolling.
+   two lines must make a viewer stop scrolling. Raise the question, never answer it: if the secret is
+   WHY someone was cursed, the hook shows the curse and asks why. (The title appears after scene 2.)
 2. The world and the people (4-6 scenes): who they are and what they want, in a few vivid strokes.
 3. The rising trouble (8-10 scenes): each scene raises the stakes; scenes end on a small question.
 4. The turn (4-6 scenes): the surprise, the test, the reveal, told slowly, with silence and short lines.
 5. The end (3-4 scenes): how it ended in the book; the narrator says in one or two sentences what
    it shows (never a lecture); then exactly where it is told, word for word, split over two narrator
    lines: "{citation_spoken}"; then one question
-   for the viewers to answer in the comments; and that another untold story comes next Friday.
+   for the viewers to answer in the comments; and that we meet again in another untold story (name
+   no day).
 The narrator is a deep, warm old storyteller telling the epic at night: chaste, beautiful Tamil
-with rhythm, simple enough for a teenager; short sentences; pauses (a comma, three dots). People
+with rhythm, simple enough for a teenager; short sentences; pauses (a comma, three dots). He makes the
+listener see and wait ("ஒரு நாள் அல்ல, இரண்டு நாள் அல்ல... பல ஆண்டுகள்!"), never reports like a newsreader,
+and never says what the picture or a character already says. A rare word is explained at once. People
 speak in their own voices, in clear Tamil fit for their time (no modern slang, no English words).
 Most scenes carry dialogue; the narrator links, he does not tell everything.
 Every scene: one picture, 3-5 lines, each line at most {maxc} letters, Tamil script only.
@@ -203,7 +215,18 @@ what, expression, place, time of day, light. Name the people by their cast id me
 "Ani-Mandavya", "Yama"). At most three people in a picture. Never ask for writing, letters or a
 title in a picture. Describe only what is there to be seen (never something only feared, imagined
 or talked about). Violence is never shown: show the moment before or after, faces, a fallen bow,
-a shadow. characters: the cast ids of the people visible in the picture (empty for scenery).
+a shadow. Vary the shots like a film: wide places, two-person scenes, and at least one third
+close-ups of one face; say the light and the time of day. characters: the cast ids of the people visible in the picture (empty for scenery).
+THE SOUND AND CAMERA of every scene:
+- mood (the music): mystery, peace, tension, sorrow, awe, wrath, or silence. Keep one mood for 2-4
+  scenes; change it when the story turns. Use silence for one or two of the strongest moments.
+- ambience (the place): forest_day, night, wind, river, sea, rain, fire, hall (palaces, heavens), none.
+- hit: one stroke just before line number hit_line: drum, thunder, bell, gong, whoosh, heartbeat,
+  riser. At most half of the scenes; "none" in the others. Thunder only for a curse or a catastrophe.
+- fx (in the air): embers (fire, anger), dust (sunlight, roads), mist (dawn, hills), rain, glow (the
+  divine), none.
+- camera: push_in (into a face or a feeling), pull_out (alone, far away), pan_left, pan_right (a
+  journey, a crowd), rise (sky, heaven), hold.
 cast: everyone who speaks or is seen, up to eight, ids tale_1..tale_8. A person of the list below
 gets their canon key (their look and voice are fixed: write their name, and look = "canon");
 anyone else canon "other", a kind, a Tamil name and a look of permanent features only (age, build,
@@ -233,6 +256,9 @@ ANY of these hold:
 - an event, person, cause, boon, curse or outcome in the script that is not in the chapters, or
   differs from them (who did it, why, in what order, how it ended); invented dialogue is fine when
   it only expresses what the text says;
+- a SMALL fact that is not in the chapters: a kind of animal or object, a number, an age, a length of
+  time, a place, a crime the text does not name (check every noun and every time word in the lines);
+- the first two scenes already give away the answer to the question the episode asks;
 - the citation spoken at the end is not "{citation_spoken}";
 - incorrect or unnatural Tamil, English words, modern slang;
 - violence shown in a picture, sexual content, anything disrespectful to a god, sage, faith or group;

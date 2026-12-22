@@ -218,7 +218,8 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
 
     if not upload:
         return f"{series}: {folder.name} is made ({folder / 'video.mp4'}); not uploaded"
-    if settings.get("pipeline", {}).get("review_first", True) and not (folder / "approved.json").exists():
+    first = settings["youtube"][series].get("review_first", settings.get("pipeline", {}).get("review_first", True))
+    if first and not (folder / "approved.json").exists():
         # Watch first: nothing goes to YouTube until you have seen it and approved it.
         if interactive:
             _open(folder / "video.mp4")

@@ -25,6 +25,7 @@ from shorts.effects import enabled_effects
 from shorts.log import log
 from shorts.stages import audio, captions, kaggle_talk, render, tts, visuals
 from shorts.stages.tts import LineAudio, Word
+from stories import cinema
 from stories import script as S
 
 PICTURE_RUNNER = ROOT / "shorts" / "vendor" / "kaggle_pictures.py"
@@ -53,6 +54,13 @@ VIDEO = {
 }
 
 
+EPIC_VIDEO = {
+    "voice": {"line_gap_ms": 420, "lead_in_ms": 1800, "tail_ms": 4500},
+    "captions": {"hold_s": 0.9},
+    "effects": {"kenburns": {"headroom": cinema.HEADROOM}, "particles": {"enabled": False}, "hook": {"enabled": False},
+                "outro": {"enabled": False}, "transition": {"duration_s": 0.9}, "fade": {"in_s": 1.2, "out_s": 1.8}}}
+TITLE_AFTER, TITLE_S = 2, 4.2      # the epics' title stands after the two opening scenes
+
 PAINT_BATCH = 10  # pictures per Kaggle run (about 55 min): a run that hangs loses only its own batch
 
 
@@ -64,6 +72,9 @@ def paint(script: dict, folder: Path, work: Path, timeout_min: int = 120, attemp
     pictures = folder / "pictures"
     pictures.mkdir(parents=True, exist_ok=True)
     paths = [pictures / f"scene_{i:02d}.png" for i in range(1, len(script["scenes"]) + 1)]
+    for p in paths:
+        if not p.exists():
+            p.with_suffix(".depth.png").unlink(missing_ok=True)      # the depth of a picture that is painted again
     jobs = [{"name": p.stem, "seed": 4000 + i + 1000 * attempt,
              "prompt": S.picture_prompt(sc, script.get("person_look", ""), script.get("tale_cast"), script.get("style"), script.get("style_scenery"))
              + (f" Important: {sc['fix']}" if sc.get("fix") else "")}
@@ -271,38 +282,10 @@ def _pad(line: LineAudio, seconds: float, cache: Cache) -> LineAudio:
     return LineAudio(line.text, out, line.sample_rate, line.duration + seconds, line.words)
 
 
-def make(folder: Path, settings: dict) -> Path:
-    script = json.loads((folder / "script.json").read_text(encoding="utf-8"))
-    cfg = deep_merge(load_config(), VIDEO)
-    cfg["paths"] = {**cfg["paths"]}
-    cfg["effects"]["hook"]["text"] = script["title_ta"]
-    cfg["effects"]["outro"]["text"] = script["source_line_ta"]
-    cache = Cache(cfg["paths"]["cache"])
-    work = cfg["paths"]["cache"] / "work" / f"story_{folder.name}"
-    work.mkdir(parents=True, exist_ok=True)
+def speak(script: dict, folder: Path, settings: dict, cfg: dict, cache: Cache) -> tuple[list, list, list, set]:
+    """(every spoken piece, its scene, its speaker, the people at home). Finished lines are kept, so
+    a story whose free voice lines run out today goes on tomorrow."""
     ff = cfg["paths"]["ffmpeg"]
-
-    pictures = paint(script, folder, work)
-    for attempt in (1, 2):   # look at every picture; repaint the ones that don't show their scene
-        marker = folder / "pictures" / f".checked_{attempt}"
-        if marker.exists():
-            continue
-        bad = check_pictures(script, pictures, settings)
-        marker.write_text(json.dumps(bad, ensure_ascii=False, indent=1), encoding="utf-8")
-        if not bad:
-            log.info("  all %d pictures show their scenes", len(pictures))
-            break
-        for n, why in bad.items():
-            log.info("  scene %d repainted: %s", n, why["issue"][:110])
-            script["scenes"][n - 1]["fix"] = why["fix"]
-            pictures[n - 1].unlink(missing_ok=True)
-        (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
-        pictures = paint(script, folder, work, attempt=attempt)
-    for p in pictures:   # a tall or square picture would be cropped to a strip: refuse it
-        with Image.open(p) as im:
-            if im.width < im.height * 1.6:
-                raise RuntimeError(f"{p.name} is {im.width}x{im.height}: story pictures must be wide (16:9)")
-
     # voices: every line by its speaker's voice; remember which scene each line belongs to
     home = S.home_people(script["scenes"])
     spoken, scene_of, speakers = [], [], []
@@ -314,12 +297,11 @@ def make(folder: Path, settings: dict) -> Path:
 
         if V.directions(script, lambda system, user, schema: ask(settings, system, user, schema)):
             (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
-        if script.get("series") == "epics":   # the epics speak on their own key: the Murugan stories keep theirs
+        if script.get("series") == "epics":   # their own key if there is one; else the free lines all stories share
             from autopilot.settings import api_key
 
-            if not api_key("GEMINI_API_KEY_EPICS"):
-                raise V.VoiceLimit("the epics need their own free Gemini key (the GEMINI_API_KEY_EPICS secret)")
-            settings = {**settings, "acting": {**settings["acting"], "keys": ["GEMINI_API_KEY_EPICS"]}}
+            if api_key("GEMINI_API_KEY_EPICS"):
+                settings = {**settings, "acting": {**settings["acting"], "keys": ["GEMINI_API_KEY_EPICS"]}}
         actor = V.Actor(settings, cache, ff)
         total = sum(len(sc["lines"]) for sc in script["scenes"])
         done = missing = 0
@@ -386,6 +368,98 @@ def make(folder: Path, settings: dict) -> Path:
                 spoken.append(_shape(raw, style, ff, cache))
                 scene_of.append(i)
                 speakers.append(line["speaker"])
+    del voice
+    return spoken, scene_of, speakers, home
+
+
+def _epic_scenes(script: dict, aud, scene_of: list[int], bounds: list[float], images: list, pictures: list[Path], cfg: dict,
+                 work: Path, ass: Path) -> list:
+    """The epics' finishing: score and strokes into the mix, a depth camera for every picture, titles."""
+    from stories import soundtrack
+
+    scenes, W, H = script["scenes"], cfg["video"]["width"], cfg["video"]["height"]
+    title = None
+    if len(scenes) > TITLE_AFTER:      # the title stands in the pause before that scene speaks
+        first = aud.line_spans[scene_of.index(TITLE_AFTER)][0]
+        bounds[TITLE_AFTER] = first - TITLE_S - 0.3
+        title = (first - TITLE_S, first - 0.5)
+    starts = _line_starts(scenes, aud, scene_of)
+    hits = [(s.get("hit", "none"), starts[i][min(max(int(s.get("hit_line", 1)), 1), len(starts[i])) - 1] - 0.35)
+            for i, s in enumerate(scenes)]
+    if title:
+        hits.append(("gong", title[0]))
+    seed = sum(ord(c) for c in script.get("story_id", "")) + 100
+    log.info("  composing the score, the places and %d strokes…", sum(h[0] != "none" for h in hits))
+    aud.mix_path = soundtrack.mix(aud.mix_path, scenes, bounds, hits, seed, work / "epic_mix.wav", [title] if title else [])
+    aud.loudnorm_filter = audio._measure_loudnorm(cfg["paths"]["ffmpeg"], aud.mix_path, cfg["audio"])
+    shots = []
+    for i, (image, p) in enumerate(zip(images, pictures)):
+        depth = cinema.load_depth(p.with_suffix(".depth.png"), (image.shape[1], image.shape[0]))
+        shots.append(cinema.Shot(image, depth, bounds[i], bounds[i + 1], scenes[i], W, H, 50 + i, hits))
+    seen, names = set(), []
+    known = {t["id"]: t["name"] for t in script["tale_cast"]}
+    for i, s in enumerate(scenes):     # a name when someone is first seen alone or is the one speaking
+        for who in s["characters"]:
+            speaks = next((starts[i][j] for j, l in enumerate(s["lines"]) if l["speaker"] == who), None)
+            if i >= TITLE_AFTER and who not in seen and (speaks or len(s["characters"]) == 1):
+                seen.add(who)
+                names.append((known[who], speaks or starts[i][0]))
+    cinema.titles(ass, H, W, script["title_ta"], script.get("series_name_ta", ""), title, names, aud.duration)
+    return shots
+
+
+def _line_starts(scenes: list[dict], aud, scene_of: list[int]) -> list[list[float]]:
+    """When each line of each scene begins (a spoken piece can hold several lines: counted in words)."""
+    words: list[list[float]] = [[] for _ in scenes]
+    for w in aud.words:
+        words[scene_of[w.line]].append(w.start)
+    out = []
+    for s, ws in zip(scenes, words):
+        at, row = 0, []
+        for line in s["lines"]:
+            row.append(ws[min(at, len(ws) - 1)])
+            at += len(line["text"].split())
+        out.append(row)
+    return out
+
+
+def make(folder: Path, settings: dict) -> Path:
+    script = json.loads((folder / "script.json").read_text(encoding="utf-8"))
+    cfg = deep_merge(load_config(), VIDEO)
+    cfg["paths"] = {**cfg["paths"]}
+    cfg["effects"]["hook"]["text"] = script["title_ta"]
+    cfg["effects"]["outro"]["text"] = script["source_line_ta"]
+    epic = script.get("series") == "epics"
+    if epic:   # its own score, camera and titles (stories/soundtrack.py, stories/cinema.py)
+        cfg = deep_merge(cfg, EPIC_VIDEO)
+        cfg["paths"]["bgm"] = None
+    cache = Cache(cfg["paths"]["cache"])
+    work = cfg["paths"]["cache"] / "work" / f"story_{folder.name}"
+    work.mkdir(parents=True, exist_ok=True)
+    ff = cfg["paths"]["ffmpeg"]
+
+    pictures = paint(script, folder, work)
+    for attempt in (1, 2):   # look at every picture; repaint the ones that don't show their scene
+        marker = folder / "pictures" / f".checked_{attempt}"
+        if marker.exists():
+            continue
+        bad = check_pictures(script, pictures, settings)
+        marker.write_text(json.dumps(bad, ensure_ascii=False, indent=1), encoding="utf-8")
+        if not bad:
+            log.info("  all %d pictures show their scenes", len(pictures))
+            break
+        for n, why in bad.items():
+            log.info("  scene %d repainted: %s", n, why["issue"][:110])
+            script["scenes"][n - 1]["fix"] = why["fix"]
+            pictures[n - 1].unlink(missing_ok=True)
+        (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
+        pictures = paint(script, folder, work, attempt=attempt)
+    for p in pictures:   # a tall or square picture would be cropped to a strip: refuse it
+        with Image.open(p) as im:
+            if im.width < im.height * 1.6:
+                raise RuntimeError(f"{p.name} is {im.width}x{im.height}: story pictures must be wide (16:9)")
+
+    spoken, scene_of, speakers, home = speak(script, folder, settings, cfg, cache)
     # Pauses that follow the sense, on top of the even gap between lines: a beat after a question,
     # a breath when someone else answers, a longer rest when the picture changes.
     # People at home answer each other quickly; the narrator, Murugan and the tale take their time.
@@ -400,9 +474,10 @@ def make(folder: Path, settings: dict) -> Path:
             extra += 0.05 if chat else 0.15
         if scene_of[k + 1] != scene_of[k]:
             extra += 0.55
+            if epic:
+                extra += 0.6 + (TITLE_S if scene_of[k + 1] == TITLE_AFTER else 0)
         if extra:
             spoken[k] = _pad(spoken[k], extra, cache)
-    del voice
     aud = audio.make_audio(spoken, cfg, work)
     log.info("  %.0f s of story, %d lines, %d scenes", aud.duration, len(spoken), len(pictures))
 
@@ -416,11 +491,13 @@ def make(folder: Path, settings: dict) -> Path:
         first = scene_of.index(i)
         starts.append(0.0 if i == 0 else (aud.line_spans[first - 1][1] + aud.line_spans[first][0]) / 2)
     bounds = [*starts, aud.duration]
+    if epic:
+        segments = _epic_scenes(script, aud, scene_of, bounds, images, pictures, cfg, work, ass)
     # where each scene starts in the video (the epics' teaser Shorts are cut from it: stories/teaser.py)
     (folder / "timeline.json").write_text(json.dumps({"scene_starts": bounds}), encoding="utf-8")
     kb, rng = cfg["effects"]["kenburns"], np.random.default_rng(7)
-    segments = []
-    for i, image in enumerate(images):
+    segments = segments if epic else []
+    for i, image in enumerate([] if epic else images):
         zoom_in = i % 2 == 0
         z0, z1 = (1.0, 1.0 + kb["zoom"]) if zoom_in else (1.0 + kb["zoom"], 1.0)
         direction = rng.uniform(-1, 1, 2) * (kb["pan"] / max(kb.get("headroom", visuals.HEADROOM) - 1, 1e-6))

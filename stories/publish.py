@@ -23,7 +23,8 @@ def next_slot(series_cfg: dict, taken: list[str], now: datetime | None = None) -
     day = now.date()
     for _ in range(60):
         slot = datetime(day.year, day.month, day.day, hour, minute, tzinfo=IST)
-        if day.weekday() in wanted and slot - now >= timedelta(hours=3) and slot.isoformat() not in taken:
+        near = any(t and abs(slot - datetime.fromisoformat(t)) < timedelta(days=series_cfg.get("gap_days", 0)) for t in taken)
+        if day.weekday() in wanted and slot - now >= timedelta(hours=3) and slot.isoformat() not in taken and not near:
             return slot
         day += timedelta(days=1)
     raise RuntimeError("no free release slot in the next 60 days")

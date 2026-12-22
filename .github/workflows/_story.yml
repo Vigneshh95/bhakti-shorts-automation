@@ -19,7 +19,7 @@ jobs:
   story:
     runs-on: windows-latest
     timeout-minutes: 330
-    concurrency:   # the Murugan stories one at a time; the epics (own Gemini key) beside them
+    concurrency:   # the Murugan stories one at a time; the epics beside them
       group: ${{ inputs.series == 'epics' && 'story-epics' || 'story' }}
       cancel-in-progress: false
     env:
@@ -113,7 +113,6 @@ jobs:
           YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
           YT_TOKEN_KIDS_JSON: ${{ secrets.YT_TOKEN_KIDS_JSON }}
         run: |
-          if ("${{ inputs.series }}" -eq "epics" -and -not $env:GEMINI_API_KEY_EPICS) { Write-Host "::warning title=epics::The GEMINI_API_KEY_EPICS secret is not set: the epic stories are written and painted, but wait for it before their voices are made" }
           if (-not $env:GEMINI_API_KEY_STORIES) { Write-Host "::warning title=story::The GEMINI_API_KEY_STORIES secret is not set: stories share the Shorts' key (fewer free requests a day)" }
           New-Item -ItemType Directory -Force "$HOME/.kaggle" | Out-Null
           [IO.File]::WriteAllText("$HOME/.kaggle/access_token", $env:KAGGLE_ACCESS_TOKEN.Trim())

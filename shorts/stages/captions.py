@@ -95,6 +95,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         chunks = chunk_words(words, cap["words_per_caption"])
         for ci, chunk in enumerate(chunks):
             chunk_end = chunks[ci + 1].start if ci + 1 < len(chunks) else min(duration, chunk.words[-1].end + 0.6)
+            if cap.get("hold_s"):   # a caption leaves the screen in a long silence (the epics' title)
+                chunk_end = min(chunk_end, chunk.words[-1].end + cap["hold_s"])
             for wi, word in enumerate(chunk.words):
                 seg_start = word.start if wi else chunk.start
                 seg_end = chunk.words[wi + 1].start if wi + 1 < len(chunk.words) else chunk_end
