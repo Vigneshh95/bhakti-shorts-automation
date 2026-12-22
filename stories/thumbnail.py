@@ -49,6 +49,22 @@ Choose what makes a viewer stop and click:
   answered by watching, e.g. "முருகன் கேட்ட அந்த ஒரு கேள்வி என்ன?". At most {q} letters. It must not
   give the answer away.
 Tamil script only in the three texts: no English letters, digits, emoji or quotation marks."""
+# The epics series: its hero (Krishna, Rama, a sage...: the script's "hero") takes Murugan's place.
+EPIC_DESIGN_SYSTEM = """You design YouTube thumbnails for a Tamil series that tells the little-known stories of
+the Mahabharata and the Ramayana as epic paintings. You are shown the numbered pictures of one
+story and its script. Choose what makes a viewer stop and click:
+- story_scene: the picture with the strongest dramatic feeling (a curse, shock, fury, grief, awe) on
+  clearly visible faces. Not the hero's best picture, never one without people.
+- story_box: the part of that picture to show, as fractions of its width and height (left, top,
+  right, bottom): close on the faces so they are large, keeping the whole of each face.
+- murugan_scene: the picture in which the story's HERO ({hero}) looks most majestic and striking.
+- murugan_box: the part to show: the hero's face and upper body, and some of the scene.
+- line1 and line2: the hook, in Tamil: two short phrases that make the viewer need to know, true to
+  the story (a curse, a secret, a price), e.g. "யமனுக்கே சாபம்!" / "யார் கொடுத்தது?". No names
+  needed. line1 at most {l1} letters, line2 at most {l2} letters, counting spaces.
+- question: one Tamil question that can only be answered by watching, e.g. "அந்த சாபம் ஏன்?". At
+  most {q} letters. It must not give the answer away.
+Tamil script only in the three texts: no English letters, digits, emoji or quotation marks."""
 DESIGN_SCHEMA = {
     "type": "object",
     "properties": {
@@ -81,12 +97,15 @@ def check(design: dict, script: dict) -> list[str]:
     for key in ("story_scene", "murugan_scene"):
         if not 1 <= int(design.get(key, 0)) <= len(scenes):
             problems.append(f"{key} must be a picture number from 1 to {len(scenes)}")
+    hero = script.get("hero", "murugan")
     if not problems:
-        without = [sc for sc in scenes if sc["characters"] and "murugan" not in sc["characters"]]
-        if without and "murugan" in scenes[design["story_scene"] - 1]["characters"]:
-            problems.append("story_scene must be a picture WITHOUT Murugan (the human moment)")
-        if "murugan" not in scenes[design["murugan_scene"] - 1]["characters"]:
-            problems.append("murugan_scene must be a picture with baby Murugan in it")
+        without = [sc for sc in scenes if sc["characters"] and hero not in sc["characters"]]
+        if without and hero in scenes[design["story_scene"] - 1]["characters"]:
+            problems.append(f"story_scene must be a picture WITHOUT {'Murugan' if hero == 'murugan' else 'the hero ' + hero} "
+                            "(the human moment)")
+        if hero not in scenes[design["murugan_scene"] - 1]["characters"]:
+            problems.append("murugan_scene must be a picture with baby Murugan in it" if hero == "murugan" else
+                            f"murugan_scene must be a picture with the hero ({hero}) in it")
     for key, limit in (("line1", LINE_CHARS[0]), ("line2", LINE_CHARS[1]), ("question", QUESTION_CHARS)):
         text = design.get(key, "").strip()
         if not text or not _TAMIL.match(text):
@@ -105,7 +124,11 @@ def design(script: dict, pictures: list[Path], ask) -> dict:
         images.append((f"picture {i}", buf.getvalue()))
     listing = "\n".join(f"picture {i}: {sc['picture']}\n" + "\n".join(f"   {l['text']}" for l in sc["lines"])
                         for i, sc in enumerate(script["scenes"], 1))
-    system = DESIGN_SYSTEM.format(l1=LINE_CHARS[0], l2=LINE_CHARS[1], q=QUESTION_CHARS)
+    if script.get("series") == "epics":
+        hero = next((t.get("name", "") for t in script.get("tale_cast", []) if t.get("id") == script.get("hero")), "")
+        system = EPIC_DESIGN_SYSTEM.format(hero=f"{script.get('hero')}, {hero}", l1=LINE_CHARS[0], l2=LINE_CHARS[1], q=QUESTION_CHARS)
+    else:
+        system = DESIGN_SYSTEM.format(l1=LINE_CHARS[0], l2=LINE_CHARS[1], q=QUESTION_CHARS)
     user, problems = f"Story: {script['title_ta']} ({script.get('title_en', '')})\n\n{listing}", []
     for _ in range(3):
         d = ask(system, user + ("\n\nYour last answer had these problems, fix them:\n- " + "\n- ".join(problems) if problems else ""),

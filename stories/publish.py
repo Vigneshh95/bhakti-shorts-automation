@@ -55,6 +55,15 @@ def sign_in(series: str, settings: dict) -> str:
 
 
 def description(script: dict, footer: str) -> str:
+    if script.get("series") == "epics":
+        parts = [script["youtube_description"], "",
+                 f"மூலம்: {script['source_name_ta']} — {script['source_meaning_ta']}",
+                 "நிகழ்வுகள் அனைத்தும் மூல நூலில் உள்ளபடியே; உரையாடல்கள் கதைசொல்லலுக்காக எழுதப்பட்டவை.", "",
+                 f"உங்கள் பதில் என்ன? {script.get('question_ta', '')}", "",
+                 "இந்தக் கதையின் படங்களும் குரல்களும் AI உதவியுடன் உருவாக்கப்பட்டவை. "
+                 "The pictures and voices in this story were made with AI.", "", footer, "",
+                 " ".join(dict.fromkeys(script.get("hashtags", [])))]
+        return "\n".join(parts)[:4900]
     parts = [script["youtube_description"], "",
              f"{script['source_name_ta']}: \"{script['source_line_ta']}\" — {script['source_meaning_ta']}", "",
              f"இன்று செய்து பாருங்கள்: {script['action_ta']}", f"சிந்திக்க: {script['question_ta']}", "",
@@ -112,10 +121,11 @@ def publish(folder: Path, settings: dict, interactive: bool = True) -> dict | No
             record["thumbnail"] = True
         except Exception as e:  # noqa: BLE001 -- the video is up; the picture can be set by hand in Studio
             log.warning("  the thumbnail was not set (%s): set %s in YouTube Studio", str(e)[:120], thumb)
-    if cfg.get("playlist_id"):
+    playlist = cfg.get(f"playlist_{script.get('epic')}") or cfg.get("playlist_id")   # epics: one per epic
+    if playlist:
         try:
             yt.playlistItems().insert(part="snippet", body={"snippet": {
-                "playlistId": cfg["playlist_id"], "resourceId": {"kind": "youtube#video", "videoId": video_id}}}).execute()
+                "playlistId": playlist, "resourceId": {"kind": "youtube#video", "videoId": video_id}}}).execute()
             record["playlist"] = True
         except Exception as e:  # noqa: BLE001
             log.warning("  couldn't add to the playlist: %s", str(e)[:120])

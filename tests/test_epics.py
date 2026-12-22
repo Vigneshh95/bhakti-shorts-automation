@@ -1,0 +1,83 @@
+"""The epics series (stories/epics.py): sources, story order, citations, cast, voices, pictures."""
+import pytest
+
+from stories import epics as X
+from stories import script as S
+from stories import writer
+
+pytestmark = pytest.mark.skipif(not (X.E.FOLDER / "mahabharata.json").exists(), reason="source texts not here")
+
+
+def test_every_story_is_in_its_chapters():
+    assert X.check_stories() == []
+    assert len({e[0] for e in X.STORIES}) == len(X.STORIES)
+
+
+def test_epics_take_turns_and_never_repeat_until_all_are_told():
+    told, epics = [], []
+    for _ in range(6):
+        e = X.next_story(told)
+        assert e[0] not in told
+        told.append(e[0]); epics.append(e[1])
+    assert epics == ["mahabharata", "ramayana"] * 3
+
+
+def test_citation_is_spoken_in_tamil_words():
+    assert X.tamil_number(107) == "நூற்றி ஏழு" and X.tamil_number(264) == "இருநூற்றி அறுபத்தி நான்கு"
+    for e in X.STORIES:
+        spoken, written = X.citation(e)
+        assert S._TAMIL.match(spoken), spoken
+        assert ("Ganguli" in written) == (e[1] == "mahabharata")
+
+
+def test_canon_people_keep_their_look_and_voice():
+    st = writer.load_settings()
+    voices = st["acting"]["voices"]
+    data = {"cast": [{"id": "tale_1", "canon": "krishna", "kind": "man", "name": "கிருஷ்ணர்", "look": "canon"},
+                     {"id": "tale_2", "canon": "other", "kind": "woman", "name": "மாதவி", "look": "a young princess in blue silk"}],
+            "series_name": "untold", "hero": "tale_1", "scenes": [{"picture": "Krishna smiles at Madhavi in a palace garden at dawn",
+                                                                 "characters": ["tale_1", "tale_2"], "lines": []}]}
+    story = X.to_story(data, X.STORIES[0])
+    k = next(t for t in story["tale_cast"] if t["id"] == "tale_1")
+    assert k["look"] == X.CANON["krishna"][2]
+    assert S.voice_for("tale_1", story["tale_cast"], voices, set(), story) == voices["epic_krishna"]
+    assert S.voice_for("narrator", story["tale_cast"], voices, set(), story) == voices["epic_narrator"]
+    assert S.voice_for("tale_2", story["tale_cast"], voices, set(), story)["voice"] == voices["tale_woman"]["voice"]
+    prompt = S.picture_prompt(story["scenes"][0], "", story["tale_cast"], story["style"], story["style_scenery"])
+    assert "peacock feather" in prompt and "temple murals" in prompt
+    assert "storybook" not in prompt
+    # the Murugan stories still paint in their own style
+    assert "storybook" in S.picture_prompt(story["scenes"][0], "", story["tale_cast"])
+
+
+def test_a_story_without_the_citation_or_with_unknown_people_is_rejected():
+    st = writer.load_settings()
+    entry = X.STORIES[0]
+    scene = {"picture": "The sage Mandavya sits in meditation under a tree at dawn", "characters": ["tale_1"],
+             "lines": [{"speaker": "narrator", "text": "ஒரு முனிவர் இருந்தார்."}] * 3}
+    data = {"cast": [{"id": "tale_1", "canon": "other", "kind": "old_man", "name": "மாண்டவ்யர்",
+                      "look": "an old sage with matted grey hair and a thin body"}],
+            "hero": "tale_1", "scenes": [scene] * 27, "teasers": [], "youtube_title": "x"}
+    errors = " ".join(X.validate(data, st, entry))
+    assert "word for word" in errors and "youtube_title" in errors and "teasers" in errors
+    data["scenes"] = [scene] * 23 + [{**scene, "lines": [{"speaker": "tale_9", "text": "யார்?"}] * 3}] * 4
+    assert "not in the cast" in " ".join(X.validate(data, st, entry))
+
+
+def test_thumbnail_uses_the_story_hero():
+    from stories import thumbnail as T
+
+    script = {"hero": "tale_1", "scenes": [{"characters": ["tale_1"], "lines": []}, {"characters": ["tale_2"], "lines": []}]}
+    good = {"story_scene": 2, "murugan_scene": 1, "story_box": [0, 0, 1, 1], "murugan_box": [0, 0, 1, 1],
+            "line1": "யமனுக்கே சாபம்", "line2": "ஏன்", "question": "அந்த சாபம் ஏன்"}
+    assert T.check(good, script) == []
+    assert T.check({**good, "murugan_scene": 2}, script)
+
+
+def test_teasers_go_out_after_the_story():
+    from datetime import datetime
+    from stories import teaser
+
+    times = teaser.slots("2027-01-08T19:00:00+05:30")
+    assert [t.strftime("%a %H:%M") for t in times] == ["Sat 07:00", "Mon 07:00", "Wed 07:00"]
+    assert all(t > datetime.fromisoformat("2027-01-08T19:00:00+05:30") for t in times)

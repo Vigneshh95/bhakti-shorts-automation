@@ -10,7 +10,7 @@ name: _story (shared steps, not run on its own)
 on:
   workflow_call:
     inputs:
-      series: {type: string, required: true}       # adults | kids
+      series: {type: string, required: true}       # adults | kids | epics
       pipeline: {type: string, required: true}     # its name in pauses.json
       days: {type: string, required: true}         # India weekdays (0 = Sunday) on which it makes stories
       upload: {type: boolean, default: true}
@@ -19,14 +19,15 @@ jobs:
   story:
     runs-on: windows-latest
     timeout-minutes: 330
-    concurrency:
-      group: story
+    concurrency:   # the Murugan stories one at a time; the epics (own Gemini key) beside them
+      group: ${{ inputs.series == 'epics' && 'story-epics' || 'story' }}
       cancel-in-progress: false
     env:
       PYTHONIOENCODING: utf-8
       PYTHONPATH: ${{ github.workspace }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_API_KEY_STORIES: ${{ secrets.GEMINI_API_KEY_STORIES }}
+      GEMINI_API_KEY_EPICS: ${{ secrets.GEMINI_API_KEY_EPICS }}
       YT_CLIENT_SECRET_FILE: ${{ github.workspace }}\client_secret.json
       YT_TOKEN_FILE: ${{ github.workspace }}\youtube_token.json
       YT_TOKEN_FILE_KIDS: ${{ github.workspace }}\kids_token.json
@@ -112,6 +113,7 @@ jobs:
           YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
           YT_TOKEN_KIDS_JSON: ${{ secrets.YT_TOKEN_KIDS_JSON }}
         run: |
+          if ("${{ inputs.series }}" -eq "epics" -and -not $env:GEMINI_API_KEY_EPICS) { Write-Host "::warning title=epics::The GEMINI_API_KEY_EPICS secret is not set: the epic stories are written and painted, but wait for it before their voices are made" }
           if (-not $env:GEMINI_API_KEY_STORIES) { Write-Host "::warning title=story::The GEMINI_API_KEY_STORIES secret is not set: stories share the Shorts' key (fewer free requests a day)" }
           New-Item -ItemType Directory -Force "$HOME/.kaggle" | Out-Null
           [IO.File]::WriteAllText("$HOME/.kaggle/access_token", $env:KAGGLE_ACCESS_TOKEN.Trim())
@@ -151,7 +153,9 @@ jobs:
         run: |
           # A story that is uploaded no longer needs its pictures and video here (its script and
           # record stay, so its topic and release slot are known to later runs).
-          Get-ChildItem story_episodes -Directory -ErrorAction SilentlyContinue | Where-Object { Test-Path "$($_.FullName)/published.json" } | ForEach-Object {
+          # (an epic story keeps its video until its teaser Shorts are cut from it: teasers_done)
+          Get-ChildItem story_episodes -Directory -ErrorAction SilentlyContinue | Where-Object { (Test-Path "$($_.FullName)/published.json") -and
+              (-not $_.Name.StartsWith("epics-") -or (Test-Path "$($_.FullName)/teasers_done")) } | ForEach-Object {
             Remove-Item "$($_.FullName)/pictures", "$($_.FullName)/video.mp4" -Recurse -Force -ErrorAction SilentlyContinue
           }
           $global:LASTEXITCODE = 0

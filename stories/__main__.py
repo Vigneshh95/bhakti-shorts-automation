@@ -164,6 +164,8 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
     records = _records(settings, series)
     if upload:
         _retry_thumbnails(series, settings, records, interactive)
+        if series == "epics":
+            _teasers(settings, records, interactive)
     open_ones = [r for r in records if not r["published"]]
     mine = [r for r in open_ones if _maker(r["folder"]) in (None, _here())]
     if open_ones and not mine:
@@ -176,7 +178,7 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
         folder = current["folder"]
     else:
         waiting = [r for r in records if r["published"] and datetime.fromisoformat(r["published"]["slot"]) > datetime.now(P.IST)]
-        ahead = int(settings.get("pipeline", {}).get("stories_ahead", 2))
+        ahead = int(settings["youtube"][series].get("ahead") or settings.get("pipeline", {}).get("stories_ahead", 2))
         if len(waiting) >= ahead:
             return f"{series}: {len(waiting)} stories are already scheduled; nothing to make today"
         folder = settings["paths"]["episodes"] / f"{series}-{datetime.now(P.IST):%Y-%m-%d}"
@@ -185,6 +187,14 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
 
     if not (folder / "maker.json").exists():
         (folder / "maker.json").write_text(json.dumps({"where": _here()}), encoding="utf-8")
+    if not (folder / "script.json").exists() and series == "epics":
+        from stories import epics
+
+        log.info("▶ writing a new epic story")
+        script = epics.write(settings, [r["script"].get("story_id") for r in records if r["script"]])
+        script["voice_per"] = settings.get("acting", {}).get("per", "turn")
+        (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
+        log.info("  \"%s\" (%d scenes)", script["title_ta"], len(script["scenes"]))
     if not (folder / "script.json").exists():
         kind = _kind(records)
         topic = _next_topic(settings, series, records, kind)
@@ -218,8 +228,23 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
     record = P.publish(folder, settings, interactive)
     if record is None:
         return f"{series}: {folder.name} is made, but this series' YouTube channel is not signed in yet"
+    if series == "epics":
+        _teasers(settings, [{"folder": folder, "published": record}], interactive)
     return (f"{series}: {folder.name} uploaded https://youtu.be/{record['video_id']} -- public "
             f"{datetime.fromisoformat(record['slot']):%a %d %b %H:%M} IST")
+
+
+def _teasers(settings: dict, records: list[dict], interactive: bool) -> None:
+    """The epics' teaser Shorts (stories/teaser.py) for every uploaded story that still lacks them."""
+    from stories import teaser
+
+    for r in records:
+        if not r.get("published") or (r["folder"] / "teasers_done").exists():
+            continue
+        try:
+            teaser.publish(r["folder"], settings, interactive)
+        except Exception as e:  # noqa: BLE001 -- the story is up; the teasers are tried again on the next run
+            log.warning("  teasers for %s not made yet (%s)", r["folder"].name, str(e).splitlines()[0][:160])
 
 
 def _rework_pending(folder: Path) -> bool:
@@ -324,7 +349,7 @@ def approve(series: str, interactive: bool = True) -> str:
 
 def status() -> list[str]:
     settings, lines = writer.load_settings(), []
-    for series in ("adults", "kids"):
+    for series in ("adults", "kids", "epics"):
         for r in _records(settings, series):
             title = r["script"]["title_ta"] if r["script"] else "(not written yet)"
             if r["published"]:
@@ -343,18 +368,18 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="python -m stories", description=__doc__.split("\n\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run")
-    r.add_argument("--series", choices=["adults", "kids"], required=True)
+    r.add_argument("--series", choices=["adults", "kids", "epics"], required=True)
     r.add_argument("--no-upload", action="store_true")
     r.add_argument("--scheduled", action="store_true", help="unattended: never open a browser")
     sub.add_parser("status")
     ok = sub.add_parser("approve")
-    ok.add_argument("--series", choices=["adults", "kids"], required=True)
+    ok.add_argument("--series", choices=["adults", "kids", "epics"], required=True)
     rw = sub.add_parser("rework", help="send a finished story back: repaint pictures, hear every voice line again")
-    rw.add_argument("--series", choices=["adults", "kids"], required=True)
+    rw.add_argument("--series", choices=["adults", "kids", "epics"], required=True)
     rw.add_argument("--scene", action="append", default=[], help='N=what the picture should show (repeatable)')
     rw.add_argument("--why", default="changes after review")
     s = sub.add_parser("signin")
-    s.add_argument("--series", choices=["adults", "kids"], required=True)
+    s.add_argument("--series", choices=["adults", "kids", "epics"], required=True)
     args = ap.parse_args(argv)
     try:
         if args.cmd == "run":

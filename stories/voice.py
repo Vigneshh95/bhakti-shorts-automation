@@ -97,7 +97,8 @@ class Actor:
         self.cfg = settings["acting"]
         # Each speech model gives 10 free requests a day PER KEY. The Shorts' key has its own speech
         # allowance, which the Shorts never use (they only write text), so the stories use both.
-        keys = list(dict.fromkeys(k for k in (api_key("GEMINI_API_KEY_STORIES"), api_key("GEMINI_API_KEY")) if k))
+        names = self.cfg.get("keys") or ["GEMINI_API_KEY_STORIES", "GEMINI_API_KEY"]
+        keys = list(dict.fromkeys(k for k in (api_key(n) for n in names) if k))
         # The configured speech model(s) if Google still offers them; if a preview model has been
         # retired while nobody is watching, the newest speech model that remains (its takes go
         # through the same checks: instructions cut off, every clip heard back for English).

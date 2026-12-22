@@ -1,0 +1,434 @@
+"""The epics series on BrahmaNadagam: the little-known stories of Vyasa's Mahabharata and Valmiki's
+Ramayana, told from their own chapters (the user's plan, Dec 2026; see .claude/skills/epics-series).
+
+One 8-10 minute illustrated story a week (Friday 19:00), Mahabharata and Ramayana in turn, each
+complete in itself; then two or three teaser Shorts cut from it (stories/teaser.py).
+
+How a story is written (write()):
+  1. The next story of STORIES (the epic told less recently), and its chapters from the source text
+     (stories/epic_sources.py: Ganguli's Mahabharata, Griffith's Ramayana).
+  2. The writer tells it from those chapters only: a deep storyteller and acted characters, suspense,
+     a turn, and the place in the book named at the end.
+  3. Mechanical checks, then a reviewer who reads the same chapters and rejects anything that
+     changes what the book says.
+  4. The script is given the shape the story maker reads (stories/make.py): the people as
+     tale_cast entries; recurring people (Krishna, Rama, Sita...) always with their fixed look
+     and voice (CANON)."""
+from __future__ import annotations
+
+import json
+import re
+
+from shorts.log import log
+from stories import epic_sources as E
+from stories import script as S
+
+SERIES_NAMES = {"secret": "இதிகாச ரகசியங்கள்", "untold": "சொல்லப்படாத இதிகாசம்"}
+EPIC_TA = {"mahabharata": "வியாசர் மகாபாரதம்", "ramayana": "வால்மீகி ராமாயணம்"}
+EPIC_EN = {"mahabharata": "Untold Mahabharata", "ramayana": "Untold Ramayana"}
+MAX_SOURCE_CHARS = 90_000
+
+# (id, epic, book, first chapter, last chapter, what it is, a word that must be in those chapters).
+# Chapters are Ganguli's sections / Griffith's cantos, found by searching the texts (Dec 2026).
+STORIES = [
+    ("mandavya", "mahabharata", 1, 107, 108, "the sage Ani-Mandavya, wrongly punished, curses Yama, the god of justice, to be born a man: Vidura", "Mandavya"),
+    ("ramayana_rishyasringa", "ramayana", 1, 9, 10, "Rishyasringa, the boy raised in the forest who had never seen a woman, and the drought he ended", "Rishyasring"),
+    ("ashtavakra", "mahabharata", 3, 132, 134, "Ashtavakra, cursed in the womb by his own father, who at twelve defeats the debater who drowned him", "Ashtavakra"),
+    ("sabala", "ramayana", 1, 51, 56, "King Visvamitra tries to take Vasishtha's wish-granting cow, and why a king became a sage", "Vasishtha"),
+    ("mongoose", "mahabharata", 14, 90, 92, "the half-golden mongoose who said Yudhishthira's great sacrifice was worth less than a poor family's handful of flour", "mongoose"),
+    ("trisanku", "ramayana", 1, 57, 60, "Trisanku, who wanted to go to heaven in his body, and the new heaven Visvamitra built for him", "Trisanku"),
+    ("nriga", "mahabharata", 13, 70, 70, "King Nriga, a giver of countless cows, found by Krishna as a lizard in a well, for one cow given twice", "Nriga"),
+    ("sunahsepha", "ramayana", 1, 61, 62, "Sunahsepha, the boy sold to be sacrificed, and the two hymns that saved him", "Sunahsepha"),
+    ("yavakri", "mahabharata", 3, 135, 138, "Yavakri, who wanted the Vedas without study, and what his shortcut cost", "Yavakri"),
+    ("sagar", "ramayana", 1, 39, 44, "King Sagar's sixty thousand sons, the sage Kapil, and how Bhagirath brought the Ganga down", "Bhagírath"),
+    ("uttanka", "mahabharata", 1, 3, 3, "the student Uttanka and the queen's earrings his teacher's wife asked for", "Utanka"),
+    ("menaka", "ramayana", 1, 63, 65, "Visvamitra's long struggle: Menaka, Rambha turned to stone, and the title only Vasishtha could give", "Rambh"),
+    ("sivi", "mahabharata", 3, 196, 196, "King Sivi, a dove that fled to him, and the hawk that asked for its weight in his flesh", "pigeon"),
+    ("hermits_son", "ramayana", 2, 63, 64, "the young Dasaratha's arrow in the night, the blind parents, and the curse that came true decades later", "hermit"),
+    ("astika", "mahabharata", 1, 53, 58, "the boy Astika who stopped King Janamejaya's great snake sacrifice", "Astika"),
+    ("anasuya", "ramayana", 2, 117, 118, "Anasuya, the old ascetic woman who once made the Ganga flow, and her gifts to Sita", "Anas"),
+    ("ruru", "mahabharata", 1, 8, 12, "Ruru, who gave half of his own life to bring his bride back from death", "Ruru"),
+    ("viradha", "ramayana", 3, 2, 4, "Viradha, the giant who seized Sita on the first day in the forest, and the curse behind him", "Virádha"),
+    ("kacha", "mahabharata", 1, 76, 77, "Kacha, sent to learn the secret of bringing the dead back to life from the demons' own teacher, and Devayani", "Kacha"),
+    ("agastya", "ramayana", 3, 11, 13, "the sage Agastya, who ate the demon Vatapi, and the bow he gave Rama", "Agastya"),
+    ("mudgala", "mahabharata", 3, 258, 260, "Mudgala, who lived on gleaned grain, fed the angry sage Durvasa, and refused heaven", "Mudgala"),
+    ("kabandha", "ramayana", 3, 70, 74, "Kabandha, the headless monster with one eye in his chest, and the way he showed Rama", "Kabandha"),
+    ("sudarsana", "mahabharata", 13, 2, 2, "Sudarsana, who vowed to refuse a guest nothing, and Death who came to test that vow", "Oghavati"),
+    ("dundubhi", "ramayana", 4, 11, 12, "the buffalo demon Dundubhi, Vali's old curse, and the seven palm trees Rama pierced", "Dundubhi"),
+    ("tuladhara", "mahabharata", 12, 261, 264, "the proud ascetic Jajali, birds nesting in his hair, and the trader Tuladhara who taught him", "Tuladhara"),
+    ("svayamprabha", "ramayana", 4, 50, 53, "the enchanted cave of Svayamprabha where the search for Sita was lost", "Svayamprabh"),
+    ("gautami", "mahabharata", 13, 1, 1, "Gautami, whose son died of a snake bite: the hunter, the snake, Death and Time argue who is to blame", "Gautami"),
+    ("sampati", "ramayana", 4, 56, 63, "Sampati, Jatayu's elder brother, whose wings burnt when he shielded him from the sun", "Sampáti"),
+    ("vipula", "mahabharata", 13, 40, 43, "Vipula, told to guard his teacher's wife Ruchi from Indra, and what he could not hide", "Vipula"),
+    ("leap", "ramayana", 5, 1, 1, "Hanuman's leap: the mountain Mainaka rising from the sea, Surasa and the shadow-catcher", "Maináka"),
+    ("sankha_likhita", "mahabharata", 12, 23, 23, "the brothers Sankha and Likhita, a few fruits taken without asking, and a king's punishment", "Likhita"),
+    ("lanka_goddess", "ramayana", 5, 2, 4, "the guardian goddess of Lanka who stopped Hanuman at the gate", "Lanká"),
+    ("parrot", "mahabharata", 13, 5, 5, "the parrot who would not leave the dying tree he was born in, and Indra who tested him", "parrot"),
+    ("trijata", "ramayana", 5, 23, 27, "Trijata, the demon woman whose dream in the Asoka grove foretold Lanka's fall", "Trijat"),
+    ("vasus", "mahabharata", 1, 99, 99, "why Bhishma was born: the eight Vasus, the stolen cow Nandini, and Vasishtha's curse", "Nandini"),
+    ("crow", "ramayana", 5, 36, 38, "the crow that attacked Sita at Chitrakuta, the blade of grass Rama sent after it, and Sita's gem", "crow"),
+    ("karna_curse", "mahabharata", 12, 2, 3, "how Karna was cursed by his teacher Parasurama, and by a Brahmin whose cow he killed", "Karna"),
+    ("honey", "ramayana", 5, 56, 58, "the monkeys' feast in King Sugriva's honey garden, and what it told Sugriva", "honey"),
+    ("sulabha", "mahabharata", 12, 321, 321, "Sulabha, the woman ascetic who questioned King Janaka in his own court", "Sulabha"),
+    ("sarama", "ramayana", 6, 33, 34, "Sarama, the demon woman who comforted Sita and spied for her in Ravana's council", "Saram"),
+    ("utathya", "mahabharata", 13, 154, 154, "the sage Utathya, whose wife Varuna stole, and how he dried the waters", "Utathya"),
+    ("magic_head", "ramayana", 6, 31, 32, "Ravana's trick: the false head of Rama shown to Sita", "head"),
+    ("sukanya", "mahabharata", 3, 122, 125, "Sukanya, the princess who blinded a sage hidden in an anthill, and the twin gods who tested her", "Sukanya"),
+    ("vibhishan", "ramayana", 6, 17, 18, "Vibhishan comes to Rama, the council doubts him, and Rama's vow of refuge", "Vibhishan"),
+    ("vidula", "mahabharata", 5, 133, 136, "Vidula, the mother who roused her defeated son to stand up again", "Vidula"),
+    ("parasurama_rama", "ramayana", 1, 74, 76, "Parasurama with his axe meets young Rama on the road home from the wedding", "Axe"),
+    ("jaratkaru", "mahabharata", 1, 13, 15, "the ascetic Jaratkaru, his ancestors hanging in a pit, and the wife who shared his name", "Jaratkaru"),
+    ("ocean", "ramayana", 6, 21, 22, "Rama's anger at the Ocean that would not answer, and how the bridge was planned", "Ocean"),
+    ("garuda", "mahabharata", 1, 16, 34, "Garuda, born to free his mother Vinata from slavery, who carried away the nectar of the gods", "Vinata"),
+    ("hanuman_birth", "ramayana", 4, 66, 67, "how Hanuman was born to Anjana and the Wind God, why he forgot his own strength, and Jambavan who reminded him", "Anjan"),
+    ("galava", "mahabharata", 5, 106, 121, "the student Galava, the 800 white horses with one black ear, and Madhavi", "Galava"),
+    ("kusanabha", "ramayana", 1, 32, 34, "the hundred daughters of Kusanabha, the Wind God's anger, and the sage who healed them", "Kuśanábha"),
+    ("uttanka_krishna", "mahabharata", 14, 53, 58, "Uttanka, who was angry with Krishna for the war, and the boon of water in the desert", "Utanka"),
+    ("bharat_dream", "ramayana", 2, 69, 72, "Bharat's dream far away, and the home he came back to", "dream"),
+]
+
+# The people who recur, always the same look and voice (stories.toml [acting.voices.epic_*]).
+# Painted as in classic Indian temple and epic art.
+CANON = {
+    "krishna": ("கிருஷ்ணர்", "man", "Lord Krishna, a youthful god with dark blue skin, gentle smile, a peacock feather in his golden crown, yellow silk dhoti, garland of forest flowers", "epic_krishna"),
+    "arjuna": ("அர்ஜுனன்", "man", "Arjuna, a tall young warrior prince with a trimmed black beard, golden armour over a white tunic, a great bow on his shoulder", "epic_arjuna"),
+    "yudhishthira": ("யுதிஷ்டிரர்", "man", "Yudhishthira, a calm king in his forties with a short beard, simple white silk robes and a modest gold crown", "epic_sage_king"),
+    "bhima": ("பீமன்", "man", "Bhima, a huge broad-shouldered warrior with a thick moustache, bare muscular chest, carrying a golden mace", "epic_warrior"),
+    "draupadi": ("திரௌபதி", "woman", "Draupadi, a dark-skinned queen of striking beauty with long flowing black hair, deep red silk saree, gold jewellery", "epic_queen"),
+    "bhishma": ("பீஷ்மர்", "old_man", "Bhishma, a tall old warrior with a long white beard and white hair, white robes and silver armour", "epic_elder"),
+    "karna": ("கர்ணன்", "man", "Karna, a radiant young warrior with golden earrings and golden armour fused to his chest, a bow in hand", "epic_karna"),
+    "vidura": ("விதுரர்", "man", "Vidura, a wise minister in his fifties with a short grey beard, plain cream robes", "epic_sage_king"),
+    "vyasa": ("வியாசர்", "old_man", "the sage Vyasa, dark-skinned, with long matted grey hair and beard, deerskin over one shoulder", "epic_sage"),
+    "narada": ("நாரதர்", "old_man", "the sage Narada, a cheerful wandering sage with a white beard and a tuft of hair, holding a veena", "epic_sage"),
+    "rama": ("ராமர்", "man", "Lord Rama, a serene young prince with dark blue-green skin, a tall bow on his shoulder; in the forest in simple bark-cloth robes with his hair tied up, at court in gold silk and crown", "epic_rama"),
+    "sita": ("சீதை", "woman", "Sita, a graceful young princess with gentle large eyes and long black hair, in a saffron-yellow saree", "epic_sita"),
+    "lakshmana": ("லட்சுமணன்", "man", "Lakshmana, a fair young prince with a bow and quiver, alert eyes, in simple forest robes", "epic_lakshmana"),
+    "hanuman": ("அனுமன்", "man", "Hanuman, the mighty monkey god with a reddish-golden face, a long tail, golden ornaments and a mace", "epic_hanuman"),
+    "ravana": ("ராவணன்", "man", "Ravana, the ten-headed demon king, huge and majestic, dark skin, ten crowned heads, rich gold armour", "epic_ravana"),
+    "dasaratha": ("தசரதன்", "old_man", "King Dasaratha, an elderly king with a white beard and a tall gold crown, royal red silks", "epic_elder"),
+    "vasishtha": ("வசிஷ்டர்", "old_man", "the sage Vasishtha, serene, with a long white beard and hair in a knot, saffron robes", "epic_sage"),
+    "visvamitra": ("விஸ்வாமித்திரர்", "old_man", "Visvamitra, a fierce king turned sage, strong-built, a grey beard, piercing eyes, saffron robes", "epic_visvamitra"),
+    "agastya": ("அகஸ்தியர்", "old_man", "the sage Agastya, short and sturdy, with a round face, white beard and a water pot", "epic_sage"),
+    "sugriva": ("சுக்ரீவன்", "man", "Sugriva, the monkey king, golden-furred with a gold crown and a red silk sash", "epic_warrior"),
+    "vibhishan": ("விபீஷணன்", "man", "Vibhishana, Ravana's younger brother, a dignified dark-skinned prince in white and gold, gentle eyes", "epic_sage_king"),
+    "indra": ("இந்திரன்", "man", "Indra, king of the gods, fair and splendid in jewelled armour and a tall crown, holding the thunderbolt", "epic_warrior"),
+    "yama": ("யமன்", "man", "Yama, god of death and justice, dark green skin, calm stern face, crown, holding a noose, with a buffalo", "epic_yama"),
+    "brahma": ("பிரம்மா", "old_man", "Lord Brahma, four-faced creator god with a golden beard, seated on a lotus", "epic_elder"),
+    "shiva": ("சிவபெருமான்", "man", "Lord Shiva, ash-smeared, blue-throated, with matted hair, the crescent moon and a trident", "epic_yama"),
+}
+CANON_KEYS = [*CANON, "other"]
+
+EPIC_STYLE = ("Cinematic epic Indian painting in the tradition of classic temple murals and grand Indian oil paintings "
+              "of the epics: rich jewel colours, dramatic golden light, deep shadows, expressive faces, ornate "
+              "costumes and jewellery, grand palaces, forests, rivers and skies, wide 16:9 composition, painterly "
+              "brushwork, one consistent style for every figure.")
+EPIC_SCENERY = ("Cinematic epic Indian painting in the tradition of classic temple murals and grand Indian oil paintings: "
+                "rich jewel colours, dramatic golden light, wide 16:9 composition, painterly brushwork, a still scene "
+                "of landscape, architecture and objects only.")
+
+CAST_IDS = S.TALE_IDS          # tale_1 ... tale_8
+SPEAKERS = ["narrator", *CAST_IDS]
+
+SCHEMA = {
+    "type": "object",
+    "properties": {
+        "series_name": {"type": "string", "enum": list(SERIES_NAMES)},
+        "title_ta": {"type": "string"}, "title_en": {"type": "string"},
+        "lesson_ta": {"type": "string"},
+        "cast": {"type": "array", "items": {
+            "type": "object",
+            "properties": {"id": {"type": "string", "enum": CAST_IDS}, "canon": {"type": "string", "enum": CANON_KEYS},
+                           "kind": {"type": "string", "enum": list(S.TALE_KINDS)},
+                           "name": {"type": "string"}, "look": {"type": "string"}},
+            "required": ["id", "canon", "kind", "name", "look"], "additionalProperties": False}},
+        "hero": {"type": "string", "enum": CAST_IDS},
+        "scenes": {"type": "array", "items": {
+            "type": "object",
+            "properties": {
+                "picture": {"type": "string"},
+                "characters": {"type": "array", "items": {"type": "string", "enum": CAST_IDS}},
+                "lines": {"type": "array", "items": {
+                    "type": "object",
+                    "properties": {"speaker": {"type": "string", "enum": SPEAKERS}, "text": {"type": "string"}},
+                    "required": ["speaker", "text"], "additionalProperties": False}},
+            },
+            "required": ["picture", "characters", "lines"], "additionalProperties": False}},
+        "events": {"type": "array", "items": {"type": "string"}},
+        "teasers": {"type": "array", "items": {
+            "type": "object",
+            "properties": {"first_scene": {"type": "integer"}, "last_scene": {"type": "integer"},
+                           "title": {"type": "string"}, "hook_ta": {"type": "string"}},
+            "required": ["first_scene", "last_scene", "title", "hook_ta"], "additionalProperties": False}},
+        "question_ta": {"type": "string"},
+        "youtube_title": {"type": "string"}, "youtube_description": {"type": "string"},
+        "hashtags": {"type": "array", "items": {"type": "string"}}, "tags": {"type": "array", "items": {"type": "string"}},
+    },
+    "required": ["series_name", "title_ta", "title_en", "lesson_ta", "cast", "hero", "scenes", "events", "teasers",
+                 "question_ta", "youtube_title", "youtube_description", "hashtags", "tags"],
+    "additionalProperties": False,
+}
+
+SYSTEM = """You are a master Tamil storyteller writing one episode of an illustrated YouTube series on the
+spiritual channel "BrahmaNadagam": the little-known stories of {epic_ta} ({epic_en_full}), told
+from the book itself. Viewers are Tamil families from 15 to 80 who think they know the epics; each
+episode should make them say "I never knew this!" and wait for next Friday.
+
+TODAY'S STORY: {about}
+THE SOURCE: the chapters given below, from {translation}. Tell ONLY what happens in them.
+FAITHFUL: every event, who did what, why, and how it ended, exactly as the chapters tell it. You
+may give people lively spoken lines that express what the text says they said or felt, and describe
+faces, light and places; you may never add an event, a person, a cause, a miracle or an ending that
+the chapters do not have, or change their order of cause and effect. If the chapters leave
+something unknown, leave it unknown. List the story's events, in order, in "events", each with the
+chapter it comes from ("MBH 1.107" / "RAM 1.9").
+
+HOW IT IS TOLD, {smin}-{smax} scenes (about 8-10 minutes):
+1. The hook (1-2 scenes): open on the most striking moment or question of the story (a curse
+   spoken, a god in disguise, an impossible demand) before going back to how it began. The first
+   two lines must make a viewer stop scrolling.
+2. The world and the people (4-6 scenes): who they are and what they want, in a few vivid strokes.
+3. The rising trouble (8-10 scenes): each scene raises the stakes; scenes end on a small question.
+4. The turn (4-6 scenes): the surprise, the test, the reveal, told slowly, with silence and short lines.
+5. The end (3-4 scenes): how it ended in the book; the narrator says in one or two sentences what
+   it shows (never a lecture); then exactly where it is told, word for word, split over two narrator
+   lines: "{citation_spoken}"; then one question
+   for the viewers to answer in the comments; and that another untold story comes next Friday.
+The narrator is a deep, warm old storyteller telling the epic at night: chaste, beautiful Tamil
+with rhythm, simple enough for a teenager; short sentences; pauses (a comma, three dots). People
+speak in their own voices, in clear Tamil fit for their time (no modern slang, no English words).
+Most scenes carry dialogue; the narrator links, he does not tell everything.
+Every scene: one picture, 3-5 lines, each line at most {maxc} letters, Tamil script only.
+picture: an English description of exactly what the painter should show in that moment: who, doing
+what, expression, place, time of day, light. Name the people by their cast id meaning (e.g.
+"Ani-Mandavya", "Yama"). At most three people in a picture. Never ask for writing, letters or a
+title in a picture. Describe only what is there to be seen (never something only feared, imagined
+or talked about). Violence is never shown: show the moment before or after, faces, a fallen bow,
+a shadow. characters: the cast ids of the people visible in the picture (empty for scenery).
+cast: everyone who speaks or is seen, up to eight, ids tale_1..tale_8. A person of the list below
+gets their canon key (their look and voice are fixed: write their name, and look = "canon");
+anyone else canon "other", a kind, a Tamil name and a look of permanent features only (age, build,
+skin, hair, clothes; no objects in hand, no mood, no pose). Recurring people: {canon}.
+hero: the cast id of the divine or central figure who looks most striking (for the thumbnail).
+series_name: "secret" if the story reveals a hidden cause, curse or secret (இதிகாச ரகசியங்கள்),
+else "untold" (சொல்லப்படாத இதிகாசம்).
+youtube_title (at most 95 characters): a mystery question or a surprising fact, whichever is
+stronger for this story, true to the book, in Tamil, then " | {series_name_hint} | {epic_en}".
+Examples of the shape: "யமதர்மனுக்கே சாபமா? | இதிகாச ரகசியங்கள் | Untold Mahabharata",
+"ஒரு கைப்பிடி மாவு... ராஜசூய யாகத்தை விட உயர்ந்ததா? | சொல்லப்படாத இதிகாசம் | Untold Mahabharata".
+title_ta: the Tamil title part alone. youtube_description: 3-4 Tamil sentences that make a reader
+curious, without giving the end away. hashtags: 5-8 (#Mahabharata or #Ramayana, #TamilStories...).
+tags: 10-15 search phrases in Tamil and English.
+teasers: two or three moments for vertical Shorts, each a run of 2-4 consecutive scenes (about 30-50
+seconds) that stands on its own, ends on an unanswered question, and does not give away the end.
+title: a Short title of at most 70 characters ending with " #Shorts"; hook_ta: a 2-6 word Tamil line
+shown above the picture.
+Nothing disrespectful to any god, sage, faith or group; nothing about caste beyond what the story
+itself needs; no sexual content (a story with such parts tells them only as "they married" or
+"she was cursed").
+"""
+
+REVIEW = """You are a scholar of {epic_en_full} and a careful Tamil editor. Below are the source chapters
+({translation}) and a Tamil episode script made from them. Return ok=false with specific issues if
+ANY of these hold:
+- an event, person, cause, boon, curse or outcome in the script that is not in the chapters, or
+  differs from them (who did it, why, in what order, how it ended); invented dialogue is fine when
+  it only expresses what the text says;
+- the citation spoken at the end is not "{citation_spoken}";
+- incorrect or unnatural Tamil, English words, modern slang;
+- violence shown in a picture, sexual content, anything disrespectful to a god, sage, faith or group;
+- a picture that shows something the lines do not;
+- a dull opening: the first two scenes must hook a viewer at once.
+Minor stylistic preferences are not issues."""
+
+
+BOOKS_TA = {
+    "mahabharata": ["ஆதி", "சபா", "வன", "விராட", "உத்யோக", "பீஷ்ம", "துரோண", "கர்ண", "சல்லிய", "சௌப்திக", "ஸ்திரீ",
+                    "சாந்தி", "அனுசாசன", "அசுவமேதிக", "ஆசிரமவாசிக", "மௌசல", "மகாபிரஸ்தானிக", "சுவர்க்காரோகண"],
+    "ramayana": ["பால", "அயோத்தியா", "ஆரண்ய", "கிஷ்கிந்தா", "சுந்தர", "யுத்த", "உத்தர"],
+}
+_ONES = ["", "ஒன்று", "இரண்டு", "மூன்று", "நான்கு", "ஐந்து", "ஆறு", "ஏழு", "எட்டு", "ஒன்பது"]
+_TEENS = ["பத்து", "பதினொன்று", "பன்னிரண்டு", "பதின்மூன்று", "பதினான்கு", "பதினைந்து", "பதினாறு", "பதினேழு",
+          "பதினெட்டு", "பத்தொன்பது"]
+_TENS = {2: ("இருபது", "இருபத்தி"), 3: ("முப்பது", "முப்பத்தி"), 4: ("நாற்பது", "நாற்பத்தி"), 5: ("ஐம்பது", "ஐம்பத்தி"),
+         6: ("அறுபது", "அறுபத்தி"), 7: ("எழுபது", "எழுபத்தி"), 8: ("எண்பது", "எண்பத்தி"), 9: ("தொண்ணூறு", "தொண்ணூற்றி")}
+_HUNDREDS = {1: ("நூறு", "நூற்றி"), 2: ("இருநூறு", "இருநூற்றி"), 3: ("முந்நூறு", "முந்நூற்றி")}
+
+
+def tamil_number(n: int) -> str:
+    """1-399 in Tamil words (the narrator says the chapter; the lines are Tamil script only)."""
+    h, rest = divmod(n, 100)
+    words = []
+    if h:
+        whole, joined = _HUNDREDS[h]
+        if not rest:
+            return whole
+        words.append(joined)
+    if rest >= 20:
+        t, o = divmod(rest, 10)
+        words.append(_TENS[t][0] if not o else f"{_TENS[t][1]} {_ONES[o]}")
+    elif rest >= 10:
+        words.append(_TEENS[rest - 10])
+    elif rest:
+        words.append(_ONES[rest])
+    return " ".join(words)
+
+
+def citation(entry: tuple) -> tuple[str, str]:
+    """(spoken Tamil, written English) for where the story is told."""
+    _, epic, book, first, last, *_ = entry
+    rows = E.chapters(epic, book, first, last)
+    book_name = rows[0]["book_name"] if rows else f"Book {book}"
+    ta_book = BOOKS_TA[epic][book - 1] + (" பர்வம்" if epic == "mahabharata" else " காண்டம்")
+    unit_ta, unit_en = ("அத்தியாயம்", "Section") if epic == "mahabharata" else ("சர்க்கம்", "Canto")
+    span = f"{first}" if first == last else f"{first}-{last}"
+    where = (f"{unit_ta} {tamil_number(first)}" if first == last else
+             f"{unit_ta} {tamil_number(first)} முதல் {tamil_number(last)} வரை")
+    spoken = f"இந்தக் கதை {EPIC_TA[epic]}, {ta_book}, {where} சொல்லப்படுகிறது."
+    translator = "K. M. Ganguli's translation" if epic == "mahabharata" else "R. T. H. Griffith's translation"
+    written = f"{'Mahabharata of Vyasa' if epic == 'mahabharata' else 'Ramayana of Valmiki'}, {book_name}, {unit_en} {span} ({translator})"
+    return spoken, written
+
+
+def source_text(entry: tuple) -> str:
+    _, epic, book, first, last, *_ = entry
+    parts = [f"=== {c['id']} {c['book_name']} {c['title']}\n{c['text']}" for c in E.chapters(epic, book, first, last)]
+    return "\n\n".join(parts)[:MAX_SOURCE_CHARS]
+
+
+def next_story(told: list[str]) -> tuple:
+    """The epic told less often goes next (Mahabharata and Ramayana in turn); within it the first
+    story not told yet, or when all are told, the one told longest ago."""
+    told_epics = [e[1] for e in STORIES if e[0] in told]
+    epic = "ramayana" if told_epics.count("mahabharata") > told_epics.count("ramayana") else "mahabharata"
+    mine = [e for e in STORIES if e[1] == epic]
+    fresh = [e for e in mine if e[0] not in told]
+    if fresh:
+        return fresh[0]
+    return min(mine, key=lambda e: max(i for i, t in enumerate(told) if t == e[0]))
+
+
+def _words() -> str:
+    return "; ".join(f"{k} ({v[0]})" for k, v in CANON.items())
+
+
+def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
+    c = settings["content"]
+    smin, smax = c.get("epics_scenes", [26, 30])
+    errors, scenes = [], data.get("scenes", [])
+    if not smin <= len(scenes) <= smax + 2:
+        errors.append(f"need {smin}-{smax} scenes, got {len(scenes)}")
+    if scenes and sum(len(sc.get("lines", [])) for sc in scenes) < 2.8 * len(scenes):
+        errors.append("too short: give every scene 3-5 lines")
+    ids = {t.get("id") for t in data.get("cast", [])}
+    for t in data.get("cast", []):
+        if t.get("canon") == "other" and (not t.get("name", "").strip() or len(t.get("look", "")) < 20):
+            errors.append(f"cast {t.get('id')}: give a name and a look of permanent features")
+        if t.get("canon") == "other" and S._PROP.search(t.get("look", "")):
+            errors.append(f"cast {t.get('id')}: the look must hold only permanent features (no objects in hand, mood or pose)")
+    for i, sc in enumerate(scenes, 1):
+        if S._WRITING.search(sc.get("picture", "")):
+            errors.append(f"scene {i}: a picture must not show writing, letters or a title")
+        if len(sc.get("picture", "")) < 30:
+            errors.append(f"scene {i}: the picture description is too short")
+        if not sc.get("lines"):
+            errors.append(f"scene {i} has no lines")
+        for who in sc.get("characters", []):
+            if who not in ids:
+                errors.append(f"scene {i}: {who} is not in the cast")
+        for line in sc.get("lines", []):
+            text = line.get("text", "").strip()
+            if not S._TAMIL.match(text):
+                errors.append(f"scene {i}: only Tamil script is allowed in a line: {text}")
+            if len(text) > c["max_line_chars"] + 10:
+                errors.append(f"scene {i}: a line is {len(text)} characters (max {c['max_line_chars']})")
+            if line.get("speaker") != "narrator" and line.get("speaker") not in ids:
+                errors.append(f"scene {i}: speaker {line.get('speaker')} is not in the cast")
+    if data.get("hero") not in ids or not any(data.get("hero") in sc.get("characters", []) for sc in scenes):
+        errors.append("hero must be a cast id that is seen in at least one picture")
+    spoken, _ = citation(entry)
+    said = S._plain(" ".join(l.get("text", "") for sc in scenes[-4:] for l in sc.get("lines", [])))
+    if S._plain(spoken)[:-2] not in said:
+        errors.append(f'the narrator must say, word for word, near the end: "{spoken}"')
+    title = data.get("youtube_title", "")
+    if not 15 <= len(title) <= 100 or EPIC_EN[entry[1]] not in title:
+        errors.append(f'youtube_title must be 15-100 characters and end with "| {EPIC_EN[entry[1]]}"')
+    teasers = data.get("teasers", [])
+    if not 2 <= len(teasers) <= 3:
+        errors.append("give two or three teasers")
+    for t in teasers:
+        a, b = t.get("first_scene", 0), t.get("last_scene", 0)
+        if not (1 <= a <= b <= len(scenes) and b - a <= 4) or b > len(scenes) - 4:
+            errors.append(f"teaser {a}-{b}: 1-5 consecutive scenes, not from the last four (the end is not given away)")
+        if len(t.get("title", "")) > 95:
+            errors.append("a teaser title is too long")
+    return errors
+
+
+def to_story(data: dict, entry: tuple) -> dict:
+    """The shape stories/make.py and stories/publish.py read."""
+    spoken, written = citation(entry)
+    tale_cast = []
+    for t in data["cast"]:
+        if t["canon"] in CANON:
+            name, kind, look, voice = CANON[t["canon"]]
+            tale_cast.append({"id": t["id"], "kind": kind, "name": t.get("name") or name, "look": look, "voice": voice,
+                              "canon": t["canon"]})
+        else:
+            tale_cast.append({"id": t["id"], "kind": t["kind"], "name": t["name"], "look": t["look"]})
+    story = dict(data)
+    story.update({
+        "series": "epics", "epic": entry[1], "story_id": entry[0], "topic": entry[5],
+        "tale_cast": tale_cast, "person_look": "", "person_kind": "none",
+        "source_line_ta": spoken, "source_name_ta": EPIC_TA[entry[1]], "source_meaning_ta": written,
+        "source_ref": f"{entry[1]} {entry[2]}.{entry[3]}-{entry[4]}", "action_ta": "",
+        "style": EPIC_STYLE, "style_scenery": EPIC_SCENERY, "narrator_voice": "epic_narrator",
+        "series_name_ta": SERIES_NAMES.get(data["series_name"], SERIES_NAMES["untold"]),
+    })
+    story.pop("cast", None)
+    return story
+
+
+def write(settings: dict, told: list[str]) -> dict:
+    from stories.writer import MAX_DRAFTS, ask
+
+    entry = next_story(told)
+    epic = entry[1]
+    spoken, written = citation(entry)
+    smin, smax = settings["content"].get("epics_scenes", [26, 30])
+    names = {"epic_ta": EPIC_TA[epic], "epic_en": EPIC_EN[epic],
+             "epic_en_full": "Vyasa's Mahabharata" if epic == "mahabharata" else "Valmiki's Ramayana",
+             "translation": written.split("(")[-1].rstrip(")"), "citation_spoken": spoken}
+    system = SYSTEM.format(about=entry[5], smin=smin, smax=smax, maxc=settings["content"]["max_line_chars"],
+                           canon=_words(), series_name_hint="இதிகாச ரகசியங்கள் or சொல்லப்படாத இதிகாசம்", **names)
+    text = source_text(entry)
+    if entry[6].lower() not in text.lower():
+        raise RuntimeError(f"the chapters for {entry[0]} ({written}) do not mention {entry[6]!r}: check STORIES")
+    log.info("  %s, from %s (%d letters of source)", entry[0], written, len(text))
+    user, feedback = "Write the episode from these chapters.\n\n" + text, ""
+    for draft in range(1, MAX_DRAFTS + 1):
+        log.info("  writing the story, draft %d", draft)
+        data = ask(settings, system, user + feedback, SCHEMA)
+        problems = validate(data, settings, entry)
+        if not problems:
+            review = ask(settings, REVIEW.format(**names),
+                         "SOURCE CHAPTERS:\n" + text + "\n\nSCRIPT:\n" + json.dumps(data, ensure_ascii=False, indent=1),
+                         S.REVIEW_SCHEMA)
+            if review.get("ok"):
+                return to_story(data, entry)
+            problems = review.get("issues") or ["the reviewer rejected the script"]
+            log.warning("  review rejected the draft: %s", "; ".join(problems)[:400])
+        else:
+            log.warning("  draft rejected: %s", "; ".join(problems)[:400])
+        feedback = ("\n\nYour previous answer had these problems; fix all of them:\n- " + "\n- ".join(problems)
+                    + "\nPrevious answer:\n" + json.dumps(data, ensure_ascii=False))
+    raise RuntimeError(f"No epic story passed the checks and review after {MAX_DRAFTS} drafts")
+
+
+def check_stories() -> list[str]:
+    """Every story's chapters exist and mention its key word (run by the tests)."""
+    bad = []
+    for entry in STORIES:
+        text = source_text(entry)
+        if not text or not re.search(re.escape(entry[6]), text, re.I):
+            bad.append(f"{entry[0]}: {entry[1]} {entry[2]}.{entry[3]}-{entry[4]} has no {entry[6]!r}")
+    return bad

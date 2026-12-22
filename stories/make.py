@@ -65,7 +65,7 @@ def paint(script: dict, folder: Path, work: Path, timeout_min: int = 120, attemp
     pictures.mkdir(parents=True, exist_ok=True)
     paths = [pictures / f"scene_{i:02d}.png" for i in range(1, len(script["scenes"]) + 1)]
     jobs = [{"name": p.stem, "seed": 4000 + i + 1000 * attempt,
-             "prompt": S.picture_prompt(sc, script.get("person_look", ""), script.get("tale_cast"))
+             "prompt": S.picture_prompt(sc, script.get("person_look", ""), script.get("tale_cast"), script.get("style"), script.get("style_scenery"))
              + (f" Important: {sc['fix']}" if sc.get("fix") else "")}
             for i, (p, sc) in enumerate(zip(paths, script["scenes"])) if not p.exists()]
     if not jobs:
@@ -145,7 +145,7 @@ def check_pictures(script: dict, paths: list[Path], settings: dict, batch: int =
             images.append((label, buf.getvalue()))
             scene = script["scenes"][i]
             said = " ".join(l["text"] for l in scene["lines"])
-            notes.append(f"{label}: {S.picture_prompt(scene, script.get('person_look', ''), script.get('tale_cast'))}"
+            notes.append(f"{label}: {S.picture_prompt(scene, script.get('person_look', ''), script.get('tale_cast'), script.get('style'), script.get('style_scenery'))}"
                          f"\n   Spoken over it (Tamil): {said}")
         try:
             about = (f"The story: {script.get('title_ta', '')} -- {script.get('lesson_ta', '')} "
@@ -181,6 +181,8 @@ def _shape(line: LineAudio, style: dict, ffmpeg: Path, cache: Cache) -> LineAudi
 def voice_gender(speaker: str, script: dict) -> str | None:
     """"man" or "woman" for a grown-up speaker (whose voice must sound like one), None for children,
     Murugan and clips with several speakers."""
+    if speaker == "narrator" and script.get("narrator_voice"):
+        return "man"                      # the epics' storyteller is an old man
     if speaker in ("narrator", "paatti"):
         return "woman"
     if speaker == "person":
@@ -312,6 +314,12 @@ def make(folder: Path, settings: dict) -> Path:
 
         if V.directions(script, lambda system, user, schema: ask(settings, system, user, schema)):
             (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
+        if script.get("series") == "epics":   # the epics speak on their own key: the Murugan stories keep theirs
+            from autopilot.settings import api_key
+
+            if not api_key("GEMINI_API_KEY_EPICS"):
+                raise V.VoiceLimit("the epics need their own free Gemini key (the GEMINI_API_KEY_EPICS secret)")
+            settings = {**settings, "acting": {**settings["acting"], "keys": ["GEMINI_API_KEY_EPICS"]}}
         actor = V.Actor(settings, cache, ff)
         total = sum(len(sc["lines"]) for sc in script["scenes"])
         done = missing = 0
@@ -408,6 +416,8 @@ def make(folder: Path, settings: dict) -> Path:
         first = scene_of.index(i)
         starts.append(0.0 if i == 0 else (aud.line_spans[first - 1][1] + aud.line_spans[first][0]) / 2)
     bounds = [*starts, aud.duration]
+    # where each scene starts in the video (the epics' teaser Shorts are cut from it: stories/teaser.py)
+    (folder / "timeline.json").write_text(json.dumps({"scene_starts": bounds}), encoding="utf-8")
     kb, rng = cfg["effects"]["kenburns"], np.random.default_rng(7)
     segments = []
     for i, image in enumerate(images):

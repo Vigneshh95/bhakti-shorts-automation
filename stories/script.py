@@ -40,10 +40,11 @@ CAST = {
 }
 # People inside Murugan's tale: up to four per episode, each listed in the script's tale_cast with
 # a kind, which gives them a fitting voice (two men in one tale still sound different: TALE_SHIFT).
-TALE_IDS = ["tale_1", "tale_2", "tale_3", "tale_4"]
+TALE_IDS = ["tale_1", "tale_2", "tale_3", "tale_4", "tale_5", "tale_6", "tale_7", "tale_8"]   # 5-8: the epics series
 TALE_KINDS = {"boy": "tale_child", "girl": "girl", "woman": "tale_woman", "man": "adult",
               "old_woman": "paatti", "old_man": "old_man"}
-TALE_SHIFT = {"tale_1": 0.0, "tale_2": 1.6, "tale_3": -1.6, "tale_4": 0.8}   # semitones
+TALE_SHIFT = {"tale_1": 0.0, "tale_2": 1.6, "tale_3": -1.6, "tale_4": 0.8,
+              "tale_5": -0.8, "tale_6": 2.4, "tale_7": -2.4, "tale_8": 1.2}   # semitones
 for _id in TALE_IDS:
     CAST[_id] = {"name": "", "voice": "", "look": ""}
 SPEAKERS = ["narrator", "murugan", "ilango", "kuzhali", "paatti", "person", *TALE_IDS]
@@ -378,6 +379,11 @@ def voice_for(speaker: str, tale_cast: list[dict] | None, voices: dict, home: se
     their kind, shifted a little by their id so two of a kind differ."""
     tale = {t.get("id"): t for t in tale_cast or []}
     home = home or set()
+    # the epics series: its own storyteller, and recurring people (Krishna, Rama...) with fixed voices
+    if speaker == "narrator" and isinstance(person_look, dict) and person_look.get("narrator_voice") in voices:
+        return voices[person_look["narrator_voice"]]
+    if speaker in tale and tale[speaker].get("voice") in voices:
+        return voices[tale[speaker]["voice"]]
     if speaker == "person":
         # Before Dec 2026 the person always had a man's voice, also when she was a woman
         # ("Kavitha", adults-2026-11-27). Their kind decides: person_kind, else person_look.
@@ -395,7 +401,8 @@ def voice_for(speaker: str, tale_cast: list[dict] | None, voices: dict, home: se
     return voices[CAST.get(speaker, {}).get("voice") or "narrator"]
 
 
-def picture_prompt(scene: dict, person_look: str = "", tale_cast: list[dict] | None = None) -> str:
+def picture_prompt(scene: dict, person_look: str = "", tale_cast: list[dict] | None = None,
+                   style: str | None = None, style_scenery: str | None = None) -> str:
     """The full prompt for one scene: the moment, each visible character's fixed look, the style."""
     tale = {t.get("id") or t.get("role"): t["look"] for t in tale_cast or []}
     looks = []
@@ -406,6 +413,6 @@ def picture_prompt(scene: dict, person_look: str = "", tale_cast: list[dict] | N
     if not scene.get("characters"):
         # A scene of objects or scenery: a style text that speaks of faces and grown-ups paints people
         # into it (a lamp still life came back with a family behind it, three times).
-        return f"{scene['picture'].strip()} {STYLE_SCENERY}"
+        return f"{scene['picture'].strip()} {style_scenery or STYLE_SCENERY}"
     cast = " Characters: " + "; ".join(looks) + "." if looks else ""
-    return f"{scene['picture'].strip()}{cast} {STYLE}"
+    return f"{scene['picture'].strip()}{cast} {style or STYLE}"

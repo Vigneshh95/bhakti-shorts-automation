@@ -106,10 +106,10 @@ def _merge_state() -> None:
     # videos stay where they were made), so laptop and cloud never tell the same topic or take the
     # same release slot twice
     for side_a, side_b in ((CLONE, ROOT), (ROOT, CLONE)):
-        for series in ("adults", "kids"):
+        for series in ("adults", "kids", "epics"):
             for record in (side_a / "story_episodes").glob(f"{series}-*/*.json"):
                 if record.name in ("script.json", "published.json", "approved.json", "maker.json", "made.json", "rework.json",
-                                   "rework_done.json"):
+                                   "rework_done.json", "teasers.json"):
                     target = side_b / record.relative_to(side_a)
                     newer_request = (record.name == "rework.json" and target.exists()
                                      and json.loads(record.read_text(encoding="utf-8")).get("id", "")

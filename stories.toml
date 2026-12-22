@@ -17,6 +17,7 @@ scenes_min = 16                      # about 5-6 minutes
 scenes_max = 20
 max_line_chars = 70
 adults_scenes = [18, 22]              # the grown-ups' stories run longer: about 6-8 minutes
+epics_scenes = [26, 30]               # the epics (stories/epics.py): about 8-10 minutes
 releases_per_week = 2                 # per series (schedule to be set with the cloud runs)
 
 # Problems to tell stories about, in turn (add your own lines).
@@ -184,6 +185,72 @@ alts = ["Sadaltager", "Umbriel"]
 who = "an old Tamil man with a worn, gentle voice"
 semitones = -1.0
 
+# The epics series (stories/epics.py): its own storyteller, and fixed voices for the people who recur
+[acting.voices.epic_narrator]
+voice = "Sadaltager"
+who = "the storyteller of the epics: a deep, warm old Tamil storyteller telling the Mahabharata and Ramayana at night, unhurried, with awe and suspense"
+semitones = -1.0
+[acting.voices.epic_krishna]
+voice = "Puck"
+who = "Lord Krishna: a youthful god, playful and loving, with quiet authority and a smile in his voice"
+semitones = 0.0
+[acting.voices.epic_arjuna]
+voice = "Iapetus"
+who = "Arjuna: a young warrior prince, earnest, brave and thoughtful"
+semitones = 0.0
+[acting.voices.epic_sage_king]
+voice = "Schedar"
+who = "a calm, righteous king or minister of the epics, measured and kind"
+semitones = 0.0
+[acting.voices.epic_warrior]
+voice = "Algieba"
+who = "a mighty warrior of the epics, bold and powerful"
+semitones = -1.5
+[acting.voices.epic_queen]
+voice = "Pulcherrima"
+who = "a proud, fiery queen of the epics, dignified and strong"
+semitones = 0.0
+[acting.voices.epic_elder]
+voice = "Umbriel"
+who = "an old king or elder of the epics, grave and full of feeling"
+semitones = -1.5
+[acting.voices.epic_karna]
+voice = "Orus"
+who = "Karna: a proud, generous young warrior with a hidden sorrow"
+semitones = 0.0
+[acting.voices.epic_sage]
+voice = "Algenib"
+who = "an ancient sage of the epics, deep and slow, with great power held back"
+semitones = -1.0
+[acting.voices.epic_rama]
+voice = "Achird"
+who = "Lord Rama: a serene young prince, gentle, steady and righteous"
+semitones = 0.0
+[acting.voices.epic_sita]
+voice = "Despina"
+who = "Sita: a graceful young princess, gentle but unshakeable"
+semitones = 0.0
+[acting.voices.epic_lakshmana]
+voice = "Zubenelgenubi"
+who = "Lakshmana: a loyal young prince, quick to anger for his brother's sake"
+semitones = 0.0
+[acting.voices.epic_hanuman]
+voice = "Fenrir"
+who = "Hanuman: the mighty monkey god, devoted, eager and full of strength"
+semitones = -0.5
+[acting.voices.epic_ravana]
+voice = "Alnilam"
+who = "Ravana: the ten-headed demon king, deep, proud and commanding"
+semitones = -2.5
+[acting.voices.epic_visvamitra]
+voice = "Orus"
+who = "Visvamitra: a fierce king turned sage, intense and proud"
+semitones = -1.5
+[acting.voices.epic_yama]
+voice = "Enceladus"
+who = "Yama, the god of death and justice: calm, stern and inevitable"
+semitones = -2.0
+
 # Voices: the laptop's Tamil voice (IndicTTS), shaped per character.
 [voices.narrator]
 speaker = "female"
@@ -259,3 +326,14 @@ playlist_id = "PLA0MoK82cZb8"
 days = ["wed", "sat"]                 # two releases a week (India time)
 time = "19:00"                        # evening, when most viewers are on YouTube
 footer = "🙏 முருகன் சொன்ன வழி — வாரம் இரு கதைகள். BrahmaNadagam. Subscribe செய்து பகிருங்கள்."
+[youtube.epics]
+# The untold Mahabharata and Ramayana (stories/epics.py), on BrahmaNadagam: one story a week, the two
+# epics in turn, plus two or three teaser Shorts at 07:00 on the following days (stories/teaser.py).
+made_for_kids = false
+channel_id = "UCZcyzGOG0qFhVBlemfhs_Sw"   # BrahmaNadagam
+playlist_mahabharata = ""             # the "Untold Mahabharata" playlist's id, once it exists
+playlist_ramayana = ""                # the "Untold Ramayana" playlist's id
+days = ["fri"]
+time = "19:00"
+ahead = 1                             # one finished story waiting is enough for a weekly series
+footer = "🙏 சொல்லப்படாத இதிகாசம் / இதிகாச ரகசியங்கள் — ஒவ்வொரு வெள்ளிக்கிழமையும் ஒரு புதிய கதை. BrahmaNadagam. Subscribe செய்து பகிருங்கள்."

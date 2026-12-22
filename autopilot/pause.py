@@ -23,6 +23,7 @@ PIPELINES = {
     "short-krishna": "Short - Kids Krishna (kids' channel, every other day 17:30)",
     "story-adults": "Story - Grown-ups (BrahmaNadagam)",
     "story-kids": "Story - Kids (kids' channel)",
+    "story-epics": "Story - Untold Mahabharata / Ramayana (BrahmaNadagam, Fridays)",
     "all": "ALL pipelines at once",
 }
 
