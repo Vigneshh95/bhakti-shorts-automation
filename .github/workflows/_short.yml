@@ -14,6 +14,7 @@ on:
       publish_hour: {type: number, default: 18}        # a start after this hour (IST) is too late for today's slot
       every: {type: number, default: 1}                # 2 = every other day ...
       turn: {type: number, default: 0}                 # ... on the days numbered `turn` (0 or 1) counted from 18 Oct 2026
+      still_ok_from: {type: number, default: 17}       # from this hour (IST: the day's last start) a Short whose face can't talk is posted with the still picture
 
 jobs:
   short:
@@ -82,9 +83,11 @@ jobs:
               }
             }
           }
-          # Scheduled runs never post a Short whose face doesn't talk: if the talking face can't be
-          # made the run fails (GitHub emails you) and the next start tries again.
-          $strict = if ($scheduled -or $upload -eq "true") { "1" } else { "0" }
+          # Scheduled runs don't post a Short whose face doesn't talk: if the talking face can't be
+          # made the run fails and the next start tries again. The day's LAST start posts it with the
+          # still picture instead, so a day is never empty (Dec 2026: Kaggle's weekly GPU hours ran
+          # out and six days had no Short at all).
+          $strict = if (($scheduled -or $upload -eq "true") -and $now.Hour -lt ${{ inputs.still_ok_from }}) { "1" } else { "0" }
           $todo = if ($skip -or $done) { "no" } else { "yes" }
           "series=$series", "upload=$upload", "day=$day", "strict=$strict", "todo=$todo" | Add-Content $env:GITHUB_OUTPUT
           if ($skip) { Write-Host "::notice title=${{ inputs.pipeline }}::Skipped: $skip" }

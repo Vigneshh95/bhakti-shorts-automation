@@ -53,9 +53,14 @@ VIDEO = {
 }
 
 
-def paint(script: dict, folder: Path, work: Path, timeout_min: int = 240, attempt: int = 0) -> list[Path]:
-    """One picture per scene in <folder>/pictures (scene_01.png ...); only missing ones are painted.
-    A scene that failed the check carries a "fix" note, which is added to its prompt."""
+PAINT_BATCH = 10  # pictures per Kaggle run (about 55 min): a run that hangs loses only its own batch
+
+
+def paint(script: dict, folder: Path, work: Path, timeout_min: int = 120, attempt: int = 0) -> list[Path]:
+    """One picture per scene in <folder>/pictures (scene_01.png ...); only missing ones are painted,
+    at most PAINT_BATCH per Kaggle run, each batch saved as soon as it comes back (Dec 2026: one
+    19-picture run that hung for 4 hours lost all of its pictures, and the retries used up Kaggle's
+    weekly GPU hours). A scene that failed the check carries a "fix" note, added to its prompt."""
     pictures = folder / "pictures"
     pictures.mkdir(parents=True, exist_ok=True)
     paths = [pictures / f"scene_{i:02d}.png" for i in range(1, len(script["scenes"]) + 1)]
@@ -65,6 +70,15 @@ def paint(script: dict, folder: Path, work: Path, timeout_min: int = 240, attemp
             for i, (p, sc) in enumerate(zip(paths, script["scenes"])) if not p.exists()]
     if not jobs:
         return paths
+    for start in range(0, len(jobs), PAINT_BATCH):
+        _paint_batch(jobs[start:start + PAINT_BATCH], pictures, work, timeout_min)
+    missing = [p.name for p in paths if not p.exists()]
+    if missing:
+        raise RuntimeError(f"pictures not painted: {', '.join(missing)}")
+    return paths
+
+
+def _paint_batch(jobs: list[dict], pictures: Path, work: Path, timeout_min: int) -> None:
     runner = PICTURE_RUNNER.read_text(encoding="utf-8")
     size = "WIDTH, HEIGHT = 816, 1456"
     if "JOBS = []" not in runner or size not in runner:
@@ -78,10 +92,9 @@ def paint(script: dict, folder: Path, work: Path, timeout_min: int = 240, attemp
         raise RuntimeError(f"The Kaggle picture run finished without pictures: {kaggle_talk._tail(dest)}")
     with zipfile.ZipFile(archive) as z:
         z.extractall(pictures)
-    missing = [p.name for p in paths if not p.exists()]
+    missing = [j["name"] for j in jobs if not (pictures / f"{j['name']}.png").exists()]
     if missing:
         raise RuntimeError(f"pictures not painted: {', '.join(missing)} ({kaggle_talk._tail(dest)})")
-    return paths
 
 
 CHECK_SYSTEM = """You check illustrations for a Tamil children's story video against what each was
@@ -211,8 +224,8 @@ def _cast_voices(script: dict, voices: dict, home: set[str]) -> tuple[dict[str, 
         roles[sp] = role
         label = {"narrator": "Narrator", "murugan": "Murugan", "paatti": "Paatti", "ilango": "Ilango", "kuzhali": "Kuzhali"}.get(sp)
         if not label:
-            raw = tale[sp]["name"] if sp in tale else script.get("person_look", "Person").split(",")[0]
-            label = "".join(ch for ch in raw.split()[0] if ch.isalpha()) or f"Speaker{n + 1}"
+            raw = (tale[sp].get("name") if sp in tale else script.get("person_look", "").split(",")[0]) or ""
+            label = "".join(ch for ch in (raw.split() or [""])[0] if ch.isalpha()) or f"Speaker{n + 1}"
         while label in names.values():
             label += "2"
         names[sp] = label

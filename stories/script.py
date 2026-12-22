@@ -157,6 +157,9 @@ youtube_title must say in Tamil that it is a story for children, in this shape:
 "<the Aathichoodi line> | குழந்தைகளுக்கான குட்டி முருகன் கதை | Kids Moral Story".
 Very simple words and short sentences. Warm and a little funny. Nothing frightening, no violence,
 no punishment, nobody is shamed: the child is good and is learning. person_look: empty string.
+Never use speaker "person" in this series: anyone else in the children's day (a neighbour, the
+house helper, a shopkeeper, a teacher...) is listed in tale_cast with an id, kind, name and look,
+like the people of Murugan's tale.
 Today's problem: {topic}."""
 
 ADULTS = COMMON + """
@@ -302,6 +305,18 @@ def validate(data: dict, settings: dict) -> list[str]:
     used = {l.get("speaker") for sc in scenes for l in sc.get("lines", []) if str(l.get("speaker", "")).startswith("tale_")}
     if used - ids:
         errors.append(f"speakers {sorted(used - ids)} are not listed in tale_cast")
+    # everyone seen or heard must be someone the painter and the voices know (a speaker "person"
+    # with no person_look could not be drawn or named: kids-2026-12-05, Dec 2026)
+    seen = {w for sc in scenes for w in sc.get("characters", [])} | {l.get("speaker") for sc in scenes for l in sc.get("lines", [])}
+    if "person" in seen and not data.get("person_look", "").strip():
+        errors.append('"person" is used but person_look is empty: give every other person an id in tale_cast '
+                      "(kind, name, look) and use that id instead")
+    unknown = sorted(str(w) for w in seen - set(CAST) if w)
+    if unknown:
+        errors.append(f"unknown speakers or characters {unknown}: use only {sorted(CAST)}")
+    for t in data.get("tale_cast", []):
+        if not str(t.get("name", "")).strip() or not str(t.get("look", "")).strip():
+            errors.append(f"tale_cast {t.get('id')}: give a name and a look")
     return errors
 
 

@@ -282,8 +282,18 @@ def run_kernel(slug: str, script: str, work: Path, timeout_min: int, doing: str 
         "id": f"{user}/{slug}", "title": slug, "code_file": "script.py", "language": "python",
         "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
         "dataset_sources": [], "competition_sources": [], "kernel_sources": [], **ENVIRONMENT}), encoding="utf-8")
+    for wait in (120, 240, 300, 300, 300, 300, 0):
+        # Kaggle runs at most 2 GPU notebooks at once (a story painting and a Short can overlap):
+        # a third waits its turn instead of failing. Other push errors (weekly quota) stop at once.
+        try:
+            _kaggle("kernels", "push", "-p", ".", cwd=kernel, timeout=900)
+            break
+        except KaggleUnavailable as e:
+            if "session count" not in str(e).lower() or not wait:
+                raise
+            log.info("  two Kaggle GPU notebooks are already running; waiting %d min for one to finish…", wait // 60)
+            time.sleep(wait)
     t0 = time.time()
-    _kaggle("kernels", "push", "-p", ".", cwd=kernel, timeout=900)
     ref, failures, last_note = f"{user}/{slug}", [], time.time()
     time.sleep(30)
     while True:

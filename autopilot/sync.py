@@ -118,7 +118,11 @@ def _merge_state() -> None:
                     # the truth: its copy replaces the other side's
                     from_maker = (record.name in ("made.json", "rework_done.json") and target.exists()
                                   and _maker_side(record.parent) == side_a and record.read_bytes() != target.read_bytes())
-                    if not target.exists() or newer_request or from_maker:   # otherwise the first copy stands
+                    # a script corrected by hand carries a higher "revision": it replaces the old copy
+                    revised = (record.name == "script.json" and target.exists()
+                               and json.loads(record.read_text(encoding="utf-8")).get("revision", 0)
+                               > json.loads(target.read_text(encoding="utf-8")).get("revision", 0))
+                    if not target.exists() or newer_request or from_maker or revised:   # otherwise the first copy stands
                         target.parent.mkdir(parents=True, exist_ok=True)
                         shutil.copyfile(record, target)
     # each day's reviewed script: whichever side wrote it first is used by the other

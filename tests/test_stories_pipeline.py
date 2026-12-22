@@ -87,3 +87,85 @@ def test_every_kids_channel_series_finds_the_kids_sign_in_in_the_cloud(monkeypat
     monkeypatch.setenv("YT_TOKEN_FILE_KIDS", str(tmp_path / "cloud_kids.json"))
     for series in ("kids", "krishna"):
         assert youtube.channel_config(load_settings(series=series))["token_file"] == tmp_path / "cloud_kids.json", series
+
+
+# --- Dec 2026 fixes -------------------------------------------------------------------------
+
+def _tiny_script(**extra):
+    script = {"scenes": [{"picture": "A verandah in the morning, the children play near the door.",
+                          "characters": ["ilango", "person"],
+                          "lines": [{"speaker": "person", "text": "வணக்கம் தம்பி."}]}],
+              "person_look": "", "tale_cast": []}
+    script.update(extra)
+    return script
+
+
+def test_a_person_without_a_look_is_refused():
+    from stories import script as S
+    from stories import writer
+
+    problems = S.validate(_tiny_script(), writer.load_settings())
+    assert any('"person" is used but person_look is empty' in p for p in problems)
+    problems = S.validate(_tiny_script(person_look="Ravi, a 40-year-old grown man with a moustache"), writer.load_settings())
+    assert not any("person_look is empty" in p for p in problems)
+
+
+def test_unknown_speakers_are_refused():
+    from stories import script as S
+    from stories import writer
+
+    s = _tiny_script(person_look="Ravi, a 40-year-old grown man")
+    s["scenes"][0]["lines"][0]["speaker"] = "helper"
+    assert any("unknown speakers" in p for p in S.validate(s, writer.load_settings()))
+
+
+def test_voice_casting_survives_empty_names():
+    from stories.make import _cast_voices
+    from stories import writer
+
+    s = _tiny_script()
+    s["tale_cast"] = [{"id": "tale_1", "kind": "boy", "name": "", "look": ""}]
+    s["scenes"][0]["lines"].append({"speaker": "tale_1", "text": "சரி."})
+    roles, names = _cast_voices(s, writer.load_settings()["acting"]["voices"], {"person"})
+    assert set(names) == {"person", "tale_1"} and all(names.values())
+
+
+def test_a_told_aathichoodi_line_is_not_told_again(tmp_path):
+    import json as _json
+
+    from stories import __main__ as M
+    from stories import writer
+
+    st = writer.load_settings()
+    st["paths"]["episodes"] = tmp_path
+    for name, n in (("kids-2026-11-01", 7), ("kids-2026-11-05", 9), ("adults-2026-11-02", 30)):
+        (tmp_path / name).mkdir()
+        (tmp_path / name / "script.json").write_text(_json.dumps({"source_number": n}), encoding="utf-8")
+    assert M._used_lines(st, "kids") == {7, 9, 30}
+
+
+def test_story_progress_is_saved_even_when_a_run_fails():
+    from pathlib import Path
+
+    text = (Path(__file__).resolve().parent.parent / ".github/workflows/_story.yml").read_text(encoding="utf-8")
+    save = text[text.index("actions/cache/save"):][:400]
+    before = text[:text.index("actions/cache/save")]
+    assert "if: always()" in before[before.rindex("- name:"):], "the save step must run after a failure too"
+    assert "story_episodes" in save
+
+
+def test_corrected_script_replaces_the_old_copy(tmp_path, monkeypatch):
+    import json as _json
+
+    from autopilot import sync
+
+    clone, root = tmp_path / "clone", tmp_path / "root"
+    for side, rev in ((clone, 1), (root, 0)):
+        d = side / "story_episodes" / "kids-2026-12-05"
+        d.mkdir(parents=True)
+        (d / "script.json").write_text(_json.dumps({"revision": rev, "who": side.name}), encoding="utf-8")
+    monkeypatch.setattr(sync, "CLONE", clone)
+    monkeypatch.setattr(sync, "ROOT", root)
+    sync._merge_state()
+    got = _json.loads((root / "story_episodes/kids-2026-12-05/script.json").read_text(encoding="utf-8"))
+    assert got["who"] == "clone"

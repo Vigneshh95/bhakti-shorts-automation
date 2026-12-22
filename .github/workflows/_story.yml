@@ -84,14 +84,17 @@ jobs:
             SadTalker/gfpgan/weights
           key: models-v1
 
+      # Stories in progress (pictures, voices) are kept between runs, ALSO when a run fails: before
+      # Dec 2026 they were only kept after a successful run, so every failed retry repainted all the
+      # pictures on Kaggle and used up its weekly GPU hours (the Shorts then had none).
       - name: Stories in progress (kept between runs)
         if: steps.plan.outputs.todo == 'yes'
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: |
             story_episodes
             .cache/story_actor
-          key: stories-${{ github.run_id }}
+          key: stories-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: stories-
 
       - name: Set up the machine
@@ -152,3 +155,12 @@ jobs:
             Remove-Item "$($_.FullName)/pictures", "$($_.FullName)/video.mp4" -Recurse -Force -ErrorAction SilentlyContinue
           }
           $global:LASTEXITCODE = 0
+
+      - name: Keep the stories in progress for the next run (also after a failure)
+        if: always() && steps.plan.outputs.todo == 'yes'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            story_episodes
+            .cache/story_actor
+          key: stories-${{ github.run_id }}-${{ github.run_attempt }}

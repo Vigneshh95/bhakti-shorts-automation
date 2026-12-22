@@ -43,6 +43,23 @@ def _records(settings: dict, series: str) -> list[dict]:
     return out
 
 
+def _used_lines(settings: dict, series: str) -> set[int]:
+    """Aathichoodi numbers this series has told, and the other series' last six (so the two channels
+    don't tell the same line in the same weeks). When all 109 are used, the oldest come free again."""
+    def told(s: str) -> list[int]:
+        out = []
+        for f in sorted(settings["paths"]["episodes"].glob(f"{s}-*/script.json")):
+            n = json.loads(f.read_text(encoding="utf-8")).get("source_number")
+            if isinstance(n, int):
+                out.append(n)
+        return out
+
+    mine = told(series)
+    mine = mine[-100:]                         # leave at least nine lines free
+    other = told("kids" if series == "adults" else "adults")[-6:]
+    return set(mine) | set(other)
+
+
 def _next_topic(settings: dict, series: str, records: list[dict]) -> str:
     """The first topic of the list not told yet; when all are told, the one told longest ago."""
     topics = settings["topics"][series]
@@ -134,7 +151,7 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
         topic = _next_topic(settings, series, records)
         log.info("▶ writing a new %s story: %s", series, topic)
         titles = [r["script"]["title_ta"] for r in records if r["script"]]
-        script = writer.write(series, topic, settings, titles)
+        script = writer.write(series, topic, settings, titles, _used_lines(settings, series))
         script["voice_per"] = settings.get("acting", {}).get("per", "turn")
         (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
         log.info("  \"%s\" (%d scenes)", script["title_ta"], len(script["scenes"]))

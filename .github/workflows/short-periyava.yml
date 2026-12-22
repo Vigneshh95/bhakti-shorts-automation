@@ -29,4 +29,5 @@ jobs:
       publish_hour: 18
       every: 2
       turn: 1
+      still_ok_from: 17
     secrets: inherit
