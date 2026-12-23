@@ -167,12 +167,12 @@ def drone(seconds: float, rng) -> np.ndarray:
     return buf
 
 
-TRACKS = Path(__file__).resolve().parents[1] / ".cache" / "assets_repo" / "epic_music"   # <mood>_1.flac ... (private repo)
+TRACKS = Path(__file__).resolve().parents[1] / ".cache" / "assets_repo" / "epic_music"   # <mood>_1.ogg ... (private repo)
 
 
 def recorded(mood: str, seconds: float, seed: int) -> np.ndarray | None:
     """The mood's composed track (ACE-Step, Apache-2.0), looped with long crossfades; None without one."""
-    files = sorted(TRACKS.glob(f"{mood}_*.flac"))
+    files = sorted(TRACKS.glob(f"{mood}_*.*"))
     if not files:
         return None
     x, sr = sf.read(files[seed % len(files)], dtype="float32", always_2d=True)

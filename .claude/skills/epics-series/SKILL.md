@@ -32,7 +32,7 @@ The user's plan (Dec 2026, decided in an interview; the user does not review sto
 | Same people in every scene: portraits first, then scenes painted from them (FLUX.2 Klein 4B, Apache-2.0, both free Kaggle T4s) | `stories/make.py` `_paint_cast` → `shorts/vendor/kaggle_cast_pictures.py`; portraits in the story folder `cast/tale_N.png` (delete one to redraw that person; put `tale_N.from.png` to start from a picture); people of many stories: `epic_cast/<canon>.png` in the assets repo |
 | Picture check (Gemini compares every scene with the portraits, repaints at most twice) | `check_pictures`, `CHECK_CAST` in `stories/make.py` |
 | Film finish (detail, bloom, mood colour, corners) | `finish`, `GRADES` in `stories/cinema.py` |
-| Composed music, 2 tracks a mood (ACE-Step v1, Apache-2.0) | assets repo `epic_music/<mood>_N.flac`; without them the score is synthesised |
+| Composed music, 2 tracks a mood (ACE-Step v1, Apache-2.0) | assets repo `epic_music/<mood>_N.ogg`; without them the score is synthesised |
 | Score, places, strokes, mix (places and strokes are synthesised in code) | `stories/soundtrack.py`; per scene `mood`, `ambience`, `hit`, `hit_line` |
 | Depth camera, air effects, title, name captions | `stories/cinema.py`; per scene `camera`, `fx`; depth maps `scene_NN.depth.png` come from the Kaggle painter |
 | Voices `epic_*`, `epics_scenes`, `[youtube.epics]` (days, time, ahead=1, playlists) | `stories.toml` |
