@@ -35,6 +35,32 @@ def load_depth(path: Path, size: tuple[int, int], headroom: float = HEADROOM) ->
     return cv2.GaussianBlur(d, (0, 0), 14)
 
 
+GRADES = {   # colour of each mood: (red, green, blue) push in the shadows, the same in the lights, saturation
+    "mystery": ((-4, 0, 9), (3, 1, -3), .96), "peace": ((2, 1, -2), (6, 3, -5), 1.05), "tension": ((-3, 1, 5), (4, 0, -4), .94),
+    "sorrow": ((-3, 0, 8), (-1, 0, 3), .84), "awe": ((3, 1, 0), (9, 5, -6), 1.08), "wrath": ((7, -2, -3), (9, 1, -7), 1.06),
+    "silence": ((-3, 0, 6), (0, 0, 0), .80)}
+
+
+def finish(img: np.ndarray, mood: str) -> np.ndarray:
+    """A film finish for one painting (once per scene, so it costs no rendering time): fine detail
+    brought back after enlarging, a soft bloom around the lights, gentle contrast, the mood's colour,
+    darker corners. uint8 RGB in and out."""
+    x = img.astype(np.float32)
+    x += .45 * (x - cv2.GaussianBlur(x, (0, 0), 1.3)) + .10 * (x - cv2.GaussianBlur(x, (0, 0), 14))
+    small = cv2.resize(np.clip(x, 0, 255), None, fx=.25, fy=.25, interpolation=cv2.INTER_AREA)
+    glow = cv2.GaussianBlur(np.clip(small - 185, 0, None), (0, 0), 14)
+    x = np.clip(x, 0, 255) + .20 * cv2.resize(glow, (x.shape[1], x.shape[0]), interpolation=cv2.INTER_LINEAR)
+    x = np.clip(x, 0, 255) / 255
+    x = x + .06 * (x * x * (3 - 2 * x) - x)
+    luma = (x @ np.float32([.299, .587, .114]))[..., None]
+    dark, light, sat = GRADES.get(mood, GRADES["peace"])
+    x = luma + (x - luma) * sat + ((1 - luma) ** 2 * np.float32(dark) + luma ** 2 * np.float32(light)) / 255
+    h, w = x.shape[:2]
+    yy, xx = np.mgrid[-1:1:h * 1j, -1:1:w * 1j].astype(np.float32)
+    x *= (1 - .20 * np.clip(xx ** 2 + yy ** 2 - .55, 0, None))[..., None]
+    return (np.clip(x, 0, 1) * 255 + .5).astype(np.uint8)
+
+
 def _mist(rng, W: int, H: int) -> np.ndarray:
     """A wide, seamless sheet of soft fog (uint8 gray), heavier near the ground."""
     out = np.zeros((H // 4, W // 2), np.float32)

@@ -114,15 +114,15 @@ CANON = {
     "sugriva": ("சுக்ரீவன்", "man", "Sugriva, the monkey king, golden-furred with a gold crown and a red silk sash", "epic_warrior"),
     "vibhishan": ("விபீஷணன்", "man", "Vibhishana, Ravana's younger brother, a dignified dark-skinned prince in white and gold, gentle eyes", "epic_sage_king"),
     "indra": ("இந்திரன்", "man", "Indra, king of the gods, fair and splendid in jewelled armour and a tall crown, holding the thunderbolt", "epic_warrior"),
-    "yama": ("யமன்", "man", "Yama, a mighty Hindu god of justice with dark green skin, a thick black moustache, a calm stern face, a tall golden crown, crimson silk robes and heavy gold ornaments", "epic_yama"),
+    "yama": ("யமன்", "man", "Yama, a mighty Hindu god of justice with dark green skin, long black hair, a thick black moustache, a calm stern face, a tall golden crown, crimson silk robes and heavy gold ornaments", "epic_yama"),
     "brahma": ("பிரம்மா", "old_man", "Lord Brahma, four-faced creator god with a golden beard, seated on a lotus", "epic_elder"),
     "shiva": ("சிவபெருமான்", "man", "Lord Shiva, ash-smeared, blue-throated, with matted hair, the crescent moon and a trident", "epic_yama"),
 }
 CANON_KEYS = [*CANON, "other"]
 
 EPIC_STYLE = ("Cinematic epic Indian painting in the tradition of classic temple murals and grand Indian oil paintings "
-              "of the epics: rich jewel colours, dramatic golden light, deep shadows, expressive faces, ornate "
-              "costumes and jewellery, grand palaces, forests, rivers and skies, wide 16:9 composition, painterly "
+              "of the epics: rich jewel colours, dramatic golden light, deep shadows, expressive faces, ancient "
+              "Indian dress, only the people and the place that the text names, wide 16:9 composition, painterly "
               "brushwork, one consistent style for every figure.")
 EPIC_SCENERY = ("Cinematic epic Indian painting in the tradition of classic temple murals and grand Indian oil paintings: "
                 "rich jewel colours, dramatic golden light, wide 16:9 composition, painterly brushwork, a still scene "
@@ -216,7 +216,10 @@ what, expression, place, time of day, light. Name the people by their cast id me
 title in a picture. Describe only what is there to be seen (never something only feared, imagined
 or talked about). Violence is never shown: show the moment before or after, faces, a fallen bow,
 a shadow. Vary the shots like a film: wide places, two-person scenes, and at least one third
-close-ups of one face; say the light and the time of day. characters: the cast ids of the people visible in the picture (empty for scenery).
+close-ups of one face. Every scene has its OWN place and background, taken from the story (say it:
+an empty hill, a dark forest, inside a hut); no temple or river unless the scene is at one. Say how
+many people are seen and that nobody else is there. Do not describe the people's clothes or faces
+again: their portraits do that. Say the light and the time of day. characters: the cast ids of the people visible in the picture (empty for scenery).
 THE SOUND AND CAMERA of every scene:
 - mood (the music): mystery, peace, tension, sorrow, awe, wrath, or silence. Keep one mood for 2-4
   scenes; change it when the story turns. Use silence for one or two of the strongest moments.
@@ -231,6 +234,8 @@ cast: everyone who speaks or is seen, up to eight, ids tale_1..tale_8. A person 
 gets their canon key (their look and voice are fixed: write their name, and look = "canon");
 anyone else canon "other", a kind, a Tamil name and a look of permanent features only (age, build,
 skin, hair, clothes; no objects in hand, no mood, no pose). Recurring people: {canon}.
+A look must be COMPLETE, for a portrait: age, build, skin, hair, beard or moustache, forehead mark,
+every garment with its colour, ornaments (a poor hermit: only wooden beads); ancient dress only.
 hero: the cast id of the divine or central figure who looks most striking (for the thumbnail).
 series_name: "secret" if the story reveals a hidden cause, curse or secret (இதிகாச ரகசியங்கள்),
 else "untold" (சொல்லப்படாத இதிகாசம்).

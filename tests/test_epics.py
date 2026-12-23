@@ -119,3 +119,51 @@ def test_near_things_move_more_than_far_ones():
     s = C.Shot(np.zeros((202, 358, 3), np.uint8), depth, 0, 10, {"camera": "pan_left", "fx": "none"}, W, H, 1)
     assert s.shift[90, 300] > s.shift[90, 10] + 30
     assert s.draw(5.0).shape == (H, W, 3)
+
+
+def test_a_composed_track_is_looped_to_length(tmp_path, monkeypatch):
+    import numpy as np
+    import soundfile as sf
+    from stories import soundtrack as T
+
+    monkeypatch.setattr(T, "TRACKS", tmp_path)
+    x = 0.2 * np.sin(2 * np.pi * 220 * np.arange(44100 * 15) / 44100)
+    sf.write(tmp_path / "awe_1.flac", np.stack([x, x], 1), 44100)
+    y = T.cue("awe", 31.0, 5)
+    assert y.shape == (31 * T.SR, 2) and np.isfinite(y).all()
+    rms = np.sqrt((y[:, 0].reshape(31, -1) ** 2).mean(1))
+    assert rms.min() > 0.04 and np.abs(y).max() <= 1       # no hole where the loop joins
+
+
+def test_every_scene_is_painted_from_the_same_portraits(tmp_path, monkeypatch):
+    import zipfile
+
+    import cv2
+    import numpy as np
+    from stories import make
+
+    script = {"series": "epics", "style": "STYLE", "style_scenery": "SCENERY",
+              "tale_cast": [{"id": "tale_1", "name": "அ", "look": "an old sage"}, {"id": "tale_2", "name": "ஆ", "look": "a king"}],
+              "scenes": [{"picture": "A sage.", "characters": ["tale_1"], "lines": []},
+                         {"picture": "Both.", "characters": ["tale_1", "tale_2"], "lines": []},
+                         {"picture": "A river.", "characters": [], "lines": []}]}
+    sent = []
+
+    def kaggle(slug, code, work, minutes, doing=""):
+        line = next(l for l in code.splitlines() if l.startswith("JOBS = "))
+        jobs = eval(line[7:].split("  # ")[0])
+        sent.append(jobs)
+        png = cv2.imencode(".png", np.zeros((8, 8, 3), np.uint8))[1].tobytes()
+        with zipfile.ZipFile(tmp_path / "pictures.zip", "w") as z:
+            for n in [f"cast_{s['id']}" for s in jobs["sheets"]] + [s["name"] for s in jobs["scenes"]]:
+                z.writestr(n + ".png", png)
+        (tmp_path / "run_log.txt").write_text("done")
+        return tmp_path
+
+    monkeypatch.setattr(make.kaggle_talk, "run_kernel", kaggle)
+    paths = make.paint(script, tmp_path / "story", tmp_path / "work")
+    assert all(p.exists() for p in paths) and [s["id"] for s in sent[0]["sheets"]] == ["tale_1", "tale_2"]
+    assert sent[0]["scenes"][1]["cast"] == ["tale_1", "tale_2"] and "SCENERY" in sent[0]["scenes"][2]["prompt"]
+    paths[1].unlink()                                                   # a scene painted again: the kept portraits
+    make.paint(script, tmp_path / "story", tmp_path / "work")
+    assert not sent[1]["sheets"] and set(sent[1]["portraits"]) == {"tale_1", "tale_2"} and len(sent[1]["scenes"]) == 1

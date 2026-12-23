@@ -81,12 +81,75 @@ def paint(script: dict, folder: Path, work: Path, timeout_min: int = 120, attemp
             for i, (p, sc) in enumerate(zip(paths, script["scenes"])) if not p.exists()]
     if not jobs:
         return paths
+    if script.get("series") == "epics":     # the same people in every scene, from their portraits
+        _paint_cast(script, {j["name"]: j["seed"] for j in jobs}, folder, work, timeout_min)
+        jobs = []
     for start in range(0, len(jobs), PAINT_BATCH):
         _paint_batch(jobs[start:start + PAINT_BATCH], pictures, work, timeout_min)
     missing = [p.name for p in paths if not p.exists()]
     if missing:
         raise RuntimeError(f"pictures not painted: {', '.join(missing)}")
     return paths
+
+
+KNOWN_FACES = ROOT / ".cache" / "assets_repo" / "epic_cast"     # <canon name>.png, approved portraits
+CAST_RUNNER = ROOT / "shorts" / "vendor" / "kaggle_cast_pictures.py"
+
+
+def _cast_scene_prompt(scene: dict, looks: dict[str, str], script: dict) -> str:
+    who = [c for c in scene.get("characters", []) if looks.get(c)]
+    people = "".join(f" The person in image {i} is {looks[c]}: exactly this face, hair, beard, skin, forehead marks and clothing, "
+                     f"shown once." for i, c in enumerate(who, 1))
+    fix = f" Important: {scene['fix']}" if scene.get("fix") else ""
+    return f"{scene['picture'].strip()}{people}{fix} {script['style'] if who else script['style_scenery']}"
+
+
+def _paint_cast(script: dict, seeds: dict[str, int], folder: Path, work: Path, timeout_min: int) -> None:
+    """Portraits (<folder>/cast/<id>.png, painted once and kept, so a repainted scene shows the same
+    people) and then the scenes from them, all in one Kaggle run. A cast/<id>.from.png is a picture
+    to take the person from."""
+    looks = {t["id"]: t["look"] for t in script["tale_cast"]}
+    cast = folder / "cast"
+    cast.mkdir(parents=True, exist_ok=True)
+    from stories.epics import CANON
+
+    for t in script["tale_cast"]:      # people of many stories (Krishna, Yama...) keep one face in all of them
+        known = next((KNOWN_FACES / f"{k}.png" for k, c in CANON.items() if c[2] == t["look"]), None)
+        if known and known.exists() and not (cast / f"{t['id']}.png").exists():
+            shutil.copyfile(known, cast / f"{t['id']}.png")
+    scenes = [{"name": f"scene_{i:02d}", "prompt": _cast_scene_prompt(s, looks, script), "cast": [c for c in s["characters"] if c in looks],
+               "seed": seeds[f"scene_{i:02d}"]} for i, s in enumerate(script["scenes"], 1) if f"scene_{i:02d}" in seeds]
+    needed = sorted({c for s in scenes for c in s["cast"]})
+    sheets = [{"id": c, "from": _small(cast / f"{c}.from.png"), "prompt":
+               ("The same person as in image 1, same face. " if (cast / f"{c}.from.png").exists() else "")
+               + f"Full-length portrait of {looks[c]}. Alone, whole figure from head to feet, facing the viewer, plain light grey "
+                 f"background, only the clothing and ornaments named here. {script['style']}"}
+              for c in needed if not (cast / f"{c}.png").exists()]
+    jobs = {"sheets": sheets, "scenes": scenes, "portraits": {c: _small(cast / f"{c}.png") for c in needed if (cast / f"{c}.png").exists()}}
+    code = CAST_RUNNER.read_text(encoding="utf-8").replace("JOBS = {}", "JOBS = " + repr(jobs), 1)
+    log.info("  painting %d portrait(s) and %d scene(s) on your Kaggle GPUs…", len(sheets), len(scenes))
+    dest = kaggle_talk.run_kernel("story-pictures", code, work, timeout_min, doing="painting")
+    if not (dest / "pictures.zip").exists():
+        raise RuntimeError(f"The Kaggle picture run finished without pictures: {kaggle_talk._tail(dest)}")
+    with zipfile.ZipFile(dest / "pictures.zip") as z:
+        for n in z.namelist():
+            target = cast / n[5:] if n.startswith("cast_") else folder / "pictures" / n
+            target.write_bytes(z.read(n))
+    log.info("%s", (dest / "run_log.txt").read_text(encoding="utf-8", errors="replace").splitlines()[-1])
+
+
+def _small(path: Path) -> str:
+    """A picture as a small base64 JPEG ("" without one): a Kaggle script must stay under 1 MB."""
+    if not path.exists():
+        return ""
+    import base64
+
+    import cv2
+
+    im = cv2.imdecode(np.fromfile(str(path), np.uint8), cv2.IMREAD_COLOR)
+    k = min(1.0, 832 / max(im.shape[:2]))
+    im = cv2.resize(im, None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
+    return base64.b64encode(cv2.imencode(".jpg", im, [cv2.IMWRITE_JPEG_QUALITY, 88])[1].tobytes()).decode()
 
 
 def _paint_batch(jobs: list[dict], pictures: Path, work: Path, timeout_min: int) -> None:
@@ -128,6 +191,14 @@ ok=false ONLY for clear faults that a viewer would notice:
   stripes with a red dot were asked for.
 Small differences in background, pose or colour are fine: ok=true."""
 
+CHECK_CAST = """
+This story has a portrait of each person (images labelled cast_...). Also ok=false when:
+- a named person does not look like their portrait: another face, beard, hair, skin colour, headgear,
+  forehead marks or kind of clothing (light, pose, dust and expression may differ);
+- the same named person appears twice in one picture, or a person nobody asked for stands in front;
+- anything modern (wristwatch, shirt with buttons, trousers, boots), or a poor hermit wearing jewels.
+In fix, describe that person's right look in full, in positive words."""
+
 CHECK_SCHEMA = {"type": "object", "properties": {"images": {"type": "array", "items": {
     "type": "object",
     "properties": {"label": {"type": "string"}, "ok": {"type": "boolean"}, "issue": {"type": "string"},
@@ -146,6 +217,18 @@ def check_pictures(script: dict, paths: list[Path], settings: dict, batch: int =
     bad: dict[int, dict] = {}
     for start in range(0, len(paths), batch):
         images, notes = [], []
+        group = {c for s in script["scenes"][start:start + batch] for c in s.get("characters", [])}
+        for c in sorted(group):
+            portrait = paths[0].parent.parent / "cast" / f"{c}.png"
+            if portrait.exists():
+                with Image.open(portrait) as im:
+                    im = im.convert("RGB")
+                    im.thumbnail((512, 512))
+                    buf = io.BytesIO()
+                    im.save(buf, "JPEG", quality=82)
+                images.append((f"cast_{c}", buf.getvalue()))
+                notes.append(f"cast_{c}: the portrait of {next(t['look'] for t in script['tale_cast'] if t['id'] == c)}")
+        cast_rules = CHECK_CAST if images else ""
         for i in range(start, min(start + batch, len(paths))):
             with Image.open(paths[i]) as im:
                 im = im.convert("RGB")
@@ -161,7 +244,7 @@ def check_pictures(script: dict, paths: list[Path], settings: dict, batch: int =
         try:
             about = (f"The story: {script.get('title_ta', '')} -- {script.get('lesson_ta', '')} "
                      f"(today's problem: {script.get('topic', '')})\n\n")
-            result = writer.ask(settings, CHECK_SYSTEM, about + "Meant to show:\n" + "\n".join(notes), CHECK_SCHEMA, images)
+            result = writer.ask(settings, CHECK_SYSTEM + cast_rules, about + "Meant to show:\n" + "\n".join(notes), CHECK_SCHEMA, images)
         except RuntimeError as e:
             log.warning("  the pictures couldn't be checked (%s); using them as painted", str(e)[:100])
             return bad
@@ -395,6 +478,7 @@ def _epic_scenes(script: dict, aud, scene_of: list[int], bounds: list[float], im
     shots = []
     for i, (image, p) in enumerate(zip(images, pictures)):
         depth = cinema.load_depth(p.with_suffix(".depth.png"), (image.shape[1], image.shape[0]))
+        image = cinema.finish(image, scenes[i].get("mood", "peace"))
         shots.append(cinema.Shot(image, depth, bounds[i], bounds[i + 1], scenes[i], W, H, 50 + i, hits))
     seen, names = set(), []
     known = {t["id"]: t["name"] for t in script["tale_cast"]}

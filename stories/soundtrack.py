@@ -167,8 +167,42 @@ def drone(seconds: float, rng) -> np.ndarray:
     return buf
 
 
+TRACKS = Path(__file__).resolve().parents[1] / ".cache" / "assets_repo" / "epic_music"   # <mood>_1.flac ... (private repo)
+
+
+def recorded(mood: str, seconds: float, seed: int) -> np.ndarray | None:
+    """The mood's composed track (ACE-Step, Apache-2.0), looped with long crossfades; None without one."""
+    files = sorted(TRACKS.glob(f"{mood}_*.flac"))
+    if not files:
+        return None
+    x, sr = sf.read(files[seed % len(files)], dtype="float32", always_2d=True)
+    if sr != SR:
+        from scipy.signal import resample_poly
+
+        x = resample_poly(x, SR, sr, axis=0).astype(np.float32)
+    x = np.repeat(x[:, :1], 2, axis=1) if x.shape[1] == 1 else x[:, :2]
+    level = np.sqrt(uniform_filter1d(x.mean(axis=1) ** 2 + 1e-12, SR // 2).clip(0))
+    on = np.flatnonzero(level > level.max() * 0.12)              # without its fade-in and fade-out
+    x = x[on[0]:on[-1] + 1]
+    n, fade = int(seconds * SR), min(4 * SR, len(x) // 3)
+    out, at = np.zeros((n, 2), np.float32), 0
+    while at < n:
+        g = np.ones(len(x), np.float32)
+        if at:
+            g[:fade] = np.sqrt(np.linspace(0, 1, fade))
+        g[-fade:] *= np.sqrt(np.linspace(1, 0, fade))
+        part = (x * g[:, None])[:n - at]
+        out[at:at + len(part)] += part
+        at += len(x) - fade
+    rms = float(np.sqrt(np.mean(out ** 2))) or 1.0
+    return np.tanh(out * (0.126 / rms))
+
+
 def cue(mood: str, seconds: float, seed: int) -> np.ndarray:
-    """Stereo music of a mood, any length (level about -18 dBFS RMS)."""
+    """Stereo music of a mood, any length (level about -18 dBFS RMS): its composed track, else synthesised."""
+    track = recorded(mood, seconds, seed) if mood != "silence" and seconds >= 1 else None
+    if track is not None:
+        return track
     n = int(seconds * SR)
     buf = np.zeros((n, 2), np.float32)
     if mood == "silence" or n < SR:
