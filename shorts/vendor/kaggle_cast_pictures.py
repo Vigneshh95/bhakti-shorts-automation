@@ -153,7 +153,17 @@ waiting = list(JOBS.get("plates", []))
 while waiting:      # the places first, then their other times of day and other sides, each from its picture
     todo = [p for p in waiting if not p.get("from") or p["from"] in places] or waiting
     waiting = [p for p in waiting if p not in todo]
-    run([("place_" + p["id"], p["prompt"], [places[p["from"]]] if p.get("from") in places else [], (WIDTH, HEIGHT), 11) for p in todo])
+    for p in [p for p in todo if p.get("mirror") and p.get("from") in places]:
+        # the hall away from its throne: the half without it, twice (asked in words, the painter kept the throne)
+        im = places[p["from"]]
+        half = im.crop((0, 0, im.width // 2, im.height)) if p["mirror"] == "left" else im.crop((im.width // 2, 0, im.width, im.height))
+        flip = half.transpose(Image.FLIP_LEFT_RIGHT)
+        both = Image.new("RGB", (half.width * 2, im.height))
+        both.paste(half if p["mirror"] == "left" else flip, (0, 0))
+        both.paste(flip if p["mirror"] == "left" else half, (half.width, 0))
+        both.save(os.path.join(folder, f"place_{p['id']}.png"))
+    run([("place_" + p["id"], p["prompt"], [places[p["from"]]] if p.get("from") in places else [], (WIDTH, HEIGHT), 11) for p in todo
+         if not os.path.exists(os.path.join(folder, f"place_{p['id']}.png"))])
     for p in todo:
         f = os.path.join(folder, f"place_{p['id']}.png")
         if os.path.exists(f):

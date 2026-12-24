@@ -170,7 +170,8 @@ def _plates(script: dict, scenes: list[dict], folder: Path) -> tuple[list[dict],
         if (keep / f"{key}.png").exists():
             have[key] = _small(keep / f"{key}.png", 576)
         elif key == first and parent:
-            todo.append({"id": key, "from": parent, "prompt": f"Another camera angle inside the same place as in image 1, the same materials, colours and "
+            todo.append({"id": key, "from": parent, "mirror": next((p.get("keep") or "" for p in script["places"] if p["id"] == v["place"]), ""),
+                         "prompt": f"Another camera angle inside the same place as in image 1, the same materials, colours and "
                          f"light: {place_look(script, v)}. Completely empty of people. {script['style_scenery']}"})
         elif key == first:
             todo.append({"id": key, "from": "", "prompt": f"Wide establishing view, completely empty of people: {place_look(script, v)}. "
@@ -287,7 +288,8 @@ CHECK_PLACE = """
 Every place of this story is painted once, empty (images labelled place_...), like a film set. Also
 ok=false when a scene's background is clearly ANOTHER place than its place_ picture (a palace or
 carved pillars behind a man who sits in a forest, another kind of building, water that is not
-there), or clearly another time of day (night instead of morning). Another angle, a closer view or
+there), or when a throne or seat stands EMPTY behind or beside the person who should be sitting on it at
+that moment, or clearly another time of day (night instead of morning). Another angle, a closer view or
 a blurred background is fine. In fix, say what stands behind the people, in positive words."""
 
 CHECK_SCHEMA = {"type": "object", "properties": {"images": {"type": "array", "items": {
@@ -665,8 +667,9 @@ def _epic_scenes(script: dict, aud, scene_of: list[int], bounds: list[float], im
         cuts = cinema.plan_cuts(view, when[i], when[i + 1], said, look)
         shots.append(cinema.Scene(image, depth, when[i], when[i + 1], view, W, H, 50 + i, hits, cuts, flames))
         # as in films: another angle in the same place is a clean cut; a new place or time melts in
-        same = ("place", "time")
-        shots[-1].hard = i > 0 and bool(view.get("place")) and all(view.get(k) == shown[i - 1].get(k) for k in same)
+        root = {p["id"]: p.get("of") or p["id"] for p in script.get("places", [])}       # the hall and its other side are one place
+        where = lambda v: (root.get(v.get("place")), v.get("time"))
+        shots[-1].hard = i > 0 and bool(view.get("place")) and where(view) == where(shown[i - 1])
     seen, names = set(), []
     known = {t["id"]: t["name"] for t in script["tale_cast"]}
     for i, s in enumerate(scenes):     # a name when someone is first seen alone or is the one speaking

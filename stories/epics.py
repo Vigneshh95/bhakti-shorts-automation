@@ -148,8 +148,9 @@ SCHEMA = {
             "required": ["id", "canon", "kind", "name", "look"], "additionalProperties": False}},
         "hero": {"type": "string", "enum": CAST_IDS},
         "places": {"type": "array", "items": {
-            "type": "object", "properties": {"id": {"type": "string"}, "look": {"type": "string"}},
-            "required": ["id", "look"], "additionalProperties": False}},
+            "type": "object", "properties": {"id": {"type": "string"}, "look": {"type": "string"}, "of": {"type": "string"},
+                                             "keep": {"type": "string", "enum": ["", "left", "right"]}},
+            "required": ["id", "look", "of", "keep"], "additionalProperties": False}},
         "thumb_pictures": {"type": "array", "items": {
             "type": "object",
             "properties": {"picture": {"type": "string"}, "characters": {"type": "array", "items": {"type": "string", "enum": CAST_IDS}}},
@@ -162,10 +163,10 @@ SCHEMA = {
                 "characters": {"type": "array", "items": {"type": "string", "enum": CAST_IDS}},
                 "shots": {"type": "array", "items": {
                     "type": "object",
-                    "properties": {"line": {"type": "integer"}, "picture": {"type": "string"},
+                    "properties": {"line": {"type": "integer"}, "place": {"type": "string"}, "picture": {"type": "string"},
                                    "characters": {"type": "array", "items": {"type": "string", "enum": CAST_IDS}},
                                    "camera": {"type": "string", "enum": cinema.CAMERAS}},
-                    "required": ["line", "picture", "characters", "camera"], "additionalProperties": False}},
+                    "required": ["line", "place", "picture", "characters", "camera"], "additionalProperties": False}},
                 "mood": {"type": "string", "enum": soundtrack.MOODS},
                 "music": {"type": "array", "items": {
                     "type": "object", "properties": {"line": {"type": "integer"}, "cue": {"type": "string", "enum": list(soundtrack.CUES)}},
@@ -280,16 +281,21 @@ what, expression, place, time of day, light. Name the people by their cast id me
 title in a picture. Describe only what is there to be seen (never something only feared, imagined
 or talked about). Violence is never shown: show the moment before or after, faces, a fallen bow,
 a shadow. Vary the shots like a film: wide places, two-person scenes, and at least one third
-close-ups of one face. Say how
+close-ups of one face. In a face-to-face, never say what someone does NOT wear or
+what is absent (it gets painted). A crowd's young men are "grown men". Say how
 many people are seen and that nobody else is there. In every sequence the same person stays on the
 same side of the picture. For a close-up say what is blurred behind the face: that very place.
 places: every place of the story, five to ten, each with a short id ("hermitage") and a look that is
 painted once, empty, like a film set, and used for every picture there: ground, landmarks (one old
 banyan on the left, one round mud hut behind it), what is far away. No people and no time of day in
-it, no temple, palace or river unless the story is at one. place and time of a scene: the id, and the
+it, no temple, palace or river unless the story is at one. A place where two people face each other (a throne hall) needs two more entries, "of" that place: the
+seat seen straight from the front, filling the middle (for the one who sits: keep ""), and the side
+WITHOUT the seat (for faces of the one who stands: keep = the half of the wide picture, "left" or
+"right", that has no seat). Otherwise the empty throne stands behind the king's own face. For a whole
+place of and keep are "". place and time of a scene: the id, and the
 light; both the same through a sequence.
 shots: for a scene of three or more lines, one or two more pictures from another angle IN THE SAME PLACE,
-each from a line number (2 or later): the face of the one who answers, what he sees, the thing in
+(or one "of" it: then give the shot that "place") each from a line number (2 or later): the face of the one who answers, what he sees, the thing in
 his hand. Each is a complete picture description like the main one. An empty list only for short scenes. Do not describe the people's clothes or faces
 again: their portraits do that. Say the light and the time of day. characters: the cast ids of the people visible in the picture (empty for scenery).
 THE SOUND AND CAMERA of every scene:
@@ -459,6 +465,8 @@ def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
         if sc.get("place") not in places:
             errors.append(f"scene {i}: place {sc.get('place')!r} is not in places")
         for shot in sc.get("shots", []):
+            if shot.get("place") not in places:
+                errors.append(f"scene {i}: the shot's place {shot.get('place')!r} is not in places")
             if not 2 <= shot.get("line", 0) <= len(sc.get("lines", [])):
                 errors.append(f"scene {i}: a shot begins at line 2 or later, and not after the last line")
             if S._WRITING.search(shot.get("picture", "")) or len(shot.get("picture", "")) < 30:
