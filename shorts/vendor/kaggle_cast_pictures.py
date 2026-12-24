@@ -52,7 +52,15 @@ from PIL import Image  # noqa: E402
 
 pipe = Flux2KleinPipeline.from_pretrained("black-forest-labs/FLUX.2-klein-4B", torch_dtype=torch.bfloat16)
 pipe.text_encoder.to("cuda:0")
-prompts = [s["prompt"] for s in JOBS["sheets"]] + [s["prompt"] for s in JOBS["scenes"]] + [s["prompt"] for s in JOBS.get("plates", [])]
+FINE = {   # close repainting of what a painter gets wrong when it is small in a picture (six fingers, uneven eyes: Dec 2026)
+    "face": "The same picture as image 1, the same person, the same pose, expression, hair, clothing, light, colours and painting style, "
+            "every line in the same position. The face is finished by a master portrait painter: two natural matching human eyes, level "
+            "with each other, both looking in the same direction, round dark brown irises, clean eyelids, a straight nose, natural lips. "
+            "Eyes that are closed stay closed. A head seen from behind stays seen from behind.",
+    "hand": "The same picture as image 1, the same person, the same pose, clothing, light, colours and painting style, every line in the "
+            "same position. The hands are finished by a master painter with correct anatomy: each hand has one thumb and four fingers, "
+            "natural length, natural joints, clearly separated."}
+prompts = [*FINE.values()] + [s["prompt"] for s in JOBS["sheets"]] + [s["prompt"] for s in JOBS["scenes"]] + [s["prompt"] for s in JOBS.get("plates", [])]
 words = {}
 with torch.no_grad():
     for p in prompts:
@@ -169,8 +177,69 @@ while waiting:      # the places first, then their other times of day and other 
         if os.path.exists(f):
             places[p["id"]] = Image.open(f).convert("RGB")
 small = {k: v.resize((896, 512), Image.LANCZOS) for k, v in places.items()}
-run([(s["name"], s["prompt"], [portraits[c] for c in s["cast"] if c in portraits] + ([small[s["place"]]] if s.get("place") in small else []),
-      (WIDTH, HEIGHT), s["seed"]) for s in JOBS["scenes"]])
+again = int(JOBS.get("variants", 1))       # name.png, name~2.png ...: several to choose from
+run([(s["name"] + (f"~{k + 1}" if k else ""), s["prompt"], [portraits[c] for c in s["cast"] if c in portraits] + ([small[s["place"]]] if s.get("place") in small else []),
+      (WIDTH, HEIGHT), s["seed"] + 131 * k) for k in range(again) for s in JOBS["scenes"]])
+
+
+def details(todo):
+    """Finds the faces and hands of each picture and repaints each one large, from itself, then sets it back.
+    The picture before that is kept as <name>.raw.png."""
+    try:
+        from transformers import pipeline as hf_pipeline
+        find = hf_pipeline("zero-shot-object-detection", model="google/owlv2-base-patch16-ensemble", device=-1)
+    except Exception as e:  # noqa: BLE001 -- the pictures then stay as they are
+        return log(f"no detail pass: {str(e)[:200]}")
+    parts, whole = [], {}
+    for name in todo:
+        f = os.path.join(folder, name + ".png")
+        if not os.path.exists(f):
+            continue
+        im = whole[name] = Image.open(f).convert("RGB")
+        kept = []
+        for d in sorted(find(im, candidate_labels=["a human face", "a human hand"], threshold=.22), key=lambda d: -d["score"]):
+            b, kind = d["box"], d["label"].split()[-1]
+            w, h = b["xmax"] - b["xmin"], b["ymax"] - b["ymin"]
+            cx, cy = (b["xmin"] + b["xmax"]) / 2, (b["ymin"] + b["ymax"]) / 2
+            if max(w, h) < (26 if kind == "face" else 30) or max(w, h) > .62 * im.height:
+                continue
+            if any(k == kind and abs(cx - x) < .6 * max(w, s) and abs(cy - y) < .6 * max(h, s) for k, x, y, s in kept):
+                continue
+            kept.append((kind, cx, cy, max(w, h)))
+        for i, (kind, cx, cy, s) in enumerate(sorted(kept, key=lambda k: k[0])[:7]):
+            side = int(min(max(s * 2.1, 150), im.height))
+            x, y = int(min(max(cx - side / 2, 0), im.width - side)), int(min(max(cy - side / 2, 0), im.height - side))
+            parts.append((f"part_{name}_{i}", kind, name, (x, y, side), s))
+        log(name, [(k[0], int(k[3])) for k in kept])
+    for only in ("face", "hand"):          # hands after faces: a hand near a face is cut from the finished picture
+        some = [p for p in parts if p[1] == only]
+        run([(n, FINE[k], [whole[p].crop((x, y, x + a, y + a)).resize((768, 768), Image.LANCZOS)], (768, 768), 21) for n, k, p, (x, y, a), s in some])
+        for n, k, p, (x, y, a), s in some:
+            f = os.path.join(folder, n + ".png")
+            if not os.path.exists(f):
+                continue
+            new = np.asarray(Image.open(f).convert("RGB").resize((a, a), Image.LANCZOS)).astype(np.float32)
+            os.remove(f)
+            old = np.asarray(whole[p].crop((x, y, x + a, y + a))).astype(np.float32)
+            g = np.linspace(-1, 1, a)
+            edge = np.maximum(np.abs(g)[None, :], np.abs(g)[:, None])
+            ring = edge > .82
+            if np.abs(new[ring] - old[ring]).mean() > 26:
+                log(f"{n}: moved too far, left as it was")
+                continue
+            new += (old[ring].mean(0) - new[ring].mean(0))
+            m = np.clip((.86 - edge) / .22, 0, 1)[..., None]
+            whole[p].paste(Image.fromarray(np.clip(old * (1 - m) + new * m, 0, 255).astype(np.uint8)), (x, y))
+            log(f"{n}: {k} finished")
+    for name, im in whole.items():
+        f = os.path.join(folder, name + ".png")
+        if any(p[2] == name for p in parts):
+            os.replace(f, os.path.join(folder, name + ".raw.png"))
+            im.save(f)
+
+
+if JOBS.get("details", True):
+    details([s["name"] + (f"~{k + 1}" if k else "") for k in range(again) for s in JOBS["scenes"] if s["cast"] or s.get("people")])
 
 painters.clear()
 pipe = None
@@ -182,7 +251,7 @@ try:   # depth maps for the moving camera (Depth Anything V2 Small, Apache-2.0)
 
     estimate = hf_pipeline("depth-estimation", model="depth-anything/Depth-Anything-V2-Small-hf", device="cpu")
     for n in sorted(os.listdir(folder)):
-        if n.startswith("scene_"):
+        if n.startswith("scene_") and ".raw." not in n:
             estimate(Image.open(os.path.join(folder, n)).convert("RGB"))["depth"].convert("L").save(os.path.join(folder, n[:-4] + ".depth.png"))
     log("depth maps ready")
 except Exception as e:  # noqa: BLE001 -- the video then only zooms

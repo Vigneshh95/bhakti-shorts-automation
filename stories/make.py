@@ -210,7 +210,8 @@ def _paint_cast(script: dict, seeds: dict[str, int], folder: Path, work: Path, t
                + f"Full-length portrait of {looks[c]}. Alone, whole figure from head to feet, facing the viewer, plain light grey "
                  f"background, only the clothing and ornaments named here. {script['style']}"}
               for c in needed if not (cast / f"{c}.png").exists()]
-    jobs = {"sheets": sheets, "scenes": scenes, "plates": plates, "places": painted, "portraits": {c: _small(cast / f"{c}.png") for c in needed if (cast / f"{c}.png").exists()}}
+    jobs = {"sheets": sheets, "scenes": scenes, "plates": plates, "places": painted, "portraits": {c: _small(cast / f"{c}.png") for c in needed if (cast / f"{c}.png").exists()},
+            "variants": int(script.get("variants", 1))}
     code = CAST_RUNNER.read_text(encoding="utf-8").replace("JOBS = {}", "JOBS = " + repr(jobs), 1)
     log.info("  painting %d portrait(s), %d empty place(s) and %d picture(s) on your Kaggle GPUs…", len(sheets), len(plates), len(scenes))
     dest = kaggle_talk.run_kernel("story-pictures", code, work, timeout_min, doing="painting")
@@ -218,6 +219,10 @@ def _paint_cast(script: dict, seeds: dict[str, int], folder: Path, work: Path, t
         raise RuntimeError(f"The Kaggle picture run finished without pictures: {kaggle_talk._tail(dest)}")
     with zipfile.ZipFile(dest / "pictures.zip") as z:
         for n in z.namelist():
+            if ".raw." in n or "~" in n:       # what a picture looked like before its faces and hands; other versions to choose from
+                (folder / "versions").mkdir(exist_ok=True)
+                (folder / "versions" / n).write_bytes(z.read(n))
+                continue
             target = cast / n[5:] if n.startswith("cast_") else folder / "places" / n[6:] if n.startswith("place_") else folder / "pictures" / n
             target.write_bytes(z.read(n))
     log.info("%s", (dest / "run_log.txt").read_text(encoding="utf-8", errors="replace").splitlines()[-1])
@@ -271,7 +276,10 @@ ok=false ONLY for clear faults that a viewer would notice:
   may appear in any picture. Grandmother looks out of the window for the cat: the window shows an
   empty garden.) Check every picture against the lines spoken over it, not only its description;
 - visible writing, letters or a caption in the picture;
-- badly deformed faces or hands;
+- any hand with more or fewer than one thumb and four fingers, a third arm, a missing or stretched limb, a head
+  too small or too large for its body: look at EVERY hand and count;
+- eyes that are uneven, crossed, blank or look in two directions, a melted or doubled face;
+- an object that cannot be: a stick that floats or breaks, a rope or cloth that looks like a tail, a second roof inside a room;
 - baby Murugan's forehead shows a vertical or U-shaped mark where three HORIZONTAL white ash
   stripes with a red dot were asked for.
 Small differences in background, pose or colour are fine: ok=true."""
@@ -281,7 +289,9 @@ This story has a portrait of each person (images labelled cast_...). Also ok=fal
 - a named person does not look like their portrait: another face, beard, hair, skin colour, headgear,
   forehead marks or kind of clothing (light, pose, dust and expression may differ);
 - the same named person appears twice in one picture, or a person nobody asked for stands in front;
-- anything modern (wristwatch, shirt with buttons, trousers, boots), or a poor hermit wearing jewels.
+- anyone who is not in the description, also small, far away or as a dark figure;
+- anything not from ancient India: a wristwatch, shirt, jacket, trousers, boots, short modern haircut, a European or
+  Egyptian robe, a Roman breastplate or helmet, or a poor hermit wearing jewels.
 In fix, describe that person's right look in full, in positive words."""
 
 CHECK_PLACE = """
@@ -338,7 +348,7 @@ def check_pictures(script: dict, paths: list[Path], settings: dict, batch: int =
         for i in range(start, min(start + batch, len(paths))):
             with Image.open(paths[i]) as im:
                 im = im.convert("RGB")
-                im.thumbnail((896, 512))
+                im.thumbnail((1344, 768))      # large enough to count fingers
                 buf = io.BytesIO()
                 im.save(buf, "JPEG", quality=82)
             label = paths[i].stem

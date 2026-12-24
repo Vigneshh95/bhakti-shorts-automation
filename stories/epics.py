@@ -92,22 +92,24 @@ STORIES = [
 
 # The people who recur, always the same look and voice (stories.toml [acting.voices.epic_*]).
 # Painted as in classic Indian temple and epic art.
+# Looks as the books describe them where they do (Yudhishthira and Bhima: MBH 3.268; Draupadi: 1.67; Yama: 3.295,
+# dark, red eyes, red clothes, a diadem, a noose; Bhishma: 6.20; Rama: RAM 1.1; Ravana: 3.32), else Indian tradition.
 CANON = {
     "krishna": ("கிருஷ்ணர்", "man", "Lord Krishna, a youthful god with dark blue skin, gentle smile, a peacock feather in his golden crown, yellow silk dhoti, garland of forest flowers", "epic_krishna"),
-    "arjuna": ("அர்ஜுனன்", "man", "Arjuna, a tall young warrior prince with a trimmed black beard, golden armour over a white tunic, a great bow on his shoulder", "epic_arjuna"),
-    "yudhishthira": ("யுதிஷ்டிரர்", "man", "Yudhishthira, a calm king in his forties with a short beard, simple white silk robes and a modest gold crown", "epic_sage_king"),
-    "bhima": ("பீமன்", "man", "Bhima, a huge broad-shouldered warrior with a thick moustache, bare muscular chest, carrying a golden mace", "epic_warrior"),
-    "draupadi": ("திரௌபதி", "woman", "Draupadi, a dark-skinned queen of striking beauty with long flowing black hair, deep red silk saree, gold jewellery", "epic_queen"),
-    "bhishma": ("பீஷ்மர்", "old_man", "Bhishma, a tall old warrior with a long white beard and white hair, white robes and silver armour", "epic_elder"),
+    "arjuna": ("அர்ஜுனன்", "man", "Arjuna, a tall lean dark-skinned young warrior prince with long arms, long black hair tied back, a neat black moustache, clear intent eyes, a gold diadem, a gold breastplate over a white silk dhoti, a great bow on his shoulder", "epic_arjuna"),
+    "yudhishthira": ("யுதிஷ்டிரர்", "man", "Yudhishthira, a slender king of forty with fair golden skin, a prominent straight nose, large calm eyes, a short black beard, a modest gold crown, a white silk dhoti and a white silk cloth with a gold border over one bare shoulder", "epic_sage_king"),
+    "bhima": ("பீமன்", "man", "Bhima, a huge broad-shouldered fair-skinned warrior, tall as a tree, very long thick arms, knitted brows, a thick black moustache, bare muscular chest, gold armlets, a dark red dhoti", "epic_warrior"),
+    "draupadi": ("திரௌபதி", "woman", "Draupadi, a queen of striking beauty with dark lustrous skin, large lotus-petal eyes, thick long curly blue-black hair falling loose, a deep red silk saree, gold jewellery", "epic_queen"),
+    "bhishma": ("பீஷ்மர்", "old_man", "Bhishma, a tall old warrior with a long white beard and long white hair, a white turban, white silk dhoti, white upper cloth and silver armour", "epic_elder"),
     "karna": ("கர்ணன்", "man", "Karna, a radiant young warrior with golden earrings and golden armour fused to his chest, a bow in hand", "epic_karna"),
-    "vidura": ("விதுரர்", "man", "Vidura, a wise minister in his fifties with a short grey beard, plain cream robes", "epic_sage_king"),
+    "vidura": ("விதுரர்", "man", "Vidura, a calm handsome young Indian man of twenty-eight with brown skin, shoulder-length black hair combed back, a neat thin black moustache, shaven chin, kind thoughtful eyes, a small vertical yellow sandalwood mark on his forehead, a plain white silk dhoti with a narrow gold border, a white silk cloth folded over one bare shoulder, one simple gold chain, bare feet", "epic_sage_king"),
     "vyasa": ("வியாசர்", "old_man", "the sage Vyasa, dark-skinned, with long matted grey hair and beard, deerskin over one shoulder", "epic_sage"),
     "narada": ("நாரதர்", "old_man", "the sage Narada, a cheerful wandering sage with a white beard and a tuft of hair, holding a veena", "epic_sage"),
-    "rama": ("ராமர்", "man", "Lord Rama, a serene young prince with dark blue-green skin, a tall bow on his shoulder; in the forest in simple bark-cloth robes with his hair tied up, at court in gold silk and crown", "epic_rama"),
+    "rama": ("ராமர்", "man", "Lord Rama, a serene young prince with soft lustrous dark blue-green skin, large sweetly shining eyes, broad shoulders, long arms, a strong jaw, a tall bow on his shoulder; in the forest in simple bark cloth with his hair tied up in a knot, at court in yellow silk and a gold crown", "epic_rama"),
     "sita": ("சீதை", "woman", "Sita, a graceful young princess with gentle large eyes and long black hair, in a saffron-yellow saree", "epic_sita"),
     "lakshmana": ("லட்சுமணன்", "man", "Lakshmana, a fair young prince with a bow and quiver, alert eyes, in simple forest robes", "epic_lakshmana"),
     "hanuman": ("அனுமன்", "man", "Hanuman, the mighty monkey god with a reddish-golden face, a long tail, golden ornaments and a mace", "epic_hanuman"),
-    "ravana": ("ராவணன்", "man", "Ravana, the ten-headed demon king, huge and majestic, dark skin, ten crowned heads, rich gold armour", "epic_ravana"),
+    "ravana": ("ராவணன்", "man", "Ravana, the ten-headed demon king, huge as a mountain, dark blue-black skin, ten crowned heads with thick moustaches, twenty strong arms, old battle scars on his broad chest, rich gold ornaments, dark red silk", "epic_ravana"),
     "dasaratha": ("தசரதன்", "old_man", "King Dasaratha, an elderly king with a white beard and a tall gold crown, royal red silks", "epic_elder"),
     "vasishtha": ("வசிஷ்டர்", "old_man", "the sage Vasishtha, serene, with a long white beard and hair in a knot, saffron robes", "epic_sage"),
     "visvamitra": ("விஸ்வாமித்திரர்", "old_man", "Visvamitra, a fierce king turned sage, strong-built, a grey beard, piercing eyes, saffron robes", "epic_visvamitra"),
@@ -115,7 +117,7 @@ CANON = {
     "sugriva": ("சுக்ரீவன்", "man", "Sugriva, the monkey king, golden-furred with a gold crown and a red silk sash", "epic_warrior"),
     "vibhishan": ("விபீஷணன்", "man", "Vibhishana, Ravana's younger brother, a dignified dark-skinned prince in white and gold, gentle eyes", "epic_sage_king"),
     "indra": ("இந்திரன்", "man", "Indra, king of the gods, fair and splendid in jewelled armour and a tall crown, holding the thunderbolt", "epic_warrior"),
-    "yama": ("யமன்", "man", "Yama, a mighty Hindu god of justice with dark green skin, long black hair, a thick black moustache, a calm stern face, a tall golden crown, crimson silk robes and heavy gold ornaments", "epic_yama"),
+    "yama": ("யமன்", "man", "Yama, the mighty Hindu god of justice and death, a very large powerful Indian man with very dark brown skin, reddish-brown eyes, a thick black curled moustache, shaven chin, long wavy black hair, a tall carved South Indian temple crown of gold with red stones, a bright red silk dhoti, a red silk cloth over one bare shoulder, a broad gold necklace, gold armlets, gold earrings, bare feet", "epic_yama"),
     "brahma": ("பிரம்மா", "old_man", "Lord Brahma, four-faced creator god with a golden beard, seated on a lotus", "epic_elder"),
     "shiva": ("சிவபெருமான்", "man", "Lord Shiva, ash-smeared, blue-throated, with matted hair, the crescent moon and a trident", "epic_yama"),
 }
@@ -283,7 +285,12 @@ or talked about). Violence is never shown: show the moment before or after, face
 a shadow. Vary the shots like a film: wide places, two-person scenes, and at least one third
 close-ups of one face. In a face-to-face, never say what someone does NOT wear or
 what is absent (it gets painted). A crowd's young men are "grown men". Say how
-many people are seen and that nobody else is there. In every sequence the same person stays on the
+many people are seen and that nobody else is there. Only people of the cast: never "a man", "a figure" or
+"a silhouette" (it was painted as a modern man in a shirt); if nobody of the cast is there, the picture shows
+the place or a telling object, and says "The place is empty". WHOLE BODIES: hands rest on something, hold one simple
+object or stay out of the picture; a close-up shows head and shoulders only, no hand. An outstretched palm is painted
+with six fingers. Say what each object is like and how it is held ("one long straight walking stick in his right
+hand, its end on the ground"). People tied with rope: say "a short rope around both wrists". Eyes: say where they look. In every sequence the same person stays on the
 same side of the picture. For a close-up say what is blurred behind the face: that very place.
 places: every place of the story, five to ten, each with a short id ("hermitage") and a look that is
 painted once, empty, like a film set, and used for every picture there: ground, landmarks (one old
@@ -320,7 +327,9 @@ gets their canon key (their look and voice are fixed: write their name, and look
 anyone else canon "other", a kind, a Tamil name and a look of permanent features only (age, build,
 skin, hair, clothes; no objects in hand, no mood, no pose). Recurring people: {canon}.
 A look must be COMPLETE, for a portrait: age, build, skin, hair, beard or moustache, forehead mark,
-every garment with its colour, ornaments (a poor hermit: only wooden beads); ancient dress only.
+every garment with its colour, ornaments (a poor hermit: only wooden beads). If the chapters or the epic
+describe the person (skin, eyes, age, dress), that comes first. Ancient INDIAN dress only: unstitched cloth, a dhoti, a
+cloth over one shoulder, a turban, a saree; no robe, tunic, leather vest or helmet (they look Egyptian, Roman or modern).
 Nameless people who appear together in several scenes (robbers, soldiers) are ONE cast member of kind
 "group" (it never speaks), with each person's look.
 thumb_pictures: three different ideas for the thumbnail, photographed like a film still: ONE very large
