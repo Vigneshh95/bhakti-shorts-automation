@@ -270,3 +270,13 @@ def test_the_same_place_is_cut_and_a_new_place_melts_in():
     for hard, middle in ((True, {0, 200}), (False, None)):
         got = {int(f[0, 0, 0]) for _, f in visuals.frames([Seg(0, 1, 0, False), Seg(1, 2, 200, hard)], 4, 4, 10, 2, {"duration_s": .8})}
         assert (got == middle) if hard else len(got) > 2
+
+
+def test_music_follows_the_event_and_stops_at_a_line():
+    from stories import soundtrack as T
+
+    scenes = [{"mood": "tension", "music": [{"line": 1, "cue": "chase"}]}, {"mood": "tension", "music": [{"line": 1, "cue": "chase"}, {"line": 2, "cue": "none"}]},
+              {"mood": "wrath", "music": [{"line": 1, "cue": "curse"}]}]
+    got = T.by_event(scenes, [0, 10, 20, 30], [[0.5, 5], [10.5, 15], [20.5]])
+    assert [(c, round(a, 1), round(b, 1)) for c, _, a, b in got] == [("chase", 0, 14.8), ("none", 14.8, 20), ("curse", 20, 30)]
+    assert T.by_event([{"mood": "awe"}], [0, 5], [[0]]) is None       # older scripts keep their moods

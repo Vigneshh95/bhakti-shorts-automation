@@ -167,6 +167,9 @@ SCHEMA = {
                                    "camera": {"type": "string", "enum": cinema.CAMERAS}},
                     "required": ["line", "picture", "characters", "camera"], "additionalProperties": False}},
                 "mood": {"type": "string", "enum": soundtrack.MOODS},
+                "music": {"type": "array", "items": {
+                    "type": "object", "properties": {"line": {"type": "integer"}, "cue": {"type": "string", "enum": list(soundtrack.CUES)}},
+                    "required": ["line", "cue"], "additionalProperties": False}},
                 "ambience": {"type": "string", "enum": soundtrack.AMBIENCES},
                 "hit": {"type": "string", "enum": soundtrack.HITS}, "hit_line": {"type": "integer"},
                 "fx": {"type": "string", "enum": cinema.FX}, "camera": {"type": "string", "enum": cinema.CAMERAS},
@@ -175,7 +178,7 @@ SCHEMA = {
                     "properties": {"speaker": {"type": "string", "enum": SPEAKERS}, "text": {"type": "string"}},
                     "required": ["speaker", "text"], "additionalProperties": False}},
             },
-            "required": ["place", "time", "picture", "characters", "shots", "mood", "ambience", "hit", "hit_line", "fx", "camera", "lines"],
+            "required": ["place", "time", "picture", "characters", "shots", "mood", "music", "ambience", "hit", "hit_line", "fx", "camera", "lines"],
             "additionalProperties": False}},
         "events": {"type": "array", "items": {"type": "string"}},
         "teasers": {"type": "array", "items": {
@@ -290,8 +293,15 @@ each from a line number (2 or later): the face of the one who answers, what he s
 his hand. Each is a complete picture description like the main one. An empty list only for short scenes. Do not describe the people's clothes or faces
 again: their portraits do that. Say the light and the time of day. characters: the cast ids of the people visible in the picture (empty for scenery).
 THE SOUND AND CAMERA of every scene:
-- mood (the music): mystery, peace, tension, sorrow, awe, wrath, or silence. Keep one mood for 2-4
-  scenes; change it when the story turns. Use silence for one or two of the strongest moments.
+- mood (the colour of the light): mystery, peace, tension, sorrow, awe, wrath, or silence.
+- music: what is heard, from which line: usually one entry (line 1), two when it begins or stops inside
+  the scene. The cue follows what HAPPENS, as in a film, never only the feeling: hermitage (quiet life,
+  prayer), chase, hiding, interrogation (one low drone under questions), arrest, royal_judgment,
+  lonely_grief, miracle, forgiveness, painful_journey, yama_court (gods' courts, the other world),
+  childhood (memory), curse, solemn_law, wise_ending, hero_motif (the hero's short theme: only at two
+  or three turning points), none (only the sounds of the place). At least a fifth of the scenes have
+  none: questions, a stunned silence, the moment before a verdict; stop the music just before a shock.
+  Never tell the feeling before the event. The last scenes: wise_ending.
 - ambience (the place): forest_day, night, wind, river, sea, rain, fire, hall (palaces, heavens), none.
 - hit: one stroke just before line number hit_line: drum, thunder, bell, gong, whoosh, heartbeat,
   riser. At most half of the scenes; "none" in the others. Thunder only for a curse or a catastrophe.

@@ -650,7 +650,8 @@ def _epic_scenes(script: dict, aud, scene_of: list[int], bounds: list[float], im
         hits.append(("gong", title[0]))
     seed = sum(ord(c) for c in script.get("story_id", "")) + 100
     log.info("  composing the score, the places and %d strokes…", sum(h[0] != "none" for h in hits))
-    aud.mix_path = soundtrack.mix(aud.mix_path, scenes, bounds, hits, seed, work / "epic_mix.wav", [title] if title else [])
+    aud.mix_path = soundtrack.mix(aud.mix_path, scenes, bounds, hits, seed, work / "epic_mix.wav", [title] if title else [],
+                                  soundtrack.by_event(scenes, bounds, starts))
     aud.loudnorm_filter = audio._measure_loudnorm(cfg["paths"]["ffmpeg"], aud.mix_path, cfg["audio"])
     shots, seen_in = [], script.get("seen", {})
     shown = views(script)

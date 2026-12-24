@@ -172,7 +172,7 @@ TRACKS = Path(__file__).resolve().parents[1] / ".cache" / "assets_repo" / "epic_
 
 def recorded(mood: str, seconds: float, seed: int) -> np.ndarray | None:
     """The mood's composed track (ACE-Step, Apache-2.0), looped with long crossfades; None without one."""
-    files = sorted(TRACKS.glob(f"{mood}_*.*"))
+    files = sorted(TRACKS.glob(f"{mood}.*")) or sorted(TRACKS.glob(f"{mood}_*.*"))      # "hiding_2" itself, or any "hiding"
     if not files:
         return None
     x, sr = sf.read(files[seed % len(files)], dtype="float32", always_2d=True)
@@ -196,6 +196,33 @@ def recorded(mood: str, seconds: float, seed: int) -> np.ndarray | None:
         at += len(x) - fade
     rms = float(np.sqrt(np.mean(out ** 2))) or 1.0
     return np.tanh(out * (0.126 / rms))
+
+
+# The epics' music by what HAPPENS (24 Dec 2026: one piece for each mood looped under everything, and the
+# owner heard "piano, never in context"). Loudness of each in dB against the others; "none" = only the place.
+CUES = {"none": 0, "hermitage": -0.5, "chase": 2.5, "hiding": 0, "interrogation": -4, "arrest": 0.5, "royal_judgment": 0,
+        "lonely_grief": 0, "miracle": 0.5, "forgiveness": 0, "painful_journey": 0, "yama_court": -2.5, "childhood": 0,
+        "curse": 3, "solemn_law": -0.5, "wise_ending": 0, "hero_motif": 1}
+SUDDEN_END = {"curse", "chase", "childhood", "royal_judgment"}      # cut off, so that the silence after them is heard
+
+
+def by_mood(scenes: list[dict], bounds: list[float]) -> list[tuple]:
+    """The music of a script without cues: one piece for each run of scenes in one mood."""
+    return [(m, m, bounds[a], bounds[b]) for m, a, b in runs([s.get("mood", "peace") for s in scenes])]
+
+
+def by_event(scenes: list[dict], bounds: list[float], starts: list[list[float]]) -> list[tuple] | None:
+    """[(cue, mood, from, to)] from each scene's "music": [{"line", "cue"}]; None when the script has none.
+    A piece that goes on in the next scene is not begun again."""
+    if not any(s.get("music") for s in scenes):
+        return None
+    out = []
+    for i, s in enumerate(scenes):
+        for m in sorted(s.get("music") or [{"line": 1, "cue": "none"}], key=lambda m: m["line"]):
+            at = bounds[i] if m["line"] <= 1 else starts[i][min(m["line"], len(starts[i])) - 1] - .2
+            if not out or out[-1][0] != m["cue"]:
+                out.append((m["cue"], s.get("mood", "peace"), at))
+    return [(c, m, a, out[k + 1][2] if k + 1 < len(out) else bounds[-1]) for k, (c, m, a) in enumerate(out)]
 
 
 def cue(mood: str, seconds: float, seed: int, name: str = "") -> np.ndarray:
@@ -372,7 +399,7 @@ def db(x: float) -> float:
 
 
 def mix(voice_path: Path, scenes: list[dict], bounds: list[float], hits: list[tuple[str, float]], seed: int, out: Path,
-        swells: list[tuple[float, float]] = ()) -> Path:
+        swells: list[tuple[float, float]] = (), sections: list[tuple] | None = None) -> Path:
     """bounds: start of each scene plus the end. hits: (kind, time). swells: spans where the music
     comes to the front (the title)."""
     voice, sr = sf.read(voice_path, dtype="float32", always_2d=True)
@@ -385,16 +412,15 @@ def mix(voice_path: Path, scenes: list[dict], bounds: list[float], hits: list[tu
 
     music, places = np.zeros((n, 2), np.float32), np.zeros((n, 2), np.float32)
     lead = {"wrath": 1.5, "tension": 0.0, "awe": 0.5, "mystery": 0.0, "peace": -0.5, "sorrow": 0.0}
-    # what happens in the scene chooses its music ("cue": chase, judgment...); a script without cues has moods
-    for k, (name, a, b) in enumerate(runs([s.get("cue") or s.get("mood", "peace") for s in scenes])):
-        mood = scenes[a].get("mood", "peace") if scenes[a].get("cue") else name
+    for k, (name, mood, begin, stop) in enumerate(sections or by_mood(scenes, bounds)):
         if name in ("silence", "none"):
             continue
-        start, end = max(0.0, bounds[a] - 1.5), min(n / SR, bounds[b] + 1.5)
+        first, last = begin <= 0, stop >= bounds[-1] - .01
+        start, end = max(0.0, begin - 1.5), min(n / SR, stop + 1.5)
         x, i = cue(mood, end - start, seed + 31 * k, name), int(start * SR)
         x = x[:n - i]
-        g = gate(len(x), 1.5 if a else -9, len(x) / SR - 1.5 if b < len(scenes) else 1e9, 3.0)
-        music[i:i + len(x)] += x * g[:, None] * db(lead.get(mood, 0))
+        g = gate(len(x), -9 if first else 1.5, 1e9 if last else len(x) / SR - (1.5 if name in SUDDEN_END else 2.2), .5 if name in SUDDEN_END else 2.6)
+        music[i:i + len(x)] += x * g[:, None] * db(CUES[name.rsplit("_", 1)[0] if name[-1:].isdigit() else name] if sections else lead.get(mood, 0))
     for k, (kind, a, b) in enumerate(runs([s.get("ambience", "none") for s in scenes])):
         if kind == "none":
             continue
