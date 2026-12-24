@@ -133,9 +133,12 @@ def test_near_things_move_more_than_far_ones():
     W, H = 320, 180
     depth = np.zeros((202, 358), np.float32)
     depth[:, 179:] = 1
-    s = C.Shot(np.zeros((202, 358, 3), np.uint8), depth, 0, 10, {"camera": "pan_left", "fx": "none"}, W, H, 1)
-    assert s.shift[90, 300] > s.shift[90, 10] + 30
-    assert s.draw(5.0).shape == (H, W, 3)
+    img = np.repeat(np.linspace(0, 250, 358).astype(np.uint8)[None, :, None], 202, 0).repeat(3, 2)   # brightness = place
+    s = C.Shot(img, depth, 0, 10, {"camera": "pan_left", "fx": "none"}, W, H, 1)
+    a, b = s.draw(.5).astype(int), s.draw(9.5).astype(int)
+    assert a.shape == (H, W, 3)
+    moved = abs(a - b)[90, :, 0]
+    assert moved[280] > moved[60] + 15        # near (right half) slides much further than far
 
 
 def test_a_composed_track_is_looped_to_length(tmp_path, monkeypatch):

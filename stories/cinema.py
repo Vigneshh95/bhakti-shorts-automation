@@ -6,6 +6,7 @@ than far ones, so a still picture gains real depth. On top, per scene from the s
 after the opening, and each person's name when first seen. No depth map: the same moves, flat."""
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import cv2
@@ -14,6 +15,8 @@ import numpy as np
 CAMERAS = ["push_in", "pull_out", "pan_left", "pan_right", "rise", "hold"]
 FX = ["none", "embers", "dust", "mist", "rain", "glow"]
 HEADROOM = 1.12
+STRIP, PARTS = 40, 4      # the picture is warped in strips that fit the processor's cache, shared among threads
+_POOL = ThreadPoolExecutor(PARTS)
 
 
 def load_depth(path: Path, size: tuple[int, int], headroom: float = HEADROOM) -> np.ndarray | None:
@@ -138,12 +141,11 @@ class Shot:
         d = depth if depth is not None else np.full((MH, MW), .5, np.float32)
         oy, ox = (MH - H) // 2, (MW - W) // 2
         d = d[oy:oy + H, ox:ox + W].astype(np.float32)
-        self.X, self.Y = np.meshgrid(np.arange(W, dtype=np.float32) + ox, np.arange(H, dtype=np.float32) + oy)
-        cx, cy = MW / 2, MH * .46
-        # zoom field: far things grow a little, near ones more; shift field: near and far slide apart
-        z = .045 + .075 * d
-        self.zx, self.zy = ((cx - self.X) * z).astype(np.float32), ((cy - self.Y) * z).astype(np.float32)
-        self.shift = (18 + 46 * (d - .35)).astype(np.float32)
+        # Where each point looks in the painting is linear in its depth: far things grow a little, near ones
+        # more (zoom), near and far slide apart (shift). One row and one column of numbers, plus the depth.
+        self.d = d
+        self.x, self.y = np.arange(W, dtype=np.float64) + ox, np.arange(H, dtype=np.float64)[:, None] + oy
+        self.cx, self.cy = MW / 2, MH * .46
         self.camera = scene.get("camera") if scene.get("camera") in CAMERAS else "push_in"
         self.air = Air(scene.get("fx", "none"), W, H, seed)
         if self.air.sheet is not None and depth is not None:
@@ -169,6 +171,28 @@ class Shot:
                 "pan_right": (.35 + .2 * e, -.95 + 1.9 * e, bob), "rise": (.3 + .3 * e, sway, .95 - 1.9 * e),
                 "hold": (.25 + .15 * e, sway, bob)}[self.camera]
 
+    def _warp(self, zoom: float, sx: float, sy: float, lick: tuple | None) -> np.ndarray:
+        """The painting seen from the camera's place. lick: extra movement inside the fire's box."""
+        out = np.empty((self.H, self.W, 3), np.uint8)
+        ax = (self.x + (self.cx - self.x) * .045 * zoom + 1.9 * sx).astype(np.float32)
+        kx = ((self.cx - self.x) * .075 * zoom + 46 * sx).astype(np.float32)
+        ay = (self.y + (self.cy - self.y) * .045 * zoom + 1.9 * sy).astype(np.float32)
+        ky = ((self.cy - self.y) * .075 * zoom + 46 * sy).astype(np.float32)
+
+        def part(p: int) -> None:
+            for y in range(p * STRIP, self.H, STRIP * PARTS):
+                e = min(y + STRIP, self.H)
+                mx, my = self.d[y:e] * kx + ax, self.d[y:e] * ky[y:e] + ay[y:e]
+                if lick is not None:
+                    a, b, c, g, dx, dy = lick
+                    lo, hi = max(a, y), min(b, e)
+                    if lo < hi:
+                        mx[lo - y:hi - y, c:g] += dx[lo - a:hi - a]
+                        my[lo - y:hi - y, c:g] += dy[lo - a:hi - a]
+                out[y:e] = cv2.remap(self.image, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        list(_POOL.map(part, range(PARTS)))
+        return out
+
     def draw(self, t: float) -> np.ndarray:
         zoom, sx, sy = self._pose(t)
         flash = 0.0
@@ -180,16 +204,13 @@ class Shot:
                 sy += k * np.sin(dt * 47 + 1)
                 if kind == "thunder":
                     flash = max(flash, .75 * np.exp(-dt / .09), .5 * np.exp(-abs(dt - .24) / .05))
-        mx = cv2.addWeighted(self.zx, zoom, self.shift, sx, 0)
-        my = cv2.addWeighted(self.zy, zoom, self.shift, sy * .6, 0)
-        glow = None
+        glow, lick = None, None
         if self.fire is not None:
             a, b, c, e, f, noise = self.fire
             n = noise[(np.arange(a, b) + int(t * 190)) % len(noise)]      # the tongues climb
-            mx[a:b, c:e] += n * f * 20
-            my[a:b, c:e] += np.abs(n) * f * 28
+            lick = (a, b, c, e, n * f * 20, np.abs(n) * f * 28)
             glow = 1 + f * (.10 * np.sin(t * 17 + self.phase) + .07 * np.sin(t * 29.3) + .05)
-        img = cv2.remap(self.image, cv2.add(self.X, mx), cv2.add(self.Y, my), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        img = self._warp(zoom, sx, sy * .6, lick)
         if glow is not None:
             img[a:b, c:e] = cv2.multiply(img[a:b, c:e], cv2.merge([glow, glow, glow]), dtype=cv2.CV_8U)
         self.air.draw(img, t)

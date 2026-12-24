@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import shutil
 import subprocess
+import sys
 import threading
 import time
 from pathlib import Path
@@ -19,6 +20,15 @@ from shorts.log import log
 from shorts.stages import visuals
 
 
+def _stay_awake(on: bool) -> None:
+    """Windows must not go to sleep in the middle of a render (24 Dec 2026: it cost an hour and a half).
+    Ends with the program; the screen may still turn off."""
+    if sys.platform == "win32":
+        import ctypes
+
+        ctypes.windll.kernel32.SetThreadExecutionState(0x80000000 | (0x00000001 if on else 0))
+
+
 def render(segments: list[visuals.Segment], effects: list[Effect], ass_path: Path, audio, cfg: dict,
            work: Path, out_path: Path) -> str:
     v = cfg["video"]
@@ -26,7 +36,7 @@ def render(segments: list[visuals.Segment], effects: list[Effect], ass_path: Pat
     duration = audio.duration
     ff = cfg["paths"]["ffmpeg"]
     threads = int(cfg["run"]["threads"])
-    cv2.setNumThreads(threads)
+    cv2.setNumThreads(1 if hasattr(segments[0], "draw") else threads)   # the epics' camera brings its own threads
 
     ctx = RenderContext(W, H, fps, duration, cfg["effects"]["kenburns"].get("seed", 7))
     frame_effects = [e for e in effects if e.has_frame]
@@ -69,6 +79,7 @@ def render(segments: list[visuals.Segment], effects: list[Effect], ass_path: Pat
     log.info("  encoder: %s", enc_name)
 
     errlog = work / "ffmpeg_render.log"
+    _stay_awake(True)
     with open(errlog, "w", encoding="utf-8") as err:
         proc = subprocess.Popen(cmd, cwd=work, stdin=subprocess.PIPE, stderr=err)
         n = int(round(duration * fps))
@@ -106,6 +117,7 @@ def render(segments: list[visuals.Segment], effects: list[Effect], ass_path: Pat
             wait0 = time.perf_counter()
             proc.wait()
             spent["encoder flush"] = time.perf_counter() - wait0
+    _stay_awake(False)
     log.info("  render time split: %s", ", ".join(f"{k} {v:.1f}s" for k, v in spent.items()))
     if proc.returncode != 0:
         raise ffmpeg.FFmpegError(f"Render failed (exit {proc.returncode}). Details: {errlog}\n"
