@@ -79,3 +79,12 @@ until the list runs out (`next_story`).
 - The kids' channel pipelines (short-kids, short-krishna, story-kids) are paused at the user's wish. `story-epics` is
   paused until the user approves the first sample (`story_episodes/epics-2026-12-22`, Ani-Mandavya).
 - Optional for the user: playlists "Untold Mahabharata" / "Untold Ramayana" (ids in `[youtube.epics]`).
+
+## Since 24 Dec 2026 (version 2 of the sample)
+- `make.see()` asks Gemini for face and flame boxes, kept in script.json `seen` (can be corrected by hand); `cinema.plan_cuts`
+  cuts to the speaker's face as lines begin, `flame_mask` moves only painted fire away from people. No boxes = no cuts.
+- Captions 84 px at 0.83 (EPIC_VIDEO). Thumbnail: one picture, 2-4 words (`thumbnail.make_epic`).
+- Writer: hook of about 20 s, spoken lesson, pointer to the next story, `SHAPES` take turns, no invented reasons.
+- `audit.wrong_words`: a take where the speaker's name is read in place of a word, or words are missing, is spoken again.
+- Scripts in `.cache/`: `build_v2.py`, `audit_v2.py <folder>` (hears every clip back), `see_v2.py`.
+- `pictures/.checked_1/.checked_2` present = the build will not repaint pictures.

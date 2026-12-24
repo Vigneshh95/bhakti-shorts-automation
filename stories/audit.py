@@ -77,3 +77,27 @@ def has_english(heard: str) -> bool:
     """English words in what was heard (a Tamil story has none; English loan words like "ஆபீஸ்" are
     written in Tamil script and don't count)."""
     return bool(_LATIN.search(heard or ""))
+
+
+def _bones(word: str) -> str:
+    """A Tamil word without vowel signs and dots: how listeners spell a sound differs mostly in those."""
+    return re.sub(r"[^\u0b85-\u0bb9]", "", word)
+
+
+def wrong_words(expected: str, heard: str, names: list[str]) -> str:
+    """What was said wrongly in a Tamil line ("" = nothing serious): a character's name spoken that the
+    line does not have (Dec 2026: the speaker's label was read in place of the first word), or a good
+    part of the line missing. Small differences of hearing and spelling are not reported."""
+    from difflib import SequenceMatcher
+
+    like = lambda a, b: SequenceMatcher(None, a, b).ratio()
+    want = [w for w in map(_bones, expected.split()) if len(w) > 2]
+    got = [w for w in map(_bones, heard.split()) if len(w) > 2]
+    if not got:
+        return "nothing was heard"
+    for name in names:
+        n = _bones(name.split()[0])
+        if len(n) > 3 and max(like(n, w) for w in got) >= .7 and max([like(n, w) for w in want] or [0]) < .6:
+            return f"the name {name} is spoken but is not in the line"
+    lost = [w for w in want if max(like(w, g) for g in got) < .5 and w not in "".join(got)]
+    return f"{len(lost)} of {len(want)} words were not heard" if len(want) > 3 and len(lost) > .3 * len(want) else ""

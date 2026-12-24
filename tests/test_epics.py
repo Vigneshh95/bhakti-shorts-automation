@@ -216,3 +216,13 @@ def test_long_captions_are_split():
     fields = [n for n in inspect.signature(TimedWord).parameters]
     words = [TimedWord(**{f: {"text": "அ" * 15, "start": i, "end": i + 1, "line": 0}.get(f, 0) for f in fields}) for i in range(6)]
     assert [len(c.words) for c in chunk_words(words, 6, 56)] == [3, 3] and len(chunk_words(words, 6)) == 1
+
+
+def test_a_wrong_word_in_a_recording_is_noticed():
+    from stories.audit import wrong_words
+
+    names = ["மாண்டவ்யர்", "யமதர்மன்"]
+    line = "தர்மராஜனே! நீ எனக்குச் செய்தது நீதியா? யமன் செய்த பிழைதான் என்ன?"
+    assert "மாண்டவ்யர்" in wrong_words(line, "மண்டவரே நீ எனக்கு செய்தது நீதியா எவன் செய்த பிழை தான் என்ன", names)
+    assert wrong_words(line, "தர்மராஜனே நீ எனக்கு செய்தது நீதியா எமன் செய்த பிழைதான் என்ன", names) == ""
+    assert "not heard" in wrong_words(line, "தர்மராஜனே நீ எனக்கு", names)

@@ -352,7 +352,7 @@ def voice_gender(speaker: str, script: dict) -> str | None:
     return None
 
 
-def _hear_back(spoken: list, settings: dict, V, expect: list | None = None) -> None:
+def _hear_back(spoken: list, settings: dict, V, expect: list | None = None, names: list[str] = ()) -> None:
     """Before a story counts as made, every clip is heard back by a listening model that is NOT told
     what to expect (it writes down what it hears). A clip with any English in it (directions read
     aloud, a remark, an English accent heard as English words) is thrown away and spoken again on
@@ -376,8 +376,15 @@ def _hear_back(spoken: list, settings: dict, V, expect: list | None = None) -> N
             # spoken again once already and still heard so: the listener may be wrong; keep it
             log.warning("  a %s's line still sounds like a %s after one re-take; kept: %s", g, heard_as, r["heard"][:80])
             wrong_voice = False
-        if audit.has_english(r["heard"]) or wrong_voice:
-            if wrong_voice:
+        wrong = audit.wrong_words(la.text, r["heard"], list(names)) if names else ""
+        if wrong and retried.exists():
+            log.warning("  after one re-take still heard: %s; kept: %s", wrong, r["heard"][:80])
+            wrong = ""
+        if audit.has_english(r["heard"]) or wrong_voice or wrong:
+            if wrong:
+                log.warning("  %s, it will be spoken again: %s", wrong, r["heard"][:80])
+                retried.touch()
+            elif wrong_voice:
                 # Dec 2026: a woman's lines were spoken in a man's voice; such a clip is made again
                 log.warning("  a %s's line was spoken in a %s's voice, it will be spoken again: %s", g, heard_as, r["heard"][:80])
                 retried.touch()
@@ -391,7 +398,7 @@ def _hear_back(spoken: list, settings: dict, V, expect: list | None = None) -> N
             Path(la.wav_path).with_suffix(".heard").touch()
     unheard = sum(r["heard"] is None for r in reports)
     if bad or unheard:
-        raise V.VoiceLimit(f"{bad} clip(s) had English in them and {unheard} could not be heard yet: "
+        raise V.VoiceLimit(f"{bad} clip(s) had wrong words, a wrong voice or English in them and {unheard} could not be heard yet: "
                            "they are spoken / heard again on the next run, before the story is finished")
 
 
@@ -503,7 +510,8 @@ def speak(script: dict, folder: Path, settings: dict, cfg: dict, cache: Cache) -
             log.info("  scene %d of %d spoken (%d of %d lines)", i + 1, len(script["scenes"]), done, total)
         if missing:
             raise V.VoiceLimit(f"{missing} line(s) still need a clean take")
-        _hear_back(spoken, settings, V, [voice_gender(sp, script) if sp != "several" else None for sp in speakers])
+        _hear_back(spoken, settings, V, [voice_gender(sp, script) if sp != "several" else None for sp in speakers],
+                   [t["name"] for t in script.get("tale_cast", [])] if script.get("series") == "epics" else [])
         voice = None
     else:
         voice = tts.FastPitchVoice(cfg["paths"]["checkpoints"], int(cfg["run"]["threads"]))
