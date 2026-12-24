@@ -149,9 +149,11 @@ for s in JOBS["sheets"]:
     if os.path.exists(f):
         portraits[s["id"]] = Image.open(f).convert("RGB")
 places = {k: picture(v) for k, v in JOBS.get("places", {}).items()}
-for later in (False, True):      # the places first, then the same places at other times of day
-    todo = [p for p in JOBS.get("plates", []) if bool(p.get("from")) == later]
-    run([("place_" + p["id"], p["prompt"], [places[p["from"]]] if later and p["from"] in places else [], (WIDTH, HEIGHT), 11) for p in todo])
+waiting = list(JOBS.get("plates", []))
+while waiting:      # the places first, then their other times of day and other sides, each from its picture
+    todo = [p for p in waiting if not p.get("from") or p["from"] in places] or waiting
+    waiting = [p for p in waiting if p not in todo]
+    run([("place_" + p["id"], p["prompt"], [places[p["from"]]] if p.get("from") in places else [], (WIDTH, HEIGHT), 11) for p in todo])
     for p in todo:
         f = os.path.join(folder, f"place_{p['id']}.png")
         if os.path.exists(f):

@@ -60,6 +60,8 @@ pictures of one story and its script. A badge naming the epic is added at the to
 - box: the part to show, as fractions of its width and height (left, top, right, bottom): faces
   large and whole, hands that point kept in, empty floor and sky cut away.
 - side: "left" or "right": the side of that part where the words cover no face and no pointing hand.
+- split: true when a hand or object lies at mid height on the words' side: line1 then stands above it
+  and line2 below it, and it stays visible.
 - line1 and line2: the hook, in Tamil, TWO TO FOUR WORDS IN ALL, each line at most {n} letters
   counting spaces, e.g. "யமனுக்கே" / "சாபமா?". True to the story, answered by the episode, and never
   giving the answer away.
@@ -69,8 +71,8 @@ EPIC_SCHEMA = {
     "type": "object",
     "properties": {"scene": {"type": "integer"}, "box": {"type": "array", "items": {"type": "number"}},
                    "side": {"type": "string", "enum": ["left", "right"]},
-                   "line1": {"type": "string"}, "line2": {"type": "string"}},
-    "required": ["scene", "box", "side", "line1", "line2"], "additionalProperties": False,
+                   "line1": {"type": "string"}, "line2": {"type": "string"}, "split": {"type": "boolean"}},
+    "required": ["scene", "box", "side", "line1", "line2", "split"], "additionalProperties": False,
 }
 DESIGN_SCHEMA = {
     "type": "object",
@@ -186,7 +188,7 @@ def for_story(folder: Path, script: dict, pictures: list[Path], ask, ffmpeg: Pat
     if script.get("series") == "epics":
         own = folder / "pictures" / f"{d.get('picture', '')}.png"
         return make_epic(folder / "thumbnail.jpg", own if own.exists() else pictures[d["scene"] - 1], tuple(d["box"]), d["side"],
-                         d["line1"], d["line2"], ffmpeg, d.get("badge") or BADGE.get(script.get("epic"), ""))
+                         d["line1"], d["line2"], ffmpeg, d.get("badge") or BADGE.get(script.get("epic"), ""), bool(d.get("split")))
     return make(folder / "thumbnail.jpg", (pictures[d["story_scene"] - 1], tuple(d["story_box"])),
                 (pictures[d["murugan_scene"] - 1], tuple(d["murugan_box"])), d["line1"], d["line2"], d["question"], ffmpeg)
 
@@ -284,7 +286,7 @@ Dialogue: 2,0:00:00.00,0:00:10.00,Ask,,0,0,0,,{{\\pos({SIZE[0] // 2},{top_h + BA
     return out
 
 
-def make_epic(out: Path, picture: Path, box: tuple, side: str, line1: str, line2: str, ffmpeg: Path, badge: str = "") -> Path:
+def make_epic(out: Path, picture: Path, box: tuple, side: str, line1: str, line2: str, ffmpeg: Path, badge: str = "", split: bool = False) -> Path:
     """One picture over the whole thumbnail, the words large on its calm side, clear of the corner at
     the lower right where YouTube puts the length of the video."""
     W, H = SIZE
@@ -299,6 +301,8 @@ def make_epic(out: Path, picture: Path, box: tuple, side: str, line1: str, line2
     one, two = _fit(line1, 176, 9), _fit(line2, 215, 7)
     y2 = H - (40 if side == "left" else 100)
     y1 = y2 - int(two * 1.02)
+    if split:       # one line above and one below what lies in the middle of the words' side (a pointing hand)
+        y1 = 130 + int(one * 1.35)
     # the source, white on red: "மகாபாரதத்தில் நடந்த உண்மைக் கதை" (a story told as true IN the epic)
     tag = f"Dialogue: 2,0:00:00.00,0:00:10.00,Tag,,0,0,0,,{{\\pos({x + (16 if side == 'left' else -16)},44)}}{badge}\n" if badge else ""
     ass.write_text(f"""[Script Info]

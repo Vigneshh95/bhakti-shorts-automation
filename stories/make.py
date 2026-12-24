@@ -153,17 +153,25 @@ def _plates(script: dict, scenes: list[dict], folder: Path) -> tuple[list[dict],
     keep = folder / "places"
     keep.mkdir(parents=True, exist_ok=True)
     needed = {f"{v['place']}_{v['time']}" for v in scenes if place_look(script, v)}
+    of = {p["id"]: p.get("of") for p in script.get("places", [])}      # the same hall seen from its other side
     todo, have, base = [], {}, {}
-    for v in views(script):
+    everywhere = views(script)
+    for v in sorted(everywhere, key=lambda v: bool(of.get(v.get("place")))):      # whole places before their other sides
+        parent = base.get(of.get(v.get("place")) or "")
+        if parent and v["place"] not in base and (keep / f"{of[v['place']]}_{v['time']}.png").exists():
+            parent = f"{of[v['place']]}_{v['time']}"       # the same light, when that one is painted already
         if not place_look(script, v):
             continue
         key, first = f"{v['place']}_{v['time']}", base.setdefault(v["place"], f"{v['place']}_{v['time']}")
         if key in have or any(t["id"] == key for t in todo):
             continue
-        if key not in needed and not any(k.rsplit("_", 1)[0] == v["place"] for k in needed):
+        if key not in needed and not any(k.rsplit("_", 1)[0] == v["place"] or of.get(k.rsplit("_", 1)[0]) == v["place"] for k in needed):
             continue
         if (keep / f"{key}.png").exists():
-            have[key] = _small(keep / f"{key}.png", 640)
+            have[key] = _small(keep / f"{key}.png", 576)
+        elif key == first and parent:
+            todo.append({"id": key, "from": parent, "prompt": f"Another camera angle inside the same place as in image 1, the same materials, colours and "
+                         f"light: {place_look(script, v)}. Completely empty of people. {script['style_scenery']}"})
         elif key == first:
             todo.append({"id": key, "from": "", "prompt": f"Wide establishing view, completely empty of people: {place_look(script, v)}. "
                                                          f"{script['style_scenery']}"})
@@ -214,7 +222,7 @@ def _paint_cast(script: dict, seeds: dict[str, int], folder: Path, work: Path, t
     log.info("%s", (dest / "run_log.txt").read_text(encoding="utf-8", errors="replace").splitlines()[-1])
 
 
-def _small(path: Path, side: int = 832) -> str:
+def _small(path: Path, side: int = 704) -> str:
     """A picture as a small base64 JPEG ("" without one): a Kaggle script must stay under 1 MB."""
     if not path.exists():
         return ""
@@ -225,7 +233,7 @@ def _small(path: Path, side: int = 832) -> str:
     im = cv2.imdecode(np.fromfile(str(path), np.uint8), cv2.IMREAD_COLOR)
     k = min(1.0, side / max(im.shape[:2]))
     im = cv2.resize(im, None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
-    return base64.b64encode(cv2.imencode(".jpg", im, [cv2.IMWRITE_JPEG_QUALITY, 88])[1].tobytes()).decode()
+    return base64.b64encode(cv2.imencode(".jpg", im, [cv2.IMWRITE_JPEG_QUALITY, 82])[1].tobytes()).decode()
 
 
 def _paint_batch(jobs: list[dict], pictures: Path, work: Path, timeout_min: int) -> None:
