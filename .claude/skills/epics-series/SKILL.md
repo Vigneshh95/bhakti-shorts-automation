@@ -73,7 +73,7 @@ until the list runs out (`next_story`).
 - Kaggle scripts must stay under 1 MB (send small JPEGs). `.cache/klog.py` prints a run's own error.
 - Fidelity: check every noun and time word against the chapter (an insect is not a grasshopper).
 - ACE-Step needs transformers==4.50.0: with a newer one it runs but ignores the directions (rock drums in every track). `.cache/make_music.py`.
-- Free voices: about 20 requests a day in all, renewed 13:30 IST; one epic needs about 40.
+- Free voices: about 20 requests a day in all, renewed 13:30 IST; one epic needs about 30 (27 scenes = 29).
 
 ## Status (2026-12-23)
 - The kids' channel pipelines (short-kids, short-krishna, story-kids) are paused at the user's wish. `story-epics` is

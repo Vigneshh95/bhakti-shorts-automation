@@ -49,22 +49,27 @@ Choose what makes a viewer stop and click:
   answered by watching, e.g. "முருகன் கேட்ட அந்த ஒரு கேள்வி என்ன?". At most {q} letters. It must not
   give the answer away.
 Tamil script only in the three texts: no English letters, digits, emoji or quotation marks."""
-# The epics series: its hero (Krishna, Rama, a sage...: the script's "hero") takes Murugan's place.
+# The epics series: ONE strong picture and two to four words (Dec 2026: simple designs read best on a phone).
+EPIC_CHARS = 12
 EPIC_DESIGN_SYSTEM = """You design YouTube thumbnails for a Tamil series that tells the little-known stories of
 the Mahabharata and the Ramayana as epic paintings. You are shown the numbered pictures of one
-story and its script. Choose what makes a viewer stop and click:
-- story_scene: the picture with the strongest dramatic feeling (a curse, shock, fury, grief, awe) on
-  clearly visible faces. Not the hero's best picture, never one without people.
-- story_box: the part of that picture to show, as fractions of its width and height (left, top,
-  right, bottom): close on the faces so they are large, keeping the whole of each face.
-- murugan_scene: the picture in which the story's HERO ({hero}) looks most majestic and striking.
-- murugan_box: the part to show: the hero's face and upper body, and some of the scene.
-- line1 and line2: the hook, in Tamil: two short phrases that make the viewer need to know, true to
-  the story (a curse, a secret, a price), e.g. "யமனுக்கே சாபம்!" / "யார் கொடுத்தது?". No names
-  needed. line1 at most {l1} letters, line2 at most {l2} letters, counting spaces.
-- question: one Tamil question that can only be answered by watching, e.g. "அந்த சாபம் ஏன்?". At
-  most {q} letters. It must not give the answer away.
-Tamil script only in the three texts: no English letters, digits, emoji or quotation marks."""
+story and its script. Choose ONE picture and very few words that make a viewer need to know more:
+- scene: the picture with the strongest drama on clearly visible faces: a confrontation of two
+  people (a curse, an accusation, shock) if there is one, else one powerful face.
+- box: the part to show, as fractions of its width and height (left, top, right, bottom): faces
+  large and whole, hands that point kept in, empty floor and sky cut away.
+- side: "left" or "right": the side of that part where the words cover no face and no pointing hand.
+- line1 and line2: the hook, in Tamil, TWO TO FOUR WORDS IN ALL, each line at most {n} letters
+  counting spaces, e.g. "யமனுக்கே" / "சாபமா?". True to the story, answered by the episode, and never
+  giving the answer away.
+Tamil script only: no English letters, digits, emoji or quotation marks."""
+EPIC_SCHEMA = {
+    "type": "object",
+    "properties": {"scene": {"type": "integer"}, "box": {"type": "array", "items": {"type": "number"}},
+                   "side": {"type": "string", "enum": ["left", "right"]},
+                   "line1": {"type": "string"}, "line2": {"type": "string"}},
+    "required": ["scene", "box", "side", "line1", "line2"], "additionalProperties": False,
+}
 DESIGN_SCHEMA = {
     "type": "object",
     "properties": {
@@ -94,6 +99,16 @@ def _box(values, min_w: float, min_h: float) -> tuple[float, float, float, float
 def check(design: dict, script: dict) -> list[str]:
     """What is wrong with a design (empty = usable)."""
     problems, scenes = [], script["scenes"]
+    if script.get("series") == "epics":
+        if not 1 <= int(design.get("scene", 0)) <= len(scenes) or not scenes[int(design["scene"]) - 1]["characters"]:
+            problems.append(f"scene must be the number (1 to {len(scenes)}) of a picture with people")
+        for key in ("line1", "line2"):
+            text = design.get(key, "").strip()
+            if not text or not _TAMIL.match(text) or len(text) > EPIC_CHARS:
+                problems.append(f"{key} must be Tamil script only, at most {EPIC_CHARS} letters")
+        if not 2 <= len(f"{design.get('line1', '')} {design.get('line2', '')}".split()) <= 4:
+            problems.append("two to four words in all")
+        return problems
     for key in ("story_scene", "murugan_scene"):
         if not 1 <= int(design.get(key, 0)) <= len(scenes):
             problems.append(f"{key} must be a picture number from 1 to {len(scenes)}")
@@ -124,16 +139,19 @@ def design(script: dict, pictures: list[Path], ask) -> dict:
         images.append((f"picture {i}", buf.getvalue()))
     listing = "\n".join(f"picture {i}: {sc['picture']}\n" + "\n".join(f"   {l['text']}" for l in sc["lines"])
                         for i, sc in enumerate(script["scenes"], 1))
-    if script.get("series") == "epics":
-        hero = next((t.get("name", "") for t in script.get("tale_cast", []) if t.get("id") == script.get("hero")), "")
-        system = EPIC_DESIGN_SYSTEM.format(hero=f"{script.get('hero')}, {hero}", l1=LINE_CHARS[0], l2=LINE_CHARS[1], q=QUESTION_CHARS)
+    epic = script.get("series") == "epics"
+    if epic:
+        system = EPIC_DESIGN_SYSTEM.format(n=EPIC_CHARS)
     else:
         system = DESIGN_SYSTEM.format(l1=LINE_CHARS[0], l2=LINE_CHARS[1], q=QUESTION_CHARS)
     user, problems = f"Story: {script['title_ta']} ({script.get('title_en', '')})\n\n{listing}", []
     for _ in range(3):
         d = ask(system, user + ("\n\nYour last answer had these problems, fix them:\n- " + "\n- ".join(problems) if problems else ""),
-                DESIGN_SCHEMA, images)
+                EPIC_SCHEMA if epic else DESIGN_SCHEMA, images)
         problems = check(d, script)
+        if not problems and epic:
+            d["box"] = list(_box(d["box"], 0.6, 0.6))
+            return d
         if not problems:
             # The model draws its boxes tight around the faces. Room is added so that nothing is cut:
             # to the right of the story picture (the slanted edge hides its lower right corner), and
@@ -153,6 +171,8 @@ def for_story(folder: Path, script: dict, pictures: list[Path], ask, ffmpeg: Pat
         script["thumbnail"] = design(script, pictures, ask)
         (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
     d = script["thumbnail"]
+    if script.get("series") == "epics":
+        return make_epic(folder / "thumbnail.jpg", pictures[d["scene"] - 1], tuple(d["box"]), d["side"], d["line1"], d["line2"], ffmpeg)
     return make(folder / "thumbnail.jpg", (pictures[d["story_scene"] - 1], tuple(d["story_box"])),
                 (pictures[d["murugan_scene"] - 1], tuple(d["murugan_box"])), d["line1"], d["line2"], d["question"], ffmpeg)
 
@@ -242,6 +262,44 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.00,0:00:10.00,Red,,0,0,0,,{{\\pos(30,{y1})\\frz3}}{line1}
 Dialogue: 1,0:00:00.00,0:00:10.00,Yellow,,0,0,0,,{{\\pos(30,{y2})\\frz3}}{line2}
 Dialogue: 2,0:00:00.00,0:00:10.00,Ask,,0,0,0,,{{\\pos({SIZE[0] // 2},{top_h + BAND // 2 - 2})}}{question}
+""", encoding="utf-8")
+    fonts = (ROOT / "assets" / "fonts").relative_to(ROOT).as_posix()
+    subprocess.run([str(ffmpeg), "-y", "-loglevel", "error", "-loop", "1", "-t", "1", "-i", str(base.relative_to(ROOT)), "-vf",
+                    f"ass={ass.relative_to(ROOT).as_posix()}:fontsdir={fonts}", "-frames:v", "1", "-q:v", "2",
+                    str(out.relative_to(ROOT))], check=True, cwd=ROOT)
+    return out
+
+
+def make_epic(out: Path, picture: Path, box: tuple, side: str, line1: str, line2: str, ffmpeg: Path) -> Path:
+    """One painting over the whole thumbnail, the words large on its calm side, clear of the corner at
+    the lower right where YouTube puts the length of the video."""
+    W, H = SIZE
+    im = ImageEnhance.Contrast(ImageEnhance.Color(_crop(picture, box, SIZE)).enhance(1.15)).enhance(1.06)
+    ramp = Image.new("L", (W, 1))                  # the words' side a little darker
+    ramp.putdata([int(105 * max(0.0, 1 - (x if side == "left" else W - x) / (W * 0.6))) for x in range(W)])
+    im = _finish(Image.composite(Image.new("RGB", SIZE, "black"), im, ramp.resize(SIZE)))
+    work = out.parent
+    base, ass = work / "thumbnail_base.png", work / "thumbnail.ass"
+    im.save(base)
+    x, at = (44, 1) if side == "left" else (W - 44, 3)
+    one, two = _fit(line1, 176, 9), _fit(line2, 215, 7)
+    y2 = H - (40 if side == "left" else 100)
+    y1 = y2 - int(two * 1.02)
+    ass.write_text(f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {W}
+PlayResY: {H}
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: One,Mukta Malar ExtraBold,{one},&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,9,5,{at},0,0,0,1
+Style: Two,Mukta Malar ExtraBold,{two},&H0000DCFF,&H0000DCFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,10,5,{at},0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:10.00,One,,0,0,0,,{{\\pos({x},{y1})}}{line1}
+Dialogue: 1,0:00:00.00,0:00:10.00,Two,,0,0,0,,{{\\pos({x},{y2})}}{line2}
 """, encoding="utf-8")
     fonts = (ROOT / "assets" / "fonts").relative_to(ROOT).as_posix()
     subprocess.run([str(ffmpeg), "-y", "-loglevel", "error", "-loop", "1", "-t", "1", "-i", str(base.relative_to(ROOT)), "-vf",

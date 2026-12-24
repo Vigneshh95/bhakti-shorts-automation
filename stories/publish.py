@@ -61,8 +61,8 @@ def description(script: dict, footer: str) -> str:
                  f"மூலம்: {script['source_name_ta']} — {script['source_meaning_ta']}",
                  "நிகழ்வுகள் அனைத்தும் மூல நூலில் உள்ளபடியே; உரையாடல்கள் கதைசொல்லலுக்காக எழுதப்பட்டவை.", "",
                  f"உங்கள் பதில் என்ன? {script.get('question_ta', '')}", "",
-                 "இந்தக் கதையின் படங்களும் குரல்களும் AI உதவியுடன் உருவாக்கப்பட்டவை. "
-                 "The pictures and voices in this story were made with AI.", "", footer, "",
+                 "இந்தக் கதையின் எழுத்து, படங்கள், குரல்கள், இசை AI உதவியுடன் உருவாக்கப்பட்டவை; வெளியிடும் முன் சரிபார்க்கப்பட்டவை. "
+                 "Script, pictures, voices and music were made with the help of AI and reviewed before release.", "", footer, "",
                  " ".join(dict.fromkeys(script.get("hashtags", [])))]
         return "\n".join(parts)[:4900]
     parts = [script["youtube_description"], "",

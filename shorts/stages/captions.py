@@ -46,12 +46,13 @@ def _plain(word: str) -> str:
     return word.strip(" .,;:!?।'\"()")
 
 
-def chunk_words(words: list[TimedWord], per_chunk: int) -> list[Chunk]:
+def chunk_words(words: list[TimedWord], per_chunk: int, max_chars: int = 0) -> list[Chunk]:
     """Short phrases (default 3 words) read better on a phone than whole sentences.
     A chunk never spans two spoken lines and breaks early after punctuation."""
     chunks, current = [], []
     for i, w in enumerate(words):
-        if current and (w.line != current[-1].line or len(current) >= per_chunk):
+        if current and (w.line != current[-1].line or len(current) >= per_chunk
+                        or max_chars and len(" ".join(x.text for x in [*current, w])) > max_chars):
             chunks.append(Chunk(current))
             current = []
         current.append(w)
@@ -81,7 +82,7 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Caption,{font},{cap['size']},{ass_color(cap['color'])},&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,{cap['outline']},3,5,60,60,0,1
 Style: Hook,{font},{round(cap['size'] * 1.05)},&H0000E6FF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,6,4,5,60,60,0,1
 Style: Outro,{font},{round(cap['size'] * 0.72)},&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,5,3,5,60,60,0,1
-Style: Mark,{font},{round(cap['size'] * 0.6)},&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,60,60,0,1
+Style: Mark,{font},{fx['watermark'].get('size') or round(cap['size'] * 0.6)},&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,5,60,60,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -92,7 +93,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         hi_text, hi_box = ass_color(cap["highlight_text"]), ass_color(cap["highlight_box"])
         emphasis = {_plain(w) for w in cap.get("emphasis", [])}
         emph_color = ass_color(cap.get("emphasis_color", "#FFC94D"))
-        chunks = chunk_words(words, cap["words_per_caption"])
+        chunks = chunk_words(words, cap["words_per_caption"], cap.get("max_chars", 0))
         for ci, chunk in enumerate(chunks):
             chunk_end = chunks[ci + 1].start if ci + 1 < len(chunks) else min(duration, chunk.words[-1].end + 0.6)
             if cap.get("hold_s"):   # a caption leaves the screen in a long silence (the epics' title)

@@ -64,14 +64,31 @@ def test_a_story_without_the_citation_or_with_unknown_people_is_rejected():
     assert "not in the cast" in " ".join(X.validate(data, st, entry))
 
 
-def test_thumbnail_uses_the_story_hero():
+def test_epic_thumbnail_is_one_picture_and_few_words():
     from stories import thumbnail as T
 
-    script = {"hero": "tale_1", "scenes": [{"characters": ["tale_1"], "lines": []}, {"characters": ["tale_2"], "lines": []}]}
-    good = {"story_scene": 2, "murugan_scene": 1, "story_box": [0, 0, 1, 1], "murugan_box": [0, 0, 1, 1],
-            "line1": "யமனுக்கே சாபம்", "line2": "ஏன்", "question": "அந்த சாபம் ஏன்"}
+    script = {"series": "epics", "scenes": [{"characters": ["tale_1"], "lines": []}, {"characters": [], "lines": []}]}
+    good = {"scene": 1, "box": [0, 0, 1, 1], "side": "left", "line1": "யமனுக்கே", "line2": "சாபமா?"}
     assert T.check(good, script) == []
-    assert T.check({**good, "murugan_scene": 2}, script)
+    assert T.check({**good, "scene": 2}, script)                      # nobody in the picture
+    assert T.check({**good, "line1": "ஒரு நாள் ஒரு ஊர்"}, script)       # too many words
+
+
+def test_the_writer_gets_a_new_shape_and_the_next_story_each_time(monkeypatch):
+    from stories import writer as W
+
+    seen = []
+
+    def ask(settings, system, user, schema, *a):
+        seen.append(system)
+        raise RuntimeError("stop")
+    monkeypatch.setattr(W, "ask", ask)
+    first, second = X.STORIES[0][0], X.next_story([X.STORIES[0][0]])
+    for told in ([], [first]):
+        with pytest.raises(RuntimeError, match="stop"):
+            X.write(W.load_settings(), told)
+    assert X.SHAPES[0] in seen[0] and X.SHAPES[1] in seen[1]
+    assert second[5] in seen[0]                                        # the end points to the story that comes next
 
 
 def test_teasers_go_out_after_the_story():
@@ -167,3 +184,35 @@ def test_every_scene_is_painted_from_the_same_portraits(tmp_path, monkeypatch):
     paths[1].unlink()                                                   # a scene painted again: the kept portraits
     make.paint(script, tmp_path / "story", tmp_path / "work")
     assert not sent[1]["sheets"] and set(sent[1]["portraits"]) == {"tale_1", "tale_2"} and len(sent[1]["scenes"]) == 1
+
+
+def test_the_camera_cuts_to_the_speaker_as_lines_begin():
+    from stories import cinema
+
+    scene = {"lines": [{"speaker": "narrator"}, {"speaker": "tale_1"}, {"speaker": "narrator"}, {"speaker": "narrator"}]}
+    seen = {"people": [{"who": "tale_1", "box": [.4, .1, .5, .35]}]}
+    cuts = cinema.plan_cuts(scene, 10, 32, [10.5, 16, 22, 30], seen)
+    assert [round(c[0], 2) for c in cuts] == [10, 15.85, 21.85]         # not in the last seconds of the scene
+    assert cuts[0][1] is None and cuts[1][1][2] >= 1.25 and cuts[2][1] is None
+    assert cinema.plan_cuts(scene, 10, 32, [10.5, 16, 22, 30], {}) == [(10, None)]
+
+
+def test_painted_fire_moves_and_people_do_not():
+    import numpy as np
+    from stories import cinema
+
+    img = np.zeros((400, 700, 3), np.uint8)
+    img[:] = (250, 150, 30)                                            # everything is fire-coloured
+    mask = cinema.flame_mask(img, [(0, 0, 1, 1)], [(.45, .2, .55, .4)])
+    assert mask[200, 40] > .9 and mask[300, 350] < .05
+    assert cinema.flame_mask(img, []) is None
+
+
+def test_long_captions_are_split():
+    from shorts.stages.audio import TimedWord
+    from shorts.stages.captions import chunk_words
+    import inspect
+
+    fields = [n for n in inspect.signature(TimedWord).parameters]
+    words = [TimedWord(**{f: {"text": "அ" * 15, "start": i, "end": i + 1, "line": 0}.get(f, 0) for f in fields}) for i in range(6)]
+    assert [len(c.words) for c in chunk_words(words, 6, 56)] == [3, 3] and len(chunk_words(words, 6)) == 1

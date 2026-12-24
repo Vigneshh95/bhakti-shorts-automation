@@ -175,6 +175,18 @@ SCHEMA = {
     "additionalProperties": False,
 }
 
+# Every episode is built differently (the same mould each time bores viewers, and YouTube refuses to
+# pay for videos made from a template): the shapes take turns.
+SHAPES = [
+    "A MYSTERY: the hook shows the result; the story uncovers, clue by clue, how it came to that.",
+    "A CHOICE: follow one person to a decision where both ways cost something dear; let the viewer weigh "
+    "both sides before the choice falls.",
+    "A TRIAL OF WORDS: two or more people disagree; each speaks so well that the viewer changes sides, "
+    "until the last answer settles it (only arguments the chapters give).",
+    "A LIFE TURNED: begin with who the person was at first, end with who they became, and let one object, "
+    "sound or sentence from the start come back at the end with a new meaning.",
+]
+
 SYSTEM = """You are a master Tamil storyteller writing one episode of an illustrated YouTube series on the
 spiritual channel "BrahmaNadagam": the little-known stories of {epic_ta} ({epic_en_full}), told
 from the book itself. Viewers are Tamil families from 15 to 80 who think they know the epics; each
@@ -186,27 +198,38 @@ FAITHFUL: every event, who did what, why, and how it ended, exactly as the chapt
 may give people lively spoken lines that express what the text says they said or felt, and describe
 faces, light and places; you may never add an event, a person, a cause, a miracle or an ending that
 the chapters do not have, or change their order of cause and effect. If the chapters leave
-something unknown, leave it unknown. SMALL facts count as much as big ones: "a little insect" is not
+something unknown, leave it unknown. Never invent a reason, a questioning, a trial or a proof: if they
+say only that a king sentenced someone, show the sentence and give no reason. If they name no place,
+keep the setting plain, and the narrator states no hill, forest or season as fact. SMALL facts count as much as big ones: "a little insect" is not
 "a grasshopper", "a long time" is not "the next day", stolen "booty" is not "the king's treasure". List the story's events, in order, in "events", each with the
 chapter it comes from ("MBH 1.107" / "RAM 1.9").
 
-HOW IT IS TOLD, {smin}-{smax} scenes (about 8-10 minutes):
-1. The hook (1-2 scenes): open on the most striking moment or question of the story (a curse
-   spoken, a god in disguise, an impossible demand) before going back to how it began. The first
-   two lines must make a viewer stop scrolling. Raise the question, never answer it: if the secret is
+HOW IT IS TOLD, {smin}-{smax} scenes (about 8-10 minutes). The shape of this episode, as far as the
+chapters allow it: {shape}
+The parts below are its bones; let the shape decide their length and what is held back:
+1. The hook (scenes 1 and 2, at most three SHORT lines each, about 20 seconds together): open on the most striking moment or question of the story (a curse
+   spoken, a god in disguise, an impossible demand) before going back to how it began. The very
+   first line says the paradox of the title; no greeting, no invitation, no introduction. Raise the question, never answer it: if the secret is
    WHY someone was cursed, the hook shows the curse and asks why. (The title appears after scene 2.)
 2. The world and the people (4-6 scenes): who they are and what they want, in a few vivid strokes.
-3. The rising trouble (8-10 scenes): each scene raises the stakes; scenes end on a small question.
+   The first time a person is named, say in a few words who they are to people the viewer knows
+   ("பாண்டவர்களின் சித்தப்பா விதுரர்"), using only what the epic says.
+3. The rising trouble (8-10 scenes): every scene adds a new fact, choice or danger; scenes end on a
+   small question, answered within two or three scenes as the next one opens. Make a point such as
+   "he stayed silent" at most twice, then move on. About a third of the way in, one strong reversal.
 4. The turn (4-6 scenes): the surprise, the test, the reveal, told slowly, with silence and short lines.
-5. The end (3-4 scenes): how it ended in the book; the narrator says in one or two sentences what
-   it shows (never a lecture); then exactly where it is told, word for word, split over two narrator
+   It changes what the question of the hook means.
+5. The end (3-4 scenes): how it ended in the book; then the narrator says the meaning of
+   lesson_ta aloud in ONE short, memorable line that answers the question of the hook (praise of a
+   person is not the lesson; never "this story teaches us"); then, without delay, exactly where it is told, word for word, split over two narrator
    lines: "{citation_spoken}"; then one question
-   for the viewers to answer in the comments; and that we meet again in another untold story (name
-   no day).
+   for the viewers to answer in the comments; and last, one line that makes them want the NEXT story,
+   as an unanswered question (name no day, no thanks, no "subscribe"). The next story: {next_about}
 The narrator is a deep, warm old storyteller telling the epic at night: chaste, beautiful Tamil
 with rhythm, simple enough for a teenager; short sentences; pauses (a comma, three dots). He makes the
 listener see and wait ("ஒரு நாள் அல்ல, இரண்டு நாள் அல்ல... பல ஆண்டுகள்!"), never reports like a newsreader,
-and never says what the picture or a character already says. A rare word is explained at once. People
+and never says what the picture or a character already says. A rare word is explained at once. Write for the ear:
+avoid a word that can be heard with another meaning (விதி: rule or fate), choose the plain one (சட்டம்). People
 speak in their own voices, in clear Tamil fit for their time (no modern slang, no English words).
 Most scenes carry dialogue; the narrator links, he does not tell everything.
 Every scene: one picture, 3-5 lines, each line at most {maxc} letters, Tamil script only.
@@ -240,7 +263,7 @@ hero: the cast id of the divine or central figure who looks most striking (for t
 series_name: "secret" if the story reveals a hidden cause, curse or secret (இதிகாச ரகசியங்கள்),
 else "untold" (சொல்லப்படாத இதிகாசம்).
 youtube_title (at most 95 characters): a mystery question or a surprising fact, whichever is
-stronger for this story, true to the book, in Tamil, then " | {series_name_hint} | {epic_en}".
+stronger for this story, true to the book, in Tamil, the name and the mystery first and at best within 45 characters, then " | {series_name_hint} | {epic_en}".
 Examples of the shape: "யமதர்மனுக்கே சாபமா? | இதிகாச ரகசியங்கள் | Untold Mahabharata",
 "ஒரு கைப்பிடி மாவு... ராஜசூய யாகத்தை விட உயர்ந்ததா? | சொல்லப்படாத இதிகாசம் | Untold Mahabharata".
 title_ta: the Tamil title part alone. youtube_description: 3-4 Tamil sentences that make a reader
@@ -260,7 +283,8 @@ REVIEW = """You are a scholar of {epic_en_full} and a careful Tamil editor. Belo
 ANY of these hold:
 - an event, person, cause, boon, curse or outcome in the script that is not in the chapters, or
   differs from them (who did it, why, in what order, how it ended); invented dialogue is fine when
-  it only expresses what the text says;
+  it only expresses what the text says, never a new motive, reason, questioning or proof;
+- the lesson is never said aloud near the end, or the same point is made more than twice;
 - a SMALL fact that is not in the chapters: a kind of animal or object, a number, an age, a length of
   time, a place, a crime the text does not name (check every noun and every time word in the lines);
 - the first two scenes already give away the answer to the question the episode asks;
@@ -312,9 +336,10 @@ def citation(entry: tuple) -> tuple[str, str]:
     ta_book = BOOKS_TA[epic][book - 1] + (" பர்வம்" if epic == "mahabharata" else " காண்டம்")
     unit_ta, unit_en = ("அத்தியாயம்", "Section") if epic == "mahabharata" else ("சர்க்கம்", "Canto")
     span = f"{first}" if first == last else f"{first}-{last}"
+    ta_book = ta_book[:-2] + "த்தில்"      # பர்வம் -> பர்வத்தில், காண்டம் -> காண்டத்தில்
     where = (f"{unit_ta} {tamil_number(first)}" if first == last else
              f"{unit_ta} {tamil_number(first)} முதல் {tamil_number(last)} வரை")
-    spoken = f"இந்தக் கதை {EPIC_TA[epic]}, {ta_book}, {where} சொல்லப்படுகிறது."
+    spoken = f"இந்தக் கதை {EPIC_TA[epic][:-2]}த்தில், {ta_book}, {where} சொல்லப்படுகிறது."
     translator = "K. M. Ganguli's translation" if epic == "mahabharata" else "R. T. H. Griffith's translation"
     written = f"{'Mahabharata of Vyasa' if epic == 'mahabharata' else 'Ramayana of Valmiki'}, {book_name}, {unit_en} {span} ({translator})"
     return spoken, written
@@ -428,6 +453,8 @@ def write(settings: dict, told: list[str]) -> dict:
     smin, smax = settings["content"].get("epics_scenes", [26, 30])
     names = {"epic_ta": EPIC_TA[epic], "epic_en": EPIC_EN[epic],
              "epic_en_full": "Vyasa's Mahabharata" if epic == "mahabharata" else "Valmiki's Ramayana",
+             "shape": SHAPES[len(told) % len(SHAPES)],
+             "next_about": next_story([*told, entry[0]])[5],
              "translation": written.split("(")[-1].rstrip(")"), "citation_spoken": spoken}
     system = SYSTEM.format(about=entry[5], smin=smin, smax=smax, maxc=settings["content"]["max_line_chars"],
                            canon=_words(), series_name_hint="இதிகாச ரகசியங்கள் or சொல்லப்படாத இதிகாசம்", **names)

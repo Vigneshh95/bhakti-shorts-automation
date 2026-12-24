@@ -56,10 +56,11 @@ VIDEO = {
 
 EPIC_VIDEO = {
     "voice": {"line_gap_ms": 420, "lead_in_ms": 1800, "tail_ms": 4500},
-    "captions": {"hold_s": 0.9},
-    "effects": {"kenburns": {"headroom": cinema.HEADROOM}, "particles": {"enabled": False}, "hook": {"enabled": False},
+    # 84 px at 0.83: readable on a phone and clear of YouTube's own bar (Netflix, BBC and Google guidance, Dec 2026)
+    "captions": {"hold_s": 0.9, "size": 84, "outline": 6, "position_y": 0.83, "max_chars": 56},
+    "effects": {"kenburns": {"headroom": cinema.HEADROOM}, "watermark": {"size": 35}, "particles": {"enabled": False}, "hook": {"enabled": False},
                 "outro": {"enabled": False}, "transition": {"duration_s": 0.9}, "fade": {"in_s": 1.2, "out_s": 1.8}}}
-TITLE_AFTER, TITLE_S = 2, 4.2      # the epics' title stands after the two opening scenes
+TITLE_AFTER, TITLE_S = 2, 2.8      # the epics' title stands after the two opening scenes
 
 PAINT_BATCH = 10  # pictures per Kaggle run (about 55 min): a run that hangs loses only its own batch
 
@@ -252,6 +253,62 @@ def check_pictures(script: dict, paths: list[Path], settings: dict, batch: int =
             if not r.get("ok") and r.get("label", "").startswith("scene_"):
                 bad[int(r["label"].split("_")[1])] = {"issue": r.get("issue", ""), "fix": r.get("fix", "")}
     return bad
+
+
+SEEN_SCHEMA = {"type": "object", "properties": {"pictures": {"type": "array", "items": {"type": "object", "properties": {
+    "label": {"type": "string"},
+    "people": {"type": "array", "items": {"type": "object", "properties": {
+        "who": {"type": "string"}, "box_2d": {"type": "array", "items": {"type": "integer"}}},
+        "required": ["who", "box_2d"], "additionalProperties": False}},
+    "flames": {"type": "array", "items": {"type": "array", "items": {"type": "integer"}}}},
+    "required": ["label", "people", "flames"], "additionalProperties": False}}},
+    "required": ["pictures"], "additionalProperties": False}
+SEEN_SYSTEM = """For each picture give:
+- people: for each cast member named for that picture, their id and box_2d, the box around their HEAD
+  (hair to chin) as [ymin, xmin, ymax, xmax] in 0-1000. Leave out anyone seen from behind or not found.
+- flames: box_2d of every visible painted FLAME (torches, fire bowls, burning fire). Not glowing light,
+  sunsets, gold or red cloth. An empty list when there is no fire."""
+
+
+def see(script: dict, paths: list[Path], settings: dict, batch: int = 6) -> dict:
+    """{"scene number": {"people": [{"who", "box"}], "flames": [box]}}: where the camera can go closer and
+    what burns. Boxes are (left, top, right, bottom) fractions. Empty when no picture reader answers."""
+    import io
+    from concurrent.futures import ThreadPoolExecutor
+
+    from stories import writer
+
+    out: dict = {}
+    looks = {t["id"]: f"{t['name']}: {t['look']}" for t in script["tale_cast"]}
+    box = lambda b: [b[1] / 1000, b[0] / 1000, b[3] / 1000, b[2] / 1000]
+    good = lambda b: len(b) == 4 and all(0 <= v <= 1000 for v in b) and b[2] - b[0] > 15 and b[3] - b[1] > 8
+
+    def read(start: int) -> None:
+        images, notes = [], []
+        for i in range(start, min(start + batch, len(paths))):
+            with Image.open(paths[i]) as im:
+                im = im.convert("RGB")
+                im.thumbnail((1024, 1024))
+                buf = io.BytesIO()
+                im.save(buf, "JPEG", quality=85)
+            images.append((paths[i].stem, buf.getvalue()))
+            notes.append(f"{paths[i].stem}: " + ("; ".join(f"{c} = {looks[c]}" for c in script["scenes"][i]["characters"] if c in looks) or "nobody"))
+        try:
+            answer = writer.ask(settings, SEEN_SYSTEM, "\n".join(notes), SEEN_SCHEMA, images)
+        except RuntimeError as e:
+            log.warning("  no close-ups for pictures %d-%d (%s)", start + 1, start + batch, str(e)[:100])
+            return
+        for r in answer.get("pictures", []):
+            n = r.get("label", "").split("_")[-1]
+            if n.isdigit() and start < int(n) <= start + batch:
+                cast = script["scenes"][int(n) - 1]["characters"]
+                out[str(int(n))] = {"people": [{"who": p["who"], "box": box(p["box_2d"])} for p in r["people"]
+                                               if p["who"] in cast and good(p["box_2d"])],
+                                    "flames": [box(b) for b in r["flames"] if good(b)]}
+
+    with ThreadPoolExecutor(3) as pool:
+        list(pool.map(read, range(0, len(paths), batch)))
+    return out
 
 
 def _shape(line: LineAudio, style: dict, ffmpeg: Path, cache: Cache) -> LineAudio:
@@ -475,11 +532,14 @@ def _epic_scenes(script: dict, aud, scene_of: list[int], bounds: list[float], im
     log.info("  composing the score, the places and %d strokes…", sum(h[0] != "none" for h in hits))
     aud.mix_path = soundtrack.mix(aud.mix_path, scenes, bounds, hits, seed, work / "epic_mix.wav", [title] if title else [])
     aud.loudnorm_filter = audio._measure_loudnorm(cfg["paths"]["ffmpeg"], aud.mix_path, cfg["audio"])
-    shots = []
+    shots, seen_in = [], script.get("seen", {})
     for i, (image, p) in enumerate(zip(images, pictures)):
         depth = cinema.load_depth(p.with_suffix(".depth.png"), (image.shape[1], image.shape[0]))
+        look = seen_in.get(str(i + 1), {})
+        flames = cinema.flame_mask(image, look.get("flames", []), [q["box"] for q in look.get("people", [])])
         image = cinema.finish(image, scenes[i].get("mood", "peace"))
-        shots.append(cinema.Shot(image, depth, bounds[i], bounds[i + 1], scenes[i], W, H, 50 + i, hits))
+        cuts = cinema.plan_cuts(scenes[i], bounds[i], bounds[i + 1], starts[i], look)
+        shots.append(cinema.Scene(image, depth, bounds[i], bounds[i + 1], scenes[i], W, H, 50 + i, hits, cuts, flames))
     seen, names = set(), []
     known = {t["id"]: t["name"] for t in script["tale_cast"]}
     for i, s in enumerate(scenes):     # a name when someone is first seen alone or is the one speaking
@@ -543,6 +603,9 @@ def make(folder: Path, settings: dict) -> Path:
             if im.width < im.height * 1.6:
                 raise RuntimeError(f"{p.name} is {im.width}x{im.height}: story pictures must be wide (16:9)")
 
+    if epic and not script.get("seen"):
+        script["seen"] = see(script, pictures, settings)
+        (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
     spoken, scene_of, speakers, home = speak(script, folder, settings, cfg, cache)
     # Pauses that follow the sense, on top of the even gap between lines: a beat after a question,
     # a breath when someone else answers, a longer rest when the picture changes.

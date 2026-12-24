@@ -87,18 +87,23 @@ class Air:
                    "rain": rng.uniform(1500, 2100, n)}.get(kind, np.zeros(n))
         self.color = {"embers": (255, 140, 45), "dust": (255, 226, 170), "glow": (255, 215, 130)}.get(kind, (200, 210, 225))
         self.sheet = _mist(rng, W, H) if kind == "mist" else None
+        self.far = None      # 255 where the picture is far away, less on near things (set by Shot)
         self.sprites = {}
         for r in set(self.r.tolist()):
             yy, xx = np.mgrid[-3 * r:3 * r + 1, -3 * r:3 * r + 1].astype(np.float32)
             g = np.exp(-(xx ** 2 + yy ** 2) / (2 * (r * .9) ** 2)) * .6 + np.exp(-(xx ** 2 + yy ** 2) / (2 * (r * .35) ** 2)) * .6
             self.sprites[r] = np.clip(g, 0, 1)[..., None] * np.float32(self.color)
 
+    def _drift(self, sheet: np.ndarray, by: float) -> np.ndarray:
+        h, w = sheet.shape
+        return cv2.warpAffine(sheet, np.float32([[1, 0, -(by % w)], [0, 1, 0]]), (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)
+
     def draw(self, img: np.ndarray, t: float) -> None:
         W, H = self.W, self.H
-        if self.sheet is not None:
-            sw = self.sheet.shape[1]
-            a, b = int(t * 9) % sw, int(sw - t * 5) % sw
-            fog = cv2.addWeighted(np.roll(self.sheet, -a, axis=1), .30, np.roll(self.sheet, -b, axis=1)[:, ::-1], .22, 0)
+        if self.sheet is not None:      # half-pixel steps are smooth; the fog lies behind near people (self.far)
+            fog = cv2.addWeighted(self._drift(self.sheet, t * 9), .42, self._drift(self.sheet[:, ::-1], t * 5), .30, 0)
+            if self.far is not None:
+                fog = cv2.multiply(fog, self.far, scale=1 / 255)
             fog = cv2.resize(fog, (W, H), interpolation=cv2.INTER_LINEAR)
             cv2.add(img, cv2.cvtColor(fog, cv2.COLOR_GRAY2RGB), dst=img)
             return
@@ -126,7 +131,7 @@ class Shot:
     """One scene's camera. The renderer (shorts/stages/visuals.py) calls draw(t) for each frame."""
 
     def __init__(self, image: np.ndarray, depth: np.ndarray | None, start: float, end: float, scene: dict, W: int, H: int,
-                 seed: int, jolts: list[tuple[str, float]] = ()):
+                 seed: int, jolts: list[tuple[str, float]] = (), flames: np.ndarray | None = None):
         self.start, self.end, self.W, self.H, self.jolts = start, end, W, H, list(jolts)
         MH, MW = image.shape[:2]
         self.image = image
@@ -141,7 +146,19 @@ class Shot:
         self.shift = (18 + 46 * (d - .35)).astype(np.float32)
         self.camera = scene.get("camera") if scene.get("camera") in CAMERAS else "push_in"
         self.air = Air(scene.get("fx", "none"), W, H, seed)
+        if self.air.sheet is not None and depth is not None:
+            hs, ws = self.air.sheet.shape
+            self.air.far = (np.clip(1.15 - 1.1 * cv2.resize(d, (ws, hs)), .12, 1) * 255).astype(np.uint8)
         self.phase = seed % 7
+        self.fire = None
+        if flames is not None:          # painted fire: the box around it, how much each point is fire, tongues of noise
+            f = flames[oy:oy + H, ox:ox + W]
+            ys, xs = np.where(f > .02)
+            if len(xs) > 400:
+                a, b, c, e = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+                n = np.random.default_rng(seed).random((9, max(3, (e - c) // 55 + 2))).astype(np.float32) - .5
+                self.fire = (a, b, c, e, f[a:b, c:e].astype(np.float32),
+                             cv2.resize(np.vstack([n, n[:1]]), (e - c, 2 * H // 3), interpolation=cv2.INTER_CUBIC))
 
     def _pose(self, t: float) -> tuple[float, float, float]:
         """(zoom 0..1, sideways -1..1, up -1..1): slow, never quite still."""
@@ -165,11 +182,94 @@ class Shot:
                     flash = max(flash, .75 * np.exp(-dt / .09), .5 * np.exp(-abs(dt - .24) / .05))
         mx = cv2.addWeighted(self.zx, zoom, self.shift, sx, 0)
         my = cv2.addWeighted(self.zy, zoom, self.shift, sy * .6, 0)
+        glow = None
+        if self.fire is not None:
+            a, b, c, e, f, noise = self.fire
+            n = noise[(np.arange(a, b) + int(t * 190)) % len(noise)]      # the tongues climb
+            mx[a:b, c:e] += n * f * 20
+            my[a:b, c:e] += np.abs(n) * f * 28
+            glow = 1 + f * (.10 * np.sin(t * 17 + self.phase) + .07 * np.sin(t * 29.3) + .05)
         img = cv2.remap(self.image, cv2.add(self.X, mx), cv2.add(self.Y, my), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        if glow is not None:
+            img[a:b, c:e] = cv2.multiply(img[a:b, c:e], cv2.merge([glow, glow, glow]), dtype=cv2.CV_8U)
         self.air.draw(img, t)
         if flash > .02:
             img = cv2.convertScaleAbs(img, alpha=1 + flash * .9, beta=70 * flash)
         return img
+
+
+def flame_mask(image: np.ndarray, boxes: list, people: list = ()) -> np.ndarray | None:
+    """0..1: how much each point is painted fire. Only bright orange inside the boxes the picture
+    reader called flames, and never where someone stands or sits: gold, skin and clothes stay still."""
+    h, w = image.shape[:2]
+    inside = np.zeros((h, w), np.uint8)
+    for x0, y0, x1, y1 in boxes:
+        cv2.rectangle(inside, (int(x0 * w), int(y0 * h)), (int(x1 * w), int(y1 * h)), 255, -1)
+    for x0, y0, x1, y1 in people:      # the body below each head, about four heads wide
+        m, r = (x0 + x1) / 2, max(x1 - x0, (y1 - y0) * h / w * .8) * 1.7
+        cv2.rectangle(inside, (int((m - r) * w), int(y0 * h)), (int((m + r) * w), h), 0, -1)
+    if not inside.any():
+        return None
+    hsv = cv2.cvtColor(image, cv2.COLOR_RGB2HSV)
+    fire = cv2.inRange(hsv, (3, 120, 130), (33, 255, 255)) & inside
+    fire = cv2.morphologyEx(fire, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
+    return cv2.GaussianBlur(fire.astype(np.float32) / 255, (0, 0), 9)
+
+
+def plan_cuts(scene: dict, start: float, end: float, line_starts: list[float], seen: dict) -> list[tuple]:
+    """[(from second, None or (x, y, scale))]: the whole painting first, then, as lines begin, the face
+    of the one who speaks (or the next face), and back. seen: {"people": [{"who", "box"}]}, fractions."""
+    faces = {p["who"]: p["box"] for p in seen.get("people", [])}
+    cuts, turn = [(start, None)], 0
+    if not faces:
+        return cuts
+    for at, line in list(zip(line_starts, scene["lines"]))[1:]:
+        at -= .15
+        if at - cuts[-1][0] < 5 or end - at < 3.5:
+            continue
+        if cuts[-1][1] is not None and line["speaker"] not in faces:
+            cuts.append((at, None))
+            continue
+        who = line["speaker"] if line["speaker"] in faces else list(faces)[turn % len(faces)]
+        turn += 1
+        x0, y0, x1, y1 = faces[who]
+        focus = ((x0 + x1) / 2, (y0 + y1) / 2 + .10, float(np.clip(.36 / max(y1 - y0, .01), 1.25, 1.45)))
+        cuts.append((at, None if cuts[-1][1] == focus else focus))
+    return cuts
+
+
+class Scene:
+    """One painting filmed in several shots, cut hard as lines begin. Only the shot on screen is held
+    in memory. The renderer sees it as one segment."""
+
+    def __init__(self, image, depth, start, end, scene, W, H, seed, jolts=(), cuts=None, flames=None):
+        self.image, self.depth, self.start, self.end = image, depth, start, end
+        self.args, self.cuts, self.flames = (scene, W, H, seed, jolts), cuts or [(start, None)], flames
+        self.now, self.shot = -1, None
+
+    def _part(self, a: np.ndarray, focus: tuple, how: int) -> np.ndarray:
+        h, w = a.shape[:2]
+        x, y, z = focus
+        pw, ph = int(w / z), int(h / z)
+        left = min(max(int(x * w - pw / 2), 0), w - pw)
+        top = min(max(int(y * h - ph / 2), 0), h - ph)
+        return cv2.resize(a[top:top + ph, left:left + pw], (w, h), interpolation=how)
+
+    def draw(self, t: float) -> np.ndarray:
+        k = max([i for i, c in enumerate(self.cuts) if t >= c[0]], default=0)
+        if k != self.now:
+            scene, W, H, seed, jolts = self.args
+            at, focus = self.cuts[k]
+            until = self.cuts[k + 1][0] if k + 1 < len(self.cuts) else self.end
+            img, dep, fl = self.image, self.depth, self.flames
+            if focus:
+                img = self._part(img, focus, cv2.INTER_LANCZOS4)
+                dep = self._part(dep, focus, cv2.INTER_LINEAR) if dep is not None else None
+                fl = self._part(fl, focus, cv2.INTER_LINEAR) if fl is not None else None
+            camera = "push_in" if focus else scene.get("camera") if k == 0 else "pull_out"
+            self.shot = Shot(img, dep, at, until, {**scene, "camera": camera}, W, H, seed, jolts, fl)
+            self.now = k
+        return self.shot.draw(t)
 
 
 def titles(ass: Path, H: int, W: int, title: str, series: str, at: tuple[float, float] | None,
