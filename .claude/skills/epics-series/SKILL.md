@@ -15,7 +15,7 @@ The user's plan (Dec 2026, decided in an interview; the user does not review sto
 - **Faithful events, lively telling**: every event as in the book; spoken lines may dramatise only
   what the text says. The narrator names the book and chapter at the end.
 - **Storyteller + acted characters**: a deep old male storyteller; recurring people have fixed voices.
-- **Cinematic epic painting** (classic temple-mural / Indian oil-painting look), not the Murugan storybook style.
+- **Cinematic epic painting** (Indian oil painting, true to life like a film still), not the Murugan storybook style.
 - **Titles**: mystery question or surprising fact, then `| <series name> | Untold Mahabharata/Ramayana`.
   Series name changes with the story: இதிகாச ரகசியங்கள் (a hidden cause/curse/secret) or
   சொல்லப்படாத இதிகாசம் (a little-known episode).
@@ -32,7 +32,7 @@ The user's plan (Dec 2026, decided in an interview; the user does not review sto
 | Same people in every scene: portraits first, then scenes painted from them (FLUX.2 Klein 4B, Apache-2.0, both free Kaggle T4s) | `stories/make.py` `_paint_cast` → `shorts/vendor/kaggle_cast_pictures.py`; portraits in the story folder `cast/tale_N.png` (delete one to redraw that person; put `tale_N.from.png` to start from a picture); people of many stories: `epic_cast/<canon>.png` in the assets repo |
 | Picture check (Gemini compares every scene with the portraits, repaints at most twice) | `check_pictures`, `CHECK_CAST` in `stories/make.py` |
 | Film finish (detail, bloom, mood colour, corners) | `finish`, `GRADES` in `stories/cinema.py` |
-| Composed music, 2 tracks a mood (ACE-Step v1, Apache-2.0) | assets repo `epic_music/<mood>_N.ogg`; without them the score is synthesised |
+| Composed music by event (ACE-Step v1, Apache-2.0) | assets repo `epic_music/<cue>_N.ogg`; cues and levels: `soundtrack.CUES`; without them the score is synthesised |
 | Score, places, strokes, mix (places and strokes are synthesised in code) | `stories/soundtrack.py`; per scene `mood`, `ambience`, `hit`, `hit_line` |
 | Depth camera, air effects, title, name captions | `stories/cinema.py`; per scene `camera`, `fx`; depth maps `scene_NN.depth.png` come from the Kaggle painter |
 | Voices `epic_*`, `epics_scenes`, `[youtube.epics]` (days, time, ahead=1, playlists) | `stories.toml` |
@@ -75,7 +75,7 @@ until the list runs out (`next_story`).
 - ACE-Step needs transformers==4.50.0: with a newer one it runs but ignores the directions (rock drums in every track). `.cache/make_music.py`.
 - Free voices: about 20 requests a day in all, renewed 13:30 IST; one epic needs about 30 (27 scenes = 29).
 
-## Status (2026-12-23)
+## Status (2026-12-24: version 3 of the sample made, waiting for the owner's approval)
 - The kids' channel pipelines (short-kids, short-krishna, story-kids) are paused at the user's wish. `story-epics` is
   paused until the user approves the first sample (`story_episodes/epics-2026-12-22`, Ani-Mandavya).
 - Optional for the user: playlists "Untold Mahabharata" / "Untold Ramayana" (ids in `[youtube.epics]`).
@@ -112,3 +112,18 @@ The owner watched version 2 and stopped at 3:30. What was wrong, and what holds 
    or furious human face, one impossible detail, 2-4 words, dark space for them, the badge
    "மகாபாரதத்தில் நடந்த உண்மைக் கதை" (`thumbnail.BADGE`). The badge always names the epic: "true story"
    alone, over a photo-like AI picture, would claim proof we don't have.
+
+### How to keep those rules (learnt while making version 3)
+- **The other side of a room** is its own place with `of: <place id>` and `keep` (the half without the throne): it is built by
+  mirroring that half. Asking the painter for "the hall without the throne" kept the throne, so close-ups of the
+  sage had an empty throne behind him.
+- **Never write what is absent** ("no turban", "without a cross"): the painter paints the word. Describe only what is there.
+- At most two different people (or one `group`) in a picture; a third one is a separate `shots` entry.
+- Objects need a size and how they are held ("a half-full bag slung on his back by a rope"), else sacks become balloons.
+- Look at EVERY picture on a contact sheet, large enough to count hands and people: the Gemini check passed a second
+  arm behind a pillar. Repaint singles as 3-4 differently worded variants in one Kaggle run and choose.
+- `cinema.calm` flattens the depth movement where straight lines would bend; the title keeps clear of faces.
+- A scene spoken over one picture for more than about 12 s needs another shot.
+- Before sending: loudness -14 LUFS, no silence over 2 s, a frame every 5 s looked at, every clip heard back.
+- The laptop must stay awake (sleep stalls Kaggle waits). Scripts in `.cache/`: `paint_v3.py <attempt>`, `see_v3.py`,
+  `check_v3.py`, `mix_v3.py` (music levels by section), `build_v3.py`, `rev_v3.py` (loudness and frames).
