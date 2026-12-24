@@ -294,17 +294,24 @@ class Scene:
 
 
 def titles(ass: Path, H: int, W: int, title: str, series: str, at: tuple[float, float] | None,
-           names: list[tuple[str, float]], end: float) -> None:
+           names: list[tuple[str, float]], end: float, source: str = "", author: str = "") -> None:
     """Adds the title, the names of people when first seen, and the farewell to the captions file."""
     from shorts.stages.captions import escape, ts
 
     ev = []
+    if source:     # which epic this is, on screen from first to last (a viewer learnt it only in minute 7, Dec 2026)
+        corner = f"\\an7\\pos({int(W * .035)},{int(H * .055)})\\fad(500,500)"
+        ev.append(f"Dialogue: 2,{ts(.4)},{ts(5.5)},Hook,,0,0,0,,{{{corner}\\fs{int(H * .06)}\\bord5}}{escape(author or source)}")
+        ev.append(f"Dialogue: 2,{ts(6)},{ts(max(6.0, end - 3.4))},Hook,,0,0,0,,{{{corner}\\fs{int(H * .038)}\\bord3\\alpha&H30&}}{escape(source)}")
     if at:
         a, b = at
         ev.append(f"Dialogue: 3,{ts(a)},{ts(b)},Hook,,0,0,0,,{{\\an5\\pos({W // 2},{int(H * .46)})\\fs{int(H * .15)}\\bord7\\blur1"
                   f"\\fad(700,600)\\fscx92\\fscy92\\t(0,{int((b - a) * 1000)},\\fscx104\\fscy104)}}{escape(title)}")
         ev.append(f"Dialogue: 3,{ts(a + .5)},{ts(b)},Outro,,0,0,0,,{{\\an5\\pos({W // 2},{int(H * .62)})\\fs{int(H * .055)}"
                   f"\\fad(700,600)}}{escape(series)}")
+        if author:
+            ev.append(f"Dialogue: 3,{ts(a + .5)},{ts(b)},Hook,,0,0,0,,{{\\an5\\pos({W // 2},{int(H * .73)})\\fs{int(H * .052)}\\bord5"
+                      f"\\fad(700,600)}}{escape(author)}")
     for name, t in names:
         ev.append(f"Dialogue: 2,{ts(t)},{ts(t + 3.4)},Hook,,0,0,0,,{{\\an1\\move({int(W * .03)},{int(H * .74)},{int(W * .05)},{int(H * .74)},0,500)"
                   f"\\fs{int(H * .058)}\\bord5\\fad(400,500)}}{escape(name)}")

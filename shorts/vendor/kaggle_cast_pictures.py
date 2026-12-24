@@ -17,7 +17,9 @@ import threading
 import time
 import zipfile
 
-JOBS = {}  # {"sheets": [{id, prompt, from (base64 or "")}], "portraits": {id: base64}, "scenes": [{name, prompt, cast, seed}]}
+JOBS = {}  # {"sheets": [{id, prompt, from (base64 or "")}], "portraits": {id: base64}, "scenes": [{name, prompt, cast, place, seed}],
+           #  "plates": [{id, prompt, from (id of another plate, or "")}], "places": {id: base64}}: a place is painted empty
+           #  once, at each time of day from the same picture, and every scene there is painted from it
 WIDTH, HEIGHT = 1344, 768
 SHEET = (640, 832)
 
@@ -50,7 +52,7 @@ from PIL import Image  # noqa: E402
 
 pipe = Flux2KleinPipeline.from_pretrained("black-forest-labs/FLUX.2-klein-4B", torch_dtype=torch.bfloat16)
 pipe.text_encoder.to("cuda:0")
-prompts = [s["prompt"] for s in JOBS["sheets"]] + [s["prompt"] for s in JOBS["scenes"]]
+prompts = [s["prompt"] for s in JOBS["sheets"]] + [s["prompt"] for s in JOBS["scenes"]] + [s["prompt"] for s in JOBS.get("plates", [])]
 words = {}
 with torch.no_grad():
     for p in prompts:
@@ -146,7 +148,17 @@ for s in JOBS["sheets"]:
     f = os.path.join(folder, f"cast_{s['id']}.png")
     if os.path.exists(f):
         portraits[s["id"]] = Image.open(f).convert("RGB")
-run([(s["name"], s["prompt"], [portraits[c] for c in s["cast"] if c in portraits], (WIDTH, HEIGHT), s["seed"]) for s in JOBS["scenes"]])
+places = {k: picture(v) for k, v in JOBS.get("places", {}).items()}
+for later in (False, True):      # the places first, then the same places at other times of day
+    todo = [p for p in JOBS.get("plates", []) if bool(p.get("from")) == later]
+    run([("place_" + p["id"], p["prompt"], [places[p["from"]]] if later and p["from"] in places else [], (WIDTH, HEIGHT), 11) for p in todo])
+    for p in todo:
+        f = os.path.join(folder, f"place_{p['id']}.png")
+        if os.path.exists(f):
+            places[p["id"]] = Image.open(f).convert("RGB")
+small = {k: v.resize((896, 512), Image.LANCZOS) for k, v in places.items()}
+run([(s["name"], s["prompt"], [portraits[c] for c in s["cast"] if c in portraits] + ([small[s["place"]]] if s.get("place") in small else []),
+      (WIDTH, HEIGHT), s["seed"]) for s in JOBS["scenes"]])
 
 painters.clear()
 pipe = None

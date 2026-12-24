@@ -44,7 +44,7 @@ def test_canon_people_keep_their_look_and_voice():
     assert S.voice_for("narrator", story["tale_cast"], voices, set(), story) == voices["epic_narrator"]
     assert S.voice_for("tale_2", story["tale_cast"], voices, set(), story)["voice"] == voices["tale_woman"]["voice"]
     prompt = S.picture_prompt(story["scenes"][0], "", story["tale_cast"], story["style"], story["style_scenery"])
-    assert "peacock feather" in prompt and "temple murals" in prompt
+    assert "peacock feather" in prompt and "epic Indian oil painting" in prompt
     assert "storybook" not in prompt
     # the Murugan stories still paint in their own style
     assert "storybook" in S.picture_prompt(story["scenes"][0], "", story["tale_cast"])
@@ -229,3 +229,44 @@ def test_a_wrong_word_in_a_recording_is_noticed():
     assert "மாண்டவ்யர்" in wrong_words(line, "மண்டவரே நீ எனக்கு செய்தது நீதியா எவன் செய்த பிழை தான் என்ன", names)
     assert wrong_words(line, "தர்மராஜனே நீ எனக்கு செய்தது நீதியா எமன் செய்த பிழைதான் என்ன", names) == ""
     assert "not heard" in wrong_words(line, "தர்மராஜனே நீ எனக்கு", names)
+
+
+def _placed():
+    line = lambda t: {"speaker": "narrator", "text": t}
+    return {"series": "epics", "style": "STYLE", "style_scenery": "SCENERY", "tale_cast": [{"id": "tale_1", "name": "அ", "look": "an old sage"}],
+            "places": [{"id": "tree", "look": "a huge banyan tree before a mud hut"}],
+            "scenes": [{"picture": "The sage sits.", "characters": ["tale_1"], "place": "tree", "time": "morning", "hit": "drum", "hit_line": 3,
+                        "lines": [line("ஒன்று"), line("இரண்டு"), line("மூன்று")],
+                        "shots": [{"line": 3, "picture": "Close-up of his face.", "characters": ["tale_1"], "camera": "push_in"}]},
+                       {"picture": "The empty place.", "characters": [], "place": "tree", "time": "night", "lines": [line("நான்கு")]}]}
+
+
+def test_every_picture_of_a_place_is_painted_from_the_same_empty_place(tmp_path):
+    from stories import make
+
+    script = _placed()
+    shown = make.views(script)
+    assert [v["name"] for v in shown] == ["scene_01", "scene_01b", "scene_02"]
+    assert [len(v["lines"]) for v in shown] == [2, 1, 1]
+    assert (shown[0]["hit"], shown[1]["hit"], shown[1]["hit_line"]) == ("none", "drum", 1)      # the stroke stays with its line
+    todo, have = make._plates(script, shown, tmp_path)
+    assert [(p["id"], p["from"]) for p in todo] == [("tree_morning", ""), ("tree_night", "tree_morning")] and not have
+    close = make._cast_scene_prompt(shown[1], {"tale_1": "an old sage"}, script)
+    assert "banyan" in close and "image 2" in close and "morning" in close       # a close-up too knows where it is
+
+
+def test_the_same_place_is_cut_and_a_new_place_melts_in():
+    import numpy as np
+
+    from shorts.stages import visuals
+
+    class Seg:
+        def __init__(self, a, b, v, hard):
+            self.start, self.end, self.v, self.hard = a, b, v, hard
+
+        def draw(self, t):
+            return np.full((4, 4, 3), self.v, np.uint8)
+
+    for hard, middle in ((True, {0, 200}), (False, None)):
+        got = {int(f[0, 0, 0]) for _, f in visuals.frames([Seg(0, 1, 0, False), Seg(1, 2, 200, hard)], 4, 4, 10, 2, {"duration_s": .8})}
+        assert (got == middle) if hard else len(got) > 2

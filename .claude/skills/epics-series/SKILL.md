@@ -88,3 +88,27 @@ until the list runs out (`next_story`).
 - `audit.wrong_words`: a take where the speaker's name is read in place of a word, or words are missing, is spoken again.
 - Scripts in `.cache/`: `build_v2.py`, `audit_v2.py <folder>` (hears every clip back), `see_v2.py`.
 - `pictures/.checked_1/.checked_2` present = the build will not repaint pictures.
+
+## The owner's rules for every video (24 Dec 2026, evening)
+
+The owner watched version 2 and stopped at 3:30. What was wrong, and what holds from now on:
+
+1. **Say which epic at once.** He learnt only in minute 7 that it was the Mahabharata. Scene 1 says
+   "வியாசர் எழுதிய மகாபாரதத்தில்..." (or வால்மீகி / ராமாயணம்) within 15 seconds (`epics.validate`); a label
+   stays on screen from first to last (`cinema.titles`, `author_line_ta`, `source_name_ta`); the title
+   card, the YouTube title and the thumbnail badge name it too.
+2. **Only from the authors' books.** Vyasa's Mahabharata (Ganguli) and Valmiki's Ramayana (Griffith),
+   from the chapters in sources/epics. Never from TV, folk versions or memory.
+3. **One place stays one place.** A sage questioned under a tree sat in a palace in the next picture.
+   Cause: a rule "every scene has its OWN place", and close-up prompts with no background. Now
+   `places` are painted empty first (one picture for each time of day, the others made from it:
+   `make._plates`), every picture there is painted from that one, and the picture check compares them.
+   People stay in the same state (seated, bound, caught) and on the same side.
+4. **Film, not slides.** "Therefore / but" between scenes, never "and then"; wide, then closer; 1-2 more
+   `shots` per scene (`make.views`); a clean cut inside a place, a melt to a new place or time.
+5. **Music follows the event, not only the mood** (`cue`), silence under questioning; no piano,
+   keyboards or modern drums, ever. Listen to every new track before it is used.
+6. **Thumbnail = a photograph, not a painting** (`thumb_pictures`, `make.PHOTO`): one very large frightened
+   or furious human face, one impossible detail, 2-4 words, dark space for them, the badge
+   "மகாபாரதத்தில் நடந்த உண்மைக் கதை" (`thumbnail.BADGE`). The badge always names the epic: "true story"
+   alone, over a photo-like AI picture, would claim proof we don't have.

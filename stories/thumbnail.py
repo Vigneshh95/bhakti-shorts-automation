@@ -52,8 +52,9 @@ Tamil script only in the three texts: no English letters, digits, emoji or quota
 # The epics series: ONE strong picture and two to four words (Dec 2026: simple designs read best on a phone).
 EPIC_CHARS = 12
 EPIC_DESIGN_SYSTEM = """You design YouTube thumbnails for a Tamil series that tells the little-known stories of
-the Mahabharata and the Ramayana as epic paintings. You are shown the numbered pictures of one
-story and its script. Choose ONE picture and very few words that make a viewer need to know more:
+the Mahabharata and the Ramayana. A viewer decides in one second whether to click, so the picture
+must show one large real-looking face and one thing that seems impossible. You are shown the numbered
+pictures of one story and its script. A badge naming the epic is added at the top on the words' side. Choose ONE picture and very few words that make a viewer need to know more:
 - scene: the picture with the strongest drama on clearly visible faces: a confrontation of two
   people (a curse, an accusation, shock) if there is one, else one powerful face.
 - box: the part to show, as fractions of its width and height (left, top, right, bottom): faces
@@ -63,6 +64,7 @@ story and its script. Choose ONE picture and very few words that make a viewer n
   counting spaces, e.g. "யமனுக்கே" / "சாபமா?". True to the story, answered by the episode, and never
   giving the answer away.
 Tamil script only: no English letters, digits, emoji or quotation marks."""
+BADGE = {"mahabharata": "மகாபாரதத்தில் நடந்த உண்மைக் கதை", "ramayana": "ராமாயணத்தில் நடந்த உண்மைக் கதை"}
 EPIC_SCHEMA = {
     "type": "object",
     "properties": {"scene": {"type": "integer"}, "box": {"type": "array", "items": {"type": "number"}},
@@ -168,11 +170,23 @@ def for_story(folder: Path, script: dict, pictures: list[Path], ask, ffmpeg: Pat
     """The story's thumbnail (<folder>/thumbnail.jpg). The design is kept in script.json ("thumbnail"):
     change its words or boxes there by hand and run again to redraw."""
     if not script.get("thumbnail"):
-        script["thumbnail"] = design(script, pictures, ask)
+        ideas = [(folder / "pictures" / f"{t['name']}.png", t) for t in script.get("thumb_pictures") or []]
+        ideas = [(p, t) for p, t in ideas if p.exists()]
+        if ideas and script.get("series") == "epics":     # the photographs made for it, not the film's paintings
+            told = [l for sc in script["scenes"] for l in sc["lines"]]
+            choice = design({**script, "scenes": [{"picture": t["picture"], "lines": told if k == 0 else []} for k, (_, t) in enumerate(ideas)]},
+                            [p for p, _ in ideas], ask)
+            choice["picture"] = ideas[choice["scene"] - 1][0].stem
+            choice["scene"] = 1
+            script["thumbnail"] = choice
+        else:
+            script["thumbnail"] = design(script, pictures, ask)
         (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
     d = script["thumbnail"]
     if script.get("series") == "epics":
-        return make_epic(folder / "thumbnail.jpg", pictures[d["scene"] - 1], tuple(d["box"]), d["side"], d["line1"], d["line2"], ffmpeg)
+        own = folder / "pictures" / f"{d.get('picture', '')}.png"
+        return make_epic(folder / "thumbnail.jpg", own if own.exists() else pictures[d["scene"] - 1], tuple(d["box"]), d["side"],
+                         d["line1"], d["line2"], ffmpeg, d.get("badge") or BADGE.get(script.get("epic"), ""))
     return make(folder / "thumbnail.jpg", (pictures[d["story_scene"] - 1], tuple(d["story_box"])),
                 (pictures[d["murugan_scene"] - 1], tuple(d["murugan_box"])), d["line1"], d["line2"], d["question"], ffmpeg)
 
@@ -270,8 +284,8 @@ Dialogue: 2,0:00:00.00,0:00:10.00,Ask,,0,0,0,,{{\\pos({SIZE[0] // 2},{top_h + BA
     return out
 
 
-def make_epic(out: Path, picture: Path, box: tuple, side: str, line1: str, line2: str, ffmpeg: Path) -> Path:
-    """One painting over the whole thumbnail, the words large on its calm side, clear of the corner at
+def make_epic(out: Path, picture: Path, box: tuple, side: str, line1: str, line2: str, ffmpeg: Path, badge: str = "") -> Path:
+    """One picture over the whole thumbnail, the words large on its calm side, clear of the corner at
     the lower right where YouTube puts the length of the video."""
     W, H = SIZE
     im = ImageEnhance.Contrast(ImageEnhance.Color(_crop(picture, box, SIZE)).enhance(1.15)).enhance(1.06)
@@ -285,6 +299,8 @@ def make_epic(out: Path, picture: Path, box: tuple, side: str, line1: str, line2
     one, two = _fit(line1, 176, 9), _fit(line2, 215, 7)
     y2 = H - (40 if side == "left" else 100)
     y1 = y2 - int(two * 1.02)
+    # the source, white on red: "மகாபாரதத்தில் நடந்த உண்மைக் கதை" (a story told as true IN the epic)
+    tag = f"Dialogue: 2,0:00:00.00,0:00:10.00,Tag,,0,0,0,,{{\\pos({x + (16 if side == 'left' else -16)},44)}}{badge}\n" if badge else ""
     ass.write_text(f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -296,11 +312,13 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: One,Mukta Malar ExtraBold,{one},&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,9,5,{at},0,0,0,1
 Style: Two,Mukta Malar ExtraBold,{two},&H0000DCFF,&H0000DCFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,10,5,{at},0,0,0,1
 
+Style: Tag,Mukta Malar ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H001414C8,&H001414C8,-1,0,0,0,100,100,0,0,3,16,0,{9 if side == "right" else 7},0,0,0,1
+
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.00,0:00:10.00,One,,0,0,0,,{{\\pos({x},{y1})}}{line1}
 Dialogue: 1,0:00:00.00,0:00:10.00,Two,,0,0,0,,{{\\pos({x},{y2})}}{line2}
-""", encoding="utf-8")
+{tag}""", encoding="utf-8")
     fonts = (ROOT / "assets" / "fonts").relative_to(ROOT).as_posix()
     subprocess.run([str(ffmpeg), "-y", "-loglevel", "error", "-loop", "1", "-t", "1", "-i", str(base.relative_to(ROOT)), "-vf",
                     f"ass={ass.relative_to(ROOT).as_posix()}:fontsdir={fonts}", "-frames:v", "1", "-q:v", "2",

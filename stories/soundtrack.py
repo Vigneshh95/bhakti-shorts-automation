@@ -198,9 +198,10 @@ def recorded(mood: str, seconds: float, seed: int) -> np.ndarray | None:
     return np.tanh(out * (0.126 / rms))
 
 
-def cue(mood: str, seconds: float, seed: int) -> np.ndarray:
+def cue(mood: str, seconds: float, seed: int, name: str = "") -> np.ndarray:
     """Stereo music of a mood, any length (level about -18 dBFS RMS): its composed track, else synthesised."""
-    track = recorded(mood, seconds, seed) if mood != "silence" and seconds >= 1 else None
+    track = next((t for t in (recorded(n, seconds, seed) for n in (name, mood) if n and n != "silence") if t is not None),
+                 None) if seconds >= 1 else None
     if track is not None:
         return track
     n = int(seconds * SR)
@@ -384,11 +385,13 @@ def mix(voice_path: Path, scenes: list[dict], bounds: list[float], hits: list[tu
 
     music, places = np.zeros((n, 2), np.float32), np.zeros((n, 2), np.float32)
     lead = {"wrath": 1.5, "tension": 0.0, "awe": 0.5, "mystery": 0.0, "peace": -0.5, "sorrow": 0.0}
-    for k, (mood, a, b) in enumerate(runs([s.get("mood", "peace") for s in scenes])):
-        if mood == "silence":
+    # what happens in the scene chooses its music ("cue": chase, judgment...); a script without cues has moods
+    for k, (name, a, b) in enumerate(runs([s.get("cue") or s.get("mood", "peace") for s in scenes])):
+        mood = scenes[a].get("mood", "peace") if scenes[a].get("cue") else name
+        if name in ("silence", "none"):
             continue
         start, end = max(0.0, bounds[a] - 1.5), min(n / SR, bounds[b] + 1.5)
-        x, i = cue(mood, end - start, seed + 31 * k), int(start * SR)
+        x, i = cue(mood, end - start, seed + 31 * k, name), int(start * SR)
         x = x[:n - i]
         g = gate(len(x), 1.5 if a else -9, len(x) / SR - 1.5 if b < len(scenes) else 1e9, 3.0)
         music[i:i + len(x)] += x * g[:, None] * db(lead.get(mood, 0))

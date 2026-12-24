@@ -27,6 +27,7 @@ from stories import soundtrack
 
 SERIES_NAMES = {"secret": "இதிகாச ரகசியங்கள்", "untold": "சொல்லப்படாத இதிகாசம்"}
 EPIC_TA = {"mahabharata": "வியாசர் மகாபாரதம்", "ramayana": "வால்மீகி ராமாயணம்"}
+AUTHOR_TA = {"mahabharata": "வியாசர் எழுதிய மகாபாரதக் கதை", "ramayana": "வால்மீகி எழுதிய ராமாயணக் கதை"}      # on screen from second 0
 EPIC_EN = {"mahabharata": "Untold Mahabharata", "ramayana": "Untold Ramayana"}
 MAX_SOURCE_CHARS = 90_000
 
@@ -120,16 +121,18 @@ CANON = {
 }
 CANON_KEYS = [*CANON, "other"]
 
-EPIC_STYLE = ("Cinematic epic Indian painting in the tradition of classic temple murals and grand Indian oil paintings "
+EPIC_STYLE = ("Cinematic epic Indian oil painting, detailed and true to life like a film still, "
               "of the epics: rich jewel colours, dramatic golden light, deep shadows, expressive faces, ancient "
               "Indian dress, only the people and the place that the text names, wide 16:9 composition, painterly "
               "brushwork, one consistent style for every figure.")
-EPIC_SCENERY = ("Cinematic epic Indian painting in the tradition of classic temple murals and grand Indian oil paintings: "
-                "rich jewel colours, dramatic golden light, wide 16:9 composition, painterly brushwork, a still scene "
-                "of landscape, architecture and objects only.")
+EPIC_SCENERY = ("Cinematic epic Indian oil painting, detailed and true to life like a film still: "
+                "rich jewel colours, dramatic light, wide 16:9 composition, painterly brushwork, a still scene, "
+                "only what is named here.")
 
 CAST_IDS = S.TALE_IDS          # tale_1 ... tale_8
 SPEAKERS = ["narrator", *CAST_IDS]
+
+TIMES = ["dawn", "morning", "day", "afternoon", "dusk", "night", "firelight"]      # words for the painter: stories/make.py
 
 SCHEMA = {
     "type": "object",
@@ -140,15 +143,29 @@ SCHEMA = {
         "cast": {"type": "array", "items": {
             "type": "object",
             "properties": {"id": {"type": "string", "enum": CAST_IDS}, "canon": {"type": "string", "enum": CANON_KEYS},
-                           "kind": {"type": "string", "enum": list(S.TALE_KINDS)},
+                           "kind": {"type": "string", "enum": [*S.TALE_KINDS, "group"]},
                            "name": {"type": "string"}, "look": {"type": "string"}},
             "required": ["id", "canon", "kind", "name", "look"], "additionalProperties": False}},
         "hero": {"type": "string", "enum": CAST_IDS},
+        "places": {"type": "array", "items": {
+            "type": "object", "properties": {"id": {"type": "string"}, "look": {"type": "string"}},
+            "required": ["id", "look"], "additionalProperties": False}},
+        "thumb_pictures": {"type": "array", "items": {
+            "type": "object",
+            "properties": {"picture": {"type": "string"}, "characters": {"type": "array", "items": {"type": "string", "enum": CAST_IDS}}},
+            "required": ["picture", "characters"], "additionalProperties": False}},
         "scenes": {"type": "array", "items": {
             "type": "object",
             "properties": {
+                "place": {"type": "string"}, "time": {"type": "string", "enum": TIMES},
                 "picture": {"type": "string"},
                 "characters": {"type": "array", "items": {"type": "string", "enum": CAST_IDS}},
+                "shots": {"type": "array", "items": {
+                    "type": "object",
+                    "properties": {"line": {"type": "integer"}, "picture": {"type": "string"},
+                                   "characters": {"type": "array", "items": {"type": "string", "enum": CAST_IDS}},
+                                   "camera": {"type": "string", "enum": cinema.CAMERAS}},
+                    "required": ["line", "picture", "characters", "camera"], "additionalProperties": False}},
                 "mood": {"type": "string", "enum": soundtrack.MOODS},
                 "ambience": {"type": "string", "enum": soundtrack.AMBIENCES},
                 "hit": {"type": "string", "enum": soundtrack.HITS}, "hit_line": {"type": "integer"},
@@ -158,7 +175,7 @@ SCHEMA = {
                     "properties": {"speaker": {"type": "string", "enum": SPEAKERS}, "text": {"type": "string"}},
                     "required": ["speaker", "text"], "additionalProperties": False}},
             },
-            "required": ["picture", "characters", "mood", "ambience", "hit", "hit_line", "fx", "camera", "lines"],
+            "required": ["place", "time", "picture", "characters", "shots", "mood", "ambience", "hit", "hit_line", "fx", "camera", "lines"],
             "additionalProperties": False}},
         "events": {"type": "array", "items": {"type": "string"}},
         "teasers": {"type": "array", "items": {
@@ -170,7 +187,7 @@ SCHEMA = {
         "youtube_title": {"type": "string"}, "youtube_description": {"type": "string"},
         "hashtags": {"type": "array", "items": {"type": "string"}}, "tags": {"type": "array", "items": {"type": "string"}},
     },
-    "required": ["series_name", "title_ta", "title_en", "lesson_ta", "cast", "hero", "scenes", "events", "teasers",
+    "required": ["series_name", "title_ta", "title_en", "lesson_ta", "cast", "hero", "places", "thumb_pictures", "scenes", "events", "teasers",
                  "question_ta", "youtube_title", "youtube_description", "hashtags", "tags"],
     "additionalProperties": False,
 }
@@ -204,12 +221,33 @@ keep the setting plain, and the narrator states no hill, forest or season as fac
 "a grasshopper", "a long time" is not "the next day", stolen "booty" is not "the king's treasure". List the story's events, in order, in "events", each with the
 chapter it comes from ("MBH 1.107" / "RAM 1.9").
 
+IT IS A FILM, NOT A SLIDE SHOW (a viewer stopped watching when a sage questioned under a tree sat in
+a palace in the next picture):
+- Between every two scenes you must be able to say "therefore" or "but", never only "and then". If a
+  link is missing, the first line of the new scene gives it, with a cause the chapters give or a question.
+- Scenes come in sequences: 2-5 neighbouring scenes in ONE place at ONE time of day. The place, the
+  light, who is there, and how they are (seated, bound, wounded) stay the same until the story moves
+  them. People caught or present are still there in the next scene.
+- A new place opens wide, so that the viewer sees where everyone is; then the camera comes closer; the
+  strongest line is a close-up.
+- When the place or the time changes, the first line says or clearly implies where we are and why.
+  Coming back from the hook needs a bridge ("இந்தக் கோபம் தொடங்கியது... பல ஆண்டுகளுக்கு முன்").
+- Every scene turns: someone wants something, something resists, and it ends different from how it began.
+  Start late, at the threat or the question; end on the act, the look or the unanswered line.
+- What a face, an object or an act can show is shown, not said. The key moments (accusation, verdict,
+  plea, reveal, curse) are spoken by the people themselves.
+- One big question runs from the hook to the climax; about every minute a small one is answered and the
+  next opens. A picture never shows the answer before the line that reveals it.
+- What matters later is planted early. The answer, the name or the curse gets its own short line after
+  a pause, and its own picture.
+
 HOW IT IS TOLD, {smin}-{smax} scenes (about 8-10 minutes). The shape of this episode, as far as the
 chapters allow it: {shape}
 The parts below are its bones; let the shape decide their length and what is held back:
 1. The hook (scenes 1 and 2, at most three SHORT lines each, about 20 seconds together): open on the most striking moment or question of the story (a curse
    spoken, a god in disguise, an impossible demand) before going back to how it began. The very
-   first line says the paradox of the title; no greeting, no invitation, no introduction. Raise the question, never answer it: if the secret is
+   first line says the paradox of the title; and one line of scene 1 says which epic and whose, in a few
+   words ("வியாசர் எழுதிய மகாபாரதத்தில் உள்ள கதை இது." / "வால்மீகி எழுதிய ராமாயணத்தில்..."): the viewer must know it within 15 seconds; no greeting, no invitation, no introduction. Raise the question, never answer it: if the secret is
    WHY someone was cursed, the hook shows the curse and asks why. (The title appears after scene 2.)
 2. The world and the people (4-6 scenes): who they are and what they want, in a few vivid strokes.
    The first time a person is named, say in a few words who they are to people the viewer knows
@@ -221,9 +259,9 @@ The parts below are its bones; let the shape decide their length and what is hel
    It changes what the question of the hook means.
 5. The end (3-4 scenes): how it ended in the book; then the narrator says the meaning of
    lesson_ta aloud in ONE short, memorable line that answers the question of the hook (praise of a
-   person is not the lesson; never "this story teaches us"); then, without delay, exactly where it is told, word for word, split over two narrator
-   lines: "{citation_spoken}"; then one question
-   for the viewers to answer in the comments; and last, one line that makes them want the NEXT story,
+   person is not the lesson; never "this story teaches us"); then one question for the viewers to answer
+   in the comments; then exactly where it is told, word for word, split over two narrator lines:
+   "{citation_spoken}"; and last, one line that makes them want the NEXT story,
    as an unanswered question (name no day, no thanks, no "subscribe"). The next story: {next_about}
 The narrator is a deep, warm old storyteller telling the epic at night: chaste, beautiful Tamil
 with rhythm, simple enough for a teenager; short sentences; pauses (a comma, three dots). He makes the
@@ -239,9 +277,17 @@ what, expression, place, time of day, light. Name the people by their cast id me
 title in a picture. Describe only what is there to be seen (never something only feared, imagined
 or talked about). Violence is never shown: show the moment before or after, faces, a fallen bow,
 a shadow. Vary the shots like a film: wide places, two-person scenes, and at least one third
-close-ups of one face. Every scene has its OWN place and background, taken from the story (say it:
-an empty hill, a dark forest, inside a hut); no temple or river unless the scene is at one. Say how
-many people are seen and that nobody else is there. Do not describe the people's clothes or faces
+close-ups of one face. Say how
+many people are seen and that nobody else is there. In every sequence the same person stays on the
+same side of the picture. For a close-up say what is blurred behind the face: that very place.
+places: every place of the story, five to ten, each with a short id ("hermitage") and a look that is
+painted once, empty, like a film set, and used for every picture there: ground, landmarks (one old
+banyan on the left, one round mud hut behind it), what is far away. No people and no time of day in
+it, no temple, palace or river unless the story is at one. place and time of a scene: the id, and the
+light; both the same through a sequence.
+shots: for a scene of three or more lines, one or two more pictures from another angle IN THE SAME PLACE,
+each from a line number (2 or later): the face of the one who answers, what he sees, the thing in
+his hand. Each is a complete picture description like the main one. An empty list only for short scenes. Do not describe the people's clothes or faces
 again: their portraits do that. Say the light and the time of day. characters: the cast ids of the people visible in the picture (empty for scenery).
 THE SOUND AND CAMERA of every scene:
 - mood (the music): mystery, peace, tension, sorrow, awe, wrath, or silence. Keep one mood for 2-4
@@ -259,13 +305,19 @@ anyone else canon "other", a kind, a Tamil name and a look of permanent features
 skin, hair, clothes; no objects in hand, no mood, no pose). Recurring people: {canon}.
 A look must be COMPLETE, for a portrait: age, build, skin, hair, beard or moustache, forehead mark,
 every garment with its colour, ornaments (a poor hermit: only wooden beads); ancient dress only.
+Nameless people who appear together in several scenes (robbers, soldiers) are ONE cast member of kind
+"group" (it never speaks), with each person's look.
+thumb_pictures: three different ideas for the thumbnail, photographed like a film still: ONE very large
+human face with a true strong feeling on the right half, ONE detail that seems impossible (a god who
+is afraid, a tiny insect that brought a terrible punishment), dark empty space on the left for the
+words. True to the episode, no blood, no writing. characters: the cast ids seen in it.
 hero: the cast id of the divine or central figure who looks most striking (for the thumbnail).
 series_name: "secret" if the story reveals a hidden cause, curse or secret (இதிகாச ரகசியங்கள்),
 else "untold" (சொல்லப்படாத இதிகாசம்).
 youtube_title (at most 95 characters): a mystery question or a surprising fact, whichever is
-stronger for this story, true to the book, in Tamil, the name and the mystery first and at best within 45 characters, then " | {series_name_hint} | {epic_en}".
-Examples of the shape: "யமதர்மனுக்கே சாபமா? | இதிகாச ரகசியங்கள் | Untold Mahabharata",
-"ஒரு கைப்பிடி மாவு... ராஜசூய யாகத்தை விட உயர்ந்ததா? | சொல்லப்படாத இதிகாசம் | Untold Mahabharata".
+stronger for this story, true to the book, in Tamil, the name and the mystery first and at best within 45 characters, then " | <the epic in Tamil: மகாபாரதக் கதை or ராமாயணக் கதை> | {epic_en}".
+Examples of the shape: "யமதர்மனுக்கே சாபமா? | மகாபாரதக் கதை | Untold Mahabharata",
+"ஒரு கைப்பிடி மாவு... ராஜசூய யாகத்தை விட உயர்ந்ததா? | மகாபாரதக் கதை | Untold Mahabharata".
 title_ta: the Tamil title part alone. youtube_description: 3-4 Tamil sentences that make a reader
 curious, without giving the end away. hashtags: 5-8 (#Mahabharata or #Ramayana, #TamilStories...).
 tags: 10-15 search phrases in Tamil and English.
@@ -291,7 +343,11 @@ ANY of these hold:
 - the citation spoken at the end is not "{citation_spoken}";
 - incorrect or unnatural Tamil, English words, modern slang;
 - violence shown in a picture, sexual content, anything disrespectful to a god, sage, faith or group;
-- a picture that shows something the lines do not;
+- a scene that follows the one before it only by "and then", with no cause, contrast or question;
+- place, time of day, people present or their state (seated, bound) changing inside a sequence without
+  the story moving them; a close-up whose picture does not name what is behind the face;
+- a new place or time that no line or picture makes clear;
+- a picture that shows something the lines do not, or a reveal before the line that tells it;
 - a dull opening: the first two scenes must hook a viewer at once.
 Minor stylistic preferences are not issues."""
 
@@ -381,7 +437,22 @@ def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
             errors.append(f"cast {t.get('id')}: give a name and a look of permanent features")
         if t.get("canon") == "other" and S._PROP.search(t.get("look", "")):
             errors.append(f"cast {t.get('id')}: the look must hold only permanent features (no objects in hand, mood or pose)")
+    places = {p.get("id") for p in data.get("places", [])}
+    for a, b in zip(scenes, scenes[1:]):
+        if a.get("place") == b.get("place") and TIMES.index(b.get("time", "day")) != TIMES.index(a.get("time", "day")) and not b.get("lines"):
+            errors.append("the time of day changes without a word")
+    if len(scenes) > 6 and sum(a.get("place") == b.get("place") for a, b in zip(scenes, scenes[1:])) < len(scenes) * .4:
+        errors.append("the place changes too often: 2-5 neighbouring scenes belong to one place")
+    if len(data.get("thumb_pictures", [])) < 2:
+        errors.append("give three thumb_pictures")
     for i, sc in enumerate(scenes, 1):
+        if sc.get("place") not in places:
+            errors.append(f"scene {i}: place {sc.get('place')!r} is not in places")
+        for shot in sc.get("shots", []):
+            if not 2 <= shot.get("line", 0) <= len(sc.get("lines", [])):
+                errors.append(f"scene {i}: a shot begins at line 2 or later, and not after the last line")
+            if S._WRITING.search(shot.get("picture", "")) or len(shot.get("picture", "")) < 30:
+                errors.append(f"scene {i}: a shot needs a full picture description without any writing in it")
         if S._WRITING.search(sc.get("picture", "")):
             errors.append(f"scene {i}: a picture must not show writing, letters or a title")
         if len(sc.get("picture", "")) < 30:
@@ -405,7 +476,12 @@ def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
     said = S._plain(" ".join(l.get("text", "") for sc in scenes[-4:] for l in sc.get("lines", [])))
     if S._plain(spoken)[:-2] not in said:
         errors.append(f'the narrator must say, word for word, near the end: "{spoken}"')
+    opening = " ".join(l.get("text", "") for l in (scenes[0].get("lines", []) if scenes else []))
+    if not all(w in opening for w in (("வியாச", "மகாபாரத") if entry[1] == "mahabharata" else ("வால்மீகி", "ராமாயண"))):
+        errors.append(f"scene 1 must say in one line that the story is from {EPIC_TA[entry[1]]} (author and epic)")
     title = data.get("youtube_title", "")
+    if ("மகாபாரத" if entry[1] == "mahabharata" else "ராமாயண") not in title:
+        errors.append("youtube_title must name the epic in Tamil too")
     if not 15 <= len(title) <= 100 or EPIC_EN[entry[1]] not in title:
         errors.append(f'youtube_title must be 15-100 characters and end with "| {EPIC_EN[entry[1]]}"')
     teasers = data.get("teasers", [])
@@ -435,11 +511,12 @@ def to_story(data: dict, entry: tuple) -> dict:
     story.update({
         "series": "epics", "epic": entry[1], "story_id": entry[0], "topic": entry[5],
         "tale_cast": tale_cast, "person_look": "", "person_kind": "none",
-        "source_line_ta": spoken, "source_name_ta": EPIC_TA[entry[1]], "source_meaning_ta": written,
+        "source_line_ta": spoken, "source_name_ta": EPIC_TA[entry[1]], "author_line_ta": AUTHOR_TA[entry[1]], "source_meaning_ta": written,
         "source_ref": f"{entry[1]} {entry[2]}.{entry[3]}-{entry[4]}", "action_ta": "",
         "style": EPIC_STYLE, "style_scenery": EPIC_SCENERY, "narrator_voice": "epic_narrator",
         "series_name_ta": SERIES_NAMES.get(data["series_name"], SERIES_NAMES["untold"]),
     })
+    story["thumb_pictures"] = [{**t, "name": f"thumb_{'abcd'[k]}"} for k, t in enumerate(data.get("thumb_pictures", [])[:4])]
     story.pop("cast", None)
     return story
 
@@ -457,7 +534,7 @@ def write(settings: dict, told: list[str]) -> dict:
              "next_about": next_story([*told, entry[0]])[5],
              "translation": written.split("(")[-1].rstrip(")"), "citation_spoken": spoken}
     system = SYSTEM.format(about=entry[5], smin=smin, smax=smax, maxc=settings["content"]["max_line_chars"],
-                           canon=_words(), series_name_hint="இதிகாச ரகசியங்கள் or சொல்லப்படாத இதிகாசம்", **names)
+                           canon=_words(), **names)
     text = source_text(entry)
     if entry[6].lower() not in text.lower():
         raise RuntimeError(f"the chapters for {entry[0]} ({written}) do not mention {entry[6]!r}: check STORIES")

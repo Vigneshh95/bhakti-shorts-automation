@@ -132,11 +132,12 @@ def frames(segments: list[Segment], W: int, H: int, fps: int, duration: float, t
         idx = next((k for k, s in enumerate(segments) if t < s.end), len(segments) - 1)
         seg = segments[idx]
         frame = _warp(seg, t, W, H)
-        if td and idx + 1 < len(segments) and t > seg.end - td / 2:
+        # a segment marked hard begins with a clean cut (the same place, another angle)
+        if td and idx + 1 < len(segments) and t > seg.end - td / 2 and not getattr(segments[idx + 1], "hard", False):
             nxt = segments[idx + 1]
             a = (t - (seg.end - td / 2)) / td
             frame = _blend(frame, _warp(nxt, t, W, H), a, style, W, H)
-        elif td and idx > 0 and t < seg.start + td / 2:
+        elif td and idx > 0 and t < seg.start + td / 2 and not getattr(seg, "hard", False):
             prev = segments[idx - 1]
             a = 0.5 + (t - seg.start) / td
             frame = _blend(_warp(prev, t, W, H), frame, a, style, W, H)

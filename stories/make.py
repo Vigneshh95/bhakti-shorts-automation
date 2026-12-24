@@ -65,6 +65,27 @@ TITLE_AFTER, TITLE_S = 2, 2.8      # the epics' title stands after the two openi
 PAINT_BATCH = 10  # pictures per Kaggle run (about 55 min): a run that hangs loses only its own batch
 
 
+def views(script: dict) -> list[dict]:
+    """What is seen, picture by picture. A scene has its main picture and may have more "shots"
+    ({"line": from which line, "picture", "characters", "camera"}): other angles in the SAME place.
+    Each view is a scene of its own (name, number, its lines), so everything that paints, checks or
+    films pictures works on views; without shots they are simply the scenes."""
+    out, fixes = [], script.get("fixes", {})
+    for n, scene in enumerate(script["scenes"], 1):
+        more = sorted(scene.get("shots") or [], key=lambda s: s["line"])
+        first = [1, *(s["line"] for s in more)]
+        for k, shot in enumerate([{}, *more]):
+            v = {**scene, **shot, "scene": n, "line": first[k], "name": f"scene_{n:02d}" + ("" if not k else "bcdef"[k - 1])}
+            v["lines"] = scene["lines"][first[k] - 1:(first[k + 1] - 1 if k + 1 < len(first) else None)]
+            v.pop("shots", None)
+            if v["name"] in fixes:
+                v["fix"] = fixes[v["name"]]
+            stroke = int(scene.get("hit_line", 1))
+            v["hit"], v["hit_line"] = (scene.get("hit", "none"), stroke - first[k] + 1) if 0 <= stroke - first[k] < len(v["lines"]) else ("none", 1)
+            out.append(v)
+    return out
+
+
 def paint(script: dict, folder: Path, work: Path, timeout_min: int = 120, attempt: int = 0) -> list[Path]:
     """One picture per scene in <folder>/pictures (scene_01.png ...); only missing ones are painted,
     at most PAINT_BATCH per Kaggle run, each batch saved as soon as it comes back (Dec 2026: one
@@ -72,14 +93,15 @@ def paint(script: dict, folder: Path, work: Path, timeout_min: int = 120, attemp
     weekly GPU hours). A scene that failed the check carries a "fix" note, added to its prompt."""
     pictures = folder / "pictures"
     pictures.mkdir(parents=True, exist_ok=True)
-    paths = [pictures / f"scene_{i:02d}.png" for i in range(1, len(script["scenes"]) + 1)]
+    shown = views(script)
+    paths = [pictures / f"{v['name']}.png" for v in shown]
     for p in paths:
         if not p.exists():
             p.with_suffix(".depth.png").unlink(missing_ok=True)      # the depth of a picture that is painted again
     jobs = [{"name": p.stem, "seed": 4000 + i + 1000 * attempt,
              "prompt": S.picture_prompt(sc, script.get("person_look", ""), script.get("tale_cast"), script.get("style"), script.get("style_scenery"))
              + (f" Important: {sc['fix']}" if sc.get("fix") else "")}
-            for i, (p, sc) in enumerate(zip(paths, script["scenes"])) if not p.exists()]
+            for i, (p, sc) in enumerate(zip(paths, shown)) if not p.exists()]
     if not jobs:
         return paths
     if script.get("series") == "epics":     # the same people in every scene, from their portraits
@@ -99,10 +121,56 @@ CAST_RUNNER = ROOT / "shorts" / "vendor" / "kaggle_cast_pictures.py"
 
 def _cast_scene_prompt(scene: dict, looks: dict[str, str], script: dict) -> str:
     who = [c for c in scene.get("characters", []) if looks.get(c)]
-    people = "".join(f" The person in image {i} is {looks[c]}: exactly this face, hair, beard, skin, forehead marks and clothing, "
+    group = {t["id"] for t in script["tale_cast"] if t.get("kind") == "group"}      # the same three robbers in every scene
+    people = "".join(f" The people in image {i} are {looks[c]}: exactly these faces, bodies and clothing." if c in group else
+                     f" The person in image {i} is {looks[c]}: exactly this face, hair, beard, skin, forehead marks and clothing, "
                      f"shown once." for i, c in enumerate(who, 1))
     fix = f" Important: {scene['fix']}" if scene.get("fix") else ""
-    return f"{scene['picture'].strip()}{people}{fix} {script['style'] if who else script['style_scenery']}"
+    place = place_look(script, scene)
+    if place:      # close-ups too: a face alone made the painter invent a palace behind it (Dec 2026)
+        n = len(who) + 1
+        place = (f" The background is the place in image {n}: {place}. The same trees, ground, buildings, sky and light as in image {n}, "
+                 f"seen from this shot's own angle; nothing else stands there.")
+    return f"{scene['picture'].strip()}{people}{place}{fix} {script['style'] if who else script['style_scenery']}"
+
+
+PHOTO = ("Photorealistic live-action film still, 85mm lens, f/2, real skin with pores and fine wrinkles, real cotton and aged "
+         "metal, hard warm key light from one side, cool rim light, dark uncluttered background, 16:9.")
+TIMES = {"dawn": "at first dawn, soft pink and gold light, thin mist", "afternoon": "in warm low late-afternoon sunlight, long shadows", "morning": "in clear golden morning light",
+         "day": "in full warm daylight", "dusk": "at dusk, a deep red and orange sky, long shadows",
+         "night": "at night, blue moonlight, stars, deep shadows", "firelight": "lit by the flames of torches and fire bowls, dark above"}
+
+
+def place_look(script: dict, scene: dict) -> str:
+    """The place of a scene in words, with its time of day ("" for a script without places)."""
+    look = next((p["look"] for p in script.get("places", []) if p["id"] == scene.get("place")), "")
+    return f"{look.strip().rstrip('.')}, {TIMES[scene['time']]}" if look else ""
+
+
+def _plates(script: dict, scenes: list[dict], folder: Path) -> tuple[list[dict], dict[str, str]]:
+    """(empty places to paint, those already painted). A place's first time of day is painted from
+    words, its other times from that picture, so the tree and the hut stay the same tree and hut."""
+    keep = folder / "places"
+    keep.mkdir(parents=True, exist_ok=True)
+    needed = {f"{v['place']}_{v['time']}" for v in scenes if place_look(script, v)}
+    todo, have, base = [], {}, {}
+    for v in views(script):
+        if not place_look(script, v):
+            continue
+        key, first = f"{v['place']}_{v['time']}", base.setdefault(v["place"], f"{v['place']}_{v['time']}")
+        if key in have or any(t["id"] == key for t in todo):
+            continue
+        if key not in needed and not any(k.rsplit("_", 1)[0] == v["place"] for k in needed):
+            continue
+        if (keep / f"{key}.png").exists():
+            have[key] = _small(keep / f"{key}.png", 640)
+        elif key == first:
+            todo.append({"id": key, "from": "", "prompt": f"Wide establishing view, completely empty of people: {place_look(script, v)}. "
+                                                         f"{script['style_scenery']}"})
+        elif key in needed:
+            todo.append({"id": key, "from": first, "prompt": f"Exactly the same place as in image 1, from the same viewpoint, with the same trees, "
+                         f"ground and buildings, now {TIMES[v['time']]}. Completely empty of people. {script['style_scenery']}"})
+    return todo, {k: h for k, h in have.items() if k in needed or any(t["from"] == k for t in todo)}
 
 
 def _paint_cast(script: dict, seeds: dict[str, int], folder: Path, work: Path, timeout_min: int) -> None:
@@ -116,30 +184,37 @@ def _paint_cast(script: dict, seeds: dict[str, int], folder: Path, work: Path, t
 
     for t in script["tale_cast"]:      # people of many stories (Krishna, Yama...) keep one face in all of them
         known = next((KNOWN_FACES / f"{k}.png" for k, c in CANON.items() if c[2] == t["look"]), None)
-        if known and known.exists() and not (cast / f"{t['id']}.png").exists():
+        if known and known.exists() and not (cast / f"{t['id']}.png").exists() and not (cast / f"{t['id']}.from.png").exists():
             shutil.copyfile(known, cast / f"{t['id']}.png")
-    scenes = [{"name": f"scene_{i:02d}", "prompt": _cast_scene_prompt(s, looks, script), "cast": [c for c in s["characters"] if c in looks],
-               "seed": seeds[f"scene_{i:02d}"]} for i, s in enumerate(script["scenes"], 1) if f"scene_{i:02d}" in seeds]
+    scenes = [{"name": s["name"], "prompt": _cast_scene_prompt(s, looks, script), "cast": [c for c in s["characters"] if c in looks],
+               "place": f"{s['place']}_{s['time']}" if place_look(script, s) else "",
+               "seed": seeds[s["name"]]} for s in views(script) if s["name"] in seeds]
+    plates, painted = _plates(script, [v for v in views(script) if v["name"] in seeds], folder)
+    # the thumbnail's own pictures (thumb_a.png ...): like a photograph, not like the paintings
+    for k, t in enumerate(script.get("thumb_pictures") or []):
+        if not (folder / "pictures" / f"{t['name']}.png").exists():
+            who = "".join(f" The person in image {i} is {looks[c]}: the same person as a real living human being." for i, c in enumerate(t["characters"], 1))
+            scenes.append({"name": t["name"], "prompt": f"{PHOTO} {t['picture'].strip()}{who}", "cast": t["characters"], "place": "", "seed": 900 + k})
     needed = sorted({c for s in scenes for c in s["cast"]})
     sheets = [{"id": c, "from": _small(cast / f"{c}.from.png"), "prompt":
                ("The same person as in image 1, same face. " if (cast / f"{c}.from.png").exists() else "")
                + f"Full-length portrait of {looks[c]}. Alone, whole figure from head to feet, facing the viewer, plain light grey "
                  f"background, only the clothing and ornaments named here. {script['style']}"}
               for c in needed if not (cast / f"{c}.png").exists()]
-    jobs = {"sheets": sheets, "scenes": scenes, "portraits": {c: _small(cast / f"{c}.png") for c in needed if (cast / f"{c}.png").exists()}}
+    jobs = {"sheets": sheets, "scenes": scenes, "plates": plates, "places": painted, "portraits": {c: _small(cast / f"{c}.png") for c in needed if (cast / f"{c}.png").exists()}}
     code = CAST_RUNNER.read_text(encoding="utf-8").replace("JOBS = {}", "JOBS = " + repr(jobs), 1)
-    log.info("  painting %d portrait(s) and %d scene(s) on your Kaggle GPUs…", len(sheets), len(scenes))
+    log.info("  painting %d portrait(s), %d empty place(s) and %d picture(s) on your Kaggle GPUs…", len(sheets), len(plates), len(scenes))
     dest = kaggle_talk.run_kernel("story-pictures", code, work, timeout_min, doing="painting")
     if not (dest / "pictures.zip").exists():
         raise RuntimeError(f"The Kaggle picture run finished without pictures: {kaggle_talk._tail(dest)}")
     with zipfile.ZipFile(dest / "pictures.zip") as z:
         for n in z.namelist():
-            target = cast / n[5:] if n.startswith("cast_") else folder / "pictures" / n
+            target = cast / n[5:] if n.startswith("cast_") else folder / "places" / n[6:] if n.startswith("place_") else folder / "pictures" / n
             target.write_bytes(z.read(n))
     log.info("%s", (dest / "run_log.txt").read_text(encoding="utf-8", errors="replace").splitlines()[-1])
 
 
-def _small(path: Path) -> str:
+def _small(path: Path, side: int = 832) -> str:
     """A picture as a small base64 JPEG ("" without one): a Kaggle script must stay under 1 MB."""
     if not path.exists():
         return ""
@@ -148,7 +223,7 @@ def _small(path: Path) -> str:
     import cv2
 
     im = cv2.imdecode(np.fromfile(str(path), np.uint8), cv2.IMREAD_COLOR)
-    k = min(1.0, 832 / max(im.shape[:2]))
+    k = min(1.0, side / max(im.shape[:2]))
     im = cv2.resize(im, None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
     return base64.b64encode(cv2.imencode(".jpg", im, [cv2.IMWRITE_JPEG_QUALITY, 88])[1].tobytes()).decode()
 
@@ -200,6 +275,13 @@ This story has a portrait of each person (images labelled cast_...). Also ok=fal
 - anything modern (wristwatch, shirt with buttons, trousers, boots), or a poor hermit wearing jewels.
 In fix, describe that person's right look in full, in positive words."""
 
+CHECK_PLACE = """
+Every place of this story is painted once, empty (images labelled place_...), like a film set. Also
+ok=false when a scene's background is clearly ANOTHER place than its place_ picture (a palace or
+carved pillars behind a man who sits in a forest, another kind of building, water that is not
+there), or clearly another time of day (night instead of morning). Another angle, a closer view or
+a blurred background is fine. In fix, say what stands behind the people, in positive words."""
+
 CHECK_SCHEMA = {"type": "object", "properties": {"images": {"type": "array", "items": {
     "type": "object",
     "properties": {"label": {"type": "string"}, "ok": {"type": "boolean"}, "issue": {"type": "string"},
@@ -208,14 +290,15 @@ CHECK_SCHEMA = {"type": "object", "properties": {"images": {"type": "array", "it
     "required": ["images"], "additionalProperties": False}
 
 
-def check_pictures(script: dict, paths: list[Path], settings: dict, batch: int = 6) -> dict[int, dict]:
-    """Scene number -> {"issue", "fix"} for pictures that don't show what they should. Uses Gemini's
+def check_pictures(script: dict, paths: list[Path], settings: dict, batch: int = 6) -> dict[str, dict]:
+    """Picture name ("scene_07", "scene_07b") -> {"issue", "fix"} for pictures that don't show what they should. Uses Gemini's
     vision (free tier). If it can't be reached the pictures are used as painted."""
     import io
 
     from stories import writer
 
-    bad: dict[int, dict] = {}
+    bad: dict[str, dict] = {}
+    script = {**script, "scenes": views(script)}
     for start in range(0, len(paths), batch):
         images, notes = [], []
         group = {c for s in script["scenes"][start:start + batch] for c in s.get("characters", [])}
@@ -230,6 +313,18 @@ def check_pictures(script: dict, paths: list[Path], settings: dict, batch: int =
                 images.append((f"cast_{c}", buf.getvalue()))
                 notes.append(f"cast_{c}: the portrait of {next(t['look'] for t in script['tale_cast'] if t['id'] == c)}")
         cast_rules = CHECK_CAST if images else ""
+        places = {f"{v['place']}_{v['time']}": place_look(script, v) for v in script["scenes"][start:start + batch] if place_look(script, v)}
+        for key, look in places.items():
+            plate = paths[0].parent.parent / "places" / f"{key}.png"
+            if plate.exists():
+                with Image.open(plate) as im:
+                    im = im.convert("RGB")
+                    im.thumbnail((512, 512))
+                    buf = io.BytesIO()
+                    im.save(buf, "JPEG", quality=82)
+                images.append((f"place_{key}", buf.getvalue()))
+                notes.append(f"place_{key}: the place, empty: {look}")
+        cast_rules += CHECK_PLACE if places else ""
         for i in range(start, min(start + batch, len(paths))):
             with Image.open(paths[i]) as im:
                 im = im.convert("RGB")
@@ -241,7 +336,8 @@ def check_pictures(script: dict, paths: list[Path], settings: dict, batch: int =
             scene = script["scenes"][i]
             said = " ".join(l["text"] for l in scene["lines"])
             notes.append(f"{label}: {S.picture_prompt(scene, script.get('person_look', ''), script.get('tale_cast'), script.get('style'), script.get('style_scenery'))}"
-                         f"\n   Spoken over it (Tamil): {said}")
+                         + (f"\n   It happens at place_{scene['place']}_{scene['time']}" if place_look(script, scene) else "")
+                         + f"\n   Spoken over it (Tamil): {said}")
         try:
             about = (f"The story: {script.get('title_ta', '')} -- {script.get('lesson_ta', '')} "
                      f"(today's problem: {script.get('topic', '')})\n\n")
@@ -251,7 +347,7 @@ def check_pictures(script: dict, paths: list[Path], settings: dict, batch: int =
             return bad
         for r in result.get("images", []):
             if not r.get("ok") and r.get("label", "").startswith("scene_"):
-                bad[int(r["label"].split("_")[1])] = {"issue": r.get("issue", ""), "fix": r.get("fix", "")}
+                bad[r["label"]] = {"issue": r.get("issue", ""), "fix": r.get("fix", "")}
     return bad
 
 
@@ -272,7 +368,7 @@ SEEN_SYSTEM = """For each picture give:
 
 
 def see(script: dict, paths: list[Path], settings: dict, batch: int = 6) -> dict:
-    """{"scene number": {"people": [{"who", "box"}], "flames": [box]}}: where the camera can go closer and
+    """{"scene_07b": {"people": [{"who", "box"}], "flames": [box]}}: where the camera can go closer and
     what burns. Boxes are (left, top, right, bottom) fractions. Empty when no picture reader answers."""
     import io
     from concurrent.futures import ThreadPoolExecutor
@@ -280,6 +376,8 @@ def see(script: dict, paths: list[Path], settings: dict, batch: int = 6) -> dict
     from stories import writer
 
     out: dict = {}
+    script = {**script, "scenes": views(script)}
+    by_name = {p.stem: v for p, v in zip(paths, script["scenes"])}
     looks = {t["id"]: f"{t['name']}: {t['look']}" for t in script["tale_cast"]}
     box = lambda b: [b[1] / 1000, b[0] / 1000, b[3] / 1000, b[2] / 1000]
     good = lambda b: len(b) == 4 and all(0 <= v <= 1000 for v in b) and b[2] - b[0] > 15 and b[3] - b[1] > 8
@@ -300,17 +398,17 @@ def see(script: dict, paths: list[Path], settings: dict, batch: int = 6) -> dict
             log.warning("  no close-ups for pictures %d-%d (%s)", start + 1, start + batch, str(e)[:100])
             return
         for r in answer.get("pictures", []):
-            n = r.get("label", "").split("_")[-1]
-            if n.isdigit() and start < int(n) <= start + batch:
-                cast = script["scenes"][int(n) - 1]["characters"]
+            n = r.get("label", "")
+            if n in by_name:
+                cast = by_name[n]["characters"]
                 people = []
                 for p in r["people"]:      # the id, however it was written ("tale_1 = ...", or the name)
                     who = next((c for c in cast if c in looks and (c in p["who"] or looks[c].split(":")[0] in p["who"])), None)
                     who = who or (f"other_{len(people)}" if "other" in p["who"].lower() else None)
                     if who and good(p["box_2d"]) and who not in [q["who"] for q in people]:
                         people.append({"who": who, "box": box(p["box_2d"])})
-                out[str(int(n))] = {"people": people,
-                                    "flames": [box(b) for b in r["flames"] if good(b)]}
+                out[n] = {"people": people,
+                          "flames": [box(b) for b in r["flames"] if good(b)]}
 
     with ThreadPoolExecutor(3) as pool:
         list(pool.map(read, range(0, len(paths), batch)))
@@ -547,22 +645,31 @@ def _epic_scenes(script: dict, aud, scene_of: list[int], bounds: list[float], im
     aud.mix_path = soundtrack.mix(aud.mix_path, scenes, bounds, hits, seed, work / "epic_mix.wav", [title] if title else [])
     aud.loudnorm_filter = audio._measure_loudnorm(cfg["paths"]["ffmpeg"], aud.mix_path, cfg["audio"])
     shots, seen_in = [], script.get("seen", {})
-    for i, (image, p) in enumerate(zip(images, pictures)):
+    shown = views(script)
+    when = [bounds[v["scene"] - 1] if v["line"] == 1 else starts[v["scene"] - 1][v["line"] - 1] - 0.25 for v in shown] + [bounds[-1]]
+    for i, (image, p, view) in enumerate(zip(images, pictures, shown)):
         depth = cinema.load_depth(p.with_suffix(".depth.png"), (image.shape[1], image.shape[0]))
-        look = seen_in.get(str(i + 1), {})
+        look = seen_in.get(view["name"]) or (seen_in.get(str(view["scene"]), {}) if view["line"] == 1 else {})
+        said = starts[view["scene"] - 1][view["line"] - 1:][:len(view["lines"])]
         flames = cinema.flame_mask(image, look.get("flames", []), [q["box"] for q in look.get("people", [])])
-        image = cinema.finish(image, scenes[i].get("mood", "peace"))
-        cuts = cinema.plan_cuts(scenes[i], bounds[i], bounds[i + 1], starts[i], look)
-        shots.append(cinema.Scene(image, depth, bounds[i], bounds[i + 1], scenes[i], W, H, 50 + i, hits, cuts, flames))
+        image = cinema.finish(image, view.get("mood", "peace"))
+        cuts = cinema.plan_cuts(view, when[i], when[i + 1], said, look)
+        shots.append(cinema.Scene(image, depth, when[i], when[i + 1], view, W, H, 50 + i, hits, cuts, flames))
+        # as in films: another angle in the same place is a clean cut; a new place or time melts in
+        same = ("place", "time")
+        shots[-1].hard = i > 0 and bool(view.get("place")) and all(view.get(k) == shown[i - 1].get(k) for k in same)
     seen, names = set(), []
     known = {t["id"]: t["name"] for t in script["tale_cast"]}
     for i, s in enumerate(scenes):     # a name when someone is first seen alone or is the one speaking
-        for who in s["characters"]:
+        for who in dict.fromkeys([*s["characters"], *(l["speaker"] for l in s["lines"] if l["speaker"] in known)]):
+            if who not in s["characters"] and i < TITLE_AFTER:
+                continue
             speaks = next((starts[i][j] for j, l in enumerate(s["lines"]) if l["speaker"] == who), None)
             if i >= TITLE_AFTER and who not in seen and (speaks or len(s["characters"]) == 1):
                 seen.add(who)
                 names.append((known[who], speaks or starts[i][0]))
-    cinema.titles(ass, H, W, script["title_ta"], script.get("series_name_ta", ""), title, names, aud.duration)
+    cinema.titles(ass, H, W, script["title_ta"], script.get("series_name_ta", ""), title, names, aud.duration,
+                  script.get("source_name_ta", ""), script.get("author_line_ta", ""))
     return shots
 
 
@@ -606,10 +713,13 @@ def make(folder: Path, settings: dict) -> Path:
         if not bad:
             log.info("  all %d pictures show their scenes", len(pictures))
             break
+        by_name = {p.stem: p for p in pictures}
         for n, why in bad.items():
-            log.info("  scene %d repainted: %s", n, why["issue"][:110])
-            script["scenes"][n - 1]["fix"] = why["fix"]
-            pictures[n - 1].unlink(missing_ok=True)
+            if n not in by_name:
+                continue
+            log.info("  %s repainted: %s", n, why["issue"][:110])
+            script.setdefault("fixes", {})[n] = why["fix"]
+            by_name[n].unlink(missing_ok=True)
         (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
         pictures = paint(script, folder, work, attempt=attempt)
     for p in pictures:   # a tall or square picture would be cropped to a strip: refuse it
@@ -648,7 +758,7 @@ def make(folder: Path, settings: dict) -> Path:
     effects = enabled_effects(cfg["effects"])
     images = [visuals.bake_image(p, cfg, effects, cache) for p in pictures]
     starts = []
-    for i in range(len(images)):
+    for i in range(len(script["scenes"])):
         first = scene_of.index(i)
         starts.append(0.0 if i == 0 else (aud.line_spans[first - 1][1] + aud.line_spans[first][0]) / 2)
     bounds = [*starts, aud.duration]
@@ -672,7 +782,7 @@ def make(folder: Path, settings: dict) -> Path:
         from stories import thumbnail
         from stories.writer import ask
 
-        thumbnail.for_story(folder, script, pictures, lambda sy, us, sc, im: ask(settings, sy, us, sc, im), ff)
+        thumbnail.for_story(folder, script, [p for p, v in zip(pictures, views(script)) if v["line"] == 1], lambda sy, us, sc, im: ask(settings, sy, us, sc, im), ff)
         log.info("  thumbnail: %s", folder / "thumbnail.jpg")
     except Exception as e:  # noqa: BLE001 -- the video is made; the thumbnail can be drawn on the next run
         log.warning("  the thumbnail was not made (%s)", str(e).splitlines()[0][:160])
