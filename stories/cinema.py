@@ -38,6 +38,24 @@ def load_depth(path: Path, size: tuple[int, int], headroom: float = HEADROOM) ->
     return cv2.GaussianBlur(d, (0, 0), 14)
 
 
+def calm(image: np.ndarray, depth: np.ndarray | None) -> np.ndarray | None:
+    """The depth, flattened as far as straight things would bend: a pillar half behind a hand curved as the
+    camera moved (Dec 2026). Halls keep about a third of the depth movement, open country all of it."""
+    if depth is None:
+        return None
+    grey = cv2.resize(cv2.cvtColor(image, cv2.COLOR_RGB2GRAY), (1344, 768))
+    d = cv2.resize(depth, (1344, 768))
+    lines = cv2.createLineSegmentDetector().detect(grey)[0]
+    bent, ramp = 0.0, np.linspace(0, 1, 24)
+    for x0, y0, x1, y1 in (lines[:, 0] if lines is not None else []):
+        long = float(np.hypot(x1 - x0, y1 - y0))
+        if long >= 60:
+            v = d[np.clip((y0 + (y1 - y0) * ramp).astype(int), 0, 767), np.clip((x0 + (x1 - x0) * ramp).astype(int), 0, 1343)]
+            bent += long * max(float(np.abs(v - (v[0] + (v[-1] - v[0]) * ramp)).max()) - .08, 0)
+    mean = float(depth.mean())
+    return mean + (depth - mean) / (1 + bent / 100)
+
+
 GRADES = {   # colour of each mood: (red, green, blue) push in the shadows, the same in the lights, saturation
     "mystery": ((-4, 0, 9), (3, 1, -3), .96), "peace": ((2, 1, -2), (6, 3, -5), 1.05), "tension": ((-3, 1, 5), (4, 0, -4), .94),
     "sorrow": ((-3, 0, 8), (-1, 0, 3), .84), "awe": ((3, 1, 0), (9, 5, -6), 1.08), "wrath": ((7, -2, -3), (9, 1, -7), 1.06),
@@ -294,8 +312,9 @@ class Scene:
 
 
 def titles(ass: Path, H: int, W: int, title: str, series: str, at: tuple[float, float] | None,
-           names: list[tuple[str, float]], end: float, source: str = "", author: str = "") -> None:
-    """Adds the title, the names of people when first seen, and the farewell to the captions file."""
+           names: list[tuple[str, float]], end: float, source: str = "", author: str = "", low: bool = False) -> None:
+    """Adds the title, the names of people when first seen, and the farewell to the captions file.
+    The title stands in the upper part of the picture, or the lower (low) when a face is up there."""
     from shorts.stages.captions import escape, ts
 
     ev = []
@@ -305,12 +324,13 @@ def titles(ass: Path, H: int, W: int, title: str, series: str, at: tuple[float, 
         ev.append(f"Dialogue: 2,{ts(6)},{ts(max(6.0, end - 3.4))},Hook,,0,0,0,,{{{corner}\\fs{int(H * .038)}\\bord3\\alpha&H30&}}{escape(source)}")
     if at:
         a, b = at
-        ev.append(f"Dialogue: 3,{ts(a)},{ts(b)},Hook,,0,0,0,,{{\\an5\\pos({W // 2},{int(H * .46)})\\fs{int(H * .15)}\\bord7\\blur1"
+        y = .62 if low else .20
+        ev.append(f"Dialogue: 3,{ts(a)},{ts(b)},Hook,,0,0,0,,{{\\an5\\pos({W // 2},{int(H * y)})\\fs{int(H * .15)}\\bord7\\blur1"
                   f"\\fad(700,600)\\fscx92\\fscy92\\t(0,{int((b - a) * 1000)},\\fscx104\\fscy104)}}{escape(title)}")
-        ev.append(f"Dialogue: 3,{ts(a + .5)},{ts(b)},Outro,,0,0,0,,{{\\an5\\pos({W // 2},{int(H * .62)})\\fs{int(H * .055)}"
+        ev.append(f"Dialogue: 3,{ts(a + .5)},{ts(b)},Outro,,0,0,0,,{{\\an5\\pos({W // 2},{int(H * (y + .14))})\\fs{int(H * .055)}"
                   f"\\fad(700,600)}}{escape(series)}")
         if author:
-            ev.append(f"Dialogue: 3,{ts(a + .5)},{ts(b)},Hook,,0,0,0,,{{\\an5\\pos({W // 2},{int(H * .73)})\\fs{int(H * .052)}\\bord5"
+            ev.append(f"Dialogue: 3,{ts(a + .5)},{ts(b)},Hook,,0,0,0,,{{\\an5\\pos({W // 2},{int(H * (y + .22))})\\fs{int(H * .052)}\\bord5"
                       f"\\fad(700,600)}}{escape(author)}")
     for name, t in names:
         ev.append(f"Dialogue: 2,{ts(t)},{ts(t + 3.4)},Hook,,0,0,0,,{{\\an1\\move({int(W * .03)},{int(H * .74)},{int(W * .05)},{int(H * .74)},0,500)"

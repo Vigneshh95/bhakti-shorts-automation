@@ -280,3 +280,16 @@ def test_music_follows_the_event_and_stops_at_a_line():
     got = T.by_event(scenes, [0, 10, 20, 30], [[0.5, 5], [10.5, 15], [20.5]])
     assert [(c, round(a, 1), round(b, 1)) for c, _, a, b in got] == [("chase", 0, 14.8), ("none", 14.8, 20), ("curse", 20, 30)]
     assert T.by_event([{"mood": "awe"}], [0, 5], [[0]]) is None       # older scripts keep their moods
+
+
+def test_pillars_stay_straight_and_open_country_keeps_its_depth():
+    import numpy as np
+    from stories import cinema as C
+    depth = np.zeros((768, 1344), np.float32)
+    depth[300:500, :] = 1                                   # someone's arm in front of everything behind it
+    hall = np.full((768, 1344, 3), 40, np.uint8)
+    for x in range(100, 1300, 200):
+        hall[:, x:x + 60] = 200
+    plain = np.full((768, 1344, 3), 40, np.uint8)
+    assert np.ptp(C.calm(hall, depth)) < .5 < np.ptp(C.calm(plain, depth))
+    assert C.calm(hall, None) is None

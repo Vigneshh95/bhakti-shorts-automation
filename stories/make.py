@@ -665,6 +665,7 @@ def _epic_scenes(script: dict, aud, scene_of: list[int], bounds: list[float], im
         flames = cinema.flame_mask(image, look.get("flames", []), [q["box"] for q in look.get("people", [])])
         image = cinema.finish(image, view.get("mood", "peace"))
         cuts = cinema.plan_cuts(view, when[i], when[i + 1], said, look)
+        depth = cinema.calm(image, depth)
         shots.append(cinema.Scene(image, depth, when[i], when[i + 1], view, W, H, 50 + i, hits, cuts, flames))
         # as in films: another angle in the same place is a clean cut; a new place or time melts in
         root = {p["id"]: p.get("of") or p["id"] for p in script.get("places", [])}       # the hall and its other side are one place
@@ -680,8 +681,10 @@ def _epic_scenes(script: dict, aud, scene_of: list[int], bounds: list[float], im
             if i >= TITLE_AFTER and who not in seen and (speaks or len(s["characters"]) == 1):
                 seen.add(who)
                 names.append((known[who], speaks or starts[i][0]))
+    behind = next((v["name"] for v, s in zip(shown, shots) if title and s.start <= title[1] <= s.end), "")
+    faces = [q["box"] for q in script.get("seen", {}).get(behind, {}).get("people", [])]
     cinema.titles(ass, H, W, script["title_ta"], script.get("series_name_ta", ""), title, names, aud.duration,
-                  script.get("source_name_ta", ""), script.get("author_line_ta", ""))
+                  script.get("source_name_ta", ""), script.get("author_line_ta", ""), low=any(b[1] < .42 for b in faces))
     return shots
 
 
