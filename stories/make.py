@@ -264,7 +264,8 @@ SEEN_SCHEMA = {"type": "object", "properties": {"pictures": {"type": "array", "i
     "required": ["label", "people", "flames"], "additionalProperties": False}}},
     "required": ["pictures"], "additionalProperties": False}
 SEEN_SYSTEM = """For each picture give:
-- people: for each cast member named for that picture, their id and box_2d, the box around their HEAD
+- people: for each cast member named for that picture, who = their id exactly as given ("tale_1"), and for
+  up to two other clearly visible people who = "other"; and box_2d, the box around their HEAD
   (hair to chin) as [ymin, xmin, ymax, xmax] in 0-1000. Leave out anyone seen from behind or not found.
 - flames: box_2d of every visible painted FLAME (torches, fire bowls, burning fire). Not glowing light,
   sunsets, gold or red cloth. An empty list when there is no fire."""
@@ -302,8 +303,13 @@ def see(script: dict, paths: list[Path], settings: dict, batch: int = 6) -> dict
             n = r.get("label", "").split("_")[-1]
             if n.isdigit() and start < int(n) <= start + batch:
                 cast = script["scenes"][int(n) - 1]["characters"]
-                out[str(int(n))] = {"people": [{"who": p["who"], "box": box(p["box_2d"])} for p in r["people"]
-                                               if p["who"] in cast and good(p["box_2d"])],
+                people = []
+                for p in r["people"]:      # the id, however it was written ("tale_1 = ...", or the name)
+                    who = next((c for c in cast if c in looks and (c in p["who"] or looks[c].split(":")[0] in p["who"])), None)
+                    who = who or (f"other_{len(people)}" if "other" in p["who"].lower() else None)
+                    if who and good(p["box_2d"]) and who not in [q["who"] for q in people]:
+                        people.append({"who": who, "box": box(p["box_2d"])})
+                out[str(int(n))] = {"people": people,
                                     "flames": [box(b) for b in r["flames"] if good(b)]}
 
     with ThreadPoolExecutor(3) as pool:
