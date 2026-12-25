@@ -332,10 +332,11 @@ describe the person (skin, eyes, age, dress), that comes first. Ancient INDIAN d
 cloth over one shoulder, a turban, a saree; no robe, tunic, leather vest or helmet (they look Egyptian, Roman or modern).
 Nameless people who appear together in several scenes (robbers, soldiers) are ONE cast member of kind
 "group" (it never speaks), with each person's look.
-thumb_pictures: three different ideas for the thumbnail, photographed like a film still: ONE very large
-human face with a true strong feeling on the right half, ONE detail that seems impossible (a god who
-is afraid, a tiny insect that brought a terrible punishment), dark empty space on the left for the
-words. True to the episode, no blood, no writing. characters: the cast ids seen in it.
+thumb_pictures: three different ideas for the thumbnail, photographed like a film still: ONE or TWO very large
+human faces (two: face to face, left and right, one attacking, one stunned) with a true strong feeling, crowns and hair
+whole, ONE detail that seems impossible (light bursting from a pointing fingertip, a god who is afraid), behind them one
+blazing colour that fits the story (fire, a red storm sky, golden light). The lowest fifth calm and dark, for the words. True to the
+episode, no blood, no writing. characters: the cast ids seen in it.
 hero: the cast id of the divine or central figure who looks most striking (for the thumbnail).
 series_name: "secret" if the story reveals a hidden cause, curse or secret (இதிகாச ரகசியங்கள்),
 else "untold" (சொல்லப்படாத இதிகாசம்).

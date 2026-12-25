@@ -68,7 +68,7 @@ def test_epic_thumbnail_is_one_picture_and_few_words():
     from stories import thumbnail as T
 
     script = {"series": "epics", "scenes": [{"characters": ["tale_1"], "lines": []}, {"characters": [], "lines": []}]}
-    good = {"scene": 1, "box": [0, 0, 1, 1], "side": "left", "line1": "யமனுக்கே", "line2": "சாபமா?"}
+    good = {"scene": 1, "box": [0, 0, 1, 1], "line1": "யமனுக்கே", "line2": "சாபமா?"}
     assert T.check(good, script) == []
     assert T.check({**good, "scene": 2}, script)                      # nobody in the picture
     assert T.check({**good, "line1": "ஒரு நாள் ஒரு ஊர்"}, script)       # too many words

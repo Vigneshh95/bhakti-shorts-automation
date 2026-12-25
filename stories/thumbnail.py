@@ -54,25 +54,23 @@ EPIC_CHARS = 12
 EPIC_DESIGN_SYSTEM = """You design YouTube thumbnails for a Tamil series that tells the little-known stories of
 the Mahabharata and the Ramayana. A viewer decides in one second whether to click, so the picture
 must show one large real-looking face and one thing that seems impossible. You are shown the numbered
-pictures of one story and its script. A badge naming the epic is added at the top on the words' side. Choose ONE picture and very few words that make a viewer need to know more:
+pictures of one story and its script. A bright band naming the epic is added above the picture, the words
+stand in one line across its foot. Choose ONE picture and very few words that make a viewer need to know more:
 - scene: the picture with the strongest drama on clearly visible faces: a confrontation of two
   people (a curse, an accusation, shock) if there is one, else one powerful face.
 - box: the part to show, as fractions of its width and height (left, top, right, bottom): faces
-  large and whole, hands that point kept in, empty floor and sky cut away.
-- side: "left" or "right": the side of that part where the words cover no face and no pointing hand.
-- split: true when a hand or object lies at mid height on the words' side: line1 then stands above it
-  and line2 below it, and it stays visible.
+  large and whole with crown or hair, hands that point kept in, empty floor and sky cut away. The
+  lowest fifth is covered by the words: no face and no pointing hand there.
 - line1 and line2: the hook, in Tamil, TWO TO FOUR WORDS IN ALL, each line at most {n} letters
   counting spaces, e.g. "யமனுக்கே" / "சாபமா?". True to the story, answered by the episode, and never
   giving the answer away.
 Tamil script only: no English letters, digits, emoji or quotation marks."""
-BADGE = {"mahabharata": "மகாபாரதத்தில் நடந்த உண்மைக் கதை", "ramayana": "ராமாயணத்தில் நடந்த உண்மைக் கதை"}
+BADGE = {"mahabharata": "மகாபாரத உண்மைக் கதை", "ramayana": "ராமாயண உண்மைக் கதை"}     # the first word is red
 EPIC_SCHEMA = {
     "type": "object",
     "properties": {"scene": {"type": "integer"}, "box": {"type": "array", "items": {"type": "number"}},
-                   "side": {"type": "string", "enum": ["left", "right"]},
-                   "line1": {"type": "string"}, "line2": {"type": "string"}, "split": {"type": "boolean"}},
-    "required": ["scene", "box", "side", "line1", "line2", "split"], "additionalProperties": False,
+                   "line1": {"type": "string"}, "line2": {"type": "string"}},
+    "required": ["scene", "box", "line1", "line2"], "additionalProperties": False,
 }
 DESIGN_SCHEMA = {
     "type": "object",
@@ -187,8 +185,8 @@ def for_story(folder: Path, script: dict, pictures: list[Path], ask, ffmpeg: Pat
     d = script["thumbnail"]
     if script.get("series") == "epics":
         own = folder / "pictures" / f"{d.get('picture', '')}.png"
-        return make_epic(folder / "thumbnail.jpg", own if own.exists() else pictures[d["scene"] - 1], tuple(d["box"]), d["side"],
-                         d["line1"], d["line2"], ffmpeg, d.get("badge") or BADGE.get(script.get("epic"), ""), bool(d.get("split")))
+        return make_epic(folder / "thumbnail.jpg", own if own.exists() else pictures[d["scene"] - 1], tuple(d["box"]),
+                         d["line1"], d["line2"], ffmpeg, d.get("badge") or BADGE.get(script.get("epic"), ""))
     return make(folder / "thumbnail.jpg", (pictures[d["story_scene"] - 1], tuple(d["story_box"])),
                 (pictures[d["murugan_scene"] - 1], tuple(d["murugan_box"])), d["line1"], d["line2"], d["question"], ffmpeg)
 
@@ -286,25 +284,27 @@ Dialogue: 2,0:00:00.00,0:00:10.00,Ask,,0,0,0,,{{\\pos({SIZE[0] // 2},{top_h + BA
     return out
 
 
-def make_epic(out: Path, picture: Path, box: tuple, side: str, line1: str, line2: str, ffmpeg: Path, badge: str = "", split: bool = False) -> Path:
-    """One picture over the whole thumbnail, the words large on its calm side, clear of the corner at
-    the lower right where YouTube puts the length of the video."""
+def make_epic(out: Path, picture: Path, box: tuple, line1: str, line2: str, ffmpeg: Path, badge: str = "") -> Path:
+    """A bright yellow band with the epic's name (red and black), one picture with large faces, the words
+    across its foot (white and yellow): the layout the owner chose in Canva (25 Dec 2026). The band stands
+    above the picture, never on it: it hid Yama's crown and he looked like anybody."""
     W, H = SIZE
-    im = ImageEnhance.Contrast(ImageEnhance.Color(_crop(picture, box, SIZE)).enhance(1.15)).enhance(1.06)
-    ramp = Image.new("L", (W, 1))                  # the words' side a little darker
-    ramp.putdata([int(105 * max(0.0, 1 - (x if side == "left" else W - x) / (W * 0.6))) for x in range(W)])
-    im = _finish(Image.composite(Image.new("RGB", SIZE, "black"), im, ramp.resize(SIZE)))
+    band = 128 if badge else 0
+    im = ImageEnhance.Contrast(ImageEnhance.Color(_crop(picture, box, (W, H - band))).enhance(1.3)).enhance(1.12)
+    canvas = Image.new("RGB", SIZE, "black")
+    canvas.paste(_finish(im), (0, band))
+    foot = Image.new("L", (1, H))                 # dark under the words, fading out above them
+    foot.putdata([int(205 * min(1.0, max(0.0, (y - (H - 215)) / 80))) for y in range(H)])
+    canvas = Image.composite(Image.new("RGB", SIZE, "black"), canvas, foot.resize(SIZE))
+    draw = ImageDraw.Draw(canvas)
+    if badge:
+        draw.rectangle([0, 0, W, band - 11], fill=(255, 230, 0))
+        draw.rectangle([0, band - 10, W, band - 1], fill=(224, 0, 18))
     work = out.parent
     base, ass = work / "thumbnail_base.png", work / "thumbnail.ass"
-    im.save(base)
-    x, at = (44, 1) if side == "left" else (W - 44, 3)
-    one, two = _fit(line1, 176, 9), _fit(line2, 215, 7)
-    y2 = H - (40 if side == "left" else 100)
-    y1 = y2 - int(two * 1.02)
-    if split:       # one line above and one below what lies in the middle of the words' side (a pointing hand)
-        y1 = 130 + int(one * 1.35)
-    # the source, white on red: "மகாபாரதத்தில் நடந்த உண்மைக் கதை" (a story told as true IN the epic)
-    tag = f"Dialogue: 2,0:00:00.00,0:00:10.00,Tag,,0,0,0,,{{\\pos({x + (16 if side == 'left' else -16)},44)}}{badge}\n" if badge else ""
+    canvas.save(base)
+    size = _fit(f"{line1} {line2}", 236, 15)
+    epic, _, rest = badge.partition(" ")
     ass.write_text(f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -313,16 +313,14 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: One,Mukta Malar ExtraBold,{one},&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,9,5,{at},0,0,0,1
-Style: Two,Mukta Malar ExtraBold,{two},&H0000DCFF,&H0000DCFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,10,5,{at},0,0,0,1
-
-Style: Tag,Mukta Malar ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H001414C8,&H001414C8,-1,0,0,0,100,100,0,0,3,16,0,{9 if side == "right" else 7},0,0,0,1
+Style: Words,Mukta Malar ExtraBold,{size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,8,4,5,0,0,0,1
+Style: Epic,Mukta Malar ExtraBold,{_fit(badge, 158, 21)},&H00111111,&H00111111,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:10.00,One,,0,0,0,,{{\\pos({x},{y1})}}{line1}
-Dialogue: 1,0:00:00.00,0:00:10.00,Two,,0,0,0,,{{\\pos({x},{y2})}}{line2}
-{tag}""", encoding="utf-8")
+Dialogue: 0,0:00:00.00,0:00:10.00,Words,,0,0,0,,{{\\pos({W // 2},{H - 82})}}{line1} {{\\c&H0000E6FF&}}{line2}
+Dialogue: 1,0:00:00.00,0:00:10.00,Epic,,0,0,0,,{{\\pos({W // 2},{band // 2 - 1})\\c&H000F00D0&}}{epic} {{\\c&H00111111&}}{rest}
+""", encoding="utf-8")
     fonts = (ROOT / "assets" / "fonts").relative_to(ROOT).as_posix()
     subprocess.run([str(ffmpeg), "-y", "-loglevel", "error", "-loop", "1", "-t", "1", "-i", str(base.relative_to(ROOT)), "-vf",
                     f"ass={ass.relative_to(ROOT).as_posix()}:fontsdir={fonts}", "-frames:v", "1", "-q:v", "2",

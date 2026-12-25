@@ -135,7 +135,7 @@ def _cast_scene_prompt(scene: dict, looks: dict[str, str], script: dict) -> str:
 
 
 PHOTO = ("Photorealistic live-action film still, 85mm lens, f/2, real skin with pores and fine wrinkles, real cotton and aged "
-         "metal, hard warm key light from one side, cool rim light, dark uncluttered background, 16:9.")
+         "metal, bright warm key light on the faces, cool rim light, blazing saturated background, high contrast, razor sharp, 16:9.")
 TIMES = {"dawn": "at first dawn, soft pink and gold light, thin mist", "afternoon": "in warm low late-afternoon sunlight, long shadows", "morning": "in clear golden morning light",
          "day": "in full warm daylight", "dusk": "at dusk, a deep red and orange sky, long shadows",
          "night": "at night, blue moonlight, stars, deep shadows", "firelight": "lit by the flames of torches and fire bowls, dark above"}
