@@ -214,7 +214,7 @@ def _paint_cast(script: dict, seeds: dict[str, int], folder: Path, work: Path, t
             "variants": int(script.get("variants", 1))}
     code = CAST_RUNNER.read_text(encoding="utf-8").replace("JOBS = {}", "JOBS = " + repr(jobs), 1)
     log.info("  painting %d portrait(s), %d empty place(s) and %d picture(s) on your Kaggle GPUs…", len(sheets), len(plates), len(scenes))
-    dest = kaggle_talk.run_kernel("story-pictures", code, work, timeout_min, doing="painting")
+    dest = kaggle_talk.run_kernel("epic-pictures", code, work, timeout_min, doing="painting")
     if not (dest / "pictures.zip").exists():
         raise RuntimeError(f"The Kaggle picture run finished without pictures: {kaggle_talk._tail(dest)}")
     with zipfile.ZipFile(dest / "pictures.zip") as z:
