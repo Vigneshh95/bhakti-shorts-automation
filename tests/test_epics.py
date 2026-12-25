@@ -323,3 +323,13 @@ def test_the_best_judged_epic_thumbnail_is_kept(tmp_path, monkeypatch):
             raise RuntimeError("no quota")
         return ask(system, *a)
     assert T._best_epic(tmp_path, script, ideas, silent, Path("ffmpeg"))["picture"] == "thumb_a"
+
+
+def test_a_black_strip_at_the_foot_of_a_thumbnail_picture_is_cut_off():
+    from PIL import Image
+    from stories import thumbnail as T
+
+    im = Image.new("RGB", (1280, 720), "orange")
+    assert T._without_black_foot(im).size == (1280, 720)
+    im.paste("black", (0, 600, 1280, 720))
+    assert 570 <= T._without_black_foot(im).height <= 600

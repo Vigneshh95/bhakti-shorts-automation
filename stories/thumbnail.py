@@ -334,48 +334,100 @@ Dialogue: 2,0:00:00.00,0:00:10.00,Ask,,0,0,0,,{{\\pos({SIZE[0] // 2},{top_h + BA
     return out
 
 
-def make_epic(out: Path, picture: Path, box: tuple, line1: str, line2: str, ffmpeg: Path, badge: str = "") -> Path:
-    """A bright yellow band with the epic's name (red and black), one picture with large faces, the words
-    across its foot (white and yellow): the layout the owner chose in Canva (25 Dec 2026). The band stands
-    above the picture, never on it: it hid Yama's crown and he looked like anybody."""
-    W, H = SIZE
-    band = 128 if badge else 0
-    im = ImageEnhance.Contrast(ImageEnhance.Color(_crop(picture, box, (W, H - band))).enhance(1.3)).enhance(1.12)
-    canvas = Image.new("RGB", SIZE, "black")
-    canvas.paste(_finish(im), (0, band))
-    # one smooth fade under the words: flat dark strips showed their edges and looked unprofessional (owner, Dec 2026)
-    f = [min(1.0, max(0.0, (y - H / 2) / (H * 0.36))) for y in range(H)]
-    foot = Image.new("L", (1, H))
-    foot.putdata([int(237 * v ** 3 * (v * (6 * v - 15) + 10)) for v in f])
-    canvas = Image.composite(Image.new("RGB", SIZE, "black"), canvas, foot.resize(SIZE))
-    draw = ImageDraw.Draw(canvas)
-    if badge:
-        draw.rectangle([0, 0, W, band - 11], fill=(255, 230, 0))
-        draw.rectangle([0, band - 10, W, band - 1], fill=(224, 0, 18))
-    work = out.parent
-    base, ass = work / "thumbnail_base.png", work / "thumbnail.ass"
-    canvas.save(base)
-    size = _fit(f"{line1} {line2}", 222, 15)
-    epic, _, rest = badge.partition(" ")
+def _letters(text: str, size: int, work: Path, ffmpeg: Path) -> Image.Image:
+    """One line of Tamil as a mask, cut to its width (libass joins the letters correctly on every machine)."""
+    ass, png = work / "thumbnail.ass", work / "thumbnail_letters.png"
     ass.write_text(f"""[Script Info]
 ScriptType: v4.00+
-PlayResX: {W}
-PlayResY: {H}
+PlayResX: 2400
+PlayResY: 400
 WrapStyle: 2
 YCbCr Matrix: None
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Words,Mukta Malar ExtraBold,{size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,8,4,5,0,0,0,1
-Style: Epic,Mukta Malar ExtraBold,{_fit(badge, 148, 21)},&H00111111,&H00111111,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: W,Mukta Malar ExtraBold,{size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:10.00,Words,,0,0,0,,{{\\pos({W // 2},{H - 102})}}{line1} {{\\c&H0000E6FF&}}{line2}
-Dialogue: 1,0:00:00.00,0:00:10.00,Epic,,0,0,0,,{{\\pos({W // 2},{band // 2 - 7})\\c&H000F00D0&}}{epic} {{\\c&H00111111&}}{rest}
+Dialogue: 0,0:00:00.00,0:00:10.00,W,,0,0,0,,{{\\pos(1200,200)}}{text}
 """, encoding="utf-8")
     fonts = (ROOT / "assets" / "fonts").relative_to(ROOT).as_posix()
-    subprocess.run([str(ffmpeg), "-y", "-loglevel", "error", "-loop", "1", "-t", "1", "-i", str(base.relative_to(ROOT)), "-vf",
-                    f"format=gbrp,ass={ass.relative_to(ROOT).as_posix()}:fontsdir={fonts}", "-frames:v", "1", "-q:v", "2",
-                    str(out.relative_to(ROOT))], check=True, cwd=ROOT)
+    subprocess.run([str(ffmpeg), "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=black:s=2400x400:d=1", "-vf",
+                    f"format=gbrp,ass={ass.relative_to(ROOT).as_posix()}:fontsdir={fonts}", "-frames:v", "1",
+                    str(png.relative_to(ROOT))], check=True, cwd=ROOT)
+    mask = Image.open(png).convert("L")
+    left, _, right, _ = mask.getbbox()
+    mask = mask.crop((left, 0, right, mask.height))        # full height, so that words side by side share one line
+    png.unlink(missing_ok=True)
+    return mask
+
+
+def _write(canvas: Image.Image, parts: list[tuple[str, tuple, tuple]], middle: int, width: int, height: int,
+           outline: int, edge: tuple, work: Path, ffmpeg: Path) -> None:
+    """Words side by side, centred, as large as width and height allow. Each has its colour at the top and at
+    the foot of the letters; a thick outline and a close shadow make them readable on any picture, so that
+    no dark layer is ever laid over the faces."""
+    masks = [_letters(p[0], 240, work, ffmpeg) for p in parts]
+    ink = [m.getbbox() for m in masks]
+    masks = [m.crop((0, min(b[1] for b in ink), m.width, max(b[3] for b in ink))) for m in masks]
+    gap = 62
+    scale = min(width / (sum(m.width for m in masks) + gap * (len(masks) - 1)), height / max(m.height for m in masks))
+    x = (SIZE[0] - scale * (sum(m.width for m in masks) + gap * (len(masks) - 1))) / 2
+    tall = max(m.height for m in masks) * scale
+    whole, fill = Image.new("L", SIZE), Image.new("RGB", SIZE)
+    for m, (_, top, foot) in zip(masks, parts):
+        m = m.resize((round(m.width * scale), round(m.height * scale)), Image.LANCZOS)
+        ramp = Image.new("RGB", (1, m.height))
+        ramp.putdata([tuple(round(a + (b - a) * y / m.height) for a, b in zip(top, foot)) for y in range(m.height)])
+        at = (round(x), round(middle - tall / 2))
+        fill.paste(ramp.resize(m.size), at)
+        whole.paste(m, at)
+        x += m.width + gap * scale
+    if outline:
+        # drawn at twice the size and round, so the outline has no corners
+        big = whole.resize((SIZE[0] * 2, SIZE[1] * 2), Image.LANCZOS).filter(ImageFilter.GaussianBlur(outline * 0.9))
+        border = big.point([min(255, max(0, (v - 8) * 14)) for v in range(256)]).resize(SIZE, Image.LANCZOS)
+        shadow = Image.new("L", SIZE)
+        shadow.paste(border.filter(ImageFilter.GaussianBlur(5)), (0, 5))
+        canvas.paste((0, 0, 0), (0, 0), shadow.point([int(v * 0.75) for v in range(256)]))
+        canvas.paste(edge, (0, 0), border)
+    canvas.paste(fill, (0, 0), whole)
+
+
+def _without_black_foot(im: Image.Image) -> Image.Image:
+    """The picture without a black strip along its foot (a painter leaves one when asked for room for words)."""
+    rows = list(im.convert("L").resize((1, im.height), Image.BOX).getdata())
+    end = im.height
+    while end > im.height * 0.6 and rows[end - 1] < 14:
+        end -= 1
+    return im if end > im.height * 0.97 else im.crop((0, 0, im.width, end - int(im.height * 0.02)))
+
+
+def make_epic(out: Path, picture: Path, box: tuple, line1: str, line2: str, ffmpeg: Path, badge: str = "") -> Path:
+    """A crimson band with the epic's name in gold and white, one bright picture with large faces, the words
+    across its foot. Nothing dark is laid over the picture: the owner wants the faces and the words both seen
+    (25 Dec 2026). The band stands above the picture, never on it: it hid Yama's crown."""
+    W, H = SIZE
+    band = 116 if badge else 0
+    work = out.parent
+    clean = work / "thumbnail_base.png"
+    _without_black_foot(Image.open(picture).convert("RGB")).save(clean)
+    im = _crop(clean, box, (W, H - band))
+    im = ImageEnhance.Contrast(ImageEnhance.Color(ImageEnhance.Brightness(im).enhance(1.14)).enhance(1.08)).enhance(0.97)
+    canvas = Image.new("RGB", SIZE, "black")
+    canvas.paste(_finish(im), (0, band))
+    if badge:
+        ramp = Image.new("RGB", (1, band))
+        ramp.putdata([tuple(round(a + (b - a) * y / band) for a, b in zip((196, 8, 22), (112, 0, 14))) for y in range(band)])
+        canvas.paste(ramp.resize((W, band)), (0, 0))
+        ImageDraw.Draw(canvas).rectangle([0, band - 7, W, band - 1], fill=(255, 200, 40))
+        epic, _, rest = badge.partition(" ")
+        _write(canvas, [(epic, (255, 246, 130), (255, 186, 0)), (rest, (255, 255, 255), (255, 255, 255))],
+               (band - 7) // 2, 1180, 84, 5, (60, 0, 6), work, ffmpeg)
+    _write(canvas, [(line1, (255, 255, 255), (255, 255, 255)), (line2, (255, 246, 90), (255, 190, 0))],
+           H - 84, 1210, 148, 11, (0, 0, 0), work, ffmpeg)
+    canvas.save(out, quality=95, subsampling=0)
     return out
+
+
