@@ -129,14 +129,23 @@ The owner watched version 2 and stopped at 3:30. What was wrong, and what holds 
   `check_v3.py`, `mix_v3.py` (music levels by section), `build_v3.py`, `rev_v3.py` (loudness and frames).
 
 ## Thumbnail (owner's rules, 25 Dec 2026)
-- Crimson band across the top, the epic's name in gold and "உண்மைக் கதை" in white; the picture starts below it, crowns whole.
+- Band across the top in the colours of the story's theme (below; crimson for fire), the epic's name in the theme's colour and "உண்மைக் கதை" in white; the picture starts below it, crowns whole.
 - One or two very large, realistic faces with a strong feeling, one impossible detail, a blazing background.
 - Two to four words across the foot, white and gold with a thick black outline. NOTHING dark over the picture (no strip, box or fade): faces, hands and words must all be seen.
-- Every thumbnail is judged large and at phone size (`thumbnail.review`); the judge is lenient, so also look at it yourself.
+- The theme changes with the story, the layout never does: `thumb_theme` is one of `thumbnail.THEMES` (fire, storm, moon, palace, forest, divine, drought): light and
+  background for the painter, colours of band and words. The background is the place where these people are in that moment (no palace behind a hermit).
+- Title and thumbnail are one offer: the writer gives five `offers` (title + 2-4 words + picture + the scene that keeps the promise); the words are the blow,
+  the title says who, where or why, never the same thought twice (`same_thought`). First part at most 60 letters, surprising words first, no false promise.
+- `thumbnail.compare`: a strict viewer sees all drafts side by side with the approved one (`assets/epic_thumbnail_standard.jpg` = 7). The answers cap the number
+  (`points`): not true = 2, would not tap = 6. The old judge scored one picture alone and gave a plain one 9; this one gave it 2. Still look yourself.
+- Say "ancient India, long hair, hand-draped cloth" and "small brass oil lamps": otherwise a photo-like king gets a modern haircut and electric bulbs.
 - An important episode may be finished in Canva; the automatic one uses the same layout.
 
 ## Painting for free (25 Dec 2026)
 - `stories/cloud_paint.py` paints with the same FLUX.2 Klein on Cloudflare (keys in .env), seconds per picture, about 80 a day;
   it renews at 05:30 IST. Kaggle paints only what is left over. Paint two or three versions of each picture and choose.
 - Two people in one picture swap looks: say first who stands left and right and what each wears ("no beard", "no ornaments").
+- A small fault (a beard, a pendant, a face) is repaired alone: cut out the square, ask for "the same picture, the only change: ...", paste it back
+  softly (`.cache/cf_patch.py jobs.json`). The rest of the picture and the person stay the same; much better than painting it all again.
+- Look for modern things too: sawn timber, a hand saw, a carrier bag had slipped through.
 - A thing that is wrong in the empty place's picture (a book for palm leaves) comes back in every scene painted from it.

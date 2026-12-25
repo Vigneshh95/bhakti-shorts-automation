@@ -135,8 +135,8 @@ def _cast_scene_prompt(scene: dict, looks: dict[str, str], script: dict) -> str:
     return f"{scene['picture'].strip()}{people}{place}{fix} {script['style'] if who else script['style_scenery']}"
 
 
-PHOTO = ("Photorealistic live-action film still, 85mm lens, f/2, real skin with pores and fine wrinkles, real cotton and aged "
-         "metal, bright warm key light on the faces, cool rim light, blazing saturated background, high contrast, razor sharp, 16:9.")
+PHOTO = ("Photorealistic live-action film still set in ancient India, long hair and hand-draped cloth, 85mm lens, f/2, real skin with pores and fine wrinkles, real cotton and aged "
+         "metal, bright faces, strong rim light, saturated colours, high contrast, razor sharp, 16:9.")
 TIMES = {"dawn": "at first dawn, soft pink and gold light, thin mist", "afternoon": "in warm low late-afternoon sunlight, long shadows", "morning": "in clear golden morning light",
          "day": "in full warm daylight", "dusk": "at dusk, a deep red and orange sky, long shadows",
          "night": "at night, blue moonlight, stars, deep shadows", "firelight": "lit by the flames of torches and fire bowls, dark above"}
@@ -201,10 +201,11 @@ def _paint_cast(script: dict, seeds: dict[str, int], folder: Path, work: Path, t
                "seed": seeds[s["name"]]} for s in views(script) if s["name"] in seeds]
     plates, painted = _plates(script, [v for v in views(script) if v["name"] in seeds], folder)
     # the thumbnail's own pictures (thumb_a.png ...): like a photograph, not like the paintings
+    from stories import thumbnail
     for k, t in enumerate(script.get("thumb_pictures") or []):
         if not (folder / "pictures" / f"{t['name']}.png").exists():
             who = "".join(f" The person in image {i} is {looks[c]}: the same person as a real living human being." for i, c in enumerate(t["characters"], 1))
-            scenes.append({"name": t["name"], "prompt": f"{PHOTO} {t['picture'].strip()}{who}", "cast": t["characters"], "place": "", "seed": 900 + k})
+            scenes.append({"name": t["name"], "prompt": f"{PHOTO} {t['picture'].strip()}{who} Light and background: {thumbnail.theme(script)['light']}.", "cast": t["characters"], "place": "", "seed": 900 + k})
     needed = sorted({c for s in scenes for c in s["cast"]})
     sheets = [{"id": c, "from": _small(cast / f"{c}.from.png"), "prompt":
                ("The same person as in image 1, same face. " if (cast / f"{c}.from.png").exists() else "")

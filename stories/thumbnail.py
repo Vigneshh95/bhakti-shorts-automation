@@ -51,6 +51,39 @@ Choose what makes a viewer stop and click:
 Tamil script only in the three texts: no English letters, digits, emoji or quotation marks."""
 # The epics series: ONE strong picture and two to four words (Dec 2026: simple designs read best on a phone).
 EPIC_CHARS = 12
+# The story chooses its theme (owner, 25 Dec 2026): the light and colours of its own place and feeling. The layout
+# never changes, so the series is known at a glance; the band, its line and the second word take the theme's colours.
+# light: for the painter. band: top and foot of the band. line: under the band. word: the coloured letters, top and
+# foot. edge: around the letters on the band.
+THEMES = {
+    "fire": {"for": "a curse, wrath, revenge, a sacrifice, the court of Yama",
+             "light": "roaring orange flames and flying sparks fill the background, hot firelight on the faces",
+             "band": ((196, 8, 22), (112, 0, 14)), "line": (255, 200, 40), "word": ((255, 246, 90), (255, 190, 0)), "edge": (60, 0, 6)},
+    "storm": {"for": "the sea, rain, a flood, anger of the elements, a leap or a battle under a stormy sky",
+              "light": "a storm fills the background: towering blue-green waves or black-blue clouds split by white lightning, cold blue rim light, warm light on the faces",
+              "band": ((0, 84, 140), (0, 34, 78)), "line": (90, 225, 255), "word": ((190, 250, 255), (40, 205, 255)), "edge": (0, 18, 44)},
+    "moon": {"for": "night, grief, a secret, a ghost, death, waiting",
+             "light": "a huge full moon and deep violet-blue night behind them, silver rim light, soft clear light on the faces",
+             "band": ((78, 44, 150), (34, 14, 84)), "line": (205, 190, 255), "word": ((255, 250, 205), (255, 214, 96)), "edge": (18, 6, 50)},
+    "palace": {"for": "a king, a court, a wedding, wealth, a test of a giver, a wonder made of gold",
+               "light": "a golden palace hall glows behind them, carved golden pillars, rows of small brass oil lamps with tiny flames, rich warm golden light on the faces",
+               "band": ((132, 20, 84), (72, 4, 48)), "line": (255, 205, 60), "word": ((255, 244, 130), (255, 180, 0)), "edge": (44, 0, 28)},
+    "forest": {"for": "a hermitage, animals, a demon of the woods, exile, a hunt",
+               "light": "a vast ancient forest behind them, green depths, strong shafts of golden sunlight through mist, clear warm light on the faces",
+               "band": ((0, 106, 58), (0, 50, 30)), "line": (190, 240, 70), "word": ((250, 255, 130), (190, 232, 20)), "edge": (0, 28, 14)},
+    "divine": {"for": "a god appears, a blessing, heaven, forgiveness, a miracle",
+               "light": "the sky opens behind them into blazing white-gold heavenly light over bright clouds, golden rim light, clear soft light on the faces",
+               "band": ((190, 74, 0), (124, 36, 0)), "line": (255, 236, 150), "word": ((255, 250, 180), (255, 208, 50)), "edge": (66, 20, 0)},
+    "drought": {"for": "hunger, drought, a dying land, a desert, thirst, a penance under the sun",
+                "light": "cracked dry earth under a burning copper sky and a giant white sun behind them, dust in the air, hard warm light on the faces",
+                "band": ((126, 60, 20), (70, 28, 6)), "line": (255, 186, 90), "word": ((255, 240, 150), (255, 170, 40)), "edge": (40, 14, 0)},
+}
+
+
+def theme(script: dict) -> dict:
+    return THEMES.get(script.get("thumb_theme"), THEMES["fire"])
+
+
 EPIC_DESIGN_SYSTEM = """You design YouTube thumbnails for a Tamil series that tells the little-known stories of
 the Mahabharata and the Ramayana. A viewer decides in one second whether to click, so the picture
 must show one large real-looking face and one thing that seems impossible. You are shown the numbered
@@ -72,16 +105,49 @@ EPIC_SCHEMA = {
                    "line1": {"type": "string"}, "line2": {"type": "string"}},
     "required": ["scene", "box", "line1", "line2"], "additionalProperties": False,
 }
-REVIEW_SYSTEM = """You are the strict art director of a large YouTube channel. You see one finished thumbnail of a
-Tamil series on the Mahabharata and the Ramayana, first large, then as small as on a phone. Judge what you SEE.
-- faults: every visible fault, each in a few words: a face or hand that is deformed (count the fingers), uneven eyes, a face, crown
-  or pointing hand cut off or covered by words, words hard to read at phone size, Tamil letters broken or cut off, a visible
-  edge, strip or box behind the words, anything modern, a dull or empty picture, faces too small. An empty list if there are none.
-- score: 1 to 10: would a Tamil viewer stop scrolling for it? 8 = as strong as the best film posters; 5 = ordinary."""
-REVIEW_SCHEMA = {
+# Every story is offered with several titles, each with its own thumbnail words (stories/epics.py, "offers").
+# FRAME chooses the crop for each; COMPARE is the viewer who decides. YouTube's own advice: true to the video, simple,
+# large, the important words of the title first; the words in the picture and the title each say a different half.
+FRAME_SYSTEM = """You frame YouTube thumbnails for a Tamil series on the Mahabharata and the Ramayana. You see numbered
+pictures. A band naming the epic is added above the picture, the words stand in one line across its foot. For EVERY
+picture give box: the part to show, as fractions of its width and height (left, top, right, bottom): faces as large as
+possible and whole with crown or hair, hands and the impossible detail kept in, empty floor and sky cut away. The lowest
+fifth is covered by the words: no eyes, mouth or pointing hand there."""
+FRAME_SCHEMA = {
     "type": "object",
-    "properties": {"faults": {"type": "array", "items": {"type": "string"}}, "score": {"type": "integer"}},
-    "required": ["faults", "score"], "additionalProperties": False,
+    "properties": {"pictures": {"type": "array", "items": {
+        "type": "object", "properties": {"number": {"type": "integer"}, "box": {"type": "array", "items": {"type": "number"}}},
+        "required": ["number", "box"], "additionalProperties": False}}},
+    "required": ["pictures"], "additionalProperties": False,
+}
+STANDARD = ROOT / "assets" / "epic_thumbnail_standard.jpg"      # the owner approved this one; it counts as 7
+COMPARE_SYSTEM = """You are a Tamil viewer, 15 to 80, scrolling YouTube on a phone, tired of cheap clickbait. You owe this
+channel nothing, and most videos you scroll past. You see several drafts for ONE video, each large and at phone size, with
+the title that stands under it, and one picture called STANDARD from the same channel: the STANDARD is worth exactly 7.
+Drafts may share one picture, or the STANDARD's: that is no fault, judge the words and the title then.
+For every draft, looking at the picture first and then the title, answer honestly:
+- first_second: what you understand and feel in the first second, in a few words;
+- click: would you really stop and tap this instead of the next video? Usually no.
+- clear: at phone size, are the faces, their feeling and every word understood at once?
+- adds: does the title tell something NEW beside the words in the picture (not the same thought twice), so that together
+  they open one question?
+- true: is everything the picture, words and title promise really told in the STORY below? A promise the story does not keep = false.
+- fits: do the background, light and colours belong to this story and to these people, dressed as they are?
+- faults: every visible fault in a few words: a deformed face or hand (count the fingers), uneven eyes, a face, crown or
+  pointing hand cut off or covered, words hard to read, broken Tamil, anything modern, dull or empty, faces too small.
+- score 1 to 10 measured against the STANDARD: 7 = just as strong, 5 = ordinary, 3 = I scroll past. Two drafts never get
+  the same score. Give 8 or more only if you would choose it over the STANDARD.
+best: the number of the draft you would tap first."""
+COMPARE_SCHEMA = {
+    "type": "object",
+    "properties": {"drafts": {"type": "array", "items": {
+        "type": "object",
+        "properties": {"number": {"type": "integer"}, "first_second": {"type": "string"},
+                       **{k: {"type": "boolean"} for k in ("click", "clear", "adds", "true", "fits")},
+                       "faults": {"type": "array", "items": {"type": "string"}}, "score": {"type": "number"}},
+        "required": ["number", "first_second", "click", "clear", "adds", "true", "fits", "faults", "score"], "additionalProperties": False}},
+        "best": {"type": "integer"}},
+    "required": ["drafts", "best"], "additionalProperties": False,
 }
 DESIGN_SCHEMA = {
     "type": "object",
@@ -177,47 +243,87 @@ def design(script: dict, pictures: list[Path], ask) -> dict:
     raise RuntimeError("no usable thumbnail design: " + "; ".join(problems))
 
 
-def review(path: Path, ask) -> tuple[int, list[str]]:
-    """(score, faults) of a finished thumbnail, seen large and at phone size."""
-    im, images = Image.open(path).convert("RGB"), []
-    for label, size in (("large", SIZE), ("phone size", (336, 189))):
+def same_thought(title: str, words: str) -> bool:
+    """The title says the thumbnail's words again: more than half of them stand in it (Tamil endings vary, so
+    the beginnings of the words are compared)."""
+    stems = [w[:4] for w in re.findall(r"[஀-௿]+", title)]
+    own = [w[:4] for w in re.findall(r"[஀-௿]+", words)]
+    return bool(own) and sum(w in stems for w in own) * 2 > len(own)
+
+
+def _views(name: str, im: Image.Image) -> list[tuple[str, bytes]]:
+    out = []
+    for label, size in (("large", (960, 540)), ("phone size", (336, 189))):
         buf = io.BytesIO()
-        im.resize(size, Image.LANCZOS).save(buf, "JPEG", quality=90)
-        images.append((label, buf.getvalue()))
-    a = ask(REVIEW_SYSTEM, "Judge this thumbnail.", REVIEW_SCHEMA, images)
-    return max(1, min(10, int(a["score"]))), [str(f) for f in a["faults"]][:8]
+        im.convert("RGB").resize(size, Image.LANCZOS).save(buf, "JPEG", quality=90)
+        out.append((f"{name}, {label}", buf.getvalue()))
+    return out
 
 
-def _best_epic(folder: Path, script: dict, ideas: list[tuple[Path, dict]], ask, ffmpeg: Path) -> dict:
-    """A thumbnail from each photograph made for it, each judged; the best one's design. A judge that does
-    not answer never stops the video: the design that was chosen first is then used."""
-    told, tries, left = [l for sc in script["scenes"] for l in sc["lines"]], [], list(ideas)
-    while left:
-        try:
-            d = design({**script, "scenes": [{"picture": t["picture"], "characters": t["characters"], "lines": told if k == 0 else []}
-                                             for k, (_, t) in enumerate(left)]}, [p for p, _ in left], ask)
-        except Exception:  # noqa: BLE001 -- a later idea may fail when one is ready already
-            if not tries:
-                raise
-            break
-        path, _ = left.pop(d["scene"] - 1)
-        d["picture"], d["scene"] = path.stem, 1
-        try:
-            draft = make_epic(folder / "thumbnail_draft.jpg", path, tuple(d["box"]), d["line1"], d["line2"], ffmpeg, BADGE.get(script.get("epic"), ""))
-            score, faults = review(draft, ask)
-        except Exception as e:  # noqa: BLE001
-            log.warning("  thumbnail not judged: %s", str(e)[:160])
-            tries.append((0, d))
-            break
-        d["review"] = {"score": score, "faults": faults}
-        log.info("  thumbnail from %s: %d/10 %s", path.stem, score, "; ".join(faults)[:200])
-        tries.append((score - 2 * len(faults), d))
-        if score >= 8 and not faults:
-            break
-    (folder / "thumbnail_draft.jpg").unlink(missing_ok=True)
-    best = max(tries, key=lambda x: x[0])[1]
-    if best.get("review", {}).get("faults"):
-        log.warning("  the best thumbnail still has faults, look at it before publishing: %s", "; ".join(best["review"]["faults"])[:300])
+def points(v: dict) -> float:
+    """A draft's worth from the viewer's answers. The answers count, not only the number: a judge that says
+    "I would not tap it" and gives 9 is not believed (Dec 2026: a plain picture got 9 of 10)."""
+    score = max(1.0, min(10.0, float(v["score"])))
+    for key, most in (("true", 2), ("clear", 5), ("click", 6), ("adds", 6), ("fits", 6)):
+        if not v[key]:
+            score = min(score, most)
+    return score - min(3, len(v["faults"]))
+
+
+def compare(drafts: list[tuple[Path, str]], story: str, ask) -> list[dict]:
+    """[(thumbnail, title)] side by side with the standard -> one verdict each, with "points"."""
+    images = _views("STANDARD", Image.open(STANDARD)) if STANDARD.exists() else []
+    for i, (path, _) in enumerate(drafts, 1):
+        images += _views(f"draft {i}", Image.open(path))
+    titles = "\n".join(f"draft {i}: title: {t}" for i, (_, t) in enumerate(drafts, 1))
+    a = ask(COMPARE_SYSTEM, f"{titles}\n\nSTORY:\n{story}", COMPARE_SCHEMA, images)
+    found = {int(v["number"]): v for v in a["drafts"]}
+    out = []
+    for i in range(1, len(drafts) + 1):
+        if i not in found:
+            raise RuntimeError(f"draft {i} was not judged")
+        out.append({**found[i], "points": points(found[i]) + (0.5 if int(a["best"]) == i else 0)})
+    return out
+
+
+def _best_offer(folder: Path, script: dict, ideas: list[tuple[Path, dict]], ask, ffmpeg: Path) -> dict:
+    """Every offer (title and words) drawn on its picture, compared by a strict viewer; the best one's design.
+    Its title becomes the video's title. A judge that does not answer never stops the video: the writer's first
+    offer is then used."""
+    names = [p.stem for p, _ in ideas]
+    try:
+        images = []
+        for i, (p, _) in enumerate(ideas, 1):
+            buf = io.BytesIO()
+            Image.open(p).convert("RGB").resize((672, 384)).save(buf, "JPEG", quality=85)
+            images.append((f"picture {i}", buf.getvalue()))
+        got = ask(FRAME_SYSTEM, "\n".join(f"picture {i}: {t['picture']}" for i, (_, t) in enumerate(ideas, 1)), FRAME_SCHEMA, images)
+        boxes = {int(x["number"]): list(_box(x["box"], 0.6, 0.6)) for x in got["pictures"]}
+    except Exception as e:  # noqa: BLE001 -- the whole picture is a good frame too
+        log.warning("  thumbnail frames not chosen: %s", str(e)[:160])
+        boxes = {}
+    designs, drafts = [], []
+    for k, o in enumerate(script["offers"], 1):
+        n = names.index(want) if (want := f"thumb_{'abcd'[int(o['picture']) - 1]}") in names else (k - 1) % len(ideas)
+        d = {"scene": 1, "picture": names[n], "box": boxes.get(n + 1, [0, 0, 1, 1]), "line1": o["line1"], "line2": o["line2"],
+             "youtube_title": o["youtube_title"]}
+        designs.append(d)
+        drafts.append((make_epic(folder / f"thumbnail_draft{k}.jpg", ideas[n][0], tuple(d["box"]), d["line1"], d["line2"], ffmpeg,
+                                 BADGE.get(script.get("epic"), ""), theme(script)), d["youtube_title"]))
+    best = designs[0]
+    try:
+        story = "\n".join(l["text"] for sc in script["scenes"] for l in sc["lines"])
+        verdicts = compare(drafts, story, ask)
+        for d, v in zip(designs, verdicts):
+            d["review"] = v
+            log.info("  thumbnail %.1f points: %s %s | %s | %s", v["points"], d["line1"], d["line2"], d["youtube_title"], "; ".join(v["faults"])[:160])
+        best = max(designs, key=lambda d: d["review"]["points"])
+        if best["review"]["points"] < 6 or best["review"]["faults"]:
+            log.warning("  the best thumbnail is not strong enough yet, look at it before publishing: %s", "; ".join(best["review"]["faults"])[:300])
+    except Exception as e:  # noqa: BLE001
+        log.warning("  thumbnails not judged: %s", str(e)[:160])
+    for path, _ in drafts:
+        path.unlink(missing_ok=True)
     return best
 
 
@@ -227,8 +333,9 @@ def for_story(folder: Path, script: dict, pictures: list[Path], ask, ffmpeg: Pat
     if not script.get("thumbnail"):
         ideas = [(folder / "pictures" / f"{t['name']}.png", t) for t in script.get("thumb_pictures") or []]
         ideas = [(p, t) for p, t in ideas if p.exists()]
-        if ideas and script.get("series") == "epics":     # the photographs made for it, not the film's paintings
-            script["thumbnail"] = _best_epic(folder, script, ideas, ask, ffmpeg)
+        if ideas and script.get("offers"):     # the photographs made for it, not the film's paintings
+            script["thumbnail"] = _best_offer(folder, script, ideas, ask, ffmpeg)
+            script["youtube_title"] = script["thumbnail"]["youtube_title"]
         else:
             script["thumbnail"] = design(script, pictures, ask)
         (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -236,7 +343,7 @@ def for_story(folder: Path, script: dict, pictures: list[Path], ask, ffmpeg: Pat
     if script.get("series") == "epics":
         own = folder / "pictures" / f"{d.get('picture', '')}.png"
         return make_epic(folder / "thumbnail.jpg", own if own.exists() else pictures[d["scene"] - 1], tuple(d["box"]),
-                         d["line1"], d["line2"], ffmpeg, d.get("badge") or BADGE.get(script.get("epic"), ""))
+                         d["line1"], d["line2"], ffmpeg, d.get("badge") or BADGE.get(script.get("epic"), ""), theme(script))
     return make(folder / "thumbnail.jpg", (pictures[d["story_scene"] - 1], tuple(d["story_box"])),
                 (pictures[d["murugan_scene"] - 1], tuple(d["murugan_box"])), d["line1"], d["line2"], d["question"], ffmpeg)
 
@@ -404,12 +511,13 @@ def _without_black_foot(im: Image.Image) -> Image.Image:
     return im if end > im.height * 0.97 else im.crop((0, 0, im.width, end - int(im.height * 0.02)))
 
 
-def make_epic(out: Path, picture: Path, box: tuple, line1: str, line2: str, ffmpeg: Path, badge: str = "") -> Path:
-    """A crimson band with the epic's name in gold and white, one bright picture with large faces, the words
+def make_epic(out: Path, picture: Path, box: tuple, line1: str, line2: str, ffmpeg: Path, badge: str = "",
+              look: dict | None = None) -> Path:
+    """A band in the colours of the story's theme with the epic's name, one bright picture with large faces, the words
     across its foot. Nothing dark is laid over the picture: the owner wants the faces and the words both seen
     (25 Dec 2026). The band stands above the picture, never on it: it hid Yama's crown."""
     W, H = SIZE
-    band = 116 if badge else 0
+    band, look = 116 if badge else 0, look or THEMES["fire"]
     work = out.parent
     clean = work / "thumbnail_base.png"
     _without_black_foot(Image.open(picture).convert("RGB")).save(clean)
@@ -419,13 +527,13 @@ def make_epic(out: Path, picture: Path, box: tuple, line1: str, line2: str, ffmp
     canvas.paste(_finish(im), (0, band))
     if badge:
         ramp = Image.new("RGB", (1, band))
-        ramp.putdata([tuple(round(a + (b - a) * y / band) for a, b in zip((196, 8, 22), (112, 0, 14))) for y in range(band)])
+        ramp.putdata([tuple(round(a + (b - a) * y / band) for a, b in zip(*look["band"])) for y in range(band)])
         canvas.paste(ramp.resize((W, band)), (0, 0))
-        ImageDraw.Draw(canvas).rectangle([0, band - 7, W, band - 1], fill=(255, 200, 40))
+        ImageDraw.Draw(canvas).rectangle([0, band - 7, W, band - 1], fill=look["line"])
         epic, _, rest = badge.partition(" ")
-        _write(canvas, [(epic, (255, 246, 130), (255, 186, 0)), (rest, (255, 255, 255), (255, 255, 255))],
-               (band - 7) // 2, 1180, 84, 5, (60, 0, 6), work, ffmpeg)
-    _write(canvas, [(line1, (255, 255, 255), (255, 255, 255)), (line2, (255, 246, 90), (255, 190, 0))],
+        _write(canvas, [(epic, *look["word"]), (rest, (255, 255, 255), (255, 255, 255))],
+               (band - 7) // 2, 1180, 84, 5, look["edge"], work, ffmpeg)
+    _write(canvas, [(line1, (255, 255, 255), (255, 255, 255)), (line2, *look["word"])],
            H - 84, 1210, 148, 11, (0, 0, 0), work, ffmpeg)
     canvas.save(out, quality=95, subsampling=0)
     return out

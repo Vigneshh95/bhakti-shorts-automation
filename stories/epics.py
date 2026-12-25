@@ -24,11 +24,14 @@ from stories import cinema
 from stories import epic_sources as E
 from stories import script as S
 from stories import soundtrack
+from stories.thumbnail import EPIC_CHARS, THEMES, same_thought
 
 SERIES_NAMES = {"secret": "இதிகாச ரகசியங்கள்", "untold": "சொல்லப்படாத இதிகாசம்"}
 EPIC_TA = {"mahabharata": "வியாசர் மகாபாரதம்", "ramayana": "வால்மீகி ராமாயணம்"}
 AUTHOR_TA = {"mahabharata": "வியாசர் எழுதிய மகாபாரதக் கதை", "ramayana": "வால்மீகி எழுதிய ராமாயணக் கதை"}      # on screen from second 0
 EPIC_EN = {"mahabharata": "Untold Mahabharata", "ramayana": "Untold Ramayana"}
+TITLE_EPIC_TA = {"mahabharata": "மகாபாரதக் கதை", "ramayana": "ராமாயணக் கதை"}
+TITLE_MAX = 60          # with the epic's two names it stays under YouTube's 100
 MAX_SOURCE_CHARS = 90_000
 
 # (id, epic, book, first chapter, last chapter, what it is, a word that must be in those chapters).
@@ -153,6 +156,12 @@ SCHEMA = {
             "type": "object", "properties": {"id": {"type": "string"}, "look": {"type": "string"}, "of": {"type": "string"},
                                              "keep": {"type": "string", "enum": ["", "left", "right"]}},
             "required": ["id", "look", "of", "keep"], "additionalProperties": False}},
+        "thumb_theme": {"type": "string", "enum": list(THEMES)},
+        "offers": {"type": "array", "items": {
+            "type": "object",
+            "properties": {"title": {"type": "string"}, "line1": {"type": "string"}, "line2": {"type": "string"},
+                           "picture": {"type": "integer"}, "answered_in_scene": {"type": "integer"}},
+            "required": ["title", "line1", "line2", "picture", "answered_in_scene"], "additionalProperties": False}},
         "thumb_pictures": {"type": "array", "items": {
             "type": "object",
             "properties": {"picture": {"type": "string"}, "characters": {"type": "array", "items": {"type": "string", "enum": CAST_IDS}}},
@@ -190,11 +199,11 @@ SCHEMA = {
                            "title": {"type": "string"}, "hook_ta": {"type": "string"}},
             "required": ["first_scene", "last_scene", "title", "hook_ta"], "additionalProperties": False}},
         "question_ta": {"type": "string"},
-        "youtube_title": {"type": "string"}, "youtube_description": {"type": "string"},
+        "youtube_description": {"type": "string"},
         "hashtags": {"type": "array", "items": {"type": "string"}}, "tags": {"type": "array", "items": {"type": "string"}},
     },
-    "required": ["series_name", "title_ta", "title_en", "lesson_ta", "cast", "hero", "places", "thumb_pictures", "scenes", "events", "teasers",
-                 "question_ta", "youtube_title", "youtube_description", "hashtags", "tags"],
+    "required": ["series_name", "title_ta", "title_en", "lesson_ta", "cast", "hero", "places", "thumb_theme", "thumb_pictures", "offers", "scenes", "events", "teasers",
+                 "question_ta", "youtube_description", "hashtags", "tags"],
     "additionalProperties": False,
 }
 
@@ -332,19 +341,31 @@ describe the person (skin, eyes, age, dress), that comes first. Ancient INDIAN d
 cloth over one shoulder, a turban, a saree; no robe, tunic, leather vest or helmet (they look Egyptian, Roman or modern).
 Nameless people who appear together in several scenes (robbers, soldiers) are ONE cast member of kind
 "group" (it never speaks), with each person's look.
+thumb_theme: the light and colours of the thumbnail, from THIS story's own place and strongest feeling, never by habit:
+{themes}.
 thumb_pictures: three different ideas for the thumbnail, photographed like a film still: ONE or TWO very large
 human faces (two: face to face, left and right, one attacking, one stunned) with a true strong feeling, crowns and hair
-whole, ONE detail that seems impossible (light bursting from a pointing fingertip, a god who is afraid), behind them one
-blazing colour that fits the story (fire, a red storm sky, golden light). The lowest fifth calm and dark, for the words. True to the
-episode, no blood, no writing. characters: the cast ids seen in it.
+whole, ONE detail that seems impossible (light bursting from a pointing fingertip, a god who is stunned). Behind them the
+place where this moment happens, in the light of thumb_theme, so that the background belongs to these people: a king in his
+hall, a hermit in his forest, never a palace behind a hermit. Name that background in each picture. Only lamps, torches, sun and moon
+give light. No face, hand or detail in the lowest fifth (the words stand there). True to the episode, no blood, no writing.
+characters: the cast ids seen in it.
 hero: the cast id of the divine or central figure who looks most striking (for the thumbnail).
 series_name: "secret" if the story reveals a hidden cause, curse or secret (இதிகாச ரகசியங்கள்),
 else "untold" (சொல்லப்படாத இதிகாசம்).
-youtube_title (at most 95 characters): a mystery question or a surprising fact, whichever is
-stronger for this story, true to the book, in Tamil, the name and the mystery first and at best within 45 characters, then " | <the epic in Tamil: மகாபாரதக் கதை or ராமாயணக் கதை> | {epic_en}".
-Examples of the shape: "யமதர்மனுக்கே சாபமா? | மகாபாரதக் கதை | Untold Mahabharata",
-"ஒரு கைப்பிடி மாவு... ராஜசூய யாகத்தை விட உயர்ந்ததா? | மகாபாரதக் கதை | Untold Mahabharata".
-title_ta: the Tamil title part alone. youtube_description: 3-4 Tamil sentences that make a reader
+offers: FIVE different ways to offer this video, each a title and the words on the thumbnail, the strongest first. A viewer
+sees them together for one second and asks "do I have to know this?". So:
+- title: Tamil, at most {title_max} letters, the most surprising words first (a phone cuts the end off). Plain spoken words,
+  one clear thought, a person and what is at stake. Five DIFFERENT approaches: a question nobody can answer alone, a
+  contradiction, what it cost, a deed nobody would dare, a small cause with a huge effect. Names only if every Tamil child knows them (Yama, Rama);
+  an unknown sage is "ஒரு முனிவர்".
+- line1, line2: the words on the thumbnail, two to four words in all, each line at most {n} letters: the shock or the
+  feeling, readable in a blink. The title must NOT say the same thing again: the words are the blow, the title says who, where or why.
+  E.g. words "யமனுக்கே" / "சாபம்!" with the title "யமலோகத்துக்கே சென்று நீதி கேட்ட முனிவர்! அங்கே நடந்தது என்ன?".
+- picture: which of thumb_pictures (1 to 3) it stands on; use each picture at least once.
+- answered_in_scene: the scene that keeps the promise. A promise no scene keeps is forbidden; so is giving the answer away,
+  "அதிர்ச்சி", "மர்மம்" as empty words, and more than one "!" or "?" in a row.
+title_ta: the name of the episode for the title card inside the video, at most 30 letters. youtube_description: 3-4 Tamil sentences that make a reader
 curious, without giving the end away. hashtags: 5-8 (#Mahabharata or #Ramayana, #TamilStories...).
 tags: 10-15 search phrases in Tamil and English.
 teasers: two or three moments for vertical Shorts, each a run of 2-4 consecutive scenes (about 30-50
@@ -374,6 +395,7 @@ ANY of these hold:
   the story moving them; a close-up whose picture does not name what is behind the face;
 - a new place or time that no line or picture makes clear;
 - a picture that shows something the lines do not, or a reveal before the line that tells it;
+- an offer (title, thumbnail words) that promises something the script does not tell, or gives the answer away;
 - a dull opening: the first two scenes must hook a viewer at once.
 Minor stylistic preferences are not issues."""
 
@@ -507,11 +529,23 @@ def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
     opening = " ".join(l.get("text", "") for l in (scenes[0].get("lines", []) if scenes else []))
     if not all(w in opening for w in (("வியாச", "மகாபாரத") if entry[1] == "mahabharata" else ("வால்மீகி", "ராமாயண"))):
         errors.append(f"scene 1 must say in one line that the story is from {EPIC_TA[entry[1]]} (author and epic)")
-    title = data.get("youtube_title", "")
-    if ("மகாபாரத" if entry[1] == "mahabharata" else "ராமாயண") not in title:
-        errors.append("youtube_title must name the epic in Tamil too")
-    if not 15 <= len(title) <= 100 or EPIC_EN[entry[1]] not in title:
-        errors.append(f'youtube_title must be 15-100 characters and end with "| {EPIC_EN[entry[1]]}"')
+    if data.get("thumb_theme") not in THEMES:
+        errors.append(f"thumb_theme must be one of {', '.join(THEMES)}")
+    offers = data.get("offers", [])
+    if not 3 <= len(offers) <= 5:
+        errors.append("give five offers")
+    for i, o in enumerate(offers, 1):
+        title, words = o.get("title", ""), f"{o.get('line1', '')} {o.get('line2', '')}"
+        if not 15 <= len(title) <= TITLE_MAX or re.search(r"[A-Za-z|#]", title):
+            errors.append(f"offer {i}: the title must be 15-{TITLE_MAX} letters of Tamil, without the epic's name after a bar")
+        if any(not o.get(k, "").strip() or len(o[k]) > EPIC_CHARS or re.search(r"[A-Za-z0-9]", o[k]) for k in ("line1", "line2")) or not 2 <= len(words.split()) <= 4:
+            errors.append(f"offer {i}: line1 and line2 are two to four Tamil words in all, each line at most {EPIC_CHARS} letters")
+        if same_thought(title, words):
+            errors.append(f"offer {i}: the title repeats the words on the thumbnail; it must say something new")
+        if not 1 <= o.get("answered_in_scene", 0) <= len(scenes):
+            errors.append(f"offer {i}: no scene keeps its promise")
+        if not 1 <= o.get("picture", 0) <= len(data.get("thumb_pictures", [])):
+            errors.append(f"offer {i}: picture must be the number of one of the thumb_pictures")
     teasers = data.get("teasers", [])
     if not 2 <= len(teasers) <= 3:
         errors.append("give two or three teasers")
@@ -522,6 +556,11 @@ def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
         if len(t.get("title", "")) > 95:
             errors.append("a teaser title is too long")
     return errors
+
+
+def youtube_title(title: str, epic: str) -> str:
+    """The title people see: the mystery first, then the epic in Tamil and in English."""
+    return f"{title.strip()} | {TITLE_EPIC_TA[epic]} | {EPIC_EN[epic]}"
 
 
 def to_story(data: dict, entry: tuple) -> dict:
@@ -545,6 +584,8 @@ def to_story(data: dict, entry: tuple) -> dict:
         "series_name_ta": SERIES_NAMES.get(data["series_name"], SERIES_NAMES["untold"]),
     })
     story["thumb_pictures"] = [{**t, "name": f"thumb_{'abcd'[k]}"} for k, t in enumerate(data.get("thumb_pictures", [])[:4])]
+    story["offers"] = [{**o, "youtube_title": youtube_title(o["title"], entry[1])} for o in data["offers"]]
+    story["youtube_title"] = story["offers"][0]["youtube_title"]      # the thumbnail's judge may choose another one
     story.pop("cast", None)
     return story
 
@@ -562,7 +603,8 @@ def write(settings: dict, told: list[str]) -> dict:
              "next_about": next_story([*told, entry[0]])[5],
              "translation": written.split("(")[-1].rstrip(")"), "citation_spoken": spoken}
     system = SYSTEM.format(about=entry[5], smin=smin, smax=smax, maxc=settings["content"]["max_line_chars"],
-                           canon=_words(), **names)
+                           canon=_words(), n=EPIC_CHARS, title_max=TITLE_MAX,
+                           themes="; ".join(f"{k}: {t['for']}" for k, t in THEMES.items()), **names)
     text = source_text(entry)
     if entry[6].lower() not in text.lower():
         raise RuntimeError(f"the chapters for {entry[0]} ({written}) do not mention {entry[6]!r}: check STORIES")

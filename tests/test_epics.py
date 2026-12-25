@@ -44,7 +44,8 @@ def test_canon_people_keep_their_look_and_voice():
     data = {"cast": [{"id": "tale_1", "canon": "krishna", "kind": "man", "name": "கிருஷ்ணர்", "look": "canon"},
                      {"id": "tale_2", "canon": "other", "kind": "woman", "name": "மாதவி", "look": "a young princess in blue silk"}],
             "series_name": "untold", "hero": "tale_1", "scenes": [{"picture": "Krishna smiles at Madhavi in a palace garden at dawn",
-                                                                 "characters": ["tale_1", "tale_2"], "lines": []}]}
+                                                                 "characters": ["tale_1", "tale_2"], "lines": []}],
+            "offers": [{"title": "மாதவி ஏன் காத்திருந்தாள்?"}]}
     story = X.to_story(data, X.STORIES[0])
     k = next(t for t in story["tale_cast"] if t["id"] == "tale_1")
     assert k["look"] == X.CANON["krishna"][2]
@@ -58,6 +59,9 @@ def test_canon_people_keep_their_look_and_voice():
     assert "storybook" in S.picture_prompt(story["scenes"][0], "", story["tale_cast"])
 
 
+OFFER = {"title": "யமலோகத்துக்கே சென்று நீதி கேட்ட முனிவர்!", "line1": "யமனுக்கே", "line2": "சாபம்!", "picture": 1, "answered_in_scene": 24}
+
+
 def test_a_story_without_the_citation_or_with_unknown_people_is_rejected():
     st = writer.load_settings()
     entry = X.STORIES[0]
@@ -65,9 +69,11 @@ def test_a_story_without_the_citation_or_with_unknown_people_is_rejected():
              "lines": [{"speaker": "narrator", "text": "ஒரு முனிவர் இருந்தார்."}] * 3}
     data = {"cast": [{"id": "tale_1", "canon": "other", "kind": "old_man", "name": "மாண்டவ்யர்",
                       "look": "an old sage with matted grey hair and a thin body"}],
-            "hero": "tale_1", "scenes": [scene] * 27, "teasers": [], "youtube_title": "x"}
+            "hero": "tale_1", "scenes": [scene] * 27, "teasers": [], "offers": [OFFER, {**OFFER, "title": "யமனுக்கே சாபம் கொடுத்த முனிவர்"}]}
     errors = " ".join(X.validate(data, st, entry))
-    assert "word for word" in errors and "youtube_title" in errors and "teasers" in errors
+    assert "word for word" in errors and "five offers" in errors and "teasers" in errors
+    assert "offer 2: the title repeats" in errors and "offer 1" not in errors.replace("offer 1: picture", "")
+    assert "thumb_theme" in errors
     data["scenes"] = [scene] * 23 + [{**scene, "lines": [{"speaker": "tale_9", "text": "யார்?"}] * 3}] * 4
     assert "not in the cast" in " ".join(X.validate(data, st, entry))
 
@@ -303,33 +309,66 @@ def test_pillars_stay_straight_and_open_country_keeps_its_depth():
     assert C.calm(hall, None) is None
 
 
-def test_the_best_judged_epic_thumbnail_is_kept(tmp_path, monkeypatch):
+def _verdict(n, score, **no):
+    return {"number": n, "first_second": "x", "click": True, "clear": True, "adds": True, "true": True, "fits": True, "faults": [], "score": score, **no}
+
+
+def test_the_title_and_thumbnail_a_strict_viewer_would_tap_are_kept(tmp_path, monkeypatch):
     from PIL import Image
     from stories import thumbnail as T
 
-    ideas = []
+    ideas, drawn = [], []
+    (tmp_path / "pictures").mkdir()
     for n in "abc":
-        Image.new("RGB", (1344, 768), "red").save(tmp_path / f"thumb_{n}.png")
-        ideas.append((tmp_path / f"thumb_{n}.png", {"picture": n, "characters": ["tale_1"]}))
-    monkeypatch.setattr(T, "make_epic", lambda out, *a: (Image.new("RGB", T.SIZE).save(out), out)[1])
-    verdicts = [{"score": 9, "faults": ["six fingers"]}, {"score": 8, "faults": []}]
-    judged = []
+        Image.new("RGB", (1344, 768), "red").save(tmp_path / "pictures" / f"thumb_{n}.png")
+        ideas.append({"name": f"thumb_{n}", "picture": n, "characters": ["tale_1"]})
+
+    def draw(out, picture, box, line1, line2, ffmpeg, badge, look):
+        drawn.append((picture.stem, look))
+        Image.new("RGB", T.SIZE).save(out)
+        return out
+    monkeypatch.setattr(T, "make_epic", draw)
 
     def ask(system, user, schema, images):
-        if system == T.REVIEW_SYSTEM:
-            judged.append(1)
-            return verdicts[len(judged) - 1]
-        return {"scene": 1, "box": [0, 0, 1, 1], "line1": "யமனுக்கே", "line2": "சாபம்!"}
+        if system == T.FRAME_SYSTEM:
+            return {"pictures": [{"number": 2, "box": [0.1, 0, 0.9, 0.9]}]}
+        assert "title: இரண்டு" in user and "STORY" in user and any(l.startswith("STANDARD") for l, _ in images)
+        # the highest number is not believed: that viewer would not tap it, and its promise is false
+        return {"best": 2, "drafts": [_verdict(1, 9, true=False), _verdict(2, 7), _verdict(3, 8, click=False)]}
 
-    script = {"series": "epics", "epic": "mahabharata", "title_ta": "x", "scenes": [{"lines": [{"text": "அ"}]}]}
-    best = T._best_epic(tmp_path, script, ideas, ask, Path("ffmpeg"))
-    assert best["picture"] == "thumb_b" and len(judged) == 2      # a fault costs more than a point; the third is not needed
+    offers = [{**OFFER, "youtube_title": t, "picture": k} for k, t in enumerate(("ஒன்று", "இரண்டு", "மூன்று"), 1)]
+    script = {"series": "epics", "epic": "ramayana", "title_ta": "x", "youtube_title": "ஒன்று", "thumb_theme": "storm",
+              "scenes": [{"lines": [{"text": "அ"}]}], "thumb_pictures": ideas, "offers": offers}
+    T.for_story(tmp_path, script, [], ask, Path("ffmpeg"))
+    assert script["youtube_title"] == "இரண்டு" and script["thumbnail"]["picture"] == "thumb_b"
+    assert drawn[-1] == ("thumb_b", T.THEMES["storm"]) and script["thumbnail"]["box"][0] == 0.1
+    assert not list(tmp_path.glob("thumbnail_draft*"))
 
-    def silent(system, *a):
-        if system == T.REVIEW_SYSTEM:
-            raise RuntimeError("no quota")
-        return ask(system, *a)
-    assert T._best_epic(tmp_path, script, ideas, silent, Path("ffmpeg"))["picture"] == "thumb_a"
+    def silent(*a):
+        raise RuntimeError("no quota")
+    del script["thumbnail"]
+    T.for_story(tmp_path, script, [], silent, Path("ffmpeg"))
+    assert script["youtube_title"] == "ஒன்று"                          # the writer's own first choice, never a stopped video
+
+
+def test_every_thumbnail_theme_is_readable():
+    from stories import thumbnail as T
+
+    def light(c):
+        return sum(w * ((v / 255) / 12.92 if v <= 10 else ((v / 255 + .055) / 1.055) ** 2.4) for w, v in zip((.2126, .7152, .0722), c))
+    for name, t in T.THEMES.items():
+        assert t["for"] and t["light"], name
+        for band in t["band"]:
+            for ink in ((255, 255, 255), *t["word"]):
+                assert (light(ink) + .05) / (light(band) + .05) >= 3, (name, band, ink)      # large letters: WCAG AA
+
+
+def test_titles_say_more_than_the_thumbnail_and_fit_youtube():
+    from stories import thumbnail as T
+
+    assert T.same_thought("யமனுக்கே சாபம் கொடுத்த முனிவர்", "யமனுக்கே சாபம்!")
+    assert not T.same_thought(OFFER["title"], "யமனுக்கே சாபம்!")
+    assert all(len(X.youtube_title("அ" * X.TITLE_MAX, e)) <= 100 for e in X.EPIC_EN)
 
 
 def test_a_black_strip_at_the_foot_of_a_thumbnail_picture_is_cut_off():
