@@ -197,11 +197,11 @@ def details(todo):
             continue
         im = whole[name] = Image.open(f).convert("RGB")
         kept = []
-        for d in sorted(find(im, candidate_labels=["a human face", "a human hand"], threshold=.22), key=lambda d: -d["score"]):
+        for d in sorted(find(im, candidate_labels=["a human face", "a human hand"], threshold=.1), key=lambda d: -d["score"]):
             b, kind = d["box"], d["label"].split()[-1]
             w, h = b["xmax"] - b["xmin"], b["ymax"] - b["ymin"]
             cx, cy = (b["xmin"] + b["xmax"]) / 2, (b["ymin"] + b["ymax"]) / 2
-            if max(w, h) < (26 if kind == "face" else 30) or max(w, h) > .62 * im.height:
+            if max(w, h) < (26 if kind == "face" else 30) or max(w, h) > .22 * im.height:      # a large face is good already: painted again its eyes became uneven
                 continue
             if any(k == kind and abs(cx - x) < .6 * max(w, s) and abs(cy - y) < .6 * max(h, s) for k, x, y, s in kept):
                 continue
