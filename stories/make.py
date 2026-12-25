@@ -12,6 +12,7 @@ from __future__ import annotations
 import json
 import shutil
 import subprocess
+import tempfile
 import zipfile
 from pathlib import Path
 
@@ -25,7 +26,7 @@ from shorts.effects import enabled_effects
 from shorts.log import log
 from shorts.stages import audio, captions, kaggle_talk, render, tts, visuals
 from shorts.stages.tts import LineAudio, Word
-from stories import cinema
+from stories import cinema, cloud_paint
 from stories import script as S
 
 PICTURE_RUNNER = ROOT / "shorts" / "vendor" / "kaggle_pictures.py"
@@ -182,7 +183,7 @@ def _plates(script: dict, scenes: list[dict], folder: Path) -> tuple[list[dict],
     return todo, {k: h for k, h in have.items() if k in needed or any(t["from"] == k for t in todo)}
 
 
-def _paint_cast(script: dict, seeds: dict[str, int], folder: Path, work: Path, timeout_min: int) -> None:
+def _paint_cast(script: dict, seeds: dict[str, int], folder: Path, work: Path, timeout_min: int, cloud: bool = True) -> None:
     """Portraits (<folder>/cast/<id>.png, painted once and kept, so a repainted scene shows the same
     people) and then the scenes from them, all in one Kaggle run. A cast/<id>.from.png is a picture
     to take the person from."""
@@ -212,6 +213,17 @@ def _paint_cast(script: dict, seeds: dict[str, int], folder: Path, work: Path, t
               for c in needed if not (cast / f"{c}.png").exists()]
     jobs = {"sheets": sheets, "scenes": scenes, "plates": plates, "places": painted, "portraits": {c: _small(cast / f"{c}.png") for c in needed if (cast / f"{c}.png").exists()},
             "variants": int(script.get("variants", 1))}
+    if cloud and cloud_paint.ready():       # free every day and minutes instead of hours; Kaggle paints what is left
+        log.info("  painting %d portrait(s), %d empty place(s) and %d picture(s) on Cloudflare...", len(sheets), len(plates), len(scenes))
+        with tempfile.TemporaryDirectory() as tmp:
+            cloud_paint.cast_and_scenes(jobs, Path(tmp))
+            for p in Path(tmp).glob("*.png"):
+                _keep_painted(p.name, p.read_bytes(), folder)
+        if all((folder / "pictures" / f"{s['name']}.png").exists() for s in scenes):
+            return
+        left = {s["name"]: s["seed"] for s in scenes if s["name"] in seeds and not (folder / "pictures" / f"{s['name']}.png").exists()}
+        log.warning("  %d picture(s) are left for Kaggle", len(left) or 1)
+        return _paint_cast(script, left, folder, work, timeout_min, cloud=False)      # with the portraits and places painted so far
     code = CAST_RUNNER.read_text(encoding="utf-8").replace("JOBS = {}", "JOBS = " + repr(jobs), 1)
     log.info("  painting %d portrait(s), %d empty place(s) and %d picture(s) on your Kaggle GPUs…", len(sheets), len(plates), len(scenes))
     dest = kaggle_talk.run_kernel("epic-pictures", code, work, timeout_min, doing="painting")
@@ -219,13 +231,17 @@ def _paint_cast(script: dict, seeds: dict[str, int], folder: Path, work: Path, t
         raise RuntimeError(f"The Kaggle picture run finished without pictures: {kaggle_talk._tail(dest)}")
     with zipfile.ZipFile(dest / "pictures.zip") as z:
         for n in z.namelist():
-            if ".raw." in n or "~" in n:       # what a picture looked like before its faces and hands; other versions to choose from
-                (folder / "versions").mkdir(exist_ok=True)
-                (folder / "versions" / n).write_bytes(z.read(n))
-                continue
-            target = cast / n[5:] if n.startswith("cast_") else folder / "places" / n[6:] if n.startswith("place_") else folder / "pictures" / n
-            target.write_bytes(z.read(n))
+            _keep_painted(n, z.read(n), folder)
     log.info("%s", (dest / "run_log.txt").read_text(encoding="utf-8", errors="replace").splitlines()[-1])
+
+
+def _keep_painted(n: str, data: bytes, folder: Path) -> None:
+    if ".raw." in n or "~" in n:       # what a picture looked like before its faces and hands; other versions to choose from
+        target = folder / "versions" / n
+    else:
+        target = folder / "cast" / n[5:] if n.startswith("cast_") else folder / "places" / n[6:] if n.startswith("place_") else folder / "pictures" / n
+    target.parent.mkdir(exist_ok=True)
+    target.write_bytes(data)
 
 
 def _small(path: Path, side: int = 704) -> str:

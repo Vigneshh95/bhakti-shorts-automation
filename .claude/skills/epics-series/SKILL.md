@@ -134,3 +134,9 @@ The owner watched version 2 and stopped at 3:30. What was wrong, and what holds 
 - Two to four words across the foot, white and gold with a thick black outline. NOTHING dark over the picture (no strip, box or fade): faces, hands and words must all be seen.
 - Every thumbnail is judged large and at phone size (`thumbnail.review`); the judge is lenient, so also look at it yourself.
 - An important episode may be finished in Canva; the automatic one uses the same layout.
+
+## Painting for free (25 Dec 2026)
+- `stories/cloud_paint.py` paints with the same FLUX.2 Klein on Cloudflare (keys in .env), seconds per picture, about 80 a day;
+  it renews at 05:30 IST. Kaggle paints only what is left over. Paint two or three versions of each picture and choose.
+- Two people in one picture swap looks: say first who stands left and right and what each wears ("no beard", "no ornaments").
+- A thing that is wrong in the empty place's picture (a book for palm leaves) comes back in every scene painted from it.

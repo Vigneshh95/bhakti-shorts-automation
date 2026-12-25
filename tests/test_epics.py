@@ -9,6 +9,13 @@ from stories import writer
 pytestmark = pytest.mark.skipif(not (X.E.FOLDER / "mahabharata.json").exists(), reason="source texts not here")
 
 
+@pytest.fixture(autouse=True)
+def no_real_cloudflare(monkeypatch):
+    """Tests never spend the real free allowance; the test of the painter turns it on with a stand-in."""
+    from stories import cloud_paint
+    monkeypatch.setattr(cloud_paint, "ready", lambda: False)
+
+
 def test_every_story_is_in_its_chapters():
     assert X.check_stories() == []
     assert len({e[0] for e in X.STORIES}) == len(X.STORIES)
@@ -333,3 +340,32 @@ def test_a_black_strip_at_the_foot_of_a_thumbnail_picture_is_cut_off():
     assert T._without_black_foot(im).size == (1280, 720)
     im.paste("black", (0, 600, 1280, 720))
     assert 570 <= T._without_black_foot(im).height <= 600
+
+
+def test_pictures_are_painted_on_cloudflare_and_the_rest_on_kaggle(tmp_path, monkeypatch):
+    from PIL import Image
+    from stories import cloud_paint, make
+
+    calls = []
+
+    def fake(prompt, images, size, seed):
+        calls.append(len(images))
+        if "second" in prompt:
+            raise RuntimeError("Cloudflare did not paint: 500")
+        return Image.new("RGB", size, "red")
+    monkeypatch.setattr(cloud_paint, "ready", lambda: True)
+    monkeypatch.setattr(cloud_paint, "picture", fake)
+    kaggle = []
+
+    def run(slug, code, *a, **k):
+        kaggle.append(code)
+        raise RuntimeError("stop here")
+    monkeypatch.setattr(make.kaggle_talk, "run_kernel", run)
+    scene = {"characters": ["tale_1"], "lines": [{"text": "x"}]}
+    script = {"tale_cast": [{"id": "tale_1", "look": "an old man"}], "style": "Oil.", "style_scenery": "Oil.",
+              "scenes": [{**scene, "picture": "the first"}, {**scene, "picture": "the second"}]}
+    with pytest.raises(RuntimeError, match="stop here"):
+        make._paint_cast(script, {"scene_01": 1, "scene_02": 2}, tmp_path, tmp_path, 1)
+    assert (tmp_path / "pictures" / "scene_01.png").exists() and (tmp_path / "cast" / "tale_1.png").exists()
+    assert sorted(calls) == [0, 1, 1]                       # the portrait, then each scene with it
+    assert "the second" in kaggle[0] and "the first" not in kaggle[0]
