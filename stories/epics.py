@@ -97,7 +97,7 @@ STORIES = [
 # The owner's rule (25 Dec 2026): people look as Vyasa and Valmiki describe them, never "somehow". What the books say
 # stands word for word in LOOK_BOOK (a test finds each quote in the chapter); only where they are silent, Indian tradition.
 CANON = {
-    "krishna": ("கிருஷ்ணர்", "man", "Lord Krishna, a youthful god with smooth shining dark sapphire-blue skin, large lotus-petal eyes, a clean-shaven gentle face, long black hair, a gold diadem, yellow silk dhoti and yellow silk upper cloth, one bright gem on his chest, a garland of forest flowers", "epic_krishna"),
+    "krishna": ("கிருஷ்ணர்", "man", "Lord Krishna, a youthful god with smooth shining dark sapphire-blue skin, large lotus-petal eyes, a clean-shaven gentle face, long black hair, a gold diadem with a peacock feather standing in it, yellow silk dhoti and yellow silk upper cloth, one bright gem on his chest, a garland of forest flowers", "epic_krishna"),
     "arjuna": ("அர்ஜுனன்", "man", "Arjuna, a tall youthful warrior prince with dark skin, high lion-like shoulders, long arms, a strong neck, large lotus-petal eyes, long curly black hair, a gold diadem, a gold necklace, a gold breastplate over a white silk dhoti, a great bow on his shoulder", "epic_arjuna"),
     "yudhishthira": ("யுதிஷ்டிரர்", "man", "Yudhishthira, a slender king of forty with fair skin like pure gold, a large prominent straight nose, wide calm coppery eyes, long black hair, a short black beard, a modest gold diadem, a white silk dhoti and a white silk cloth with a gold border over one bare shoulder", "epic_sage_king"),
     "bhima": ("பீமன்", "man", "Bhima, a huge warrior tall as a tree, fair skin the colour of heated gold, very broad shoulders, very long thick arms, a smooth clean-shaven face, knitted brows that meet, honey-coloured eyes, long black hair, bare muscular chest, gold armlets, a dark red dhoti", "epic_warrior"),
@@ -126,7 +126,8 @@ CANON = {
 CANON_KEYS = [*CANON, "other"]
 LOOK_BOOK = {       # the books' own words for the looks above: (chapter, words that stand there)
     "krishna": [("MBH 5.94", "attired in yellow robes having the complexion of the Atasi flower"), ("MBH 6.107", "Robed in yellow silk, and himself dark as the lapis lazuli"),
-                ("MBH 6.35", "Bearing (thy) diadem, mace, and discus")],
+                ("MBH 6.35", "Bearing (thy) diadem, mace, and discus"),
+                ("MBH 13.149", "He that has an ornament of (peacock's) feathers on His headgear")],
     "arjuna": [("MBH 15.25", "of darkish complexion and youthful frame"), ("MBH 5.138", "of eyes like lotus-petals, and curly hair and conch-like neck")],
     "yudhishthira": [("MBH 15.25", "possessed of a large aquiline nose, and wide and expansive eyes"), ("MBH 3.268", "endued with a slender make")],
     "bhima": [("MBH 15.25", "whose complexion is as fair as that of heated gold"), ("MBH 5.51", "eyes having the hue of honey"),

@@ -53,7 +53,7 @@ def test_canon_people_keep_their_look_and_voice():
     assert S.voice_for("narrator", story["tale_cast"], voices, set(), story) == voices["epic_narrator"]
     assert S.voice_for("tale_2", story["tale_cast"], voices, set(), story)["voice"] == voices["tale_woman"]["voice"]
     prompt = S.picture_prompt(story["scenes"][0], "", story["tale_cast"], story["style"], story["style_scenery"])
-    assert "sapphire-blue skin" in prompt and "epic Indian oil painting" in prompt
+    assert "sapphire-blue skin" in prompt and "peacock feather" in prompt and "epic Indian oil painting" in prompt
     assert "storybook" not in prompt
     # the Murugan stories still paint in their own style
     assert "storybook" in S.picture_prompt(story["scenes"][0], "", story["tale_cast"])

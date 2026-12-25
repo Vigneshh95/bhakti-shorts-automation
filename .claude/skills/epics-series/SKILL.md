@@ -148,6 +148,8 @@ mongoose spoke to the king in a palace (in the book it speaks to the Brahmanas o
 - Fixed people: `CANON` follows `LOOK_BOOK` (exact quotes, a test finds each in its chapter). New people: the writer copies `book_look`, each thumbnail
   idea its `book_moment`, word for word; `validate` refuses a quote that is not in the chapters. `.cache/book_looks.py <names> <n>` searches descriptions.
 - Where Griffith is short, read the verse-by-verse Valmiki at valmikiramayan.net (Rama: Sundara 35; the Ocean: Yuddha 22). Books silent = Indian tradition; tell the owner.
+- Never say "the book does not say it" after a look at a few passages: search the WHOLE text (Krishna's peacock feather stands in the thousand names, MBH 13.149;
+  it was missed and wrongly taken out). Griffith SHORTENS Valmiki: in Sundara 35 he drops Rama's whole description, which M. N. Dutt's complete prose has.
 - Famous things the books do not say: Bhima's moustache (Karna calls him beardless), Vyasa's grey hair (copper locks).
 
 ## Painting for free (25 Dec 2026)
