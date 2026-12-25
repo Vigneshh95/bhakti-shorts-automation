@@ -72,6 +72,17 @@ EPIC_SCHEMA = {
                    "line1": {"type": "string"}, "line2": {"type": "string"}},
     "required": ["scene", "box", "line1", "line2"], "additionalProperties": False,
 }
+REVIEW_SYSTEM = """You are the strict art director of a large YouTube channel. You see one finished thumbnail of a
+Tamil series on the Mahabharata and the Ramayana, first large, then as small as on a phone. Judge what you SEE.
+- faults: every visible fault, each in a few words: a face or hand that is deformed (count the fingers), uneven eyes, a face, crown
+  or pointing hand cut off or covered by words, words hard to read at phone size, Tamil letters broken or cut off, a visible
+  edge, strip or box behind the words, anything modern, a dull or empty picture, faces too small. An empty list if there are none.
+- score: 1 to 10: would a Tamil viewer stop scrolling for it? 8 = as strong as the best film posters; 5 = ordinary."""
+REVIEW_SCHEMA = {
+    "type": "object",
+    "properties": {"faults": {"type": "array", "items": {"type": "string"}}, "score": {"type": "integer"}},
+    "required": ["faults", "score"], "additionalProperties": False,
+}
 DESIGN_SCHEMA = {
     "type": "object",
     "properties": {
@@ -166,6 +177,50 @@ def design(script: dict, pictures: list[Path], ask) -> dict:
     raise RuntimeError("no usable thumbnail design: " + "; ".join(problems))
 
 
+def review(path: Path, ask) -> tuple[int, list[str]]:
+    """(score, faults) of a finished thumbnail, seen large and at phone size."""
+    im, images = Image.open(path).convert("RGB"), []
+    for label, size in (("large", SIZE), ("phone size", (336, 189))):
+        buf = io.BytesIO()
+        im.resize(size, Image.LANCZOS).save(buf, "JPEG", quality=90)
+        images.append((label, buf.getvalue()))
+    a = ask(REVIEW_SYSTEM, "Judge this thumbnail.", REVIEW_SCHEMA, images)
+    return max(1, min(10, int(a["score"]))), [str(f) for f in a["faults"]][:8]
+
+
+def _best_epic(folder: Path, script: dict, ideas: list[tuple[Path, dict]], ask, ffmpeg: Path) -> dict:
+    """A thumbnail from each photograph made for it, each judged; the best one's design. A judge that does
+    not answer never stops the video: the design that was chosen first is then used."""
+    told, tries, left = [l for sc in script["scenes"] for l in sc["lines"]], [], list(ideas)
+    while left:
+        try:
+            d = design({**script, "scenes": [{"picture": t["picture"], "characters": t["characters"], "lines": told if k == 0 else []}
+                                             for k, (_, t) in enumerate(left)]}, [p for p, _ in left], ask)
+        except Exception:  # noqa: BLE001 -- a later idea may fail when one is ready already
+            if not tries:
+                raise
+            break
+        path, _ = left.pop(d["scene"] - 1)
+        d["picture"], d["scene"] = path.stem, 1
+        try:
+            draft = make_epic(folder / "thumbnail_draft.jpg", path, tuple(d["box"]), d["line1"], d["line2"], ffmpeg, BADGE.get(script.get("epic"), ""))
+            score, faults = review(draft, ask)
+        except Exception as e:  # noqa: BLE001
+            log.warning("  thumbnail not judged: %s", str(e)[:160])
+            tries.append((0, d))
+            break
+        d["review"] = {"score": score, "faults": faults}
+        log.info("  thumbnail from %s: %d/10 %s", path.stem, score, "; ".join(faults)[:200])
+        tries.append((score - 2 * len(faults), d))
+        if score >= 8 and not faults:
+            break
+    (folder / "thumbnail_draft.jpg").unlink(missing_ok=True)
+    best = max(tries, key=lambda x: x[0])[1]
+    if best.get("review", {}).get("faults"):
+        log.warning("  the best thumbnail still has faults, look at it before publishing: %s", "; ".join(best["review"]["faults"])[:300])
+    return best
+
+
 def for_story(folder: Path, script: dict, pictures: list[Path], ask, ffmpeg: Path) -> Path:
     """The story's thumbnail (<folder>/thumbnail.jpg). The design is kept in script.json ("thumbnail"):
     change its words or boxes there by hand and run again to redraw."""
@@ -173,12 +228,7 @@ def for_story(folder: Path, script: dict, pictures: list[Path], ask, ffmpeg: Pat
         ideas = [(folder / "pictures" / f"{t['name']}.png", t) for t in script.get("thumb_pictures") or []]
         ideas = [(p, t) for p, t in ideas if p.exists()]
         if ideas and script.get("series") == "epics":     # the photographs made for it, not the film's paintings
-            told = [l for sc in script["scenes"] for l in sc["lines"]]
-            choice = design({**script, "scenes": [{"picture": t["picture"], "lines": told if k == 0 else []} for k, (_, t) in enumerate(ideas)]},
-                            [p for p, _ in ideas], ask)
-            choice["picture"] = ideas[choice["scene"] - 1][0].stem
-            choice["scene"] = 1
-            script["thumbnail"] = choice
+            script["thumbnail"] = _best_epic(folder, script, ideas, ask, ffmpeg)
         else:
             script["thumbnail"] = design(script, pictures, ask)
         (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -293,8 +343,10 @@ def make_epic(out: Path, picture: Path, box: tuple, line1: str, line2: str, ffmp
     im = ImageEnhance.Contrast(ImageEnhance.Color(_crop(picture, box, (W, H - band))).enhance(1.3)).enhance(1.12)
     canvas = Image.new("RGB", SIZE, "black")
     canvas.paste(_finish(im), (0, band))
-    foot = Image.new("L", (1, H))                 # dark under the words, fading out above them
-    foot.putdata([int(205 * min(1.0, max(0.0, (y - (H - 215)) / 80))) for y in range(H)])
+    # one smooth fade under the words: flat dark strips showed their edges and looked unprofessional (owner, Dec 2026)
+    f = [min(1.0, max(0.0, (y - H / 2) / (H * 0.36))) for y in range(H)]
+    foot = Image.new("L", (1, H))
+    foot.putdata([int(237 * v ** 3 * (v * (6 * v - 15) + 10)) for v in f])
     canvas = Image.composite(Image.new("RGB", SIZE, "black"), canvas, foot.resize(SIZE))
     draw = ImageDraw.Draw(canvas)
     if badge:
@@ -303,26 +355,27 @@ def make_epic(out: Path, picture: Path, box: tuple, line1: str, line2: str, ffmp
     work = out.parent
     base, ass = work / "thumbnail_base.png", work / "thumbnail.ass"
     canvas.save(base)
-    size = _fit(f"{line1} {line2}", 236, 15)
+    size = _fit(f"{line1} {line2}", 222, 15)
     epic, _, rest = badge.partition(" ")
     ass.write_text(f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
 PlayResY: {H}
 WrapStyle: 2
+YCbCr Matrix: None
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Words,Mukta Malar ExtraBold,{size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,8,4,5,0,0,0,1
-Style: Epic,Mukta Malar ExtraBold,{_fit(badge, 158, 21)},&H00111111,&H00111111,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: Epic,Mukta Malar ExtraBold,{_fit(badge, 148, 21)},&H00111111,&H00111111,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:10.00,Words,,0,0,0,,{{\\pos({W // 2},{H - 82})}}{line1} {{\\c&H0000E6FF&}}{line2}
-Dialogue: 1,0:00:00.00,0:00:10.00,Epic,,0,0,0,,{{\\pos({W // 2},{band // 2 - 1})\\c&H000F00D0&}}{epic} {{\\c&H00111111&}}{rest}
+Dialogue: 0,0:00:00.00,0:00:10.00,Words,,0,0,0,,{{\\pos({W // 2},{H - 102})}}{line1} {{\\c&H0000E6FF&}}{line2}
+Dialogue: 1,0:00:00.00,0:00:10.00,Epic,,0,0,0,,{{\\pos({W // 2},{band // 2 - 7})\\c&H000F00D0&}}{epic} {{\\c&H00111111&}}{rest}
 """, encoding="utf-8")
     fonts = (ROOT / "assets" / "fonts").relative_to(ROOT).as_posix()
     subprocess.run([str(ffmpeg), "-y", "-loglevel", "error", "-loop", "1", "-t", "1", "-i", str(base.relative_to(ROOT)), "-vf",
-                    f"ass={ass.relative_to(ROOT).as_posix()}:fontsdir={fonts}", "-frames:v", "1", "-q:v", "2",
+                    f"format=gbrp,ass={ass.relative_to(ROOT).as_posix()}:fontsdir={fonts}", "-frames:v", "1", "-q:v", "2",
                     str(out.relative_to(ROOT))], check=True, cwd=ROOT)
     return out

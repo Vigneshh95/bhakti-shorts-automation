@@ -1,4 +1,5 @@
 """The epics series (stories/epics.py): sources, story order, citations, cast, voices, pictures."""
+from pathlib import Path
 import pytest
 
 from stories import epics as X
@@ -293,3 +294,32 @@ def test_pillars_stay_straight_and_open_country_keeps_its_depth():
     plain = np.full((768, 1344, 3), 40, np.uint8)
     assert np.ptp(C.calm(hall, depth)) < .5 < np.ptp(C.calm(plain, depth))
     assert C.calm(hall, None) is None
+
+
+def test_the_best_judged_epic_thumbnail_is_kept(tmp_path, monkeypatch):
+    from PIL import Image
+    from stories import thumbnail as T
+
+    ideas = []
+    for n in "abc":
+        Image.new("RGB", (1344, 768), "red").save(tmp_path / f"thumb_{n}.png")
+        ideas.append((tmp_path / f"thumb_{n}.png", {"picture": n, "characters": ["tale_1"]}))
+    monkeypatch.setattr(T, "make_epic", lambda out, *a: (Image.new("RGB", T.SIZE).save(out), out)[1])
+    verdicts = [{"score": 9, "faults": ["six fingers"]}, {"score": 8, "faults": []}]
+    judged = []
+
+    def ask(system, user, schema, images):
+        if system == T.REVIEW_SYSTEM:
+            judged.append(1)
+            return verdicts[len(judged) - 1]
+        return {"scene": 1, "box": [0, 0, 1, 1], "line1": "யமனுக்கே", "line2": "சாபம்!"}
+
+    script = {"series": "epics", "epic": "mahabharata", "title_ta": "x", "scenes": [{"lines": [{"text": "அ"}]}]}
+    best = T._best_epic(tmp_path, script, ideas, ask, Path("ffmpeg"))
+    assert best["picture"] == "thumb_b" and len(judged) == 2      # a fault costs more than a point; the third is not needed
+
+    def silent(system, *a):
+        if system == T.REVIEW_SYSTEM:
+            raise RuntimeError("no quota")
+        return ask(system, *a)
+    assert T._best_epic(tmp_path, script, ideas, silent, Path("ffmpeg"))["picture"] == "thumb_a"

@@ -127,3 +127,10 @@ The owner watched version 2 and stopped at 3:30. What was wrong, and what holds 
 - Before sending: loudness -14 LUFS, no silence over 2 s, a frame every 5 s looked at, every clip heard back.
 - The laptop must stay awake (sleep stalls Kaggle waits). Scripts in `.cache/`: `paint_v3.py <attempt>`, `see_v3.py`,
   `check_v3.py`, `mix_v3.py` (music levels by section), `build_v3.py`, `rev_v3.py` (loudness and frames).
+
+## Thumbnail (owner's rules, 25 Dec 2026)
+- Yellow band across the top with the epic's name, red and black ("மகாபாரத உண்மைக் கதை"); the picture starts below it, crowns whole.
+- One or two very large, realistic faces with a strong feeling, one impossible detail, a blazing background.
+- Two to four words across the foot, white and yellow, on ONE smooth fade. Never flat dark strips or boxes: their edges show.
+- Every thumbnail is judged large and at phone size (`thumbnail.review`); the judge is lenient, so also look at it yourself.
+- An important episode may be finished in Canva; the automatic one uses the same layout.
