@@ -2,16 +2,20 @@
 
 - Vyasa's Mahabharata, K. M. Ganguli's complete English prose translation (1883-96): ebooks
   15474-15477, books 1-18, chapters ("SECTION I" ...).
-- Valmiki's Ramayana, R. T. H. Griffith's English verse translation (1870-74): ebook 24869,
-  books ("BOOK II.") and cantos ("Canto I. Nárad.").
+- Valmiki's Ramayana, Manmatha Nath Dutt's English prose translation (1889-94): ebooks 57265,
+  57826, 60188, 62496, all seven books, sections ("SECTION I."). It replaced Griffith's shortened verse
+  on 25 Dec 2026 (Griffith left out whole cantos, Rama's description and book 7).
+- sanskrit/: the critical editions (Pune, Baroda) to check names, looks and events; never published.
 
 The raw files live in the private assets repo (sources/epics/raw); `python -m stories.epic_sources`
-writes sources/epics/mahabharata.json and ramayana.json: [{"id", "book", "book_name", "section",
+writes (and `... find "peacock"` searches everything) sources/epics/mahabharata.json and ramayana.json: [{"id", "book", "book_name", "section",
 "title", "text"}]. A story is always written from its own chapters (stories/epics.py)."""
 from __future__ import annotations
 
 import json
 import re
+import sys
+import unicodedata
 from pathlib import Path
 
 from shorts.config import ROOT
@@ -21,7 +25,7 @@ FOLDER = next((p for p in (ROOT / "sources" / "epics", ROOT / ".cache" / "assets
                if (p / "mahabharata.json").exists()), ROOT / "sources" / "epics")
 RAW = FOLDER / "raw"
 MAHA_FILES = ["pg15474.txt", "pg15475.txt", "pg15476.txt", "pg15477.txt"]
-RAMA_FILE = "pg24869.txt"
+RAMA_FILES = [("pg57265.txt", [1, 2]), ("pg57826.txt", [3, 4, 5]), ("pg60188.txt", [6]), ("pg62496.txt", [7])]
 _ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100, "D": 500, "M": 1000}
 
 
@@ -31,6 +35,40 @@ def roman(s: str) -> int:
         v = _ROMAN[ch]
         n, prev = (n - v, prev) if v < prev else (n + v, v)
     return n
+
+
+_C_FOR_S = re.compile(r"\b(?:Dacarath|Dacanan|Dacagriv|Kaucaly|Vicwa|Kucik|Kucanabh|Kucadhwaj|Kucacw|Kuca\b|Kailaca|Tricir|Tricanku|Kacyap|Kocala|"
+                      r"Vaicrav|Vicrav|Kaucik|Ancum|Vicala|Siddhacram|Panaca|Sudarcan|Acwi|Acwapat|Sincap|Mahecwar|Kincuk|Vaicwan|Kecini|Kecav)")
+
+
+def plain(text: str) -> str:
+    """Dutt's "Da\u00e7aratha", "Vi\u00e7w\u0101mitra" as Dasaratha, Viswamitra: names can be searched and read."""
+    text = unicodedata.normalize("NFD", text.replace("\u00e7", "s").replace("\u00c7", "S"))
+    text = "".join(c for c in text if not unicodedata.combining(c))
+    return _C_FOR_S.sub(lambda m: m.group(0).replace("c", "s"), text)        # the ebook lost most cedillas: "Dacaratha"
+
+
+def find(pattern: str) -> None:
+    """Every place in both books and in the Sanskrit critical editions where the pattern stands (accents may be left out)."""
+    for epic in ("mahabharata", "ramayana"):
+        for c in load(epic):
+            text = re.sub(r"\s+", " ", plain(c["text"]))
+            for m in re.finditer(pattern, text, re.I):
+                print(f"[{c['id']}] ...{text[max(0, m.start() - 200):m.end() + 200]}...\n")
+    for path in sorted((FOLDER / "sanskrit").rglob("*.txt")):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if not line.startswith("%") and re.search(pattern, plain(line), re.I):
+                print(f"[{path.parent.name} {path.stem}] {line}")
+
+
+def sanskrit(ref: str) -> str | None:
+    """"PUNE 13135047" or "BARODA 2002033": the verse of the critical edition; None where the files are not present."""
+    where, verse = ref.split()
+    name = f"mbh_pune/MBh{verse[:2]}.txt" if where == "PUNE" else f"ram_baroda/Ram0{verse[0]}.txt"
+    path = FOLDER / "sanskrit" / name
+    if not path.exists():
+        return None
+    return " ".join(l.split(" ", 1)[1] for l in path.read_text(encoding="utf-8").splitlines() if l.startswith(verse))
 
 
 def _body(text: str) -> str:
@@ -72,34 +110,27 @@ def split_mahabharata() -> list[dict]:
 
 
 def split_ramayana() -> list[dict]:
-    lines = _body((RAW / RAMA_FILE).read_text(encoding="utf-8", errors="replace")).splitlines()
-    # the contents at the top list the cantos indented; the body's headings start the line
-    first = next(i for i, l in enumerate(lines) if re.match(r"Canto I\. ", l))
     names = {1: "Bala Kanda", 2: "Ayodhya Kanda", 3: "Aranya Kanda", 4: "Kishkindha Kanda", 5: "Sundara Kanda",
              6: "Yuddha Kanda", 7: "Uttara Kanda"}
-    out, book, cur, marked = [], 1, None, False
-    for line in lines[first:]:
-        s = line.strip() if not line.startswith(" ") else "  "
-        if s.startswith("INDEX OF PRINCIPAL NAMES") or s == "Footnotes":
-            break
-        m = re.fullmatch(r"BOOK ([IVX]+)\.?", s)
-        if m:
-            book, marked = roman(m.group(1)), True
-            continue
-        m = re.match(r"Canto ([IVXLC]+)\.\s*(.*)", s)
-        if m:
-            n = roman(m.group(1))
-            if n == 1 and out and not marked:
-                book += 1                      # a new book whose heading line wasn't found
-            marked = False
-            cur = {"id": f"RAM {book}.{n}", "book": book, "book_name": names.get(book, f"Book {book}"),
-                   "section": n, "title": re.sub(r"\(\d+\)", "", m.group(2)).strip(" ."), "text": []}
-            out.append(cur)
-            continue
-        if cur is not None:
-            cur["text"].append(line)
-    for c in out:
-        c["text"] = re.sub(r"\(\d+\)", "", re.sub(r"\n{3,}", "\n\n", "\n".join(c["text"]))).strip()
+    head = re.compile(r"SECTI[O0]N\s+([IVXLCN]+)\.?\s*(?:\[\d+\])?\s*$")      # the contents at the top are indented
+    out = []
+    for name, books in RAMA_FILES:
+        lines = _body((RAW / name).read_text(encoding="utf-8", errors="replace")).splitlines()
+        fix = {"XXXN": "XXXII", "LXIXII": "LXXII"}                                   # misprints of the ebook
+        heads = [(i, roman(fix.get(m.group(1), m.group(1)))) for i, l in enumerate(lines) if (m := head.match(l))]
+        at, prev = 0, 0
+        for k, (i, n) in enumerate(heads):
+            before, after = heads[k - 1][1] if k else 0, heads[k + 1][1] if k + 1 < len(heads) else 0
+            if n == 1 and prev > 1:
+                at, prev = at + 1, 0
+            elif not (n in (before + 1, after - 1) and abs(n - prev - 1) <= 2):
+                n = prev + 1                    # a misprinted number: its neighbours decide
+            prev = n
+            text = "\n".join(lines[i + 1:heads[k + 1][0] if k + 1 < len(heads) else len(lines)])
+            text = re.sub(r"(?m)^\s+\[\d+\] (?:.+\n?)+", "", text)                # footnotes
+            text = re.sub(r"\[\d+\]|_", "", re.sub(r"\n{3,}", "\n\n", text)).strip()
+            out.append({"id": f"RAM {books[at]}.{n}", "book": books[at], "book_name": names[books[at]],
+                        "section": n, "title": "", "text": plain(text)})
     return out
 
 
@@ -113,6 +144,10 @@ def chapters(epic: str, book: int, first: int, last: int | None = None) -> list[
 
 
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["find"]:
+        sys.stdout.reconfigure(encoding="utf-8")
+        find(sys.argv[2])
+        sys.exit()
     for epic, fn in (("mahabharata", split_mahabharata), ("ramayana", split_ramayana)):
         rows = fn()
         (FOLDER / f"{epic}.json").write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")

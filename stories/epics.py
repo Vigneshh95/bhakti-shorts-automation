@@ -6,7 +6,7 @@ complete in itself; then two or three teaser Shorts cut from it (stories/teaser.
 
 How a story is written (write()):
   1. The next story of STORIES (the epic told less recently), and its chapters from the source text
-     (stories/epic_sources.py: Ganguli's Mahabharata, Griffith's Ramayana).
+     (stories/epic_sources.py: Ganguli's Mahabharata, M. N. Dutt's complete Ramayana).
   2. The writer tells it from those chapters only: a deep storyteller and acted characters, suspense,
      a turn, and the place in the book named at the end.
   3. Mechanical checks, then a reviewer who reads the same chapters and rejects anything that
@@ -19,6 +19,7 @@ from __future__ import annotations
 import json
 import re
 
+from shorts.config import ROOT
 from shorts.log import log
 from stories import cinema
 from stories import epic_sources as E
@@ -35,18 +36,18 @@ TITLE_MAX = 60          # with the epic's two names it stays under YouTube's 100
 MAX_SOURCE_CHARS = 90_000
 
 # (id, epic, book, first chapter, last chapter, what it is, a word that must be in those chapters).
-# Chapters are Ganguli's sections / Griffith's cantos, found by searching the texts (Dec 2026).
+# Chapters are Ganguli's / Dutt's sections, found by searching the texts (Dec 2026).
 STORIES = [
     ("mandavya", "mahabharata", 1, 107, 108, "the sage Ani-Mandavya, wrongly punished, curses Yama, the god of justice, to be born a man: Vidura", "Mandavya"),
-    ("ramayana_rishyasringa", "ramayana", 1, 9, 10, "Rishyasringa, the boy raised in the forest who had never seen a woman, and the drought he ended", "Rishyasring"),
+    ("ramayana_rishyasringa", "ramayana", 1, 9, 10, "Rishyasringa, the boy raised in the forest who had never seen a woman, and the drought he ended", "shyasring"),
     ("ashtavakra", "mahabharata", 3, 132, 134, "Ashtavakra, cursed in the womb by his own father, who at twelve defeats the debater who drowned him", "Ashtavakra"),
     ("sabala", "ramayana", 1, 51, 56, "King Visvamitra tries to take Vasishtha's wish-granting cow, and why a king became a sage", "Vasishtha"),
     ("mongoose", "mahabharata", 14, 90, 92, "the half-golden mongoose who said Yudhishthira's great sacrifice was worth less than a poor family's handful of flour", "mongoose"),
     ("trisanku", "ramayana", 1, 57, 60, "Trisanku, who wanted to go to heaven in his body, and the new heaven Visvamitra built for him", "Trisanku"),
     ("nriga", "mahabharata", 13, 70, 70, "King Nriga, a giver of countless cows, found by Krishna as a lizard in a well, for one cow given twice", "Nriga"),
-    ("sunahsepha", "ramayana", 1, 61, 62, "Sunahsepha, the boy sold to be sacrificed, and the two hymns that saved him", "Sunahsepha"),
+    ("sunahsepha", "ramayana", 1, 61, 62, "Sunahsepha, the boy sold to be sacrificed, and the two hymns that saved him", "Sunasepha"),
     ("yavakri", "mahabharata", 3, 135, 138, "Yavakri, who wanted the Vedas without study, and what his shortcut cost", "Yavakri"),
-    ("sagar", "ramayana", 1, 39, 44, "King Sagar's sixty thousand sons, the sage Kapil, and how Bhagirath brought the Ganga down", "Bhagírath"),
+    ("sagar", "ramayana", 1, 38, 44, "King Sagar's sixty thousand sons, the sage Kapil, and how Bhagirath brought the Ganga down", "Bhagirath"),
     ("uttanka", "mahabharata", 1, 3, 3, "the student Uttanka and the queen's earrings his teacher's wife asked for", "Utanka"),
     ("menaka", "ramayana", 1, 63, 65, "Visvamitra's long struggle: Menaka, Rambha turned to stone, and the title only Vasishtha could give", "Rambh"),
     ("sivi", "mahabharata", 3, 196, 196, "King Sivi, a dove that fled to him, and the hawk that asked for its weight in his flesh", "pigeon"),
@@ -54,33 +55,33 @@ STORIES = [
     ("astika", "mahabharata", 1, 53, 58, "the boy Astika who stopped King Janamejaya's great snake sacrifice", "Astika"),
     ("anasuya", "ramayana", 2, 117, 118, "Anasuya, the old ascetic woman who once made the Ganga flow, and her gifts to Sita", "Anas"),
     ("ruru", "mahabharata", 1, 8, 12, "Ruru, who gave half of his own life to bring his bride back from death", "Ruru"),
-    ("viradha", "ramayana", 3, 2, 4, "Viradha, the giant who seized Sita on the first day in the forest, and the curse behind him", "Virádha"),
+    ("viradha", "ramayana", 3, 2, 4, "Viradha, the giant who seized Sita on the first day in the forest, and the curse behind him", "Viradha"),
     ("kacha", "mahabharata", 1, 76, 77, "Kacha, sent to learn the secret of bringing the dead back to life from the demons' own teacher, and Devayani", "Kacha"),
     ("agastya", "ramayana", 3, 11, 13, "the sage Agastya, who ate the demon Vatapi, and the bow he gave Rama", "Agastya"),
     ("mudgala", "mahabharata", 3, 258, 260, "Mudgala, who lived on gleaned grain, fed the angry sage Durvasa, and refused heaven", "Mudgala"),
-    ("kabandha", "ramayana", 3, 70, 74, "Kabandha, the headless monster with one eye in his chest, and the way he showed Rama", "Kabandha"),
+    ("kabandha", "ramayana", 3, 70, 74, "Kabandha, the headless monster with one eye in his chest, and the way he showed Rama", "Kavandha"),
     ("sudarsana", "mahabharata", 13, 2, 2, "Sudarsana, who vowed to refuse a guest nothing, and Death who came to test that vow", "Oghavati"),
-    ("dundubhi", "ramayana", 4, 11, 12, "the buffalo demon Dundubhi, Vali's old curse, and the seven palm trees Rama pierced", "Dundubhi"),
+    ("dundubhi", "ramayana", 4, 11, 12, "the buffalo demon Dundubhi, Vali's old curse, and the seven palm trees Rama pierced", "Dundhuvi"),
     ("tuladhara", "mahabharata", 12, 261, 264, "the proud ascetic Jajali, birds nesting in his hair, and the trader Tuladhara who taught him", "Tuladhara"),
-    ("svayamprabha", "ramayana", 4, 50, 53, "the enchanted cave of Svayamprabha where the search for Sita was lost", "Svayamprabh"),
+    ("svayamprabha", "ramayana", 4, 50, 53, "the enchanted cave of Svayamprabha where the search for Sita was lost", "Sayamprabha"),
     ("gautami", "mahabharata", 13, 1, 1, "Gautami, whose son died of a snake bite: the hunter, the snake, Death and Time argue who is to blame", "Gautami"),
-    ("sampati", "ramayana", 4, 56, 63, "Sampati, Jatayu's elder brother, whose wings burnt when he shielded him from the sun", "Sampáti"),
+    ("sampati", "ramayana", 4, 56, 63, "Sampati, Jatayu's elder brother, whose wings burnt when he shielded him from the sun", "Sampati"),
     ("vipula", "mahabharata", 13, 40, 43, "Vipula, told to guard his teacher's wife Ruchi from Indra, and what he could not hide", "Vipula"),
-    ("leap", "ramayana", 5, 1, 1, "Hanuman's leap: the mountain Mainaka rising from the sea, Surasa and the shadow-catcher", "Maináka"),
+    ("leap", "ramayana", 5, 1, 1, "Hanuman's leap: the mountain Mainaka rising from the sea, Surasa and the shadow-catcher", "Mainaka"),
     ("sankha_likhita", "mahabharata", 12, 23, 23, "the brothers Sankha and Likhita, a few fruits taken without asking, and a king's punishment", "Likhita"),
-    ("lanka_goddess", "ramayana", 5, 2, 4, "the guardian goddess of Lanka who stopped Hanuman at the gate", "Lanká"),
+    ("lanka_goddess", "ramayana", 5, 2, 4, "the guardian goddess of Lanka who stopped Hanuman at the gate", "Lanka"),
     ("parrot", "mahabharata", 13, 5, 5, "the parrot who would not leave the dying tree he was born in, and Indra who tested him", "parrot"),
     ("trijata", "ramayana", 5, 23, 27, "Trijata, the demon woman whose dream in the Asoka grove foretold Lanka's fall", "Trijat"),
     ("vasus", "mahabharata", 1, 99, 99, "why Bhishma was born: the eight Vasus, the stolen cow Nandini, and Vasishtha's curse", "Nandini"),
     ("crow", "ramayana", 5, 36, 38, "the crow that attacked Sita at Chitrakuta, the blade of grass Rama sent after it, and Sita's gem", "crow"),
     ("karna_curse", "mahabharata", 12, 2, 3, "how Karna was cursed by his teacher Parasurama, and by a Brahmin whose cow he killed", "Karna"),
-    ("honey", "ramayana", 5, 56, 58, "the monkeys' feast in King Sugriva's honey garden, and what it told Sugriva", "honey"),
+    ("honey", "ramayana", 5, 61, 64, "the monkeys' feast in King Sugriva's honey garden, and what it told Sugriva", "honey"),
     ("sulabha", "mahabharata", 12, 321, 321, "Sulabha, the woman ascetic who questioned King Janaka in his own court", "Sulabha"),
     ("sarama", "ramayana", 6, 33, 34, "Sarama, the demon woman who comforted Sita and spied for her in Ravana's council", "Saram"),
     ("utathya", "mahabharata", 13, 154, 154, "the sage Utathya, whose wife Varuna stole, and how he dried the waters", "Utathya"),
     ("magic_head", "ramayana", 6, 31, 32, "Ravana's trick: the false head of Rama shown to Sita", "head"),
     ("sukanya", "mahabharata", 3, 122, 125, "Sukanya, the princess who blinded a sage hidden in an anthill, and the twin gods who tested her", "Sukanya"),
-    ("vibhishan", "ramayana", 6, 17, 18, "Vibhishan comes to Rama, the council doubts him, and Rama's vow of refuge", "Vibhishan"),
+    ("vibhishan", "ramayana", 6, 17, 19, "Vibhishan comes to Rama, the council doubts him, and Rama's vow of refuge", "ibhishan"),
     ("vidula", "mahabharata", 5, 133, 136, "Vidula, the mother who roused her defeated son to stand up again", "Vidula"),
     ("parasurama_rama", "ramayana", 1, 74, 76, "Parasurama with his axe meets young Rama on the road home from the wedding", "Axe"),
     ("jaratkaru", "mahabharata", 1, 13, 15, "the ascetic Jaratkaru, his ancestors hanging in a pit, and the wife who shared his name", "Jaratkaru"),
@@ -88,7 +89,7 @@ STORIES = [
     ("garuda", "mahabharata", 1, 16, 34, "Garuda, born to free his mother Vinata from slavery, who carried away the nectar of the gods", "Vinata"),
     ("hanuman_birth", "ramayana", 4, 66, 67, "how Hanuman was born to Anjana and the Wind God, why he forgot his own strength, and Jambavan who reminded him", "Anjan"),
     ("galava", "mahabharata", 5, 106, 121, "the student Galava, the 800 white horses with one black ear, and Madhavi", "Galava"),
-    ("kusanabha", "ramayana", 1, 32, 34, "the hundred daughters of Kusanabha, the Wind God's anger, and the sage who healed them", "Kuśanábha"),
+    ("kusanabha", "ramayana", 1, 32, 34, "the hundred daughters of Kusanabha, the Wind God's anger, and the sage who healed them", "Kusanabha"),
     ("uttanka_krishna", "mahabharata", 14, 53, 58, "Uttanka, who was angry with Krishna for the war, and the boon of water in the desert", "Utanka"),
     ("bharat_dream", "ramayana", 2, 69, 72, "Bharat's dream far away, and the home he came back to", "dream"),
 ]
@@ -107,27 +108,28 @@ CANON = {
     "vidura": ("விதுரர்", "man", "Vidura, a calm handsome young Indian man of twenty-eight with brown skin, shoulder-length black hair combed back, a neat thin black moustache, shaven chin, kind thoughtful eyes, a small vertical yellow sandalwood mark on his forehead, a plain white silk dhoti with a narrow gold border, a white silk cloth folded over one bare shoulder, one simple gold chain, bare feet", "epic_sage_king"),
     "vyasa": ("வியாசர்", "old_man", "the sage Vyasa, very dark-skinned, with long matted locks of copper colour, blazing eyes, a rough copper-brown beard, deerskin over one shoulder", "epic_sage"),
     "narada": ("நாரதர்", "old_man", "the sage Narada, a wandering sage with fair moon-pale skin, golden-brown matted locks tied up, a black deerskin over one shoulder, holding a veena", "epic_sage"),
-    "rama": ("ராமர்", "man", "Lord Rama, a tall powerful young prince with smooth shining deep blue-black skin, broad lion shoulders, long thick arms, a strong rounded neck, a handsome clean-shaven face, large lotus-petal eyes slightly red at the corners, a great bow on his shoulder; in the forest and in the war in bark cloth and a black deerskin with matted black hair coiled in a hermit's knot, at court in yellow silk and a gold crown", "epic_rama"),
+    "rama": ("ராமர்", "man", "Lord Rama, a tall powerful young prince with smooth shining skin dark as a blue lotus, a broad lion-like chest and shoulders, very long arms, a strong rounded neck, a handsome clean-shaven face bright as the moon, large lotus-petal eyes slightly red at the corners, a great bow on his shoulder; in the forest and in the war in bark cloth and a black deerskin with matted black locks on his head, at court in yellow silk and a gold crown", "epic_rama"),
     "sita": ("சீதை", "woman", "Sita, a graceful young princess with soft golden skin, large lotus eyes and long black hair, in a yellow silk saree", "epic_sita"),
-    "lakshmana": ("லட்சுமணன்", "man", "Lakshmana, a young prince with skin like bright pure gold, a broad chest, eyes slightly red at the corners, curling black hair coiled in a hermit's knot, bark cloth and a deerskin over one shoulder, a bow and a quiver", "epic_lakshmana"),
-    "hanuman": ("அனுமன்", "man", "Hanuman, the mighty monkey god with fur of coppery gold like lightning, a coppery-red face, bright coppery eyes, broad shoulders, a slim waist and a long raised tail", "epic_hanuman"),
-    "ravana": ("ராவணன்", "man", "Ravana, the ten-headed demon king, huge as a mountain, dark blue-black skin, ten crowned heads with thick moustaches, twenty strong arms, old battle scars on his broad chest, rich gold ornaments, dark red silk", "epic_ravana"),
+    "lakshmana": ("லட்சுமணன்", "man", "Lakshmana, a young prince with bright skin of pure gold colour, a broad chest, dark curling hair coiled in a hermit's knot, bark cloth and a black deerskin over one shoulder, a bow and a quiver", "epic_lakshmana"),
+    "hanuman": ("அனுமன்", "man", "Hanuman, the mighty monkey god with tawny fur bright as lightning, a face red as asoka flowers, eyes like burning gold, arms like clubs, a slim waist, a very long hairy tail, a white cloth around his waist", "epic_hanuman"),
+    "ravana": ("ராவணன்", "man", "Ravana, the ten-headed demon king, huge as a mountain, skin dark as blue-black collyrium, ten crowned heads with reddened eyes and sharp white teeth, twenty gigantic arms, old battle scars on his broad chest, splendid diadems set with pearls, flaming earrings, gold ornaments, red sandal paste, costly gold-threaded cloth", "epic_ravana"),
     "dasaratha": ("தசரதன்", "old_man", "King Dasaratha, an elderly king with a white beard and a tall gold crown, royal red silks", "epic_elder"),
     "vasishtha": ("வசிஷ்டர்", "old_man", "the sage Vasishtha, serene, with a long white beard and hair in a knot, saffron robes", "epic_sage"),
     "visvamitra": ("விஸ்வாமித்திரர்", "old_man", "Visvamitra, a fierce king turned sage, strong-built, a grey beard, piercing eyes, saffron robes", "epic_visvamitra"),
     "agastya": ("அகஸ்தியர்", "old_man", "the sage Agastya, short and sturdy, with a round face, white beard and a water pot", "epic_sage"),
-    "sugriva": ("சுக்ரீவன்", "man", "Sugriva, the monkey king, golden-furred with a gold crown and a red silk sash", "epic_warrior"),
-    "vibhishan": ("விபீஷணன்", "man", "Vibhishana, Ravana's younger brother, a dignified dark-skinned prince in white and gold, gentle eyes", "epic_sage_king"),
+    "sugriva": ("சுக்ரீவன்", "man", "Sugriva, the monkey king, broad and strong with fur of bright golden yellow, a tight cloth around his waist, a garland of golden lotuses", "epic_warrior"),
+    "vibhishan": ("விபீஷணன்", "man", "Vibhishana, Ravana's younger brother, tall and powerful, skin dark as a rain cloud, gentle eyes, fine gold ornaments, a white and gold silk cloth, a great mace", "epic_sage_king"),
     "indra": ("இந்திரன்", "man", "Indra, king of the gods, fair and splendid in jewelled armour and a tall crown, holding the thunderbolt", "epic_warrior"),
     "yama": ("யமன்", "man", "Yama, the mighty Hindu god of justice and death, a very large powerful Indian man with very dark brown skin, reddish-brown eyes, a thick black curled moustache, shaven chin, long wavy black hair, a tall carved South Indian temple crown of gold with red stones, a bright red silk dhoti, a red silk cloth over one bare shoulder, a broad gold necklace, gold armlets, gold earrings, bare feet", "epic_yama"),
     "brahma": ("பிரம்மா", "old_man", "Lord Brahma, four-faced creator god with a golden beard, seated on a lotus", "epic_elder"),
     "shiva": ("சிவபெருமான்", "man", "Lord Shiva, ash-smeared, blue-throated, with matted hair, the crescent moon and a trident", "epic_yama"),
 }
 CANON_KEYS = [*CANON, "other"]
-LOOK_BOOK = {       # the books' own words for the looks above: (chapter, words that stand there)
+LOOK_BOOK = {       # the books' own words for the looks above: (chapter or Sanskrit verse, words that stand there)
     "krishna": [("MBH 5.94", "attired in yellow robes having the complexion of the Atasi flower"), ("MBH 6.107", "Robed in yellow silk, and himself dark as the lapis lazuli"),
                 ("MBH 6.35", "Bearing (thy) diadem, mace, and discus"),
-                ("MBH 13.149", "He that has an ornament of (peacock's) feathers on His headgear")],
+                ("MBH 13.149", "He that has an ornament of (peacock's) feathers on His headgear"),
+                ("PUNE 13135047", "iṣṭo viśiṣṭaḥ śiṣṭeṣṭaḥ śikhaṇḍī")],
     "arjuna": [("MBH 15.25", "of darkish complexion and youthful frame"), ("MBH 5.138", "of eyes like lotus-petals, and curly hair and conch-like neck")],
     "yudhishthira": [("MBH 15.25", "possessed of a large aquiline nose, and wide and expansive eyes"), ("MBH 3.268", "endued with a slender make")],
     "bhima": [("MBH 15.25", "whose complexion is as fair as that of heated gold"), ("MBH 5.51", "eyes having the hue of honey"),
@@ -137,10 +139,17 @@ LOOK_BOOK = {       # the books' own words for the looks above: (chapter, words 
     "karna": [("MBH 1.111", "with natural armour and with face brightened by ear-rings")],
     "vyasa": [("MBH 1.106", "his dark visage, his matted locks of copper hue, blazing eyes, his grim beard")],
     "yama": [("MBH 3.295", "clad in red attire with his head decked with a diadem"), ("MBH 3.295", "of a darkish hue, had red eyes")],
-    "rama": [("RAM 2.100", "In deerskin dress, with matted hair"), ("RAM 2.100", "With lion-shoulders broad and strong, With lotus eyes, arms thick and long"),
-             ("RAM 3.45", "dark-hued Ráma, lotus-eyed")],
-    "lakshmana": [("RAM 6.28", "in hue Like pure gold freshly burnished"), ("RAM 6.28", "Broad is his chest, his eye is red, His black hair curls about his head")],
-    "ravana": [("RAM 3.32", "A score of arms, ten necks, had he"), ("RAM 3.32", "Seemed lazulite adorned with gold")],
+    "rama": [("RAM 5.35", "He is broad-shouldered, large-armed, has a conch-like neck and a beautiful countenance"), ("RAM 5.35", "his eyes are red"),
+             ("BARODA 2002033", "rāmam indīvaraśyāmaṁ sarvaśatrunibarhaṇam"), ("RAM 2.48", "with his arms reaching unto his knees and lotus-like eyes"),
+             ("RAM 2.99", "bearing a head of matted locks, clad in a black deer-skin")],
+    "sita": [("RAM 5.15", "wearing a shattered and soiled yellow cloth"), ("RAM 3.52", "furnished with the hue of gold, Mithila's daughter")],
+    "lakshmana": [("RAM 6.28", "one of the splendour of pure gold, broad-breasted, having dark curled hair")],
+    "hanuman": [("RAM 5.32", "tawny-colored monkey like unto a mass of lightnings and wearing a white cloth"), ("RAM 5.32", "having eyes resembling burning gold"),
+                ("RAM 5.1", "his tail furnished all over with hair")],
+    "ravana": [("RAM 3.32", "having twenty hands and ten heads"), ("RAM 5.49", "with a splendid diadem studded with pearls"),
+               ("RAM 5.49", "resembling a mass of blue collyrium")],
+    "sugriva": [("RAM 4.16", "having a golden yellow hue, tightly clothed")],
+    "vibhishan": [("RAM 6.17", "like unto a collection of clouds, powerful as the thunder-bolt, holding an excellent mace")],
 }
 
 
@@ -476,13 +485,13 @@ def citation(entry: tuple) -> tuple[str, str]:
     rows = E.chapters(epic, book, first, last)
     book_name = rows[0]["book_name"] if rows else f"Book {book}"
     ta_book = BOOKS_TA[epic][book - 1] + (" பர்வம்" if epic == "mahabharata" else " காண்டம்")
-    unit_ta, unit_en = ("அத்தியாயம்", "Section") if epic == "mahabharata" else ("சர்க்கம்", "Canto")
+    unit_ta, unit_en = ("அத்தியாயம்", "Section") if epic == "mahabharata" else ("சர்க்கம்", "Section")
     span = f"{first}" if first == last else f"{first}-{last}"
     ta_book = ta_book[:-2] + "த்தில்"      # பர்வம் -> பர்வத்தில், காண்டம் -> காண்டத்தில்
     where = (f"{unit_ta} {tamil_number(first)}" if first == last else
              f"{unit_ta} {tamil_number(first)} முதல் {tamil_number(last)} வரை")
     spoken = f"இந்தக் கதை {EPIC_TA[epic][:-2]}த்தில், {ta_book}, {where} சொல்லப்படுகிறது."
-    translator = "K. M. Ganguli's translation" if epic == "mahabharata" else "R. T. H. Griffith's translation"
+    translator = "K. M. Ganguli's translation" if epic == "mahabharata" else "M. N. Dutt's translation"
     written = f"{'Mahabharata of Vyasa' if epic == 'mahabharata' else 'Ramayana of Valmiki'}, {book_name}, {unit_en} {span} ({translator})"
     return spoken, written
 
@@ -680,3 +689,23 @@ def check_stories() -> list[str]:
         if not text or not re.search(re.escape(entry[6]), text, re.I):
             bad.append(f"{entry[0]}: {entry[1]} {entry[2]}.{entry[3]}-{entry[4]} has no {entry[6]!r}")
     return bad
+
+
+GUIDE = ROOT / ".claude" / "skills" / "epics-series" / "characters.md"
+
+
+def characters_page() -> str:
+    """The guide's page of the fixed people, written from CANON and LOOK_BOOK so that it never differs from the code."""
+    rows = ["# The fixed people and the verses behind their looks", "",
+            "Generated by `python -m stories.epics` from `CANON` and `LOOK_BOOK` in `stories/epics.py`: change them there, never here.",
+            "Every quote is checked against its chapter by a test. New people: the writer copies the book's words into `book_look` first.", ""]
+    for key, (name, _, look, voice) in CANON.items():
+        rows += [f"## {key}: {name}", f"Look: {look}.", f"Voice: `{voice}`"]
+        rows += [f"- {ref}: \"{words}\"" for ref, words in LOOK_BOOK.get(key, [])] or [
+            "- **No verse collected yet: search the books before painting this person** (`python -m stories.epic_sources find`)."]
+        rows.append("")
+    return "\n".join(rows)
+
+
+if __name__ == "__main__":
+    GUIDE.write_text(characters_page(), encoding="utf-8", newline="\n")

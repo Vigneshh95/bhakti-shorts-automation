@@ -84,11 +84,27 @@ def test_fixed_people_look_as_the_books_say():
     for who, quotes in X.LOOK_BOOK.items():
         assert who in X.CANON
         for ref, words in quotes:
+            if ref.startswith(("PUNE", "BARODA")):                    # the Sanskrit critical editions, on the laptop only
+                verse = E.sanskrit(ref)
+                assert verse is None or words in verse, (who, ref)
+                continue
             epic = "mahabharata" if ref.startswith("MBH") else "ramayana"
             book, section = map(int, ref.split()[1].split("."))
             assert X.in_book(words, E.chapters(epic, book, section, section)[0]["text"]), (who, ref, words)
     look = {k: v[2] for k, v in X.CANON.items()}
+    assert "blue lotus" in look["rama"] and "peacock feather" in look["krishna"]
     assert "clean-shaven" in look["bhima"] and "moustache" not in look["bhima"] and "copper" in look["vyasa"]
+
+
+def test_the_guide_is_complete_and_its_people_match_the_code():
+    folder = X.GUIDE.parent
+    assert X.GUIDE.read_text(encoding="utf-8") == X.characters_page(), "run python -m stories.epics"
+    main = (folder / "SKILL.md").read_text(encoding="utf-8")
+    for page in ("sources", "characters", "music", "thumbnail", "history"):
+        assert f"({page}.md)" in main and (folder / f"{page}.md").exists()
+    from stories import soundtrack, thumbnail
+    music, thumb = ((folder / f"{n}.md").read_text(encoding="utf-8") for n in ("music", "thumbnail"))
+    assert all(c in music for c in soundtrack.CUES) and all(f"| {t} |" in thumb for t in thumbnail.THEMES)
 
 
 def test_looks_and_thumbnail_moments_must_stand_in_the_chapters():
