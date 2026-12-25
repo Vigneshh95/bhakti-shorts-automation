@@ -141,6 +141,15 @@ The owner watched version 2 and stopped at 3:30. What was wrong, and what holds 
 - Say "ancient India, long hair, hand-draped cloth" and "small brass oil lamps": otherwise a photo-like king gets a modern haircut and electric bulbs.
 - An important episode may be finished in Canva; the automatic one uses the same layout.
 
+## People as the books describe them (owner's rule, 25 Dec 2026)
+He rejected two sample thumbnails: Rama was a brown man in a vest with a modern bun, the Ocean and Yudhishthira wore invented crowns, and the golden
+mongoose spoke to the king in a palace (in the book it speaks to the Brahmanas on the sacrifice ground). "Picture as it is mentioned in the original text."
+- BEFORE any prompt: find the verses that describe the person AND the moment (who is there, where, which gesture), then paint those. No picture from memory.
+- Fixed people: `CANON` follows `LOOK_BOOK` (exact quotes, a test finds each in its chapter). New people: the writer copies `book_look`, each thumbnail
+  idea its `book_moment`, word for word; `validate` refuses a quote that is not in the chapters. `.cache/book_looks.py <names> <n>` searches descriptions.
+- Where Griffith is short, read the verse-by-verse Valmiki at valmikiramayan.net (Rama: Sundara 35; the Ocean: Yuddha 22). Books silent = Indian tradition; tell the owner.
+- Famous things the books do not say: Bhima's moustache (Karna calls him beardless), Vyasa's grey hair (copper locks).
+
 ## Painting for free (25 Dec 2026)
 - `stories/cloud_paint.py` paints with the same FLUX.2 Klein on Cloudflare (keys in .env), seconds per picture, about 80 a day;
   it renews at 05:30 IST. Kaggle paints only what is left over. Paint two or three versions of each picture and choose.

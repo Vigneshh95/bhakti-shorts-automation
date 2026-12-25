@@ -53,7 +53,7 @@ def test_canon_people_keep_their_look_and_voice():
     assert S.voice_for("narrator", story["tale_cast"], voices, set(), story) == voices["epic_narrator"]
     assert S.voice_for("tale_2", story["tale_cast"], voices, set(), story)["voice"] == voices["tale_woman"]["voice"]
     prompt = S.picture_prompt(story["scenes"][0], "", story["tale_cast"], story["style"], story["style_scenery"])
-    assert "peacock feather" in prompt and "epic Indian oil painting" in prompt
+    assert "sapphire-blue skin" in prompt and "epic Indian oil painting" in prompt
     assert "storybook" not in prompt
     # the Murugan stories still paint in their own style
     assert "storybook" in S.picture_prompt(story["scenes"][0], "", story["tale_cast"])
@@ -76,6 +76,32 @@ def test_a_story_without_the_citation_or_with_unknown_people_is_rejected():
     assert "thumb_theme" in errors
     data["scenes"] = [scene] * 23 + [{**scene, "lines": [{"speaker": "tale_9", "text": "யார்?"}] * 3}] * 4
     assert "not in the cast" in " ".join(X.validate(data, st, entry))
+
+
+def test_fixed_people_look_as_the_books_say():
+    from stories import epic_sources as E
+
+    for who, quotes in X.LOOK_BOOK.items():
+        assert who in X.CANON
+        for ref, words in quotes:
+            epic = "mahabharata" if ref.startswith("MBH") else "ramayana"
+            book, section = map(int, ref.split()[1].split("."))
+            assert X.in_book(words, E.chapters(epic, book, section, section)[0]["text"]), (who, ref, words)
+    look = {k: v[2] for k, v in X.CANON.items()}
+    assert "clean-shaven" in look["bhima"] and "moustache" not in look["bhima"] and "copper" in look["vyasa"]
+
+
+def test_looks_and_thumbnail_moments_must_stand_in_the_chapters():
+    entry, st = X.STORIES[0], writer.load_settings()
+    real = " ".join(X.source_text(entry).split("\n", 1)[1].split()[20:32])
+    person = {"id": "tale_1", "canon": "other", "kind": "man", "name": "அ", "look": "a tall young man with brown skin"}
+
+    def errors(quote):
+        return " ".join(X.validate({"cast": [{**person, "book_look": quote}], "thumb_pictures": [{"book_moment": quote, "picture": "x", "characters": []}]}, st, entry))
+    assert "book_look" not in errors(real) and "book_moment" not in errors(real)
+    invented = errors("a tall golden crown set with green stones")
+    assert "book_look" in invented and "book_moment" in invented
+    assert "book_moment" in errors("the king") and "book_look" not in errors("")
 
 
 def test_epic_thumbnail_is_one_picture_and_few_words():

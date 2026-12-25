@@ -94,24 +94,23 @@ STORIES = [
 ]
 
 # The people who recur, always the same look and voice (stories.toml [acting.voices.epic_*]).
-# Painted as in classic Indian temple and epic art.
-# Looks as the books describe them where they do (Yudhishthira and Bhima: MBH 3.268; Draupadi: 1.67; Yama: 3.295,
-# dark, red eyes, red clothes, a diadem, a noose; Bhishma: 6.20; Rama: RAM 1.1; Ravana: 3.32), else Indian tradition.
+# The owner's rule (25 Dec 2026): people look as Vyasa and Valmiki describe them, never "somehow". What the books say
+# stands word for word in LOOK_BOOK (a test finds each quote in the chapter); only where they are silent, Indian tradition.
 CANON = {
-    "krishna": ("கிருஷ்ணர்", "man", "Lord Krishna, a youthful god with dark blue skin, gentle smile, a peacock feather in his golden crown, yellow silk dhoti, garland of forest flowers", "epic_krishna"),
-    "arjuna": ("அர்ஜுனன்", "man", "Arjuna, a tall lean dark-skinned young warrior prince with long arms, long black hair tied back, a neat black moustache, clear intent eyes, a gold diadem, a gold breastplate over a white silk dhoti, a great bow on his shoulder", "epic_arjuna"),
-    "yudhishthira": ("யுதிஷ்டிரர்", "man", "Yudhishthira, a slender king of forty with fair golden skin, a prominent straight nose, large calm eyes, a short black beard, a modest gold crown, a white silk dhoti and a white silk cloth with a gold border over one bare shoulder", "epic_sage_king"),
-    "bhima": ("பீமன்", "man", "Bhima, a huge broad-shouldered fair-skinned warrior, tall as a tree, very long thick arms, knitted brows, a thick black moustache, bare muscular chest, gold armlets, a dark red dhoti", "epic_warrior"),
+    "krishna": ("கிருஷ்ணர்", "man", "Lord Krishna, a youthful god with smooth shining dark sapphire-blue skin, large lotus-petal eyes, a clean-shaven gentle face, long black hair, a gold diadem, yellow silk dhoti and yellow silk upper cloth, one bright gem on his chest, a garland of forest flowers", "epic_krishna"),
+    "arjuna": ("அர்ஜுனன்", "man", "Arjuna, a tall youthful warrior prince with dark skin, high lion-like shoulders, long arms, a strong neck, large lotus-petal eyes, long curly black hair, a gold diadem, a gold necklace, a gold breastplate over a white silk dhoti, a great bow on his shoulder", "epic_arjuna"),
+    "yudhishthira": ("யுதிஷ்டிரர்", "man", "Yudhishthira, a slender king of forty with fair skin like pure gold, a large prominent straight nose, wide calm coppery eyes, long black hair, a short black beard, a modest gold diadem, a white silk dhoti and a white silk cloth with a gold border over one bare shoulder", "epic_sage_king"),
+    "bhima": ("பீமன்", "man", "Bhima, a huge warrior tall as a tree, fair skin the colour of heated gold, very broad shoulders, very long thick arms, a smooth clean-shaven face, knitted brows that meet, honey-coloured eyes, long black hair, bare muscular chest, gold armlets, a dark red dhoti", "epic_warrior"),
     "draupadi": ("திரௌபதி", "woman", "Draupadi, a queen of striking beauty with dark lustrous skin, large lotus-petal eyes, thick long curly blue-black hair falling loose, a deep red silk saree, gold jewellery", "epic_queen"),
     "bhishma": ("பீஷ்மர்", "old_man", "Bhishma, a tall old warrior with a long white beard and long white hair, a white turban, white silk dhoti, white upper cloth and silver armour", "epic_elder"),
     "karna": ("கர்ணன்", "man", "Karna, a radiant young warrior with golden earrings and golden armour fused to his chest, a bow in hand", "epic_karna"),
     "vidura": ("விதுரர்", "man", "Vidura, a calm handsome young Indian man of twenty-eight with brown skin, shoulder-length black hair combed back, a neat thin black moustache, shaven chin, kind thoughtful eyes, a small vertical yellow sandalwood mark on his forehead, a plain white silk dhoti with a narrow gold border, a white silk cloth folded over one bare shoulder, one simple gold chain, bare feet", "epic_sage_king"),
-    "vyasa": ("வியாசர்", "old_man", "the sage Vyasa, dark-skinned, with long matted grey hair and beard, deerskin over one shoulder", "epic_sage"),
-    "narada": ("நாரதர்", "old_man", "the sage Narada, a cheerful wandering sage with a white beard and a tuft of hair, holding a veena", "epic_sage"),
-    "rama": ("ராமர்", "man", "Lord Rama, a serene young prince with soft lustrous dark blue-green skin, large sweetly shining eyes, broad shoulders, long arms, a strong jaw, a tall bow on his shoulder; in the forest in simple bark cloth with his hair tied up in a knot, at court in yellow silk and a gold crown", "epic_rama"),
-    "sita": ("சீதை", "woman", "Sita, a graceful young princess with gentle large eyes and long black hair, in a saffron-yellow saree", "epic_sita"),
-    "lakshmana": ("லட்சுமணன்", "man", "Lakshmana, a fair young prince with a bow and quiver, alert eyes, in simple forest robes", "epic_lakshmana"),
-    "hanuman": ("அனுமன்", "man", "Hanuman, the mighty monkey god with a reddish-golden face, a long tail, golden ornaments and a mace", "epic_hanuman"),
+    "vyasa": ("வியாசர்", "old_man", "the sage Vyasa, very dark-skinned, with long matted locks of copper colour, blazing eyes, a rough copper-brown beard, deerskin over one shoulder", "epic_sage"),
+    "narada": ("நாரதர்", "old_man", "the sage Narada, a wandering sage with fair moon-pale skin, golden-brown matted locks tied up, a black deerskin over one shoulder, holding a veena", "epic_sage"),
+    "rama": ("ராமர்", "man", "Lord Rama, a tall powerful young prince with smooth shining deep blue-black skin, broad lion shoulders, long thick arms, a strong rounded neck, a handsome clean-shaven face, large lotus-petal eyes slightly red at the corners, a great bow on his shoulder; in the forest and in the war in bark cloth and a black deerskin with matted black hair coiled in a hermit's knot, at court in yellow silk and a gold crown", "epic_rama"),
+    "sita": ("சீதை", "woman", "Sita, a graceful young princess with soft golden skin, large lotus eyes and long black hair, in a yellow silk saree", "epic_sita"),
+    "lakshmana": ("லட்சுமணன்", "man", "Lakshmana, a young prince with skin like bright pure gold, a broad chest, eyes slightly red at the corners, curling black hair coiled in a hermit's knot, bark cloth and a deerskin over one shoulder, a bow and a quiver", "epic_lakshmana"),
+    "hanuman": ("அனுமன்", "man", "Hanuman, the mighty monkey god with fur of coppery gold like lightning, a coppery-red face, bright coppery eyes, broad shoulders, a slim waist and a long raised tail", "epic_hanuman"),
     "ravana": ("ராவணன்", "man", "Ravana, the ten-headed demon king, huge as a mountain, dark blue-black skin, ten crowned heads with thick moustaches, twenty strong arms, old battle scars on his broad chest, rich gold ornaments, dark red silk", "epic_ravana"),
     "dasaratha": ("தசரதன்", "old_man", "King Dasaratha, an elderly king with a white beard and a tall gold crown, royal red silks", "epic_elder"),
     "vasishtha": ("வசிஷ்டர்", "old_man", "the sage Vasishtha, serene, with a long white beard and hair in a knot, saffron robes", "epic_sage"),
@@ -125,6 +124,36 @@ CANON = {
     "shiva": ("சிவபெருமான்", "man", "Lord Shiva, ash-smeared, blue-throated, with matted hair, the crescent moon and a trident", "epic_yama"),
 }
 CANON_KEYS = [*CANON, "other"]
+LOOK_BOOK = {       # the books' own words for the looks above: (chapter, words that stand there)
+    "krishna": [("MBH 5.94", "attired in yellow robes having the complexion of the Atasi flower"), ("MBH 6.107", "Robed in yellow silk, and himself dark as the lapis lazuli"),
+                ("MBH 6.35", "Bearing (thy) diadem, mace, and discus")],
+    "arjuna": [("MBH 15.25", "of darkish complexion and youthful frame"), ("MBH 5.138", "of eyes like lotus-petals, and curly hair and conch-like neck")],
+    "yudhishthira": [("MBH 15.25", "possessed of a large aquiline nose, and wide and expansive eyes"), ("MBH 3.268", "endued with a slender make")],
+    "bhima": [("MBH 15.25", "whose complexion is as fair as that of heated gold"), ("MBH 5.51", "eyes having the hue of honey"),
+              ("MBH 7.138", "Beardless eunuch, ignorant fool and glutton"), ("MBH 3.268", "contracting his forehead so as to bring the two eye-brows together")],
+    "draupadi": [("MBH 1.169", "her complexion was dark, and her locks were blue and curly")],
+    "bhishma": [("MBH 6.20", "with a white headgear")],
+    "karna": [("MBH 1.111", "with natural armour and with face brightened by ear-rings")],
+    "vyasa": [("MBH 1.106", "his dark visage, his matted locks of copper hue, blazing eyes, his grim beard")],
+    "yama": [("MBH 3.295", "clad in red attire with his head decked with a diadem"), ("MBH 3.295", "of a darkish hue, had red eyes")],
+    "rama": [("RAM 2.100", "In deerskin dress, with matted hair"), ("RAM 2.100", "With lion-shoulders broad and strong, With lotus eyes, arms thick and long"),
+             ("RAM 3.45", "dark-hued Ráma, lotus-eyed")],
+    "lakshmana": [("RAM 6.28", "in hue Like pure gold freshly burnished"), ("RAM 6.28", "Broad is his chest, his eye is red, His black hair curls about his head")],
+    "ravana": [("RAM 3.32", "A score of arms, ten necks, had he"), ("RAM 3.32", "Seemed lazulite adorned with gold")],
+}
+
+
+def _plain(text: str) -> str:
+    """Letters and digits only: line breaks, quote marks and commas of an edition do not matter."""
+    return " ".join(re.findall(r"\w+", text.lower()))
+
+
+def in_book(quote: str, text: str) -> bool:
+    """Do these words really stand in the chapters? A quote of less than four words proves nothing."""
+    q = _plain(quote)
+    return len(q.split()) >= 4 and f" {q} " in f" {_plain(text)} "
+
+
 
 EPIC_STYLE = ("Cinematic epic Indian oil painting, detailed and true to life like a film still, "
               "of the epics: rich jewel colours, dramatic golden light, deep shadows, expressive faces, ancient "
@@ -149,8 +178,8 @@ SCHEMA = {
             "type": "object",
             "properties": {"id": {"type": "string", "enum": CAST_IDS}, "canon": {"type": "string", "enum": CANON_KEYS},
                            "kind": {"type": "string", "enum": [*S.TALE_KINDS, "group"]},
-                           "name": {"type": "string"}, "look": {"type": "string"}},
-            "required": ["id", "canon", "kind", "name", "look"], "additionalProperties": False}},
+                           "name": {"type": "string"}, "book_look": {"type": "string"}, "look": {"type": "string"}},
+            "required": ["id", "canon", "kind", "name", "book_look", "look"], "additionalProperties": False}},
         "hero": {"type": "string", "enum": CAST_IDS},
         "places": {"type": "array", "items": {
             "type": "object", "properties": {"id": {"type": "string"}, "look": {"type": "string"}, "of": {"type": "string"},
@@ -164,8 +193,9 @@ SCHEMA = {
             "required": ["title", "line1", "line2", "picture", "answered_in_scene"], "additionalProperties": False}},
         "thumb_pictures": {"type": "array", "items": {
             "type": "object",
-            "properties": {"picture": {"type": "string"}, "characters": {"type": "array", "items": {"type": "string", "enum": CAST_IDS}}},
-            "required": ["picture", "characters"], "additionalProperties": False}},
+            "properties": {"book_moment": {"type": "string"}, "picture": {"type": "string"},
+                           "characters": {"type": "array", "items": {"type": "string", "enum": CAST_IDS}}},
+            "required": ["book_moment", "picture", "characters"], "additionalProperties": False}},
         "scenes": {"type": "array", "items": {
             "type": "object",
             "properties": {
@@ -336,14 +366,18 @@ gets their canon key (their look and voice are fixed: write their name, and look
 anyone else canon "other", a kind, a Tamil name and a look of permanent features only (age, build,
 skin, hair, clothes; no objects in hand, no mood, no pose). Recurring people: {canon}.
 A look must be COMPLETE, for a portrait: age, build, skin, hair, beard or moustache, forehead mark,
-every garment with its colour, ornaments (a poor hermit: only wooden beads). If the chapters or the epic
-describe the person (skin, eyes, age, dress), that comes first. Ancient INDIAN dress only: unstitched cloth, a dhoti, a
+every garment with its colour, ornaments (a poor hermit: only wooden beads). book_look: FIRST copy the words
+of the chapters that describe this person (skin, eyes, hair, beard, age, dress, ornaments, any strange feature), one unbroken passage, word for word;
+"" only when the chapters say nothing. The look must follow every one of those words and contradict none; what they leave open
+follows the person's age, rank and life in the text. Never add a crown, a beard or jewels the text's person would not have. Ancient INDIAN dress only: unstitched cloth, a dhoti, a
 cloth over one shoulder, a turban, a saree; no robe, tunic, leather vest or helmet (they look Egyptian, Roman or modern).
 Nameless people who appear together in several scenes (robbers, soldiers) are ONE cast member of kind
 "group" (it never speaks), with each person's look.
 thumb_theme: the light and colours of the thumbnail, from THIS story's own place and strongest feeling, never by habit:
 {themes}.
-thumb_pictures: three different ideas for the thumbnail, photographed like a film still: ONE or TWO very large
+thumb_pictures: three different ideas for the thumbnail. book_moment: FIRST copy the sentence of the chapters that tells this very moment, word
+for word. The picture shows that moment as the text has it: the same people meet, in the same place, doing what they do there (a king with
+joined palms has joined palms; an animal that speaks to priests is not shown with the king), with their look from book_look. Photographed like a film still: ONE or TWO very large
 human faces (two: face to face, left and right, one attacking, one stunned) with a true strong feeling, crowns and hair
 whole, ONE detail that seems impossible (light bursting from a pointing fingertip, a god who is stunned). Behind them the
 place where this moment happens, in the light of thumb_theme, so that the background belongs to these people: a king in his
@@ -395,6 +429,9 @@ ANY of these hold:
   the story moving them; a close-up whose picture does not name what is behind the face;
 - a new place or time that no line or picture makes clear;
 - a picture that shows something the lines do not, or a reveal before the line that tells it;
+- a person whose look contradicts the chapters (skin, eyes, hair, beard, age, dress, ornaments), or a description of a person in the chapters
+  that the look leaves out; book_look = "" although the chapters describe the person;
+- a thumbnail picture that is not the moment of its book_moment: other people, another place, another gesture;
 - an offer (title, thumbnail words) that promises something the script does not tell, or gives the answer away;
 - a dull opening: the first two scenes must hook a viewer at once.
 Minor stylistic preferences are not issues."""
@@ -474,7 +511,7 @@ def _words() -> str:
 def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
     c = settings["content"]
     smin, smax = c.get("epics_scenes", [26, 30])
-    errors, scenes = [], data.get("scenes", [])
+    errors, scenes, source = [], data.get("scenes", []), source_text(entry)
     if not smin <= len(scenes) <= smax + 2:
         errors.append(f"need {smin}-{smax} scenes, got {len(scenes)}")
     if scenes and sum(len(sc.get("lines", [])) for sc in scenes) < 2.8 * len(scenes):
@@ -485,6 +522,11 @@ def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
             errors.append(f"cast {t.get('id')}: give a name and a look of permanent features")
         if t.get("canon") == "other" and S._PROP.search(t.get("look", "")):
             errors.append(f"cast {t.get('id')}: the look must hold only permanent features (no objects in hand, mood or pose)")
+        if t.get("canon") == "other" and t.get("book_look", "").strip() and not in_book(t["book_look"], source):
+            errors.append(f"cast {t.get('id')}: book_look is not word for word in the chapters")
+    for i, t in enumerate(data.get("thumb_pictures", []), 1):
+        if not in_book(t.get("book_moment", ""), source):
+            errors.append(f"thumb_picture {i}: book_moment is not word for word in the chapters")
     places = {p.get("id") for p in data.get("places", [])}
     for a, b in zip(scenes, scenes[1:]):
         if a.get("place") == b.get("place") and TIMES.index(b.get("time", "day")) != TIMES.index(a.get("time", "day")) and not b.get("lines"):
