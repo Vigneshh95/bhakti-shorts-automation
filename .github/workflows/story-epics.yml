@@ -1,5 +1,5 @@
 name: Story - Untold Epics
-# The untold Mahabharata / Ramayana story (public every second Friday 19:00 IST on BrahmaNadagam) and its teaser Shorts (07:00).
+# The untold Mahabharata / Ramayana story (public every Friday 19:00 IST on BrahmaNadagam) and its teaser Shorts (07:00).
 # Runs every day: on its own days (Tue, Thu, Sat) it makes the story in progress or starts the next one; on
 # the other days it only uploads an approved story or redoes a story sent back for rework.
 # STOP this pipeline: Actions > Story - Untold Epics > "..." > Disable workflow (or pipeline_pause.bat on the laptop).

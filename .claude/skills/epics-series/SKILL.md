@@ -16,9 +16,9 @@ Read this page first. Open the page of the step you are working on; open code on
 | [history.md](history.md) | what went wrong before and technical details (Kaggle, Cloudflare, voices, tests) |
 
 ## What the series is
-One Tamil illustrated film of 8-10 minutes every second Friday 19:00 IST, Mahabharata and Ramayana in turn, then 2-3 teaser Shorts
-(Sat, Mon, Wed 07:00). Little-known stories, each complete in itself. Viewers: Tamil families, 15 to 80.
-Paused since Dec 2026 until the owner approves the first sample (`epics-2026-12-22`, Ani-Mandavya).
+One Tamil illustrated film of 8-10 minutes every Friday 19:00 IST, Mahabharata and Ramayana in turn, then 2-3 teaser Shorts
+(Sat, Mon, Wed 07:00). Famous stories and little-known ones in turn (owner, 26 Dec 2026: `FAMOUS` and `LITTLE_KNOWN` in `stories/epics.py`), each complete in itself. Viewers: Tamil families, 15 to 80.
+First film: `epics-2026-12-22`, Ani-Mandavya (approved 26 Dec 2026).
 
 ## The owner's laws (never break one)
 1. **Only the approved books** (sources.md). Never from memory, TV, films or folk versions. Search the WHOLE book before saying "it is not there".
@@ -39,7 +39,7 @@ Paused since Dec 2026 until the owner approves the first sample (`epics-2026-12-
 | 2 | Facts | list events, people, places with chapter numbers; check key events and looks in the Sanskrit (sources.md) | each has a chapter |
 | 3 | Script | `python -m stories run --series epics --no-upload` writes, checks and reviews it | validator and reviewer pass |
 | 4 | Portraits | one per person, from the look | matches characters.md; eyes, hands, teeth right |
-| 5 | Pictures | empty places first, then people from portraits | EVERY picture looked at large: hands, eyes, modern things, same place, same person |
+| 5 | Pictures | empty places first, then people from portraits | EVERY picture looked at large: count arms and legs of every figure, hands, eyes, modern things, same place, same person |
 | 6 | Voices | fixed voices in `stories.toml` | every clip heard back, no missing word |
 | 7 | Music and mix | music.md | -14 LUFS, no silence over 2 s, voice always clear |
 | 8 | Film | camera, captions, titles | a frame every 5 s looked at |

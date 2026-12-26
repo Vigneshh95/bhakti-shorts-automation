@@ -30,6 +30,15 @@ def test_epics_take_turns_and_never_repeat_until_all_are_told():
     assert epics == ["mahabharata", "ramayana"] * 3
 
 
+def test_famous_and_little_known_stories_take_turns():
+    told = ["mandavya"]
+    for _ in range(12):
+        told.append(X.next_story(told)[0])
+    for epic in ("mahabharata", "ramayana"):
+        kinds = [i in X.FAMOUS_IDS for i in told[1:] if next(e[1] for e in X.STORIES if e[0] == i) == epic]
+        assert kinds == [True, False] * 3, (epic, told)
+
+
 def test_citation_is_spoken_in_tamil_words():
     assert X.tamil_number(107) == "நூற்றி ஏழு" and X.tamil_number(264) == "இருநூற்றி அறுபத்தி நான்கு"
     for e in X.STORIES:
@@ -156,7 +165,7 @@ def test_teasers_go_out_after_the_story():
     assert all(t > datetime.fromisoformat("2027-01-08T19:00:00+05:30") for t in times)
 
 
-def test_epics_come_every_second_friday_and_wait_for_approval():
+def test_epics_come_every_friday_and_wait_for_approval():
     from datetime import datetime
     from stories import publish as P
 
@@ -164,7 +173,7 @@ def test_epics_come_every_second_friday_and_wait_for_approval():
     assert cfg["review_first"] is True
     now = datetime(2027, 1, 6, 12, 0, tzinfo=P.IST)
     first = P.next_slot(cfg, [], now)
-    assert first.strftime("%a %d") == "Fri 08" and P.next_slot(cfg, [first.isoformat()], now).strftime("%a %d") == "Fri 22"
+    assert first.strftime("%a %d") == "Fri 08" and P.next_slot(cfg, [first.isoformat()], now).strftime("%a %d") == "Fri 15"
 
 
 def test_the_mix_has_sound_everywhere_and_never_clips(tmp_path):

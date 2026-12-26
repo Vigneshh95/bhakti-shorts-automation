@@ -84,7 +84,7 @@ def theme(script: dict) -> dict:
     return THEMES.get(script.get("thumb_theme"), THEMES["fire"])
 
 
-EPIC_DESIGN_SYSTEM = """You design YouTube thumbnails for a Tamil series that tells the little-known stories of
+EPIC_DESIGN_SYSTEM = """You design YouTube thumbnails for a Tamil series that tells the stories of
 the Mahabharata and the Ramayana. A viewer decides in one second whether to click, so the picture
 must show one large real-looking face and one thing that seems impossible. You are shown the numbered
 pictures of one story and its script. A bright band naming the epic is added above the picture, the words

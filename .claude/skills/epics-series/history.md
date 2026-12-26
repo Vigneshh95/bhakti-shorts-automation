@@ -5,7 +5,7 @@ Older notes, kept for their reasons and technical detail. Where they differ from
 
 
 The user's plan (Dec 2026, decided in an interview; the user does not review stories one by one):
-- One illustrated story **every second Friday 19:00 IST on BrahmaNadagam** (free voices), Mahabharata and
+- One illustrated story **every Friday 19:00 IST (every second Friday until 26 Dec 2026) on BrahmaNadagam** (free voices), Mahabharata and
   Ramayana in turn, each complete in itself.
 - **2-3 teaser Shorts** cut from it, **07:00 IST** on the Saturday, Monday and Wednesday after
   (after the story is public, so the link in the description works). The daily Short is at 18:30.
@@ -166,6 +166,7 @@ mongoose spoke to the king in a palace (in the book it speaks to the Brahmanas o
 - Jobs that wait overnight inside a session can be stopped with it: when a session starts again, look first whether they still run.
 - The king first wore a sleeved shirt and a pointed European crown; repainted. A king: bare chest, silk cloth over one shoulder, closed carved domed gold crown.
 - The owner saw tears running down from the king's crown (4:51). A picture repainted by hand skips the checker: look at the face at full size, and ask of every detail where it comes from. The checker has this rule now.
+- The owner found a running robber with THREE legs after I had "looked at every picture": I looked at faces and hands, not feet. For every figure follow each leg from hip to foot; groups in motion first.
 - Then every picture was looked at large, 12 to a sheet, doubtful parts enlarged: birds with drops in the air, a wet chest, odd fingers. A picture 400 px wide in a frame sheet hides all of these. Do this before EVERY film is sent.
 - Free painting used up: small drops can be removed on the laptop (thin strokes + cv2.inpaint, `.cache/retouch2.py`). Trying out ideas used the whole day's Cloudflare and Gemini allowance: keep a quarter for repairs.
 - Repainting one person in a picture of two dressed the other like him too. Repaint only that person's half (a square crop) and blend it back. An old crown keeps shining through a repaint: when it does, paint the close-up new from the portrait and a piece of the place.

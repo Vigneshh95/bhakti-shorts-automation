@@ -1,5 +1,5 @@
-"""The epics series on BrahmaNadagam: the little-known stories of Vyasa's Mahabharata and Valmiki's
-Ramayana, told from their own chapters (the user's plan, Dec 2026; see .claude/skills/epics-series).
+"""The epics series on BrahmaNadagam: the famous and the little-known stories of Vyasa's Mahabharata and
+Valmiki's Ramayana, told from their own chapters (the user's plan, Dec 2026; see .claude/skills/epics-series).
 
 One 8-10 minute illustrated story a week (Friday 19:00), Mahabharata and Ramayana in turn, each
 complete in itself; then two or three teaser Shorts cut from it (stories/teaser.py).
@@ -27,7 +27,7 @@ from stories import script as S
 from stories import soundtrack
 from stories.thumbnail import EPIC_CHARS, THEMES, same_thought
 
-SERIES_NAMES = {"secret": "இதிகாச ரகசியங்கள்", "untold": "சொல்லப்படாத இதிகாசம்"}
+SERIES_NAMES = {"secret": "இதிகாச ரகசியங்கள்", "untold": "சொல்லப்படாத இதிகாசம்", "great": "இதிகாசக் கதைகள்"}
 EPIC_TA = {"mahabharata": "வியாசர் மகாபாரதம்", "ramayana": "வால்மீகி ராமாயணம்"}
 AUTHOR_TA = {"mahabharata": "வியாசர் எழுதிய மகாபாரதக் கதை", "ramayana": "வால்மீகி எழுதிய ராமாயணக் கதை"}      # on screen from second 0
 EPIC_EN = {"mahabharata": "Mahabharatham Story in Tamil", "ramayana": "Ramayanam Story in Tamil"}
@@ -36,7 +36,7 @@ MAX_SOURCE_CHARS = 90_000
 
 # (id, epic, book, first chapter, last chapter, what it is, a word that must be in those chapters).
 # Chapters are Ganguli's / Dutt's sections, found by searching the texts (Dec 2026).
-STORIES = [
+LITTLE_KNOWN = [
     ("mandavya", "mahabharata", 1, 107, 108, "the sage Ani-Mandavya, wrongly punished, curses Yama, the god of justice, to be born a man: Vidura", "Mandavya"),
     ("ramayana_rishyasringa", "ramayana", 1, 9, 10, "Rishyasringa, the boy raised in the forest who had never seen a woman, and the drought he ended", "shyasring"),
     ("ashtavakra", "mahabharata", 3, 132, 134, "Ashtavakra, cursed in the womb by his own father, who at twelve defeats the debater who drowned him", "Ashtavakra"),
@@ -92,6 +92,44 @@ STORIES = [
     ("uttanka_krishna", "mahabharata", 14, 53, 58, "Uttanka, who was angry with Krishna for the war, and the boon of water in the desert", "Utanka"),
     ("bharat_dream", "ramayana", 2, 69, 72, "Bharat's dream far away, and the home he came back to", "dream"),
 ]
+# The great moments every Tamil family knows by name (the owner's wish, 26 Dec 2026: "not only unknown stories, but also more
+# interesting stories"). Told from the chapters, they still hold much that viewers never heard.
+FAMOUS = [
+    ("sanjivani", "ramayana", 6, 101, 102, "Lakshmana falls to Ravana's spear, Rama's grief, and Hanuman who carries a whole mountain through the night to save him", "herb"),
+    ("karna_earrings", "mahabharata", 3, 298, 309, "Karna, warned by the Sun himself, still gives away the earrings and armour that kept him from death", "ear-rings"),
+    ("jatayu", "ramayana", 3, 50, 52, "Jatayu, the old king of birds, who alone stood in Ravana's way when he carried Sita off", "Ravana"),
+    ("abhimanyu", "mahabharata", 7, 33, 48, "Abhimanyu, the boy of sixteen who knew the way into the wheel of warriors but not the way out", "Abhimanyu"),
+    ("lanka_fire", "ramayana", 5, 53, 55, "Ravana sets fire to Hanuman's tail, and what became of golden Lanka", "tail"),
+    ("yaksha", "mahabharata", 3, 310, 312, "the lake where four brothers fell dead, and the Yaksha's questions Yudhishthira had to answer to win them back", "Yaksha"),
+    ("vali", "ramayana", 4, 14, 18, "Rama's arrow from behind a tree, and the questions the dying Vali asked him", "Vali"),
+    ("kunti_karna", "mahabharata", 5, 144, 146, "on the eve of the war Kunti tells Karna that she is his mother, and what he promises her", "Karna"),
+    ("kumbhakarna", "ramayana", 6, 60, 67, "Kumbhakarna, woken from his long sleep, who told his brother Ravana he was wrong and still went to die for him", "Kumbhakarna"),
+    ("ekalavya", "mahabharata", 1, 134, 134, "Ekalavya, refused by Drona, who learnt the bow from a clay image, and the fee his teacher asked for", "Ekalavya"),
+    ("sandals", "ramayana", 2, 112, 115, "Bharata, given a kingdom, who set his brother's sandals on the throne instead", "sandals"),
+    ("savitri", "mahabharata", 3, 291, 297, "Savitri, who married a man with one year to live and walked behind Yama to bring him back", "Savitri"),
+    ("golden_deer", "ramayana", 3, 42, 46, "the golden deer, the cry in Rama's voice, and the beggar at the door", "deer"),
+    ("last_walk", "mahabharata", 17, 1, 3, "the Pandavas' last walk to heaven, and the dog Yudhishthira would not leave behind", "dog"),
+    ("manthara", "ramayana", 2, 7, 12, "one night before Rama's crowning: Manthara's words, Kaikeyi's two boons and an old king's ruin", "Manthar"),
+    ("jayadratha", "mahabharata", 7, 145, 145, "Arjuna's vow to kill Jayadratha before sunset, and the day the sun went dark", "Jayadratha"),
+    ("indrajit", "ramayana", 6, 88, 91, "Indrajit, the unseen warrior who once bound Indra, and Lakshmana who faced him", "Indrajit"),
+    ("bakasura", "mahabharata", 1, 159, 166, "the family that had to send one of its own to a man-eater, and Kunti who sent Bhima instead", "Vaka"),
+    ("guha", "ramayana", 2, 50, 52, "Guha, the hunter king who watched through the night by Rama's side and took him over the Ganga", "Guha"),
+    ("svayamvara", "mahabharata", 1, 186, 192, "the bow no king could string, and the poor Brahmin who rose from the crowd for Draupadi", "Draupadi"),
+]
+
+
+def _weave() -> list[tuple]:
+    """The sample (Mandavya) first; then in each epic a famous story and a little-known one in turn."""
+    out = [LITTLE_KNOWN[0]]
+    for epic in ("mahabharata", "ramayana"):
+        famous, little = ([e for e in side if e[1] == epic and e not in out] for side in (FAMOUS, LITTLE_KNOWN))
+        for i in range(max(len(famous), len(little))):
+            out += [*famous[i:i + 1], *little[i:i + 1]]
+    return out
+
+
+STORIES = _weave()
+FAMOUS_IDS = {e[0] for e in FAMOUS}
 
 # The people who recur, always the same look and voice (stories.toml [acting.voices.epic_*]).
 # The owner's rule (25 Dec 2026): people look as Vyasa and Valmiki describe them, never "somehow". What the books say
@@ -271,11 +309,12 @@ SHAPES = [
 ]
 
 SYSTEM = """You are a master Tamil storyteller writing one episode of an illustrated YouTube series on the
-spiritual channel "BrahmaNadagam": the little-known stories of {epic_ta} ({epic_en_full}), told
+spiritual channel "BrahmaNadagam": the stories of {epic_ta} ({epic_en_full}), told
 from the book itself. Viewers are Tamil families from 15 to 80 who think they know the epics; each
 episode should make them say "I never knew this!" and wait for the next one.
 
 TODAY'S STORY: {about}
+{fame}
 THE SOURCE: the chapters given below, from {translation}. Tell ONLY what happens in them.
 FAITHFUL: every event, who did what, why, and how it ended, exactly as the chapters tell it. You
 may give people lively spoken lines that express what the text says they said or felt, and describe
@@ -413,7 +452,7 @@ give light. No face, hand or detail in the lowest fifth (the words stand there).
 characters: the cast ids seen in it.
 hero: the cast id of the divine or central figure who looks most striking (for the thumbnail).
 series_name: "secret" if the story reveals a hidden cause, curse or secret (இதிகாச ரகசியங்கள்),
-else "untold" (சொல்லப்படாத இதிகாசம்).
+"great" for a story every family knows (இதிகாசக் கதைகள்), else "untold" (சொல்லப்படாத இதிகாசம்).
 offers: FIVE different ways to offer this video, each a title and the words on the thumbnail, the strongest first. A viewer
 sees them together for one second and asks "do I have to know this?". So:
 - title: Tamil, at most {title_max} letters, the most surprising words first (a phone cuts the end off). Plain spoken words,
@@ -667,7 +706,11 @@ def write(settings: dict, told: list[str]) -> dict:
     epic = entry[1]
     spoken, written = citation(entry)
     smin, smax = settings["content"].get("epics_scenes", [26, 30])
-    names = {"epic_ta": EPIC_TA[epic], "epic_en": EPIC_EN[epic],
+    fame = ("Every Tamil family knows this story by name, so never call it unknown, untold or secret, and use series_name \"great\". Their "
+            "reason to watch: the feeling, the choice each person makes, and the details in these chapters that TV and films leave out or "
+            "change. Never add a famous scene or line that is not in these chapters."
+            if entry[0] in FAMOUS_IDS else "Few viewers know this story.")
+    names = {"fame": fame, "epic_ta": EPIC_TA[epic], "epic_en": EPIC_EN[epic],
              "epic_en_full": "Vyasa's Mahabharata" if epic == "mahabharata" else "Valmiki's Ramayana",
              "shape": SHAPES[len(told) % len(SHAPES)],
              "next_about": next_story([*told, entry[0]])[5],

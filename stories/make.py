@@ -295,6 +295,8 @@ ok=false ONLY for clear faults that a viewer would notice:
 - visible writing, letters or a caption in the picture;
 - any hand with more or fewer than one thumb and four fingers, a third arm, a missing or stretched limb, a head
   too small or too large for its body: look at EVERY hand and count;
+- a person with more or fewer than two legs, or a bird or animal with a wrong number: for EVERY figure, also in a running or
+  crowded group, follow each leg from the hip down to its foot and count the feet (three running men have six legs);
 - eyes that are uneven, crossed, blank or look in two directions, a melted or doubled face;
 - anything that cannot happen in the real world, unless the description asks for that wonder: tears or drops that do not start at
   an eye (on the forehead, from the hair or crown), water, smoke or light that comes from nowhere, a shadow on the wrong side,
