@@ -159,3 +159,9 @@ mongoose spoke to the king in a palace (in the book it speaks to the Brahmanas o
   softly (`.cache/cf_patch.py jobs.json`). The rest of the picture and the person stay the same; much better than painting it all again.
 - Look for modern things too: sawn timber, a hand saw, a carrier bag had slipped through.
 - A thing that is wrong in the empty place's picture (a book for palm leaves) comes back in every scene painted from it.
+
+## 26 Dec 2026
+- Kaggle's graphics cards can queue for over 30 minutes. Depth maps need none: `.cache/depth_cpu.py <pictures> <batch> <of>` runs them on Kaggle's ordinary processor in about 3 minutes and uses no weekly hours.
+- Cloudflare still answered "allowance used up" (429) hours after its renewal at 05:30 IST, with nothing painted that day; cause unknown. Retry one picture every 20 minutes (`.cache/retry_paint.py`).
+- Jobs that wait overnight inside a session can be stopped with it: when a session starts again, look first whether they still run.
+- Version 4 of the sample: the king (scenes 10, 11, 18) wears a sleeved shirt and a pointed crown; a king needs a bare chest with a silk cloth and a rounded Indian crown.
