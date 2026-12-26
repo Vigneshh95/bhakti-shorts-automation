@@ -25,7 +25,13 @@ coloured, thick black outline. NOTHING dark over the picture. Standard: `assets/
 
 ## Words and title
 - They are one offer: the words are the blow, the title says who, where or why. Never the same thought twice.
-- Title: at most 60 letters before the epic's name, the strongest words first, one clear thought, true to the video. Unknown sage = "ஒரு முனிவர்".
+- Titles were studied on 26 Dec 2026 (14 searches; 8 Tamil channels, about 150 videos each, views against the channel's own usual):
+  - Best on the epics channel AVN in Kadhaippoma: the viewer's OWN question that the old story answers. "பெற்றோர் செய்யும் பாவம் யாரை சேரும் ?" 13 times the usual; good deeds, rebirth, fate of children 6-10 times.
+  - Also strong: "மறைக்கப்பட்ட", "இதுவரை உங்களுக்கு தெரியாத" with a well-known name; two short questions ("விபத்தா? கொலையா?"); a known person's last hours.
+  - Worst: a bare topic, festival news, "dark side of" a god, insults. We never use the last two.
+  - They end with English search words: "Mahabharatham ... story in Tamil". Ours: " | Mahabharatham Story in Tamil" / " | Ramayanam Story in Tamil".
+  - YouTube's own advice: the title must match the video; judge it by the click rate on Home and Suggested in the first 24 hours. Repeat the study with `.cache/titles/`.
+- Title: at most 68 letters before the bar, the strongest words first, one clear thought, true to the video. Unknown sage = "ஒரு முனிவர்".
 - Five different pairs are written, a strict judge compares them with the standard, then look yourself.
 - No false promise, no empty "அதிர்ச்சி" or "மர்மம்". After upload: YouTube's own A/B test of titles and thumbnails.
 

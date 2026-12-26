@@ -296,6 +296,10 @@ ok=false ONLY for clear faults that a viewer would notice:
 - any hand with more or fewer than one thumb and four fingers, a third arm, a missing or stretched limb, a head
   too small or too large for its body: look at EVERY hand and count;
 - eyes that are uneven, crossed, blank or look in two directions, a melted or doubled face;
+- anything that cannot happen in the real world, unless the description asks for that wonder: tears or drops that do not start at
+  an eye (on the forehead, from the hair or crown), water, smoke or light that comes from nowhere, a shadow on the wrong side,
+  a thing held without a hand, a foot that does not touch the ground, a person passing through an object. Ask of every detail
+  "where does this come from?";
 - an object that cannot be: a stick that floats or breaks, a rope or cloth that looks like a tail, a second roof inside a room;
 - baby Murugan's forehead shows a vertical or U-shaped mark where three HORIZONTAL white ash
   stripes with a red dot were asked for.

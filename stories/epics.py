@@ -30,9 +30,8 @@ from stories.thumbnail import EPIC_CHARS, THEMES, same_thought
 SERIES_NAMES = {"secret": "இதிகாச ரகசியங்கள்", "untold": "சொல்லப்படாத இதிகாசம்"}
 EPIC_TA = {"mahabharata": "வியாசர் மகாபாரதம்", "ramayana": "வால்மீகி ராமாயணம்"}
 AUTHOR_TA = {"mahabharata": "வியாசர் எழுதிய மகாபாரதக் கதை", "ramayana": "வால்மீகி எழுதிய ராமாயணக் கதை"}      # on screen from second 0
-EPIC_EN = {"mahabharata": "Untold Mahabharata", "ramayana": "Untold Ramayana"}
-TITLE_EPIC_TA = {"mahabharata": "மகாபாரதக் கதை", "ramayana": "ராமாயணக் கதை"}
-TITLE_MAX = 60          # with the epic's two names it stays under YouTube's 100
+EPIC_EN = {"mahabharata": "Mahabharatham Story in Tamil", "ramayana": "Ramayanam Story in Tamil"}
+TITLE_MAX = 68          # with the search words behind the bar it stays under YouTube's 100
 MAX_SOURCE_CHARS = 90_000
 
 # (id, epic, book, first chapter, last chapter, what it is, a word that must be in those chapters).
@@ -351,7 +350,8 @@ many people are seen and that nobody else is there. Only people of the cast: nev
 the place or a telling object, and says "The place is empty". WHOLE BODIES: hands rest on something, hold one simple
 object or stay out of the picture; a close-up shows head and shoulders only, no hand. An outstretched palm is painted
 with six fingers. Say what each object is like and how it is held ("one long straight walking stick in his right
-hand, its end on the ground"). People tied with rope: say "a short rope around both wrists". Eyes: say where they look. In every sequence the same person stays on the
+hand, its end on the ground"). People tied with rope: say "a short rope around both wrists". Eyes: say where they look. Tears: "one thin tear
+from the lower eyelid down the cheek, forehead and hair dry". Everything seen must have a cause: water, light, smoke and shadow come from somewhere. In every sequence the same person stays on the
 same side of the picture. For a close-up say what is blurred behind the face: that very place.
 places: every place of the story, five to ten, each with a short id ("hermitage") and a look that is
 painted once, empty, like a film set, and used for every picture there: ground, landmarks (one old
@@ -375,7 +375,9 @@ THE SOUND AND CAMERA of every scene:
   childhood (memory), curse, solemn_law, wise_ending, hero_motif (the hero's short theme: only at two
   or three turning points), none (only the sounds of the place). At least a fifth of the scenes have
   none: questions, a stunned silence, the moment before a verdict; stop the music just before a shock.
-  Never tell the feeling before the event. The last scenes: wise_ending.
+  Never tell the feeling before the event. The last scenes: wise_ending. One conversation has ONE piece: never another
+  cue between a question and its answer, and no piece shorter than about eight seconds. Under a suffering or forgiving
+  person's own words only lonely_grief, forgiveness or none, never hero_motif.
 - ambience (the place): forest_day, night, wind, river, sea, rain, fire, hall (palaces, heavens), none.
 - hit: one stroke just before line number hit_line: drum, thunder, bell, gong, whoosh, heartbeat,
   riser, conch (a divine court, a war, the arrival of a god), udukkai (Yama, a curse). At most half of
@@ -415,9 +417,10 @@ else "untold" (சொல்லப்படாத இதிகாசம்).
 offers: FIVE different ways to offer this video, each a title and the words on the thumbnail, the strongest first. A viewer
 sees them together for one second and asks "do I have to know this?". So:
 - title: Tamil, at most {title_max} letters, the most surprising words first (a phone cuts the end off). Plain spoken words,
-  one clear thought, a person and what is at stake. Five DIFFERENT approaches: a question nobody can answer alone, a
-  contradiction, what it cost, a deed nobody would dare, a small cause with a huge effect. Names only if every Tamil child knows them (Yama, Rama);
-  an unknown sage is "ஒரு முனிவர்".
+  one clear thought, a person and what is at stake. The strongest kind on Tamil channels (views against each channel's own usual, 26 Dec 2026): the VIEWER'S
+  OWN question about sin, fate, death, parents or justice that this story answers ("பெற்றோர் செய்யும் பாவம் யாரை சேரும்?" 13 times the
+  usual), then who dares or suffers. At least two offers are of this kind. The others: a contradiction, what it cost, a deed nobody would dare, a small cause with a huge effect. Names only if every Tamil child knows them (Yama, Rama);
+  an unknown sage is "ஒரு முனிவர்". Never "dark side", insults to a god, or a bare topic ("... கதை"): these did worst.
 - line1, line2: the words on the thumbnail, two to four words in all, each line at most {n} letters: the shock or the
   feeling, readable in a blink. The title must NOT say the same thing again: the words are the blow, the title says who, where or why.
   E.g. words "யமனுக்கே" / "சாபம்!" with the title "யமலோகத்துக்கே சென்று நீதி கேட்ட முனிவர்! அங்கே நடந்தது என்ன?".
@@ -626,8 +629,8 @@ def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
 
 
 def youtube_title(title: str, epic: str) -> str:
-    """The title people see: the mystery first, then the epic in Tamil and in English."""
-    return f"{title.strip()} | {TITLE_EPIC_TA[epic]} | {EPIC_EN[epic]}"
+    """The title people see: the question first, then the words people type to search (the epic's Tamil name is on the thumbnail)."""
+    return f"{title.strip()} | {EPIC_EN[epic]}"
 
 
 def to_story(data: dict, entry: tuple) -> dict:

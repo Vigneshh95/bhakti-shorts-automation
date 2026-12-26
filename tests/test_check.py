@@ -94,3 +94,17 @@ def test_only_a_sound_and_unchanged_story_is_uploaded(story, monkeypatch, failed
     said = M._run("epics", True, False, {"youtube": {"epics": {"review_first": True}}}, make, RuntimeError)
     assert bool(sent) is uploads, said
     assert uploads or ("NOT uploaded" if failed else "waiting for your approval") in said
+
+
+def test_a_whispered_line_is_brought_up():
+    import numpy as np
+    from stories import soundtrack as S
+
+    t = np.arange(S.SR * 2) / S.SR
+    tone = lambda db: (10 ** (db / 20) * np.sqrt(2) * np.sin(2 * np.pi * 200 * t)).astype(np.float32)
+    gap = np.zeros(S.SR, np.float32)
+    x = np.concatenate([tone(-17), gap, tone(-29), gap, tone(-17)])
+    y = S.even(np.stack([x, x], 1))[:, 0]
+    level = lambda a: 20 * np.log10(np.sqrt((y[int(a * S.SR):int((a + 1) * S.SR)] ** 2).mean()))
+    assert abs(level(.5) + 17) < 1 and level(3.5) > -20.5 and abs(level(6.5) + 17) < 1
+    assert np.abs(y).max() < 1

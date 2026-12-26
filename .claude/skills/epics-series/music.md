@@ -40,4 +40,9 @@ Mix: `soundtrack.mix`; target -14 LUFS, true peak under -1 dB, no silence over 2
 - 36 grand takes against the 18 real-sounding Indian ones: the grand takes are larger but sound Western and synthetic. So the large ones serve only the
   biggest moments, with our nagada, gong and udukkai over them: `hero_motif_2`, `yama_court_2`, `royal_judgment_2`, `curse_2`. All quiet scenes keep veena, flute, violin.
 - Name the file in `cue` (`hero_motif_1` quiet, `hero_motif_2` grand); "hero_motif" alone takes either.
-- The owner's opinion of this music: not given yet. Write it here when it comes.
+- The owner, 26 Dec 2026: better than before, sometimes it could still be better. Where the sage answered the birds the music did not suit: a short proud theme
+  changed after six seconds into another piece. Now one quiet piece (lonely_grief) runs through the whole answer. A suffering person's own words never get hero_motif.
+- He could not hear quiet lines: they were 5-12 dB below the rest, and a gong was louder than the line after it. `soundtrack.even` now levels every phrase and strokes sink under speech.
+  Test: `.cache/voice_levels.py` (no phrase under -20 dB, everything else at least 7 dB lower).
+- An automatic listener (`.cache/fit.py`) hears the finished scene with its words. It found playful music while soldiers search the hut (`hiding_2`, now `hiding_1`), but praised
+  the bird scene the owner disliked and gives the same sound 4 and 8. A hint, never a verdict.

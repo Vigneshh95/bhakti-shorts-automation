@@ -392,6 +392,35 @@ def db(x: float) -> float:
     return 10 ** (x / 20)
 
 
+def even(voice: np.ndarray, target: float = -17.0) -> np.ndarray:
+    """Every spoken phrase brought near one loudness: a whispered line was 5-12 dB below the rest and could not be
+    understood (the owner, 26 Dec 2026). A sixth of the difference stays, so a whisper still sounds like one."""
+    hop = SR // 100
+    n = len(voice) // hop
+    if n < 50:
+        return voice
+    rms = np.sqrt((voice[:n * hop].mean(axis=1).reshape(n, hop) ** 2).mean(axis=1) + 1e-12)
+    top = np.percentile(rms[rms > db(-45)], 80) if (rms > db(-45)).any() else 0.0
+    if not top:
+        return voice
+    on = uniform_filter1d((rms > top * db(-26)).astype(np.float32), 25) > .02
+    at, gain = [], []
+    for a, b in np.flatnonzero(np.diff(np.r_[0, on.astype(int), 0])).reshape(-1, 2):
+        said = rms[a:b][rms[a:b] > rms[a:b].max() * .18]
+        if len(said) < 12:                       # a breath or a click is not a phrase
+            continue
+        level = 20 * np.log10(np.sqrt((said ** 2).mean()))
+        g = float(np.clip((target - level) * .85, -4, 12))
+        at += [a, max(a, b - 1)]
+        gain += [g, g]
+    if not at:
+        return voice
+    curve = uniform_filter1d(np.interp(np.arange(n), at, gain), 9)
+    out = voice * (10 ** (np.interp(np.arange(len(voice)), np.arange(n) * hop + hop // 2, curve) / 20))[:, None].astype(np.float32)
+    peak = np.abs(out).max(axis=1)
+    return np.where((peak > .7)[:, None], np.sign(out) * (.7 + .25 * np.tanh((np.abs(out) - .7) / .25)), out).astype(np.float32)
+
+
 def mix(voice_path: Path, scenes: list[dict], bounds: list[float], hits: list[tuple[str, float]], seed: int, out: Path,
         swells: list[tuple[float, float]] = (), sections: list[tuple] | None = None) -> Path:
     """bounds: start of each scene plus the end. hits: (kind, time). swells: spans where the music
@@ -402,7 +431,9 @@ def mix(voice_path: Path, scenes: list[dict], bounds: list[float], hits: list[tu
     n = len(voice)
     level = np.sqrt(np.maximum(uniform_filter1d(voice.mean(axis=1) ** 2, int(.05 * SR)), 0))
     loud = np.percentile(level[level > db(-45)], 80) if (level > db(-45)).any() else 1.0
-    voice = voice * (db(-17) / loud)
+    voice = even(voice * (db(-17) / loud))
+    level = np.sqrt(np.maximum(uniform_filter1d(voice.mean(axis=1) ** 2, int(.05 * SR)), 0))
+    loud = db(-17)
 
     music, air = np.zeros((n, 2), np.float32), np.zeros((n, 2), np.float32)
     lead = {"wrath": 1.5, "tension": 0.0, "awe": 0.5, "mystery": 0.0, "peace": -0.5, "sorrow": 0.0}
@@ -441,6 +472,8 @@ def mix(voice_path: Path, scenes: list[dict], bounds: list[float], hits: list[tu
         i = max(0, int((at - before) * SR))
         x = x[:n - i]
         strokes[i:i + len(x)] += x * db({"heartbeat": -9, "bell": -5, "conch": -8, "udukkai": -8, "whoosh": -9, "riser": -10}.get(kind, -6))
+
+    strokes *= (.35 + .65 * duck)[:, None]       # a gong rang louder than the line it announced
 
     # great halls and the other world answer the voice
     big = np.zeros(n, np.float32)

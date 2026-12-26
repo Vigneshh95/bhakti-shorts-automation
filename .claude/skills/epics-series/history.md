@@ -165,5 +165,6 @@ mongoose spoke to the king in a palace (in the book it speaks to the Brahmanas o
 - Cloudflare still answered "allowance used up" (429) hours after its renewal at 05:30 IST, with nothing painted that day; cause unknown. Retry one picture every 20 minutes (`.cache/retry_paint.py`).
 - Jobs that wait overnight inside a session can be stopped with it: when a session starts again, look first whether they still run.
 - The king first wore a sleeved shirt and a pointed European crown; repainted. A king: bare chest, silk cloth over one shoulder, closed carved domed gold crown.
+- The owner saw tears running down from the king's crown (4:51). A picture repainted by hand skips the checker: look at the face at full size, and ask of every detail where it comes from. The checker has this rule now.
 - Repainting one person in a picture of two dressed the other like him too. Repaint only that person's half (a square crop) and blend it back. An old crown keeps shining through a repaint: when it does, paint the close-up new from the portrait and a piece of the place.
 - Rama's skin: paint him with natural skin first, then in a second step change only the skin to "a deep dusky blue, a blue lotus at dusk, real skin texture", then take some colour out. Asking for blue at once gave neon film-alien skin; "very dark skin" alone gave brown.
