@@ -50,7 +50,7 @@ Voice: `epic_karna`
 ## vidura: விதுரர்
 Look: Vidura, a calm handsome young Indian man of twenty-eight with brown skin, shoulder-length black hair combed back, a neat thin black moustache, shaven chin, kind thoughtful eyes, a small vertical yellow sandalwood mark on his forehead, a plain white silk dhoti with a narrow gold border, a white silk cloth folded over one bare shoulder, one simple gold chain, bare feet.
 Voice: `epic_sage_king`
-- **No verse collected yet: search the books before painting this person** (`python -m stories.epic_sources find`).
+- MBH 15.26: "He had matted locks on his head, and gravels in his mouth, and was exceedingly emaciated"
 
 ## vyasa: வியாசர்
 Look: the sage Vyasa, very dark-skinned, with long matted locks of copper colour, blazing eyes, a rough copper-brown beard, deerskin over one shoulder.
@@ -58,9 +58,11 @@ Voice: `epic_sage`
 - MBH 1.106: "his dark visage, his matted locks of copper hue, blazing eyes, his grim beard"
 
 ## narada: நாரதர்
-Look: the sage Narada, a wandering sage with fair moon-pale skin, golden-brown matted locks tied up, a black deerskin over one shoulder, holding a veena.
+Look: the sage Narada, a radiant wandering sage bathed in golden light, matted locks tied up on his head, a black deerskin over one shoulder, a slender golden staff and a small golden water pot, a beautiful veena made of tortoise-shell in his arms.
 Voice: `epic_sage`
-- **No verse collected yet: search the books before painting this person** (`python -m stories.epic_sources find`).
+- MBH 9.54: "Covered with matted locks and attired in golden rays, he bore in his hands, O king, a staff made of gold and a waterpot made of the same precious metal"
+- MBH 9.54: "a beautiful Vina of melodious notes, made of the tortoise-shell"
+- MBH 2.38: "Then Narada clad in black deer-skin"
 
 ## rama: ராமர்
 Look: Lord Rama, a tall powerful young prince with smooth shining skin dark as a blue lotus, a broad lion-like chest and shoulders, very long arms, a strong rounded neck, a handsome clean-shaven face bright as the moon, large lotus-petal eyes slightly red at the corners, a great bow on his shoulder; in the forest and in the war in bark cloth and a black deerskin with matted black locks on his head, at court in yellow silk and a gold crown.
@@ -97,24 +99,30 @@ Voice: `epic_ravana`
 - RAM 5.49: "resembling a mass of blue collyrium"
 
 ## dasaratha: தசரதன்
-Look: King Dasaratha, an elderly king with a white beard and a tall gold crown, royal red silks.
+Look: King Dasaratha, a very old worn king with white hair and a white beard, a tall gold crown, royal silks, seated under a white royal umbrella.
 Voice: `epic_elder`
-- **No verse collected yet: search the books before painting this person** (`python -m stories.epic_sources find`).
+- RAM 2.1: "The long-lived aged monarch reflected"
+- RAM 2.2: "under the shade of the white umbrella"
+- RAM 2.2: "have brought decrepitude upon my body"
 
 ## vasishtha: வசிஷ்டர்
-Look: the sage Vasishtha, serene, with a long white beard and hair in a knot, saffron robes.
+Look: the sage Vasishtha, serene and shining like the sun, with a long white beard and matted hair in a knot, bark cloth and a deerskin, a plain wooden staff in his hand.
 Voice: `epic_sage`
-- **No verse collected yet: search the books before painting this person** (`python -m stories.epic_sources find`).
+- MBH 12.303: "endued with the effulgence of the Sun"
+- MBH 3.64: "clad in barks of trees and deer-skins"
+- RAM 1.56: "raising a Brahma staff"
 
 ## visvamitra: விஸ்வாமித்திரர்
-Look: Visvamitra, a fierce king turned sage, strong-built, a grey beard, piercing eyes, saffron robes.
+Look: Visvamitra, a king turned sage, strong-built and glowing like a blazing fire, a grey beard, matted hair in a knot, piercing eyes, bark cloth.
 Voice: `epic_visvamitra`
-- **No verse collected yet: search the books before painting this person** (`python -m stories.epic_sources find`).
+- RAM 1.39: "spoke unto that ascetic resembling flaming fire"
 
 ## agastya: அகஸ்தியர்
-Look: the sage Agastya, short and sturdy, with a round face, white beard and a water pot.
+Look: the sage Agastya, short and sturdy, bright as the sun, with thick matted locks on his head, a round face, a white beard and a water pot.
 Voice: `epic_sage`
-- **No verse collected yet: search the books before painting this person** (`python -m stories.epic_sources find`).
+- MBH 13.100: "entered into the matted locks of Agastya"
+- MBH 12.343: "Agastya, born within a jar"
+- RAM 4.41: "Agastya, resembling the sun"
 
 ## sugriva: சுக்ரீவன்
 Look: Sugriva, the monkey king, broad and strong with fur of bright golden yellow, a tight cloth around his waist, a garland of golden lotuses.
@@ -127,9 +135,11 @@ Voice: `epic_sage_king`
 - RAM 6.17: "like unto a collection of clouds, powerful as the thunder-bolt, holding an excellent mace"
 
 ## indra: இந்திரன்
-Look: Indra, king of the gods, fair and splendid in jewelled armour and a tall crown, holding the thunderbolt.
+Look: Indra, king of the gods, shining like the sun, in spotless bright silk and luminous ornaments, a tall crown, round strong arms, the thunderbolt in his hand, a white umbrella with a golden staff above him.
 Voice: `epic_warrior`
-- **No verse collected yet: search the books before painting this person** (`python -m stories.epic_sources find`).
+- RAM 3.5: "possessed of a resplendent person, resembling in effulgence the sun"
+- RAM 3.5: "adorned in luminous ornaments--the god dressed in a clean apparel"
+- MBH 3.43: "a beautiful white umbrella furnished with a golden staff was held over the chief of the celestials"
 
 ## yama: யமன்
 Look: Yama, the mighty Hindu god of justice and death, a very large powerful Indian man with very dark brown skin, reddish-brown eyes, a thick black curled moustache, shaven chin, long wavy black hair, a tall carved South Indian temple crown of gold with red stones, a bright red silk dhoti, a red silk cloth over one bare shoulder, a broad gold necklace, gold armlets, gold earrings, bare feet.
@@ -138,11 +148,16 @@ Voice: `epic_yama`
 - MBH 3.295: "of a darkish hue, had red eyes"
 
 ## brahma: பிரம்மா
-Look: Lord Brahma, four-faced creator god with a golden beard, seated on a lotus.
+Look: Lord Brahma, the creator god with four faces on one head, a golden beard, seated on a great lotus bright as the sun.
 Voice: `epic_elder`
-- **No verse collected yet: search the books before painting this person** (`python -m stories.epic_sources find`).
+- MBH 3.270: "the four-faced Brahma came out of that navel-lotus"
+- MBH 3.202: "that lotus possessed of effulgence like unto the Sun's"
 
 ## shiva: சிவபெருமான்
-Look: Lord Shiva, ash-smeared, blue-throated, with matted hair, the crescent moon and a trident.
+Look: Lord Shiva, three-eyed, with a dark blue throat, matted locks on his head, a pale crescent moon at his forehead, his limbs smeared white, a tiger-skin round his loins, a snake as his sacred thread, white garlands, a trident in his hand.
 Voice: `epic_yama`
-- **No verse collected yet: search the books before painting this person** (`python -m stories.epic_sources find`).
+- MBH 13.14: "A crescent moon, of pale hue, formed his crown"
+- MBH 13.14: "Clad in white vestments, he wore white garlands, and had white unguents smeared upon his limbs"
+- MBH 13.14: "He was clad in a tiger-skin, had matted locks on his head"
+- MBH 13.140: "His sacred thread consisted of a snake"
+- MBH 3.39: "O thou of blue throat, O thou of matted locks"
