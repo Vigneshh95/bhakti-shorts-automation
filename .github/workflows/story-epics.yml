@@ -1,6 +1,6 @@
 name: Story - Untold Epics
 # The untold Mahabharata / Ramayana story (public every Friday 19:00 IST on BrahmaNadagam) and its one Short (Saturday 07:00).
-# Nothing needs the laptop. A finished film is uploaded PRIVATE and a GitHub issue says so (GitHub mails it); the owner releases it in YouTube Studio.
+# Nothing needs the laptop. A finished film that passes its report card is scheduled for the next free Friday by itself; a GitHub issue says so.
 # Runs every day: on its own days (Tue, Thu, Sat) it makes the story in progress or starts the next one; on
 # the other days it only uploads an approved story or redoes a story sent back for rework.
 # STOP this pipeline: Actions > Story - Untold Epics > "..." > Disable workflow (or pipeline_pause.bat on the laptop).

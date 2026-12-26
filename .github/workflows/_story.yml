@@ -137,15 +137,15 @@ jobs:
           if ($code -ne 0) { Write-Host "::error title=the story run stopped::$last"; exit $code }
           Write-Host "::notice title=${{ steps.plan.outputs.series }} story::$last"
 
-      - name: Tell the owner that a film waits for a yes (GitHub mails it)
+      - name: Tell the owner about a new or a blocked film (GitHub mails it)
         if: steps.plan.outputs.todo == 'yes'
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          $line = Get-Content story.log | Where-Object { $_ -match "WATCH: |these steps failed the report card" } | Select-Object -Last 1
+          $line = Get-Content story.log | Where-Object { $_ -match "WATCH: |these steps failed the report card|epics: \S+ uploaded https" } | Select-Object -Last 1
           if ($line) {
-            $title = if ($line -match "WATCH: ") { "A new film is ready to watch" } else { "A film is stopped by its report card" }
+            $title = if ($line -match "WATCH: ") { "A new film is ready to watch" } elseif ($line -match " uploaded https") { "A new film goes public by itself on its Friday" } else { "A film is stopped by its report card" }
             $line = $line -replace "^.*?WATCH: ", ""
             if ($line -match "\w+-\d{4}-\d\d-\d\d") { $title = "${title}: $($Matches[0])" }
             $open = gh issue list --repo $env:GITHUB_REPOSITORY --state open --json title --jq ".[].title"

@@ -20,7 +20,7 @@ The user's plan (Dec 2026, decided in an interview; the user does not review sto
   சொல்லப்படாத இதிகாசம் (a little-known episode).
 - **Free**: voices share the stories' free Gemini lines on the days the paused kids' stories used (Tue, Thu, Sat).
   `GEMINI_API_KEY_EPICS` (a paid key) is used if set. Never suggest extra free keys/accounts: Google forbids getting round limits.
-- **Approval in YouTube Studio** (`review_first = "youtube"` in `[youtube.epics]`): uploaded private, public only when the owner gives it a date there.
+- **No approval step** (`review_first = false` in `[youtube.epics]`, owner, 26 Dec 2026); `"youtube"` would hold each film private for them.
 
 ## Where things are
 | What | Where |

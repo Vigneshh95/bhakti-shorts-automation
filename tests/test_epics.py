@@ -233,12 +233,12 @@ def test_no_epic_picture_goes_on_unseen_and_a_hopeless_one_becomes_its_empty_pla
         make.check_pictures(script, [story / "pictures" / "scene_01.png", story / "pictures" / "scene_02.png"], {}, only={"scene_01"})
 
 
-def test_epics_come_every_friday_and_wait_for_approval():
+def test_epics_come_every_friday_by_themselves():
     from datetime import datetime
     from stories import publish as P
 
     cfg = writer.load_settings()["youtube"]["epics"]
-    assert cfg["review_first"] == "youtube"
+    assert cfg["review_first"] is False
     now = datetime(2027, 1, 6, 12, 0, tzinfo=P.IST)
     first = P.next_slot(cfg, [], now)
     assert first.strftime("%a %d") == "Fri 08" and P.next_slot(cfg, [first.isoformat()], now).strftime("%a %d") == "Fri 15"

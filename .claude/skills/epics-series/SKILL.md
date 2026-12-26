@@ -28,7 +28,7 @@ First film: `epics-2026-12-22`, Ani-Mandavya (approved 26 Dec 2026).
 5. **A film, not slides**: "therefore / but" between scenes; one place stays one place; wide, then closer; the same faces throughout.
 6. **Music follows the event**, Indian instruments only (music.md).
 7. **Approved thumbnail layout** (thumbnail.md): real, large faces; nothing dark over the picture.
-8. **Nothing goes public without the owner's explicit yes** for that video. No upload, push, restart or change to public videos before it.
+8. **Weekly films from the online run go public by themselves** (owner, 26 Dec 2026). Anything else needs their explicit yes: no upload by hand, push, restart or change to public videos before it.
 9. Free tools only; ask before anything paid. One Kaggle account only. Keys are never shown, printed or committed.
 10. No blood or cruelty shown, nothing sexual, no disrespect to any god, sage, faith or community.
 
@@ -49,8 +49,8 @@ First film: `epics-2026-12-22`, Ani-Mandavya (approved 26 Dec 2026).
 | 11 | Upload, Short | `stories/publish.py`, `stories/teaser.py` | scheduled, checked |
 
 **All of this runs online without the laptop** (`.github/workflows/story-epics.yml`, Tue/Thu/Sat 01:00 and 07:00 IST; a film takes several runs). The finished
-film is uploaded PRIVATE and a GitHub issue tells the owner; in YouTube Studio on the phone they watch it and choose Visibility > Schedule > Friday 19:00.
-That is the yes. The next run sees the date and schedules the Short. A deleted video counts as "no". The Short itself is not shown to the owner first.
+film goes public BY ITSELF on the next free Friday when its report card is clean (owner, 26 Dec 2026: "public"); a GitHub issue tells them, so they can look
+before Friday. The Short follows the next morning. So nobody looks before it goes out: every check in code must be strict.
 
 ## The one Short (owner, 26 Dec 2026: "one is enough... it should make people click the full video")
 A small upright film of its own, never a cut from the film: 5-7 new tall pictures with the film's faces and places, 30-50 seconds. Line 1 is the most
@@ -69,7 +69,7 @@ are shared with the daily Shorts. Work done by hand on the laptop needs it awake
 ## What the owner gives (ask only for these, short and in plain English)
 | When | What |
 |---|---|
-| each video | the date in YouTube Studio = yes; or "change this at 2:15" for video, thumbnail and title |
+| each video | nothing; "change this at 2:15" when they want to |
 | when the books differ | nothing, unless it matters: we follow the South Indian version and say so |
 | once | a Tamil reader for scripts; favourite reference scenes or songs for the feeling |
 | once, before cloud runs | the two Cloudflare keys as GitHub secrets, entered by the owner |
