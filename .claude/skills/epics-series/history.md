@@ -75,9 +75,9 @@ until the list runs out (`next_story`).
 - ACE-Step needs transformers==4.50.0: with a newer one it runs but ignores the directions (rock drums in every track). `.cache/make_music.py`.
 - Free voices: about 20 requests a day in all, renewed 13:30 IST; one epic needs about 30 (27 scenes = 29).
 
-## Status (26 Dec 2026: first film approved and scheduled for 1 Jan 2027; the weekly online run is on)
-- The kids' channel pipelines (short-kids, short-krishna, story-kids) are paused at the user's wish. `story-epics` is
-  paused until the user approves the first sample (`story_episodes/epics-2026-12-22`, Ani-Mandavya).
+## Status (26 Dec 2026: first film approved and released 26 Dec 2026, 19:00 IST; the weekly online run is on)
+- The kids' channel pipelines (short-kids, short-krishna, story-kids) are paused at the user's wish. `story-epics` runs
+  (resumed 26 Dec 2026).
 - Optional for the user: playlists "Untold Mahabharata" / "Untold Ramayana" (ids in `[youtube.epics]`).
 
 ## Since 24 Dec 2026 (version 2 of the sample)
