@@ -177,9 +177,11 @@ while waiting:      # the places first, then their other times of day and other 
         if os.path.exists(f):
             places[p["id"]] = Image.open(f).convert("RGB")
 small = {k: v.resize((896, 512), Image.LANCZOS) for k, v in places.items()}
+head = lambda im: im.crop((int(im.width * .22), 0, int(im.width * .78), int(im.height * .36)))      # as in stories/cloud_paint.py
 again = int(JOBS.get("variants", 1))       # name.png, name~2.png ...: several to choose from
-run([(s["name"] + (f"~{k + 1}" if k else ""), s["prompt"], [portraits[c] for c in s["cast"] if c in portraits] + ([small[s["place"]]] if s.get("place") in small else []),
-      (WIDTH, HEIGHT), s["seed"] + 131 * k) for k in range(again) for s in JOBS["scenes"]])
+run([(s["name"] + (f"~{k + 1}" if k else ""), s["prompt"], [portraits[c] for c in s["cast"] if c in portraits] + ([small[s["place"]]] if s.get("place") in small else [])
+      + ([head(portraits[s["head"]])] if s.get("head") in portraits else []),
+      tuple(JOBS.get("size", (WIDTH, HEIGHT))), s["seed"] + 131 * k) for k in range(again) for s in JOBS["scenes"]])
 
 
 def details(todo):

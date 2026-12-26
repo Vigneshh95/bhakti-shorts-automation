@@ -83,6 +83,12 @@ def _open(data: str) -> Image.Image:
     return Image.open(io.BytesIO(base64.b64decode(data))).convert("RGB")
 
 
+def head(portrait: Image.Image) -> Image.Image:
+    """Head and shoulders of a full-length portrait."""
+    w, h = portrait.size
+    return portrait.crop((int(w * .22), 0, int(w * .78), int(h * .36)))
+
+
 def cast_and_scenes(jobs: dict, out: Path) -> None:
     """The jobs of shorts/vendor/kaggle_cast_pictures.py, painted here: portraits, then empty places, then the
     scenes from both. Files are named as in its pictures.zip (cast_<id>, place_<id>, <scene>, <scene>~2...)."""
@@ -93,7 +99,9 @@ def cast_and_scenes(jobs: dict, out: Path) -> None:
     places = {k: _open(v) for k, v in jobs.get("places", {}).items()}
     waiting = list(jobs.get("plates", []))
     while waiting:      # a place first, then its other times of day and other sides, each from its picture
-        todo = [p for p in waiting if not p.get("from") or p["from"] in places] or waiting
+        todo = [p for p in waiting if not p.get("from") or p["from"] in places]
+        if not todo:        # the place they are painted from was refused: they wait with it
+            break
         waiting = [p for p in waiting if p not in todo]
         rest = []
         for p in todo:
@@ -110,6 +118,10 @@ def cast_and_scenes(jobs: dict, out: Path) -> None:
                 rest.append(("place_" + p["id"], p["prompt"], [im] if im else [], SCENE, 11))
         many(rest, out)
         places.update({p["id"]: Image.open(f).convert("RGB") for p in todo if (f := out / f"place_{p['id']}.png").exists()})
-    many([(s["name"] + (f"~{k + 1}" if k else ""), s["prompt"], [portraits[c] for c in s["cast"] if c in portraits]
-           + ([places[s["place"]]] if s.get("place") in places else []), tuple(jobs.get("size", SCENE)), s["seed"] + 131 * k)
-          for k in range(int(jobs.get("variants", 1))) for s in jobs["scenes"]], out)
+    # "image 1", "image 2" in a prompt count on every reference: with one missing, a face would land on another person
+    ready_now = [s for s in jobs["scenes"] if all(c in portraits for c in s["cast"]) and (not s.get("place") or s["place"] in places)]
+    if len(ready_now) < len(jobs["scenes"]):
+        log.warning("  %d picture(s) wait for a portrait or place that was not painted", len(jobs["scenes"]) - len(ready_now))
+    many([(s["name"] + (f"~{k + 1}" if k else ""), s["prompt"], [portraits[c] for c in s["cast"]]
+           + ([places[s["place"]]] if s.get("place") else []) + ([head(portraits[s["head"]])] if s.get("head") else []), tuple(jobs.get("size", SCENE)), s["seed"] + 131 * k)
+          for k in range(int(jobs.get("variants", 1))) for s in ready_now], out)

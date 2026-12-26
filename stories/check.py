@@ -82,7 +82,9 @@ def _pictures(script: dict, folder: Path) -> str:
     names = [v["name"] for v in make.views(script)]
     lost = [n for n in names if not (folder / "pictures" / f"{n}.png").exists()]
     flat = [n for n in names if n not in lost and not (folder / "pictures" / f"{n}.depth.png").exists()]
+    empty = script.get("empty_places", [])
     return "; ".join(x for x in (f"missing: {', '.join(lost)}" if lost else "",
+                                 f"only an empty place is seen in {len(empty)} pictures: {', '.join(empty)}" if len(empty) > 4 else "",
                                  f"without a depth map (the camera cannot move): {', '.join(flat)}" if flat else "") if x)
 
 
@@ -137,9 +139,49 @@ def _thumbnail(folder: Path) -> str:
     return "larger than YouTube's 2 MB" if path.stat().st_size > 2_000_000 else ""
 
 
+def _worth(script: dict, folder: Path) -> str:
+    """The strict viewer's verdict on title and thumbnail. An untrue one never goes out; a weak one is made again twice,
+    then a fair one is enough, so that the Friday is kept."""
+    review = (script.get("thumbnail") or {}).get("review")
+    if (folder / "published.json").exists() or not script.get("offers"):
+        return ""
+    if not review:
+        return "nobody judged it"
+    if not review["true"]:
+        return "it promises something the film does not show"
+    try:
+        tries = len(json.loads((folder / "card_tries.json").read_text(encoding="utf-8")))
+    except (OSError, ValueError):
+        tries = 0
+    least = 6 if tries < 2 else 4
+    return f"only {review['points']:.1f} of 10 points ({'; '.join(review['faults'])[:200]})" if review["points"] < least else ""
+
+
+def short(folder: Path, ffmpeg: str | Path) -> str:
+    """What is wrong with a finished Short ("" = nothing): it goes public by itself too."""
+    script = json.loads((folder / "script.json").read_text(encoding="utf-8"))
+    sound = _listen(folder / "video.mp4", ffmpeg)
+    out = [_sound(sound)]
+    if not 18 <= sound["seconds"] <= 75:
+        out.append(f"{sound['seconds']:.0f} seconds long")
+    if sound["size"] != (1080, 1920):
+        out.append(f"picture size {sound['size']}, wanted 1080x1920")
+    if len(script.get("empty_places", [])) > 1:
+        out.append(f"{len(script['empty_places'])} pictures show only an empty place")
+    return "; ".join(x for x in out if x)
+
+
 def _title(script: dict) -> str:
     title = script.get("youtube_title", "")
     return "missing" if not title else f"{len(title)} letters, YouTube allows 100: it would be cut" if len(title) > 100 else ""
+
+
+def _listen(film: Path, ffmpeg: str | Path) -> dict:
+    got = subprocess.run([str(ffmpeg), "-hide_banner", "-nostdin", "-i", str(film), "-vn", "-af", "ebur128,silencedetect=n=-45dB:d=2",
+                          "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if got.returncode:
+        raise RuntimeError("the film cannot be read")
+    return read_sound(got.stderr)
 
 
 def report(folder: Path, ffmpeg: str | Path) -> list[dict]:
@@ -149,18 +191,13 @@ def report(folder: Path, ffmpeg: str | Path) -> list[dict]:
 
     def listen() -> dict:
         if not sound:
-            got = subprocess.run([str(ffmpeg), "-hide_banner", "-nostdin", "-i", str(folder / "video.mp4"), "-vn", "-af",
-                                  "ebur128,silencedetect=n=-45dB:d=2", "-f", "null", "-"], capture_output=True, text=True,
-                                 encoding="utf-8", errors="replace")
-            if got.returncode:
-                raise RuntimeError("the film cannot be read")
-            sound.update(read_sound(got.stderr))
+            sound.update(_listen(folder / "video.mp4", ffmpeg))
         return sound
 
     steps = [("story", lambda: _story(script)), ("people", lambda: _people(script)), ("words", lambda: _words(script)),
              ("pictures", lambda: _pictures(script, folder)), ("film has the newest pictures", lambda: _older(script, folder)),
              ("film", lambda: _film(listen())), ("sound", lambda: _sound(listen())),
-             ("thumbnail", lambda: _thumbnail(folder)), ("title", lambda: _title(script))]
+             ("thumbnail", lambda: _thumbnail(folder) or _worth(script, folder)), ("title", lambda: _title(script))]
     rows = []
     for step, look in steps:
         try:

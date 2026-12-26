@@ -83,10 +83,11 @@ def finish(img: np.ndarray, mood: str) -> np.ndarray:
 
 
 def _mist(rng, W: int, H: int) -> np.ndarray:
-    """A wide, seamless sheet of soft fog (uint8 gray), heavier near the ground."""
+    """A wide, seamless sheet of soft fog (uint8 gray), heavier near the ground. Its banks lie: about three times as wide as
+    high on the screen (they stood like pale bars, 26 Dec 2026)."""
     out = np.zeros((H // 4, W // 2), np.float32)
-    for cells, amp in ((4, 1.0), (8, .6), (16, .3)):
-        g = rng.random((cells, cells * 2)).astype(np.float32)
+    for cells, amp in ((3, 1.0), (6, .6), (12, .3)):
+        g = rng.random((cells * 2, cells)).astype(np.float32)
         g = np.concatenate([g, g[:, :1]], axis=1)
         out += amp * cv2.resize(g, (out.shape[1], out.shape[0]), interpolation=cv2.INTER_CUBIC)
     out = np.clip((out / 1.9 - .42) * 2.4, 0, 1) * np.linspace(.15, 1, out.shape[0])[:, None]
@@ -126,7 +127,8 @@ class Air:
             if self.far is not None:
                 fog = cv2.multiply(fog, self.far, scale=1 / 255)
             fog = cv2.resize(fog, (W, H), interpolation=cv2.INTER_LINEAR)
-            cv2.add(img, cv2.cvtColor(fog, cv2.COLOR_GRAY2RGB), dst=img)
+            veil = cv2.cvtColor(fog, cv2.COLOR_GRAY2RGB)      # a veil, not a lamp: what is bright already gains little
+            cv2.add(img, cv2.multiply(veil, cv2.bitwise_not(img), scale=1 / 255), dst=img)
             return
         if self.kind == "rain":
             layer = np.zeros((H // 2, W // 2), np.uint8)
@@ -165,6 +167,7 @@ class Shot:
         self.x, self.y = np.arange(W, dtype=np.float64) + ox, np.arange(H, dtype=np.float64)[:, None] + oy
         self.cx, self.cy = MW / 2, MH * .46
         self.camera = scene.get("camera") if scene.get("camera") in CAMERAS else "push_in"
+        self.drive = {"wrath": 1.5, "tension": 1.35, "awe": 1.3, "silence": .8}.get(scene.get("mood"), 1.15)
         self.air = Air(scene.get("fx", "none"), W, H, seed)
         if self.air.sheet is not None and depth is not None:
             hs, ws = self.air.sheet.shape
@@ -184,6 +187,8 @@ class Shot:
         """(zoom 0..1, sideways -1..1, up -1..1): slow, never quite still."""
         p = min(max((t - self.start) / max(self.end - self.start, .1), 0), 1)
         e = .7 * p + .3 * p * p * (3 - 2 * p)
+        if self.camera in ("push_in", "pull_out"):      # seen to move from the first moment, and strongly where feelings are strong
+            e *= self.drive
         sway, bob = .16 * np.sin(t * .42 + self.phase), .12 * np.sin(t * .33 + 2 * self.phase)
         return {"push_in": (e, sway, bob), "pull_out": (1 - e, sway, bob), "pan_left": (.35 + .2 * e, .95 - 1.9 * e, bob),
                 "pan_right": (.35 + .2 * e, -.95 + 1.9 * e, bob), "rise": (.3 + .3 * e, sway, .95 - 1.9 * e),
@@ -255,6 +260,21 @@ def flame_mask(image: np.ndarray, boxes: list, people: list = ()) -> np.ndarray 
     return cv2.GaussianBlur(fire.astype(np.float32) / 255, (0, 0), 9)
 
 
+def vary(cameras: list[str], moods: list[str]) -> list[str]:
+    """The film's camera moves, none three times running and at most two in five pushing in (the first film: 40 of 56).
+    Quiet moods hold or draw back, others travel sideways."""
+    out, spare = [], len(cameras) * .4
+    for k, (camera, mood) in enumerate(zip(cameras, moods)):
+        camera = camera if camera in CAMERAS else "push_in"
+        pushed = out.count("push_in")
+        if (camera == "push_in" and pushed >= spare * (k + 3) / max(len(cameras), 1)) or out[-2:] == [camera] * 2:
+            calm_ones = ("hold", "pull_out") if mood in ("silence", "sorrow", "peace") else ("pan_left", "pan_right", "pull_out")
+            choice = [c for c in calm_ones if c not in out[-2:] and c != camera] or [c for c in CAMERAS if c not in out[-2:] and c != camera]
+            camera = choice[k % len(choice)]
+        out.append(camera)
+    return out
+
+
 def plan_cuts(scene: dict, start: float, end: float, line_starts: list[float], seen: dict, quick: bool = False) -> list[tuple]:
     """[(from second, None or (x, y, scale))]: the whole painting first, then, as lines begin, the face
     of the one who speaks (or the next face), and back. seen: {"people": [{"who", "box"}]}, fractions.
@@ -308,7 +328,7 @@ class Scene:
                 img = self._part(img, focus, cv2.INTER_LANCZOS4)
                 dep = self._part(dep, focus, cv2.INTER_LINEAR) if dep is not None else None
                 fl = self._part(fl, focus, cv2.INTER_LINEAR) if fl is not None else None
-            camera = "push_in" if focus else scene.get("camera") if k == 0 else "pull_out"
+            camera = ("push_in", "hold", "pan_right", "pan_left")[(seed + k) % 4] if focus else scene.get("camera") if k == 0 else "pull_out"
             self.shot = Shot(img, dep, at, until, {**scene, "camera": camera}, W, H, seed, jolts, fl)
             self.now = k
         return self.shot.draw(t)

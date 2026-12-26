@@ -55,14 +55,43 @@ def sign_in(series: str, settings: dict) -> str:
     return f"signed in to the channel \"{me['snippet']['title']}\" for the {series} stories ({ch['token_file'].name})"
 
 
-def description(script: dict, footer: str) -> str:
+def chapters(script: dict, starts: list[float]) -> list[str]:
+    """YouTube's parts on the time bar: from 0:00, at least three, each 10 seconds or longer ([] when they cannot be made)."""
+    out, last = [], -99.0
+    for c in script.get("chapters", []):
+        if not 1 <= c["scene"] <= len(starts) - 1:
+            continue
+        at = 0.0 if not out else starts[c["scene"] - 1]
+        if at - last >= 10 and starts[-1] - at >= 10:
+            out.append(f"{int(at) // 60}:{int(at) % 60:02d} {c['name_ta']}")
+            last = at
+    return [*out, ""] if len(out) >= 3 else []
+
+
+def _playlist(yt, folder: Path, cfg: dict) -> str:
+    """The films' own playlist, found by its name or made once (YouTube then offers the next film of it)."""
+    if cfg.get("playlist_id") or not cfg.get("playlist_title"):
+        return cfg.get("playlist_id", "")
+    page = None
+    while True:
+        res = yt.playlists().list(part="snippet", mine=True, maxResults=50, pageToken=page).execute()
+        if found := next((p["id"] for p in res.get("items", []) if p["snippet"]["title"] == cfg["playlist_title"]), ""):
+            return found
+        if not (page := res.get("nextPageToken")):
+            break
+    made = yt.playlists().insert(part="snippet,status", body={"snippet": {"title": cfg["playlist_title"], "description": cfg.get("playlist_about", ""),
+                                 "defaultLanguage": "ta"}, "status": {"privacyStatus": "public"}}).execute()
+    return made["id"]
+
+
+def description(script: dict, footer: str, starts: list[float] = ()) -> str:
     if script.get("series") == "epics":
         parts = [script["youtube_description"], "",
                  f"மூலம்: {script['source_name_ta']} — {script['source_meaning_ta']}",
                  "நிகழ்வுகள் அனைத்தும் மூல நூலில் உள்ளபடியே; உரையாடல்கள் கதைசொல்லலுக்காக எழுதப்பட்டவை.", "",
                  f"உங்கள் பதில் என்ன? {script.get('question_ta', '')}", "",
-                 "இந்தக் கதையின் எழுத்து, படங்கள், குரல்கள், இசை AI உதவியுடன் உருவாக்கப்பட்டவை; வெளியிடும் முன் சரிபார்க்கப்பட்டவை. "
-                 "Script, pictures, voices and music were made with the help of AI and reviewed before release.", "", footer, "",
+                 *chapters(script, starts), "இந்தக் கதையின் எழுத்து, படங்கள், குரல்கள், இசை AI உதவியுடன் உருவாக்கப்பட்டவை; வெளியிடும் முன் சரிபார்க்கப்பட்டவை. "
+                 "Script, pictures, voices and music were made with the help of AI; every step is checked against the books and by a report card.", "", footer, "",
                  " ".join(dict.fromkeys(script.get("hashtags", [])))]
         return "\n".join(parts)[:4900]
     parts = [script["youtube_description"], "",
@@ -101,12 +130,20 @@ def publish(folder: Path, settings: dict, interactive: bool = True) -> dict | No
         if mine["id"] != cfg["channel_id"]:
             raise RuntimeError(f"the {series} stories belong on another channel, but this sign-in is for "
                                f"\"{mine['snippet']['title']}\": nothing was uploaded (sign in again and choose the right channel)")
-    body = {"snippet": {"title": script["youtube_title"][:100], "description": description(script, cfg.get("footer", "")),
+    try:
+        starts = json.loads((folder / "timeline.json").read_text(encoding="utf-8"))["scene_starts"]
+    except (OSError, ValueError, KeyError):
+        starts = []
+    body = {"snippet": {"title": script["youtube_title"][:100], "description": description(script, cfg.get("footer", ""), starts),
                         "tags": script.get("tags", [])[:30], "categoryId": "22", "defaultLanguage": "ta",
                         "defaultAudioLanguage": "ta"},
             "status": {"privacyStatus": "private", **({} if watch else {"publishAt": slot.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}),
                        "selfDeclaredMadeForKids": bool(cfg["made_for_kids"]), "containsSyntheticMedia": True}}
-    request = yt.videos().insert(part="snippet,status", body=body,
+    if script.get("title_english"):
+        body["localizations"] = {"en": {"title": script["title_english"][:100], "description": "\n".join([
+            script.get("description_english", ""), "", f"Source: {script['source_meaning_ta']}. Spoken in Tamil.", "",
+            "Script, pictures, voices and music were made with the help of AI; every step is checked against the books."])[:4900]}}
+    request = yt.videos().insert(part=",".join(body), body=body,
                                  media_body=MediaFileUpload(str(folder / "video.mp4"), chunksize=8 * 1024 * 1024, resumable=True))
     response = None
     while response is None:
@@ -124,7 +161,11 @@ def publish(folder: Path, settings: dict, interactive: bool = True) -> dict | No
             record["thumbnail"] = True
         except Exception as e:  # noqa: BLE001 -- the video is up; the picture can be set by hand in Studio
             log.warning("  the thumbnail was not set (%s): set %s in YouTube Studio", str(e)[:120], thumb)
-    playlist = cfg.get(f"playlist_{script.get('epic')}") or cfg.get("playlist_id")   # epics: one per epic
+    try:
+        playlist = _playlist(yt, folder, cfg)
+    except Exception as e:  # noqa: BLE001 -- the video is up
+        playlist = ""
+        log.warning("  no playlist (%s)", str(e)[:120])
     if playlist:
         try:
             yt.playlistItems().insert(part="snippet", body={"snippet": {

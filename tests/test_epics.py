@@ -1,5 +1,8 @@
 """The epics series (stories/epics.py): sources, story order, citations, cast, voices, pictures."""
+import json
 from pathlib import Path
+
+import numpy as np
 import pytest
 
 from stories import epics as X
@@ -145,7 +148,7 @@ def test_the_writer_gets_a_new_shape_and_the_next_story_each_time(monkeypatch):
 
     seen = []
 
-    def ask(settings, system, user, schema, *a):
+    def ask(settings, system, user, schema, *a, **k):
         seen.append(system)
         raise RuntimeError("stop")
     monkeypatch.setattr(W, "ask", ask)
@@ -231,6 +234,131 @@ def test_no_epic_picture_goes_on_unseen_and_a_hopeless_one_becomes_its_empty_pla
     monkeypatch.setattr(writer, "ask", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("no quota")))
     with pytest.raises(make.PicturesWait):
         make.check_pictures(script, [story / "pictures" / "scene_01.png", story / "pictures" / "scene_02.png"], {}, only={"scene_01"})
+
+
+def test_an_answer_the_picture_reader_left_out_is_not_a_yes(tmp_path, monkeypatch):
+    from PIL import Image
+    from stories import make
+
+    (tmp_path / "pictures").mkdir()
+    paths = []
+    for n in ("scene_01", "scene_02", "thumb_a"):
+        paths.append(tmp_path / "pictures" / f"{n}.png")
+        Image.new("RGB", (32, 18)).save(paths[-1])
+    scene = {"picture": "p", "characters": [], "lines": []}
+    script = {"series": "epics", "tale_cast": [], "scenes": [scene, scene], "thumb_pictures": [{"name": "thumb_a", "picture": "a king", "characters": []}]}
+    monkeypatch.setattr(writer, "ask", lambda *a, **k: {"images": [{"label": "Image scene_01:", "ok": False, "issue": "three legs", "fix": "two"},
+                                                                  {"label": "thumb_a", "ok": False, "issue": "six fingers", "fix": "five"}]})
+    got = make.check_pictures(script, paths, {}, only={"scene_01", "scene_02", "thumb_a"})
+    assert got["scene_01"]["issue"] == "three legs" and got["scene_02"]["unseen"] and got["thumb_a"]["fix"] == "five"
+    monkeypatch.setattr(make, "paint", lambda *a, **k: paths[:2])
+    monkeypatch.setattr(writer, "ask", lambda *a, **k: {"images": []})
+    with pytest.raises(make.PicturesWait):                 # and it never asks for ever
+        make._approved_pictures(script, tmp_path, tmp_path, {})
+
+
+def test_no_picture_is_painted_from_the_wrong_people(tmp_path, monkeypatch):
+    from PIL import Image
+    from stories import cloud_paint
+
+    def fake(prompt, images, size, seed):
+        if "king" in prompt:
+            raise RuntimeError("refused")
+        return Image.new("RGB", size)
+    monkeypatch.setattr(cloud_paint, "picture", fake)
+    cloud_paint.cast_and_scenes({"sheets": [{"id": "a", "prompt": "king"}, {"id": "b", "prompt": "sage"}], "portraits": {},
+                                 "plates": [{"id": "hut_day", "from": "", "prompt": "hut"}, {"id": "hall_dusk", "from": "hall_day", "prompt": "x"}],
+                                 "scenes": [{"name": "one", "prompt": "1", "cast": ["a", "b"], "seed": 1}, {"name": "two", "prompt": "2", "cast": ["b"], "place": "hut_day", "head": "b", "seed": 1},
+                                            {"name": "three", "prompt": "3", "cast": [], "place": "hall_dusk", "seed": 1}]}, tmp_path)
+    assert {p.stem for p in tmp_path.glob("*.png")} == {"cast_b", "place_hut_day", "two"}
+
+
+def test_a_failed_film_is_mended_and_never_stops_the_series(tmp_path):
+    from stories import __main__ as M
+    from stories import check, make
+
+    f = tmp_path / "epics-2026-12-29"
+    (f / "pictures").mkdir(parents=True)
+    (f / "video.mp4").write_bytes(b"x")
+    script = {"offers": [1], "thumbnail": {"line1": "a", "review": {"true": True, "points": 5.0, "faults": ["dull"]}}, "thumb_pictures": [{"name": "thumb_a"}],
+              "empty_places": ["scene_03"]}
+    assert "5.0 of 10" in check._worth(script, f)
+    for turn in (1, 2, 3):
+        (f / "script.json").write_text(json.dumps(script), encoding="utf-8")
+        (f / "made.json").write_text('{"made_at": "2026-12-31"}', encoding="utf-8")
+        (f / "pictures" / "thumb_a.png").write_bytes(b"x")
+        assert M._made(f)
+        said = M._card_failed("epics", f, "thumbnail: only 5.0", make)
+        if turn < 3:
+            now = json.loads((f / "script.json").read_text(encoding="utf-8"))
+            assert not M._made(f) and (f / "made.json").exists()          # deleted, sync would bring the old one back
+            assert "thumbnail" not in now and "dull" in now["offer_faults"] and not (f / "pictures" / "thumb_a.png").exists()
+    assert "set aside" in said and json.loads((f / "published.json").read_text(encoding="utf-8"))["rejected"]
+    (f / "published.json").unlink()
+    assert not check._worth(script, f)              # the third time a fair one is enough...
+    script["thumbnail"]["review"]["true"] = False
+    assert "promises" in check._worth(script, f)    # ...an untrue one never
+
+
+def test_a_small_model_never_writes_or_judges_an_epic(monkeypatch):
+    tried = []
+
+    def complete(model, *a, **k):
+        tried.append(model)
+        raise writer.ProviderError("used up")
+    monkeypatch.setattr(writer.gemini, "complete_json", complete)
+    with pytest.raises(writer.GoodModelsUsedUp):
+        writer.ask({"models": {"gemini_text": "big", "gemini_text_fallback": ["big2", "small-lite"]}}, "", "", {}, good=True)
+    assert tried == ["big", "big2"]
+
+
+def test_the_alarm_rings_two_days_before_a_missing_film():
+    import sys
+    from datetime import datetime
+    sys.path.insert(0, "ci")
+    import health
+
+    at = lambda s: datetime.fromisoformat(s + "T19:00:00+05:30")
+    assert health.film_due(at("2026-12-26")) == at("2027-01-08") and health.film_due(at("2027-01-08")) == at("2027-01-15")
+
+
+def test_the_camera_never_repeats_itself_and_mist_lies_flat():
+    from stories import cinema
+
+    moves = cinema.vary(["push_in"] * 50, ["mystery", "peace", "wrath", "silence", "sorrow"] * 10)
+    assert moves.count("push_in") <= 23 and all(len(set(moves[i:i + 3])) > 1 for i in range(48)) and set(moves) <= set(cinema.CAMERAS)
+    sheet = cinema._mist(np.random.default_rng(1), 1920, 1080).astype(float)
+    down, across = np.abs(np.diff(sheet[100:], axis=0)).mean() / 4, np.abs(np.diff(sheet[100:], axis=1)).mean() / 2      # per point of the screen
+    assert down > 1.5 * across
+
+
+def test_peaks_leave_room_for_an_even_loudness():
+    from stories import soundtrack as T
+
+    x = np.full((T.SR, 2), .1, np.float32)
+    x[20000:20030] = .95
+    y = T.limit(x, .43)
+    assert np.abs(y).max() <= .431 and np.allclose(y[:19000], x[:19000]) and np.allclose(y[21500:], x[21500:])
+
+
+def test_chapters_are_what_youtube_accepts():
+    from stories import publish as P
+
+    starts = [0, 12, 30, 34, 90, 200, 400]
+    names = lambda *n: {"chapters": [{"scene": s, "name_ta": "அ"} for s in n]}
+    assert P.chapters(names(1, 3, 4, 5, 6), starts) == ["0:00 அ", "0:30 அ", "1:30 அ", "3:20 அ", ""]
+    assert P.chapters(names(1, 6), starts) == [] and P.chapters(names(1, 3, 5), []) == []
+
+
+def test_better_offers_are_asked_with_the_viewers_reasons():
+    seen = []
+
+    def ask(system, user, schema, images):
+        seen.append((system, user))
+        return {"offers": [OFFER, {**OFFER, "answered_in_scene": 1}, OFFER]}
+    script = {"epic": "mahabharata", "scenes": [{"lines": [{"text": "அ"}]}] * 25, "thumb_pictures": [{"picture": "p"}], "offer_faults": ["dull words"]}
+    got = X.new_offers(script, ask)
+    assert len(got) == 3 and got[0]["youtube_title"] and "dull words" in seen[0][1] and "{" not in seen[0][0]
 
 
 def test_epics_come_every_friday_by_themselves():
@@ -474,8 +602,10 @@ def test_the_title_and_thumbnail_a_strict_viewer_would_tap_are_kept(tmp_path, mo
     def silent(*a):
         raise RuntimeError("no quota")
     del script["thumbnail"]
-    T.for_story(tmp_path, script, [], silent, Path("ffmpeg"))
-    assert script["youtube_title"] == "ஒன்று"                          # the writer's own first choice, never a stopped video
+    with pytest.raises(RuntimeError):                                  # it publishes itself: never without a verdict (it waits a day)
+        T.for_story(tmp_path, script, [], silent, Path("ffmpeg"))
+    assert "thumbnail" not in script and not list(tmp_path.glob("thumbnail_draft*"))
+    assert script["test_titles"] == ["இரண்டு", "மூன்று"] and (tmp_path / "test_2.jpg").exists()      # for "Test & compare"; never the untrue one
 
 
 def test_every_thumbnail_theme_is_readable():
@@ -534,8 +664,11 @@ def test_pictures_are_painted_on_cloudflare_and_the_rest_on_kaggle(tmp_path, mon
         with pytest.raises(make.PicturesWait):
             make._paint_cast(script, todo, tmp_path, tmp_path, 1)
     assert not kaggle and len(calls) == 5                   # what is painted is not painted again
+    waits = tmp_path / "pictures" / ".waits"
+    assert len(waits.read_text().split()) == 1              # three runs on one day share one allowance: one day of waiting
+    waits.write_text("2026-12-01 2026-12-02 2026-12-03")
     with pytest.raises(RuntimeError, match="stop here"):
         make._paint_cast(script, {"scene_02": 2}, tmp_path, tmp_path, 1)
     assert (tmp_path / "pictures" / "scene_01.png").exists() and (tmp_path / "cast" / "tale_1.png").exists()
-    assert sorted(calls) == [0, 1, 1, 1, 1, 1]              # the portrait once, then each scene with it
+    assert sorted(calls) == [0, 2, 2, 2, 2, 2]              # the portrait once, then each scene with it and its head, closer
     assert "the second" in kaggle[0] and "the first" not in kaggle[0]

@@ -180,3 +180,18 @@ mongoose spoke to the king in a palace (in the book it speaks to the Brahmanas o
 - Each series has its own Actions cache key; a shared one lost work when two series ran together.
 - The end of each film promises the NEXT story: when `STORIES` changes, check that the promised one still comes next (Rishyasringa after Mandavya).
 - 147 stories; each one's chapters and key word are tested (`check_stories`).
+
+## Five research agents, and what was built from them (26 Dec 2026, evening)
+- A failed report card used to stop the series for ever. Now `send_back` mends the film (new paintings, photographs, offers); after 3 tries it is set aside
+  (`published.json` with `rejected`) and the next story is taken. Undo "made" with `_unmake`, never by deleting `made.json`: sync restores a deleted copy.
+- The picture reader's silence counted as "right". Only an explicit yes counts now; the thumbnail's photographs are looked at too.
+- With one portrait missing, "image 2" meant another person. Such pictures wait now.
+- A weak title and thumbnail (under 6 of 10, the third time under 4, or untrue) stop the film. The best three are kept as `test_1..3.jpg` for YouTube's A/B test.
+- "lite" models never write or judge an epic (`good=True`): one let a script pass that told its answer in scene 2, had 28 pictures for 9 minutes and invented a talk.
+  Scripts need 46 pictures or more, 3,700 to 5,400 letters, a person's voice in scene 1 or 2, and at most three scenes with the narrator alone.
+- Pictures of one person get their head from the portrait as another reference (`cloud_paint.head`). Not yet seen in a real painting: the day's allowance was used up.
+- Camera: `cinema.vary` (40 of 56 views only pushed in). Mist lay the wrong way and burnt out bright skies.
+- Sound: peaks stop at -7 dB (`soundtrack.limit`), else loudnorm rides the level all through the film; check that it says "linear". Drums have overtones for phones.
+  `breath`: the music alone for 3-4 seconds after three or four scenes.
+- GitHub starts jobs 4-6 hours late. `health.py` rings two days before a Friday without a film.
+- Still open: Gemini 3.1 speech may end from 30 Jan 2027; 3.8 needs its directions in `annotations[].style`, not in the text. Moving clips (Wan 2.2 on Kaggle) need a trial of two.

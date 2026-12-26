@@ -82,7 +82,7 @@ def test_a_yes_counts_only_for_what_was_watched(story):
 @pytest.mark.parametrize("failed, changed, uploads", [("sound: too quiet", False, False), ("", True, False), ("", False, True)])
 def test_only_a_sound_and_unchanged_story_is_uploaded(story, monkeypatch, failed, changed, uploads):
     folder, script = story
-    (folder / "made.json").write_text("{}", encoding="utf-8")
+    (folder / "made.json").write_text('{"made_at": "2026-12-26"}', encoding="utf-8")
     (folder / "approved.json").write_text(json.dumps({"stamp": check.stamp(folder)}), encoding="utf-8")
     if changed:
         (folder / "video.mp4").write_bytes(b"another film")

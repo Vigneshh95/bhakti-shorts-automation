@@ -331,8 +331,8 @@ footer = "🙏 முருகன் சொன்ன வழி — வாரம�
 # epics in turn, plus one Short made for it, at 07:00 the next morning (stories/teaser.py).
 made_for_kids = false
 channel_id = "UCZcyzGOG0qFhVBlemfhs_Sw"   # BrahmaNadagam
-playlist_mahabharata = ""             # the "Untold Mahabharata" playlist's id, once it exists
-playlist_ramayana = ""                # the "Untold Ramayana" playlist's id
+playlist_title = "மகாபாரதம் & ராமாயணம் | மூல நூல் கதைகள்"      # found by this name, or made with the next film
+playlist_about = "வியாசர் எழுதிய மகாபாரதமும் வால்மீகி எழுதிய ராமாயணமும்: வாரம் ஒரு கதை, மூல நூலில் உள்ளபடி."
 days = ["fri"]
 gap_days = 7                          # every Friday (the owner, 26 Dec 2026)
 time = "19:00"

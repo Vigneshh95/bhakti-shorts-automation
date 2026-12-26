@@ -13,8 +13,9 @@ import shutil
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from shorts.config import ROOT
+from shorts.config import ROOT, load_config
 from shorts.log import log
+from stories import check
 from stories import script as S
 
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -31,7 +32,8 @@ You get the script of the finished film (a story of {epic} told from the book). 
   fact and leads to the next with "but" or "therefore". Plain spoken words, short lines, one thought in each.
 - One line at least is spoken by a person of the story, at the hottest moment.
 - STOP at the edge: the last line is the one question that only the film answers, and that the film truly answers. Never tell or hint the
-  answer, the curse's result or how it ends. A viewer must be unable to guess it.
+  answer, the curse's result or how it ends. A viewer must be unable to guess it. The film's title, its thumbnail words and its first two
+  scenes must not already answer the question either; the film answers it in its second half.
 - {smin} to {smax} scenes, one or two lines in each, {lmin} to {lmax} Tamil letters in all. Tamil script only, no digits.
 - True to the film: only its events and people, nothing added, nothing promised that the film does not give.
 - picture: a TALL upright picture (English, one full sentence): one or two people, LARGE, faces with a strong clear feeling,
@@ -44,7 +46,7 @@ You get the script of the finished film (a story of {epic} told from the book). 
 Nothing disrespectful to any god, sage, faith or group; no blood, nothing sexual."""
 
 REVIEW = """You are a strict judge of YouTube Shorts for Tamil families. You get a film's script and a Short made for it. ok=false if: the
-Short gives away or lets one guess the answer to its last question or the film's ending; the film never answers that question; it
+Short gives away or lets one guess the answer to its last question or the film's ending; the film never answers that question; the film's title, thumbnail words or first two scenes already answer it; it
 says anything the film does not say; the first line is not a shock or an open wound that stops a swiping thumb; a line is needless or is
 hard to understand without the film; the Tamil is stiff or wrong; a picture does not fit its line or asks for something
 impossible. Give each fault in issues with a better line. Small matters of taste: ok=true."""
@@ -54,8 +56,9 @@ def _schema() -> dict:
     from stories.epics import SCHEMA
 
     scene = copy.deepcopy(SCHEMA["properties"]["scenes"]["items"])
-    scene["properties"].pop("shots")
-    scene["required"] = [r for r in scene["required"] if r != "shots"]
+    for key in ("shots", "breath"):
+        scene["properties"].pop(key)
+        scene["required"].remove(key)
     return {"type": "object", "properties": {"hook_ta": {"type": "string"}, "title": {"type": "string"},
                                              "scenes": {"type": "array", "items": scene}},
             "required": ["hook_ta", "title", "scenes"], "additionalProperties": False}
@@ -121,13 +124,14 @@ def write(film: dict, settings: dict) -> dict:
     cast = "\n".join(f"{t['id']} = {t['name']}: {t['look']}" for t in film["tale_cast"])
     told = "\n".join(f"{i}. [{s['place']}, {s['time']}] " + " ".join(f"{l['speaker']}: {l['text']}" for l in s["lines"])
                      for i, s in enumerate(film["scenes"], 1))
-    base = user = f"THE CAST\n{cast}\n\nTHE FILM: {film.get('youtube_title', '')}\n{told}"
+    words = " ".join((film.get("thumbnail") or {}).get(k, "") for k in ("line1", "line2"))
+    base = user = f"THE CAST\n{cast}\n\nTHE FILM: {film.get('youtube_title', '')}\nIts thumbnail words: {words}\n{told}"
     for draft in range(1, MAX_DRAFTS + 1):
         log.info("  writing the Short, draft %d", draft)
-        data = ask(settings, system, user, _schema())
+        data = ask(settings, system, user, _schema(), good=True)
         problems = validate(data, film)
         if not problems:
-            review = ask(settings, REVIEW, base + "\n\nTHE SHORT\n" + json.dumps(data, ensure_ascii=False, indent=1), S.REVIEW_SCHEMA)
+            review = ask(settings, REVIEW, base + "\n\nTHE SHORT\n" + json.dumps(data, ensure_ascii=False, indent=1), S.REVIEW_SCHEMA, good=True)
             if review.get("ok"):
                 return to_script(data, film)
             problems = review.get("issues") or ["the judge would swipe on"]
@@ -167,6 +171,17 @@ def make_short(folder: Path, settings: dict) -> Path | None:
         (short / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
     log.info("▶ the Short of %s", folder.name)
     make.make(short, settings)
+    if wrong := check.short(short, load_config()["paths"]["ffmpeg"]):      # mended twice, then the film goes on without a Short
+        tries = short / "card_tries"
+        count = int(tries.read_text()) + 1 if tries.exists() else 1
+        tries.write_text(str(count))
+        (short / "video.mp4").replace(short / "refused.mp4")
+        make.send_back(short, wrong)
+        if count >= 3:
+            log.warning("  no Short for %s: %s", folder.name, wrong)
+            (folder / "teasers_done").write_text(wrong, encoding="utf-8")
+            return None
+        raise RuntimeError(f"the Short is made again: {wrong}")
     return short / "video.mp4"
 
 
@@ -194,7 +209,8 @@ def publish(folder: Path, settings: dict, interactive: bool = False) -> list[dic
     if when - datetime.now(IST) < timedelta(hours=1):
         when = datetime.now(IST).replace(hour=7, minute=0, second=0, microsecond=0) + timedelta(days=1)
     title = f"{script['short_title'][:88]} #Shorts"
-    desc = "\n".join([f"முழுக் கதை: https://youtu.be/{story['video_id']}", film["youtube_title"], "",
+    desc = "\n".join([f"முழுக் கதை: இந்த Short-இல் சேனல் பெயருக்குக் கீழே உள்ள படத்தின் பெயரைத் தொடுங்கள், அல்லது BrahmaNadagam சேனலில்: {film['youtube_title']}",
+                      f"https://youtu.be/{story['video_id']}", "",
                       f"மூலம்: {film['source_name_ta']} — {film['source_meaning_ta']}", "",
                       "The pictures, voices and music were made with AI.", "",
                       " ".join(dict.fromkeys([*film.get("hashtags", []), "#Shorts"]))])

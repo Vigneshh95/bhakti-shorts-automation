@@ -11,7 +11,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 CHANNELS = {"YT_TOKEN_JSON": ("UCZcyzGOG0qFhVBlemfhs_Sw", "BrahmaNadagam", "youtube_sign_in.bat"),
             "YT_TOKEN_KIDS_JSON": ("UCfKL9kT6cpKr4E9puFXAJMQ", "the kids' channel", "story_kids_sign_in.bat")}
@@ -134,15 +134,54 @@ def assets_token():
         fail("GitHub ASSETS_TOKEN rejected", f"HTTP {e.code}: make a new token and put it in the ASSETS_TOKEN secret.")
 
 
-for secret, (cid, name, bat) in CHANNELS.items():
-    youtube(secret, cid, name, bat)
-gemini("GEMINI_API_KEY", "Shorts", required=True)
-gemini("GEMINI_API_KEY_STORIES", "Stories", required=False)
-huggingface()
-cloudflare()
-kaggle()
-assets_token()
-print(f"\n{len(failures)} problem(s), {len(warnings)} warning(s)")
-if failures:
-    print("::error title=pipeline health::" + "; ".join(failures))
-sys.exit(1 if failures else 0)
+def epic_film(now: datetime | None = None):
+    """Two days before the next epic film is due it must have its date: "waiting for tomorrow" looks fine every day and can last for ever."""
+    tok, repo = os.environ.get("ASSETS_TOKEN", ""), os.environ.get("ASSETS_REPO", "")
+    if not tok or not repo:
+        return
+    now = now or datetime.now(timezone.utc)
+
+    def read(path: str):
+        try:
+            return json.loads(http(f"https://api.github.com/repos/{repo}/contents/{path}", headers={
+                "Authorization": f"Bearer {tok}", "User-Agent": "health", "Accept": "application/vnd.github.raw+json"})[2])
+        except (urllib.error.HTTPError, ValueError):
+            return None
+    pauses = read("pauses.json") or {}
+    if pauses.get("story-epics") or pauses.get("all"):
+        return ok("the epic films are paused")
+    folders = sorted(f["name"] for f in read("story_episodes") or [] if f["name"].startswith("epics-"))
+    slots = [datetime.fromisoformat(r["slot"]) for f in folders[-6:] if (r := read(f"story_episodes/{f}/published.json")) and r.get("slot")]
+    if not slots:
+        return warn("epic films: none scheduled yet", "Look at Actions > Story - Untold Epics.")
+    due = film_due(max(slots))
+    if now >= due - timedelta(days=2):
+        fail("No epic film for its Friday", f"The film of {due:%d %b} is not ready. Open Actions > Story - Untold Epics > the newest run: its last lines say what it waits for.")
+    else:
+        ok(f"epic films: the next one after {max(slots):%d %b} is due on {due:%d %b}")
+
+
+def film_due(last: datetime) -> datetime:
+    """The first Friday at least a week after the newest film."""
+    day = last + timedelta(days=7)
+    return day + timedelta(days=(4 - day.weekday()) % 7)
+
+
+def main() -> int:
+    for secret, (cid, name, bat) in CHANNELS.items():
+        youtube(secret, cid, name, bat)
+    gemini("GEMINI_API_KEY", "Shorts", required=True)
+    gemini("GEMINI_API_KEY_STORIES", "Stories", required=False)
+    huggingface()
+    cloudflare()
+    kaggle()
+    assets_token()
+    epic_film()
+    print(f"\n{len(failures)} problem(s), {len(warnings)} warning(s)")
+    if failures:
+        print("::error title=pipeline health::" + "; ".join(failures))
+    return 1 if failures else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

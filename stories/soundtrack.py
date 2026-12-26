@@ -13,7 +13,7 @@ from pathlib import Path
 
 import numpy as np
 import soundfile as sf
-from scipy.ndimage import uniform_filter1d
+from scipy.ndimage import maximum_filter1d, uniform_filter1d
 from scipy.signal import butter, fftconvolve, lfilter, sosfilt
 
 from . import places
@@ -368,6 +368,10 @@ def stroke(kind: str, seed: int) -> tuple[np.ndarray, float]:
         if kind == "riser":
             f = hz(-12) * 2 ** (t / before)
             add(buf, 0, (np.sin(2 * np.pi * np.cumsum(f) / SR) * shape).astype(np.float32), 0.25)
+    if kind in ("drum", "gong", "heartbeat"):      # a phone plays nothing below 200 Hz (the heartbeat lost 30 dB there): overtones carry the blow
+        low = np.abs(buf).max() or 1.0
+        over = band(np.tanh(buf / low * 6).astype(np.float32), 200, 900)
+        buf = buf + over * (low * {"heartbeat": .40, "drum": .30, "gong": .15}[kind] / (np.abs(over).max() or 1.0))
     return reverb(buf, 2.6, 0.35, seed, 3500), before
 
 
@@ -419,6 +423,16 @@ def even(voice: np.ndarray, target: float = -17.0) -> np.ndarray:
     out = voice * (10 ** (np.interp(np.arange(len(voice)), np.arange(n) * hop + hop // 2, curve) / 20))[:, None].astype(np.float32)
     peak = np.abs(out).max(axis=1)
     return np.where((peak > .7)[:, None], np.sign(out) * (.7 + .25 * np.tanh((np.abs(out) - .7) / .25)), out).astype(np.float32)
+
+
+def limit(x: np.ndarray, top: float) -> np.ndarray:
+    """No peak above `top`: the level dips smoothly for some 10 ms around each one, so nothing is clipped."""
+    step = SR // 1000
+    n = -(-len(x) // step)
+    peaks = np.maximum.reduceat(np.abs(x).max(axis=1), np.arange(0, len(x), step))
+    gain = np.minimum(1, top / np.maximum(maximum_filter1d(peaks, 13), 1e-6))
+    gain = uniform_filter1d(gain, 9)
+    return (x * np.interp(np.arange(len(x)), np.arange(n) * step + step / 2, gain)[:, None]).astype(np.float32)
 
 
 def mix(voice_path: Path, scenes: list[dict], bounds: list[float], hits: list[tuple[str, float]], seed: int, out: Path,
@@ -482,6 +496,8 @@ def mix(voice_path: Path, scenes: list[dict], bounds: list[float], hits: list[tu
             big = np.maximum(big, gate(n, bounds[i], bounds[i + 1], .6))
     wet = reverb(voice, 1.9, 1.0, 9, 4200) - voice * 0.6
     total = voice + wet * (0.05 + 0.11 * big)[:, None] + music + air + strokes
-    peak = float(np.max(np.abs(total)))
-    sf.write(out, total * min(1.0, 0.97 / peak), SR, subtype="FLOAT")
+    # The few highest peaks are turned down to about -7 dB: the film is then raised to its loudness evenly. Before, loudnorm had no
+    # room for that and rode the level all through the film instead, which made it flat (26 Dec 2026).
+    total = limit(total, db(-7.2))
+    sf.write(out, total.astype(np.float32), SR, subtype="FLOAT")
     return out

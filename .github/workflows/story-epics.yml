@@ -8,7 +8,8 @@ run-name: Story - Untold Epics${{ github.event_name == 'workflow_dispatch' && ' 
 on:
   schedule:
     - cron: "40 19 * * *"   # 01:00 IST
-    - cron: "40 1 * * *"    # 07:00 IST, a second start
+    - cron: "40 0 * * *"    # 06:00 IST, a second start (GitHub starts it hours late: later, it would use up the voice allowance
+                            # that renews at 13:30 IST and belongs to the next morning's story)
   workflow_dispatch:
     inputs:
       upload:

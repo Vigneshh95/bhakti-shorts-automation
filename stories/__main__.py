@@ -130,6 +130,44 @@ def _here() -> str:
     return "cloud" if os.environ.get("GITHUB_ACTIONS") else "laptop"
 
 
+def _made(folder: Path) -> bool:
+    """Finished, and its film is here. (Never delete made.json to undo it: sync would bring back the stored copy.)"""
+    try:
+        return bool(json.loads((folder / "made.json").read_text(encoding="utf-8")).get("made_at")) and (folder / "video.mp4").exists()
+    except (OSError, ValueError):
+        return False
+
+
+def _finished(folder: Path) -> bool:
+    """As _made, also when the other machine has the film."""
+    try:
+        return bool(json.loads((folder / "made.json").read_text(encoding="utf-8")).get("made_at"))
+    except (OSError, ValueError):
+        return False
+
+
+def _unmake(folder: Path, why: str) -> None:
+    (folder / "made.json").write_text(json.dumps({"made_at": "", "again": why}, ensure_ascii=False), encoding="utf-8")
+
+
+CARD_TRIES = 3
+
+
+def _card_failed(series: str, folder: Path, wrong: str, make) -> str:
+    """A film that failed its report card is mended on the next run; after CARD_TRIES it is set aside, so that one bad film
+    never stops the series (before 26 Dec 2026 it did: it stayed "in progress" for ever)."""
+    path = folder / "card_tries.json"
+    tries = [*(json.loads(path.read_text(encoding="utf-8")) if path.exists() else []), wrong]
+    path.write_text(json.dumps(tries, ensure_ascii=False), encoding="utf-8")
+    if len(tries) >= CARD_TRIES:
+        (folder / "published.json").write_text(json.dumps({"rejected": True, "video_id": "", "slot": "", "why": wrong}, ensure_ascii=False), encoding="utf-8")
+        return (f"{series}: {folder.name} is set aside after {CARD_TRIES} attempts and the next story is taken; "
+                f"these steps failed the report card: {wrong}")
+    make.send_back(folder, wrong)
+    _unmake(folder, wrong)
+    return f"{series}: {folder.name} is made but NOT uploaded, it is mended on the next run; these steps failed the report card: {wrong}"
+
+
 def _maker(folder: Path) -> str | None:
     try:
         return json.loads((folder / "maker.json").read_text(encoding="utf-8")).get("where")
@@ -143,7 +181,7 @@ def _retry_thumbnails(series: str, settings: dict, records: list[dict], interact
     for r in records:
         rec = r["published"]
         thumb = r["folder"] / "thumbnail.jpg"
-        if not rec or rec.get("thumbnail") or not thumb.exists():
+        if not rec or rec.get("rejected") or rec.get("thumbnail") or not thumb.exists():
             continue
         try:
             from googleapiclient.discovery import build
@@ -202,7 +240,18 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
         from stories import epics
 
         log.info("▶ writing a new epic story")
-        script = epics.write(settings, [r["script"].get("story_id") for r in records if r["script"]])
+        # a story the reviewer refuses on three runs is left for later: it must not stop the weekly film
+        path = folder / "write_tries.json"
+        tries = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        told = [r["script"].get("story_id") for r in records if r["script"]] + [k for k, n in tries.items() if n >= 3]
+        try:
+            script = epics.write(settings, told)
+        except writer.GoodModelsUsedUp as e:
+            return f"{series}: the next story is waiting to be written tomorrow ({e})"
+        except epics.NotGoodEnough:
+            tries[(k := epics.next_story(told)[0])] = tries.get(k, 0) + 1
+            path.write_text(json.dumps(tries), encoding="utf-8")
+            raise
         script["voice_per"] = settings.get("acting", {}).get("per", "turn")
         (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
         log.info("  \"%s\" (%d scenes)", script["title_ta"], len(script["scenes"]))
@@ -219,18 +268,18 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
         log.info("  \"%s\" (%d scenes)", script["title_ta"], len(script["scenes"]))
 
     _apply_rework(folder)
-    if not (folder / "made.json").exists():      # (a finished story is not rendered again on every run)
+    if not _made(folder):      # (a finished story is not rendered again on every run)
         try:
             log.info("▶ pictures, voices and video for %s", folder.name)
             make.make(folder, settings)
         except VoiceLimit as e:
-            return f"{series}: {folder.name} is waiting for tomorrow's free voice lines ({e})"
+            return f"{series}: {folder.name} is waiting for tomorrow's free allowance ({e})"
         (folder / "made.json").write_text(json.dumps({"made_at": datetime.now(P.IST).isoformat()}), encoding="utf-8")
 
     if not upload:
         return f"{series}: {folder.name} is made ({folder / 'video.mp4'}); not uploaded"
     if series == "epics" and (wrong := _failed_steps(folder)):
-        return f"{series}: {folder.name} is made but NOT uploaded, these steps failed the report card: {wrong}"
+        return _card_failed(series, folder, wrong, make)
     if other := check.changed_since_approval(folder):
         (folder / "approved.json").replace(folder / "approved_old.json")
         log.warning("  changed since you approved it: %s", ", ".join(other))
@@ -301,9 +350,15 @@ def _apply_rework(folder: Path) -> None:
     for n, fix in request.get("scenes", {}).items():
         script["scenes"][int(n) - 1]["fix"] = fix
         (folder / "pictures" / f"scene_{int(n):02d}.png").unlink(missing_ok=True)
+        script.setdefault("fixes", {})[f"scene_{int(n):02d}"] = fix
+    right = folder / "pictures" / ".right.json"
+    if right.exists():       # the repainted pictures are looked at again
+        seen = json.loads(right.read_text(encoding="utf-8"))
+        right.write_text(json.dumps({k: v for k, v in seen.items() if k not in {f"scene_{int(n):02d}" for n in request.get("scenes", {})}}), encoding="utf-8")
     (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
-    for marker in [*(folder / "pictures").glob(".checked_*"), folder / "made.json", folder / "approved.json"]:
+    for marker in [*(folder / "pictures").glob(".checked_*"), folder / "approved.json"]:
         marker.unlink(missing_ok=True)
+    _unmake(folder, request.get("why", "rework"))
     for heard in Path(".cache/story_actor").glob("*.heard"):     # every line is heard again
         heard.unlink()
     done.append(request["id"])
@@ -351,7 +406,7 @@ def approve(series: str, interactive: bool = True) -> str:
     settings = writer.load_settings()
     sync.pull()
     try:
-        ready = [r for r in _records(settings, series) if not r["published"] and (r["folder"] / "made.json").exists()]
+        ready = [r for r in _records(settings, series) if not r["published"] and _finished(r["folder"])]
         if not ready:
             return f"{series}: no finished story is waiting for approval"
         folder = ready[0]["folder"]
@@ -380,10 +435,12 @@ def status() -> list[str]:
     for series in ("adults", "kids", "epics"):
         for r in _records(settings, series):
             title = r["script"]["title_ta"] if r["script"] else "(not written yet)"
-            if r["published"]:
+            if r["published"] and r["published"].get("rejected"):
+                state = f"set aside: {r['published'].get('why', 'rejected by its owner')}"
+            elif r["published"]:
                 state = f"scheduled {datetime.fromisoformat(r['published']['slot']):%a %d %b %H:%M}  https://youtu.be/{r['published']['video_id']}"
             else:
-                made, ok = (r["folder"] / "made.json").exists(), (r["folder"] / "approved.json").exists()
+                made, ok = _finished(r["folder"]), (r["folder"] / "approved.json").exists()
                 where = f" (on the {_maker(r['folder'])})" if _maker(r["folder"]) else ""
                 state = ("approved, uploads on the next run" if made and ok else
                          "MADE: waiting for your approval" if made else f"in progress{where}")

@@ -44,7 +44,7 @@ First film: `epics-2026-12-22`, Ani-Mandavya (approved 26 Dec 2026).
 | 7 | Music and mix | music.md | -14 LUFS, no silence over 2 s, voice always clear |
 | 8 | Film | camera, captions, titles | a frame every 5 s looked at |
 | 9 | Thumbnail and title | thumbnail.md | the strict judge and your own eyes say "I would tap" |
-| 9b | Report card | `python -m stories check --folder <folder>` | every step has a tick; a failed step blocks approval and upload |
+| 9b | Report card | `python -m stories check --folder <folder>` | every step has a tick; a failed step blocks the upload, the film is mended by itself up to twice, then set aside |
 | 10 | Owner | send video, thumbnail, title, and anything the book left open | explicit yes |
 | 11 | Upload, Short | `stories/publish.py`, `stories/teaser.py` | scheduled, checked |
 

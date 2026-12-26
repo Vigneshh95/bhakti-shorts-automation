@@ -17,6 +17,7 @@ from __future__ import annotations
 import io
 import json
 import re
+import shutil
 import subprocess
 from pathlib import Path
 
@@ -288,8 +289,7 @@ def compare(drafts: list[tuple[Path, str]], story: str, ask) -> list[dict]:
 
 def _best_offer(folder: Path, script: dict, ideas: list[tuple[Path, dict]], ask, ffmpeg: Path) -> dict:
     """Every offer (title and words) drawn on its picture, compared by a strict viewer; the best one's design.
-    Its title becomes the video's title. A judge that does not answer never stops the video: the writer's first
-    offer is then used."""
+    Its title becomes the video's title. Without a verdict there is no thumbnail yet (an epic publishes itself)."""
     names = [p.stem for p, _ in ideas]
     try:
         images = []
@@ -318,12 +318,14 @@ def _best_offer(folder: Path, script: dict, ideas: list[tuple[Path, dict]], ask,
             d["review"] = v
             log.info("  thumbnail %.1f points: %s %s | %s | %s", v["points"], d["line1"], d["line2"], d["youtube_title"], "; ".join(v["faults"])[:160])
         best = max(designs, key=lambda d: d["review"]["points"])
-        if best["review"]["points"] < 6 or best["review"]["faults"]:
-            log.warning("  the best thumbnail is not strong enough yet, look at it before publishing: %s", "; ".join(best["review"]["faults"])[:300])
-    except Exception as e:  # noqa: BLE001
-        log.warning("  thumbnails not judged: %s", str(e)[:160])
-    for path, _ in drafts:
-        path.unlink(missing_ok=True)
+        # the best three as finished files: YouTube Studio's "Test & compare" takes up to three (by hand, once the film is public)
+        order = sorted(range(len(drafts)), key=lambda i: -designs[i]["review"]["points"])
+        for place, i in enumerate([i for i in order if designs[i]["review"]["true"]][:3], 1):
+            shutil.copyfile(drafts[i][0], folder / f"test_{place}.jpg")
+        script["test_titles"] = [drafts[i][1] for i in order if designs[i]["review"]["true"]][:3]
+    finally:
+        for path, _ in drafts:
+            path.unlink(missing_ok=True)
     return best
 
 
@@ -333,11 +335,22 @@ def for_story(folder: Path, script: dict, pictures: list[Path], ask, ffmpeg: Pat
     if not script.get("thumbnail"):
         ideas = [(folder / "pictures" / f"{t['name']}.png", t) for t in script.get("thumb_pictures") or []]
         ideas = [(p, t) for p, t in ideas if p.exists()]
+        if script.get("offer_faults") and ideas:      # sent back by the report card: other words too
+            from stories.epics import new_offers
+
+            script["offers"] = new_offers(script, lambda sy, us, sc, im: ask(sy, us, sc, im))
+            script.pop("offer_faults")
         if ideas and script.get("offers"):     # the photographs made for it, not the film's paintings
             script["thumbnail"] = _best_offer(folder, script, ideas, ask, ffmpeg)
             script["youtube_title"] = script["thumbnail"]["youtube_title"]
         else:
-            script["thumbnail"] = design(script, pictures, ask)
+            script["thumbnail"] = d = design(script, pictures, ask)
+            if script.get("offers"):       # no photograph came out well: one of the film's own paintings, judged just as strictly
+                draft = make_epic(folder / "thumbnail_draft1.jpg", pictures[d["scene"] - 1], tuple(d["box"]), d["line1"], d["line2"], ffmpeg,
+                                  BADGE.get(script.get("epic"), ""), theme(script))
+                d["youtube_title"] = script["youtube_title"]
+                d["review"] = compare([(draft, d["youtube_title"])], "\n".join(l["text"] for sc in script["scenes"] for l in sc["lines"]), ask)[0]
+                draft.unlink(missing_ok=True)
         (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
     d = script["thumbnail"]
     if script.get("series") == "epics":

@@ -143,18 +143,21 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          $line = Get-Content story.log | Where-Object { $_ -match "WATCH: |these steps failed the report card|epics: \S+ uploaded https" } | Select-Object -Last 1
+          $line = Get-Content story.log | Where-Object { $_ -match "WATCH: |set aside after|these steps failed the report card|epics: \S+ uploaded https" } | Select-Object -Last 1
           if ($line) {
             $title = if ($line -match "WATCH: ") { "A new film is ready to watch" } elseif ($line -match " uploaded https") { "A new film goes public by itself on its Friday" } else { "A film is stopped by its report card" }
             $line = $line -replace "^.*?WATCH: ", ""
             if ($line -match "\w+-\d{4}-\d\d-\d\d") { $title = "${title}: $($Matches[0])" }
             $open = gh issue list --repo $env:GITHUB_REPOSITORY --state open --json title --jq ".[].title"
+            if ($line -match " uploaded https") {
+              $line += "`n`nOptional, two clicks each, in YouTube Studio on a computer, once it is public:`n1. The Short (Saturday): Content > the Short > Related video > choose the film. It is the only link in a Short that people can tap.`n2. The film: Content > the film > A/B testing > add test_1, test_2, test_3 (in the files at the foot of https://github.com/$env:GITHUB_REPOSITORY/actions/runs/$env:GITHUB_RUN_ID ). YouTube then keeps the picture people watch longest."
+            }
             if ($open -notcontains $title) { gh issue create --repo $env:GITHUB_REPOSITORY --title $title --body $line --assignee $env:GITHUB_REPOSITORY_OWNER }
             if ($LASTEXITCODE -ne 0) { Write-Host "::warning title=${title}::$line" }
           }
           $global:LASTEXITCODE = 0
 
-      - name: The finished video and thumbnail (kept 7 days)
+      - name: The finished video and thumbnails (kept 14 days)
         if: always() && steps.plan.outputs.todo == 'yes'
         uses: actions/upload-artifact@v4
         with:
@@ -162,10 +165,11 @@ jobs:
           path: |
             story_episodes/*/video.mp4
             story_episodes/*/thumbnail.jpg
+            story_episodes/*/test_*.jpg
             story_episodes/*/script.json
             story_episodes/*/short/video.mp4
             story.log
-          retention-days: 7
+          retention-days: 14
           if-no-files-found: ignore
 
       - name: Tidy what is kept for the next run

@@ -340,6 +340,7 @@ SCHEMA = {
                                    "characters": {"type": "array", "items": {"type": "string", "enum": CAST_IDS}},
                                    "camera": {"type": "string", "enum": cinema.CAMERAS}},
                     "required": ["line", "place", "picture", "characters", "camera"], "additionalProperties": False}},
+                "breath": {"type": "boolean"},
                 "mood": {"type": "string", "enum": soundtrack.MOODS},
                 "music": {"type": "array", "items": {
                     "type": "object", "properties": {"line": {"type": "integer"}, "cue": {"type": "string", "enum": list(soundtrack.CUES)}},
@@ -352,15 +353,18 @@ SCHEMA = {
                     "properties": {"speaker": {"type": "string", "enum": SPEAKERS}, "text": {"type": "string"}},
                     "required": ["speaker", "text"], "additionalProperties": False}},
             },
-            "required": ["place", "time", "picture", "characters", "shots", "mood", "music", "ambience", "hit", "hit_line", "fx", "camera", "lines"],
+            "required": ["place", "time", "picture", "characters", "shots", "mood", "music", "ambience", "hit", "hit_line", "fx", "camera", "breath", "lines"],
             "additionalProperties": False}},
         "events": {"type": "array", "items": {"type": "string"}},
         "question_ta": {"type": "string"},
+        "title_english": {"type": "string"}, "description_english": {"type": "string"},
+        "chapters": {"type": "array", "items": {"type": "object", "properties": {"scene": {"type": "integer"}, "name_ta": {"type": "string"}},
+                                                "required": ["scene", "name_ta"], "additionalProperties": False}},
         "youtube_description": {"type": "string"},
         "hashtags": {"type": "array", "items": {"type": "string"}}, "tags": {"type": "array", "items": {"type": "string"}},
     },
     "required": ["series_name", "title_ta", "title_en", "lesson_ta", "cast", "hero", "places", "thumb_theme", "thumb_pictures", "offers", "scenes", "events",
-                 "question_ta", "youtube_description", "hashtags", "tags"],
+                 "question_ta", "title_english", "description_english", "chapters", "youtube_description", "hashtags", "tags"],
     "additionalProperties": False,
 }
 
@@ -419,6 +423,9 @@ a palace in the next picture):
   plea, reveal, curse) are spoken by the people themselves.
 - One big question runs from the hook to the climax; about every minute a small one is answered and the
   next opens. A picture never shows the answer before the line that reveals it.
+- THE LASTING IMAGE: look in the chapters for two concrete things that mirror each other (cause and result, first and last: an insect on
+  a blade of grass, a man on a stake). Show the first plainly; at the turn put them side by side in one line of at most 60 letters. Only
+  things the chapters name; if there are none, leave it out.
 - What matters later is planted early. The answer, the name or the curse gets its own short line after
   a pause, and its own picture.
 
@@ -429,17 +436,19 @@ The parts below are its bones; let the shape decide their length and what is hel
    spoken, a god in disguise, an impossible demand) before going back to how it began. The very
    first line says the paradox of the title; and one line of scene 1 says which epic and whose, in a few
    words ("வியாசர் எழுதிய மகாபாரதத்தில் உள்ள கதை இது." / "வால்மீகி எழுதிய ராமாயணத்தில்..."): the viewer must know it within 15 seconds; no greeting, no invitation, no introduction. Raise the question, never answer it: if the secret is
-   WHY someone was cursed, the hook shows the curse and asks why. (The title appears after scene 2.)
+   WHY someone was cursed, the hook shows the curse and asks why. When the hottest moment is something a person SAYS, that person's
+   line comes first. A person of the story speaks in scene 1 or 2. (The title appears after scene 2.)
 2. The world and the people (4-6 scenes): who they are and what they want, in a few vivid strokes.
    The first time a person is named, say in a few words who they are to people the viewer knows
    ("பாண்டவர்களின் சித்தப்பா விதுரர்"), using only what the epic says.
 3. The rising trouble (8-10 scenes): every scene adds a new fact, choice or danger; scenes end on a
    small question, answered within two or three scenes as the next one opens. Make a point such as
-   "he stayed silent" at most twice, then move on. About a third of the way in, one strong reversal.
+   "he stayed silent", an innocence or a piece of evidence at most twice in the WHOLE film, then move on; what the viewer has just seen
+   is not told again to another character. About a third of the way in, one strong reversal.
 4. The turn (4-6 scenes): the surprise, the test, the reveal, told slowly, with silence and short lines.
    It changes what the question of the hook means.
 5. The end (3-4 scenes): how it ended in the book; then the narrator says the meaning of
-   lesson_ta aloud in ONE short, memorable line that answers the question of the hook (praise of a
+   lesson_ta aloud in ONE short, memorable line that directly answers the question of the hook (praise of a
    person is not the lesson; never "this story teaches us"); then one question for the viewers to answer
    in the comments; then exactly where it is told, word for word, split over two narrator lines:
    "{citation_spoken}"; and last, one line that makes them want the NEXT story,
@@ -450,7 +459,8 @@ listener see and wait ("ஒரு நாள் அல்ல, இரண்டு 
 and never says what the picture or a character already says. A rare word is explained at once. Write for the ear:
 avoid a word that can be heard with another meaning (விதி: rule or fate), choose the plain one (சட்டம்). People
 speak in their own voices, in clear Tamil fit for their time (no modern slang, no English words).
-Most scenes carry dialogue; the narrator links, he does not tell everything.
+Most scenes carry dialogue; the narrator links, he does not tell everything: never three scenes in a row without a person's own voice
+(let the narrator ask and a person answer, as in a villuppattu).
 Every scene: one picture, 3-5 lines, each line at most {maxc} letters, Tamil script only.
 picture: an English description of exactly what the painter should show in that moment: who, doing
 what, expression, place, time of day, light. Name the people by their cast id meaning (e.g.
@@ -492,13 +502,16 @@ THE SOUND AND CAMERA of every scene:
   none: questions, a stunned silence, the moment before a verdict; stop the music just before a shock.
   Never tell the feeling before the event. The last scenes: wise_ending. One conversation has ONE piece: never another
   cue between a question and its answer, and no piece shorter than about eight seconds. Under a suffering or forgiving
-  person's own words only lonely_grief, forgiveness or none, never hero_motif.
+  person's own words only lonely_grief, forgiveness or none, never hero_motif. The film has ONE theme that grows: hero_motif once early as a
+  hint, silence at the wound, and hero_motif in full only at the resolution.
 - ambience (the place): forest_day, night, wind, river, sea, rain, fire, hall (palaces, heavens), none.
 - hit: one stroke just before line number hit_line: drum, thunder, bell, gong, whoosh, heartbeat,
   riser, conch (a divine court, a war, the arrival of a god), udukkai (Yama, a curse). At most half of
   the scenes; "none" in the others. Thunder only for a curse or a catastrophe.
 - fx (in the air): embers (fire, anger), dust (sunlight, roads), mist (dawn, hills), rain, glow (the
   divine), none.
+- breath: true for the three or four scenes after whose last word the music speaks alone for some seconds (after the curse, the
+  miracle, the last answer): never two neighbours, never the first two scenes, only where music other than none is playing. Else false.
 - camera: push_in (into a face or a feeling), pull_out (alone, far away), pan_left, pan_right (a
   journey, a crowd), rise (sky, heaven), hold.
 cast: everyone who speaks or is seen, up to eight, ids tale_1..tale_8. A person of the list below
@@ -532,9 +545,9 @@ series_name: "secret" if the story reveals a hidden cause, curse or secret (இ�
 offers: FIVE different ways to offer this video, each a title and the words on the thumbnail, the strongest first. A viewer
 sees them together for one second and asks "do I have to know this?". So:
 - title: Tamil, at most {title_max} letters, the most surprising words first (a phone cuts the end off). Plain spoken words,
-  one clear thought, a person and what is at stake. The strongest kind on Tamil channels (views against each channel's own usual, 26 Dec 2026): the VIEWER'S
-  OWN question about sin, fate, death, parents or justice that this story answers ("பெற்றோர் செய்யும் பாவம் யாரை சேரும்?" 13 times the
-  usual), then who dares or suffers. At least two offers are of this kind. The others: a contradiction, what it cost, a deed nobody would dare, a small cause with a huge effect. Names only if every Tamil child knows them (Yama, Rama);
+  one clear thought, a person and what is at stake. The strongest kind: something that touches the VIEWER'S OWN life (sin, fate,
+  death, parents, children, justice) and that this story truly answers ("பெற்றோர் செய்யும் பாவம் யாரை சேரும்?"), then who dares or suffers. A question
+  mark alone wins nothing: a strong statement is as good. At least two offers are of this kind. The others: a contradiction, what it cost, a deed nobody would dare, a small cause with a huge effect. Names only if every Tamil child knows them (Yama, Rama);
   an unknown sage is "ஒரு முனிவர்". Never "dark side", insults to a god, or a bare topic ("... கதை"): these did worst.
 - line1, line2: the words on the thumbnail, two to four words in all, each line at most {n} letters: the shock or the
   feeling, readable in a blink. The title must NOT say the same thing again: the words are the blow, the title says who, where or why.
@@ -543,7 +556,9 @@ sees them together for one second and asks "do I have to know this?". So:
 - answered_in_scene: the scene that keeps the promise. A promise no scene keeps is forbidden; so is giving the answer away,
   "அதிர்ச்சி", "மர்மம்" as empty words, and more than one "!" or "?" in a row.
 title_ta: the name of the episode for the title card inside the video, at most 30 letters. youtube_description: 3-4 Tamil sentences that make a reader
-curious, without giving the end away. hashtags: 5-8 (#Mahabharata or #Ramayana, #TamilStories...).
+curious, without giving the end away. title_english, description_english: the same offer for Indians abroad who read English: a title
+of at most 80 letters and two or three sentences, honest, without the end. chapters: 5 or 6 parts of the film for the viewer's time bar, each the
+number of its first scene (the first is 1, at least three scenes apart) and a Tamil name of at most 30 letters that never tells the ending. hashtags: 5-8 (#Mahabharata or #Ramayana, #TamilStories...).
 tags: 10-15 search phrases in Tamil and English.
 Nothing disrespectful to any god, sage, faith or group; nothing about caste beyond what the story
 itself needs; no sexual content (a story with such parts tells them only as "they married" or
@@ -556,10 +571,18 @@ ANY of these hold:
 - an event, person, cause, boon, curse or outcome in the script that is not in the chapters, or
   differs from them (who did it, why, in what order, how it ended); invented dialogue is fine when
   it only expresses what the text says, never a new motive, reason, questioning or proof;
-- the lesson is never said aloud near the end, or the same point is made more than twice;
+- the lesson is never said aloud near the end, or no line of the last four scenes directly answers the hook's question (quote both);
+- a point (a silence, an innocence, a forgiveness, a piece of evidence) is stated in more than two lines of the whole film: quote every
+  such line and name the ones to cut;
+- the narrator's inferences or youtube_description say what the chapters do not: "if only he had...", "for the first time", "midnight" for
+  "at night", why someone kept silent (check them as strictly as events);
 - a SMALL fact that is not in the chapters: a kind of animal or object, a number, an age, a length of
   time, a place, a crime the text does not name (check every noun and every time word in the lines);
-- the first two scenes already give away the answer to the question the episode asks;
+- any scene, also words a person speaks, gives away the answer to the hook's question or how the story ends before its turn (the last
+  third): quote the line. The hook of a drought that ends must not say who or what ended it;
+- the people know their own state wrongly, or a meeting, a talk or a deed was added between two events of the chapters (someone comes home
+  and asks what happened, though the chapters do not say so);
+- the lesson or the closing question has nothing to do with what the viewer saw, or is a general saying that fits any story;
 - the citation spoken at the end is not "{citation_spoken}";
 - incorrect or unnatural Tamil, English words, modern slang;
 - violence shown in a picture, sexual content, anything disrespectful to a god, sage, faith or group;
@@ -647,6 +670,47 @@ def _words() -> str:
     return "; ".join(f"{k} ({v[0]})" for k, v in CANON.items())
 
 
+LETTERS = (3700, 5400)      # spoken in one film: about 7.5 to 11 minutes
+
+
+def offer_errors(offers: list[dict], scenes: int, pictures: int) -> list[str]:
+    errors = []
+    if not 3 <= len(offers) <= 5:
+        errors.append("give five offers")
+    for i, o in enumerate(offers, 1):
+        title, words = o.get("title", ""), f"{o.get('line1', '')} {o.get('line2', '')}"
+        if not 15 <= len(title) <= TITLE_MAX or re.search(r"[A-Za-z|#]", title):
+            errors.append(f"offer {i}: the title must be 15-{TITLE_MAX} letters of Tamil, without the epic's name after a bar")
+        if any(not o.get(k, "").strip() or len(o[k]) > EPIC_CHARS or re.search(r"[A-Za-z0-9]", o[k]) for k in ("line1", "line2")) or not 2 <= len(words.split()) <= 4:
+            errors.append(f"offer {i}: line1 and line2 are two to four Tamil words in all, each line at most {EPIC_CHARS} letters")
+        if same_thought(title, words):
+            errors.append(f"offer {i}: the title repeats the words on the thumbnail; it must say something new")
+        if not 1 <= o.get("answered_in_scene", 0) <= scenes:
+            errors.append(f"offer {i}: no scene keeps its promise")
+        if not 1 <= o.get("picture", 0) <= pictures:
+            errors.append(f"offer {i}: picture must be the number of one of the thumb_pictures")
+    return errors
+
+
+def new_offers(script: dict, ask) -> list[dict]:
+    """Five better offers after the strict viewer refused the first ones (script["offer_faults"])."""
+    start = SYSTEM.index("offers: FIVE different ways")
+    rules = SYSTEM[start:SYSTEM.index("title_ta: the name of the episode", start)].format(n=EPIC_CHARS, title_max=TITLE_MAX)
+    schema = {"type": "object", "properties": {"offers": SCHEMA["properties"]["offers"]}, "required": ["offers"], "additionalProperties": False}
+    told = "\n".join(f"{i}. " + " ".join(l["text"] for l in s["lines"]) for i, s in enumerate(script["scenes"], 1))
+    photos = script.get("thumb_pictures") or []
+    user = ("The finished film, scene by scene:\n" + told + "\n\nthumb_pictures:\n" + "\n".join(f"{i}. {t['picture']}" for i, t in enumerate(photos, 1))
+            + "\n\nA strict viewer refused the earlier offers for this:\n- " + "\n- ".join(script.get("offer_faults") or ["too weak"]))
+    wrong: list[str] = []
+    for _ in range(3):
+        offers = ask("You sell one Tamil film about the epics on YouTube, honestly.\n" + rules,
+                     user + ("\n\nFix this in your last answer:\n- " + "\n- ".join(wrong) if wrong else ""), schema, [])["offers"]
+        wrong = offer_errors(offers, len(script["scenes"]), len(photos))
+        if not wrong:
+            return [{**o, "youtube_title": youtube_title(o["title"], script["epic"])} for o in offers]
+    raise RuntimeError("no better offers: " + "; ".join(wrong)[:200])
+
+
 def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
     c = settings["content"]
     smin, smax = c.get("epics_scenes", [26, 30])
@@ -655,6 +719,10 @@ def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
         errors.append(f"need {smin}-{smax} scenes, got {len(scenes)}")
     if scenes and sum(len(sc.get("lines", [])) for sc in scenes) < 2.8 * len(scenes):
         errors.append("too short: give every scene 3-5 lines")
+    letters = sum(len(l.get("text", "")) for sc in scenes for l in sc.get("lines", []))
+    if scenes and not LETTERS[0] <= letters <= LETTERS[1]:      # the report card wants 7 to 12 minutes; the first film: 4,010 letters, 8.2 minutes
+        errors.append(f"{letters} letters are spoken in all; {LETTERS[0]} to {LETTERS[1]} are wanted: "
+                      + ("add real turns of the story from the chapters, no padding" if letters < LETTERS[0] else "cut what is said twice"))
     ids = {t.get("id") for t in data.get("cast", [])}
     for t in data.get("cast", []):
         if t.get("canon") == "other" and (not t.get("name", "").strip() or len(t.get("look", "")) < 20):
@@ -672,6 +740,9 @@ def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
             errors.append("the time of day changes without a word")
     if len(scenes) > 6 and sum(a.get("place") == b.get("place") for a, b in zip(scenes, scenes[1:])) < len(scenes) * .4:
         errors.append("the place changes too often: 2-5 neighbouring scenes belong to one place")
+    pictures = len(scenes) + sum(len(sc.get("shots", [])) for sc in scenes)
+    if scenes and pictures < 46:       # the first film has 56; one per scene is a slide show (a draft of 26 Dec 2026 had 28)
+        errors.append(f"only {pictures} pictures in the film: give most scenes one or two shots, 48 to 60 pictures in all")
     if len(data.get("thumb_pictures", [])) < 2:
         errors.append("give three thumb_pictures")
     for i, sc in enumerate(scenes, 1):
@@ -701,6 +772,14 @@ def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
                 errors.append(f"scene {i}: a line is {len(text)} characters (max {c['max_line_chars']})")
             if line.get("speaker") != "narrator" and line.get("speaker") not in ids:
                 errors.append(f"scene {i}: speaker {line.get('speaker')} is not in the cast")
+    spoke = [any(l.get("speaker") != "narrator" for l in sc.get("lines", [])) for sc in scenes]
+    if scenes and not any(spoke[:2]):
+        errors.append("a person of the story must speak in scene 1 or 2")
+    alone = 0
+    for i, yes in enumerate(spoke[:-2], 1):
+        alone = 0 if yes else alone + 1
+        if alone == 4:
+            errors.append(f"scenes {i - 3} to {i}: only the narrator speaks; let the people speak themselves")
     if data.get("hero") not in ids or not any(data.get("hero") in sc.get("characters", []) for sc in scenes):
         errors.append("hero must be a cast id that is seen in at least one picture")
     spoken, _ = citation(entry)
@@ -712,21 +791,7 @@ def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
         errors.append(f"scene 1 must say in one line that the story is from {EPIC_TA[entry[1]]} (author and epic)")
     if data.get("thumb_theme") not in THEMES:
         errors.append(f"thumb_theme must be one of {', '.join(THEMES)}")
-    offers = data.get("offers", [])
-    if not 3 <= len(offers) <= 5:
-        errors.append("give five offers")
-    for i, o in enumerate(offers, 1):
-        title, words = o.get("title", ""), f"{o.get('line1', '')} {o.get('line2', '')}"
-        if not 15 <= len(title) <= TITLE_MAX or re.search(r"[A-Za-z|#]", title):
-            errors.append(f"offer {i}: the title must be 15-{TITLE_MAX} letters of Tamil, without the epic's name after a bar")
-        if any(not o.get(k, "").strip() or len(o[k]) > EPIC_CHARS or re.search(r"[A-Za-z0-9]", o[k]) for k in ("line1", "line2")) or not 2 <= len(words.split()) <= 4:
-            errors.append(f"offer {i}: line1 and line2 are two to four Tamil words in all, each line at most {EPIC_CHARS} letters")
-        if same_thought(title, words):
-            errors.append(f"offer {i}: the title repeats the words on the thumbnail; it must say something new")
-        if not 1 <= o.get("answered_in_scene", 0) <= len(scenes):
-            errors.append(f"offer {i}: no scene keeps its promise")
-        if not 1 <= o.get("picture", 0) <= len(data.get("thumb_pictures", [])):
-            errors.append(f"offer {i}: picture must be the number of one of the thumb_pictures")
+    errors += offer_errors(data.get("offers", []), len(scenes), len(data.get("thumb_pictures", [])))
     return errors
 
 
@@ -762,8 +827,15 @@ def to_story(data: dict, entry: tuple) -> dict:
     return story
 
 
+DRAFTS = 5
+
+
+class NotGoodEnough(RuntimeError):
+    """Every draft of this story was refused."""
+
+
 def write(settings: dict, told: list[str]) -> dict:
-    from stories.writer import MAX_DRAFTS, ask
+    from stories.writer import ask
 
     entry = next_story(told)
     epic = entry[1]
@@ -786,14 +858,17 @@ def write(settings: dict, told: list[str]) -> dict:
         raise RuntimeError(f"the chapters for {entry[0]} ({written}) do not mention {entry[6]!r}: check STORIES")
     log.info("  %s, from %s (%d letters of source)", entry[0], written, len(text))
     user, feedback = "Write the episode from these chapters.\n\n" + text, ""
-    for draft in range(1, MAX_DRAFTS + 1):
+    for draft in range(1, DRAFTS + 1):
         log.info("  writing the story, draft %d", draft)
-        data = ask(settings, system, user + feedback, SCHEMA)
+        data = ask(settings, system, user + feedback, SCHEMA, good=True)
+        for t in data["cast"]:        # words that do not stand in the chapters are no description from the book; the reviewer sees the gap
+            if t.get("book_look", "").strip() and not in_book(t["book_look"], text):
+                t["book_look"] = ""
         problems = validate(data, settings, entry)
         if not problems:
             review = ask(settings, REVIEW.format(**names),
                          "SOURCE CHAPTERS:\n" + text + "\n\nSCRIPT:\n" + json.dumps(data, ensure_ascii=False, indent=1),
-                         S.REVIEW_SCHEMA)
+                         S.REVIEW_SCHEMA, good=True)
             if review.get("ok"):
                 return to_story(data, entry)
             problems = review.get("issues") or ["the reviewer rejected the script"]
@@ -802,7 +877,7 @@ def write(settings: dict, told: list[str]) -> dict:
             log.warning("  draft rejected: %s", "; ".join(problems)[:400])
         feedback = ("\n\nYour previous answer had these problems; fix all of them:\n- " + "\n- ".join(problems)
                     + "\nPrevious answer:\n" + json.dumps(data, ensure_ascii=False))
-    raise RuntimeError(f"No epic story passed the checks and review after {MAX_DRAFTS} drafts")
+    raise NotGoodEnough(f"No epic story passed the checks and review after {DRAFTS} drafts")
 
 
 def check_stories() -> list[str]:
