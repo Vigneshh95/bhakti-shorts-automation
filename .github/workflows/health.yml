@@ -7,6 +7,9 @@ on:
   schedule:
     - cron: "30 20 * * *"   # 02:00 IST, before the first Short starts
   workflow_dispatch:
+  push:                    # a changed check proves itself at once
+    branches: [main]
+    paths: ["ci/health.py", ".github/workflows/health.yml"]
 permissions:
   contents: read
 jobs:
