@@ -29,10 +29,15 @@ Never copy a tune, a rhythm or a recording.
 | a law, a lesson | solemn_law, wise_ending | temple bell, veena, calm |
 | the hero rises | hero_motif | the large theme |
 
-Places (`ambience`): forest_day, night, wind, river, sea, rain, fire, hall. Strokes (`hit`): drum, thunder, bell, gong, whoosh, heartbeat, riser.
+Places (`ambience`): forest_day, night, wind, river, sea, rain, fire, hall. Strokes (`hit`): drum, thunder, bell, gong, whoosh, heartbeat, riser, conch (a divine court, a war, a god arrives), udukkai (Yama, a curse).
 
 ## How it is made
 ACE-Step (free, Kaggle) composes several takes per cue; tune, loop, judge, then listen and choose. Working folder `.cache/music4/`: `ace5.py` (compose),
-`finish.py` (tune and loop), `judge.py`, `patch_notes.md` (the change waiting for `stories/soundtrack.py`). Chosen tracks: assets repo `epic_music/<cue>_N.ogg`.
+`finish.py`, `finish5.py` (tune and loop), `judge5.py` (listen and compare). Places and strokes: `stories/places.py`, `stories/carnatic.py`. Chosen tracks: assets repo `epic_music/<cue>_N.ogg`.
 Mix: `soundtrack.mix`; target -14 LUFS, true peak under -1 dB, no silence over 2 s.
-Version 4 music (36 takes) is composed on Sat 26 Dec 2026; update this page with what the owner likes.
+
+## What 26 Dec 2026 taught
+- 36 grand takes against the 18 real-sounding Indian ones: the grand takes are larger but sound Western and synthetic. So the large ones serve only the
+  biggest moments, with our nagada, gong and udukkai over them: `hero_motif_2`, `yama_court_2`, `royal_judgment_2`, `curse_2`. All quiet scenes keep veena, flute, violin.
+- Name the file in `cue` (`hero_motif_1` quiet, `hero_motif_2` grand); "hero_motif" alone takes either.
+- The owner's opinion of this music: not given yet. Write it here when it comes.

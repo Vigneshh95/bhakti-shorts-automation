@@ -16,11 +16,13 @@ import soundfile as sf
 from scipy.ndimage import uniform_filter1d
 from scipy.signal import butter, fftconvolve, lfilter, sosfilt
 
+from . import places
+
 SR = 48000
-SA = 138.59                                        # the tonic of every cue (C sharp)
+SA = 147.0                                         # the tonic of every cue (D)
 MOODS = ["mystery", "peace", "tension", "sorrow", "awe", "wrath", "silence"]
 AMBIENCES = ["none", "forest_day", "night", "wind", "river", "sea", "rain", "fire", "hall"]
-HITS = ["none", "drum", "thunder", "bell", "gong", "whoosh", "heartbeat", "riser"]
+HITS = ["none", "drum", "thunder", "bell", "gong", "whoosh", "heartbeat", "riser", "conch", "udukkai"]
 # semitones of each mood's raga: Bhairav, Mohanam, Subhapantuvarali, Sivaranjani, Hamsadhwani, Bhairavi
 RAGA = {"mystery": [0, 1, 4, 5, 7, 8, 11], "peace": [0, 2, 4, 7, 9], "tension": [0, 1, 3, 6, 7, 8, 11],
         "sorrow": [0, 2, 3, 7, 9], "awe": [0, 2, 4, 7, 11], "wrath": [0, 1, 3, 5, 7, 8, 10]}
@@ -181,28 +183,16 @@ def recorded(mood: str, seconds: float, seed: int) -> np.ndarray | None:
 
         x = resample_poly(x, SR, sr, axis=0).astype(np.float32)
     x = np.repeat(x[:, :1], 2, axis=1) if x.shape[1] == 1 else x[:, :2]
-    level = np.sqrt(uniform_filter1d(x.mean(axis=1) ** 2 + 1e-12, SR // 2).clip(0))
-    on = np.flatnonzero(level > level.max() * 0.12)              # without its fade-in and fade-out
-    x = x[on[0]:on[-1] + 1]
-    n, fade = int(seconds * SR), min(4 * SR, len(x) // 3)
-    out, at = np.zeros((n, 2), np.float32), 0
-    while at < n:
-        g = np.ones(len(x), np.float32)
-        if at:
-            g[:fade] = np.sqrt(np.linspace(0, 1, fade))
-        g[-fade:] *= np.sqrt(np.linspace(1, 0, fade))
-        part = (x * g[:, None])[:n - at]
-        out[at:at + len(part)] += part
-        at += len(x) - fade
-    rms = float(np.sqrt(np.mean(out ** 2))) or 1.0
-    return np.tanh(out * (0.126 / rms))
+    n = int(seconds * SR)                                        # the files close on themselves: end to end, no fades
+    out = np.tile(x, (n // len(x) + 1, 1))[:n]
+    return np.tanh(out * (0.126 / (float(np.sqrt(np.mean(x ** 2))) or 1.0)))
 
 
 # The epics' music by what HAPPENS (24 Dec 2026: one piece for each mood looped under everything, and the
 # owner heard "piano, never in context"). Loudness of each in dB against the others; "none" = only the place.
-CUES = {"none": 0, "hermitage": -0.5, "chase": 2.5, "hiding": 0, "interrogation": -4, "arrest": 0.5, "royal_judgment": 0,
-        "lonely_grief": 0, "miracle": 0.5, "forgiveness": 0, "painful_journey": 0, "yama_court": -2.5, "childhood": 0,
-        "curse": 3, "solemn_law": -0.5, "wise_ending": 0, "hero_motif": 1}
+CUES = {"none": 0, "hermitage": -0.5, "chase": 3, "hiding": -1, "interrogation": -4.5, "arrest": 0.5, "royal_judgment": -1.5,
+        "lonely_grief": 1, "miracle": 1, "forgiveness": 0, "painful_journey": -1.5, "yama_court": -2, "childhood": 0.5,
+        "curse": 3, "solemn_law": -1, "wise_ending": 0, "hero_motif": 1.5}
 SUDDEN_END = {"curse", "chase", "childhood", "royal_judgment"}      # cut off, so that the silence after them is heard
 
 
@@ -312,6 +302,8 @@ def ambience(kind: str, seconds: float, seed: int) -> np.ndarray:
     out = np.zeros((n, 2), np.float32)
     if kind == "none":
         return out
+    if kind in places.LEVEL:                                   # the better places (stories/places.py)
+        return places.ambience(kind, seconds, seed)
     for ch in range(2):
         if kind in ("wind", "forest_day", "night", "hall"):
             w = band(noise(n, rng), 90, {"wind": 700, "hall": 260}.get(kind, 480))
@@ -344,6 +336,8 @@ def ambience(kind: str, seconds: float, seed: int) -> np.ndarray:
 
 def stroke(kind: str, seed: int) -> tuple[np.ndarray, float]:
     """(stereo sound, seconds of it that come before the moment it marks)."""
+    if kind in ("bell", "conch", "udukkai"):
+        return places.stroke(kind, seed)
     rng = np.random.default_rng(seed)
     buf, before = np.zeros((int(7 * SR), 2), np.float32), 0.0
     if kind == "drum":
@@ -410,7 +404,7 @@ def mix(voice_path: Path, scenes: list[dict], bounds: list[float], hits: list[tu
     loud = np.percentile(level[level > db(-45)], 80) if (level > db(-45)).any() else 1.0
     voice = voice * (db(-17) / loud)
 
-    music, places = np.zeros((n, 2), np.float32), np.zeros((n, 2), np.float32)
+    music, air = np.zeros((n, 2), np.float32), np.zeros((n, 2), np.float32)
     lead = {"wrath": 1.5, "tension": 0.0, "awe": 0.5, "mystery": 0.0, "peace": -0.5, "sorrow": 0.0}
     for k, (name, mood, begin, stop) in enumerate(sections or by_mood(scenes, bounds)):
         if name in ("silence", "none"):
@@ -427,7 +421,7 @@ def mix(voice_path: Path, scenes: list[dict], bounds: list[float], hits: list[tu
         start, end = max(0.0, bounds[a] - 1.0), min(n / SR, bounds[b] + 1.0)
         x, i = ambience(kind, end - start, seed + 17 * k), int(start * SR)
         x = x[:n - i]
-        places[i:i + len(x)] += x * gate(len(x), 1.0 if a else -9, len(x) / SR - 1.0, 2.0)[:, None]
+        air[i:i + len(x)] += x * gate(len(x), 1.0 if a else -9, len(x) / SR - 1.0, 2.0)[:, None]
 
     # the music sinks under speech (slow to return, so it does not pump) and swells between lines
     speech = (level > loud * db(-26)).astype(np.float32)
@@ -437,7 +431,7 @@ def mix(voice_path: Path, scenes: list[dict], bounds: list[float], hits: list[tu
     for a, b in swells:
         front = np.maximum(front, gate(n, a, b, .8))
     music *= (db(-16.5) + (db(-8.5) - db(-16.5)) * np.maximum(duck, 0) + front * (db(-1) - db(-8.5)))[:, None]
-    places *= (db(-13) + (db(-8) - db(-13)) * duck)[:, None]
+    air *= (db(-13) + (db(-8) - db(-13)) * duck)[:, None]
 
     strokes = np.zeros((n, 2), np.float32)
     for k, (kind, at) in enumerate(hits):
@@ -446,7 +440,7 @@ def mix(voice_path: Path, scenes: list[dict], bounds: list[float], hits: list[tu
         x, before = stroke(kind, seed + 7 * k)
         i = max(0, int((at - before) * SR))
         x = x[:n - i]
-        strokes[i:i + len(x)] += x * db({"heartbeat": -9, "bell": -7, "whoosh": -9, "riser": -10}.get(kind, -6))
+        strokes[i:i + len(x)] += x * db({"heartbeat": -9, "bell": -5, "conch": -8, "udukkai": -8, "whoosh": -9, "riser": -10}.get(kind, -6))
 
     # great halls and the other world answer the voice
     big = np.zeros(n, np.float32)
@@ -454,7 +448,7 @@ def mix(voice_path: Path, scenes: list[dict], bounds: list[float], hits: list[tu
         if s.get("ambience") in ("hall", "fire"):
             big = np.maximum(big, gate(n, bounds[i], bounds[i + 1], .6))
     wet = reverb(voice, 1.9, 1.0, 9, 4200) - voice * 0.6
-    total = voice + wet * (0.05 + 0.11 * big)[:, None] + music + places + strokes
+    total = voice + wet * (0.05 + 0.11 * big)[:, None] + music + air + strokes
     peak = float(np.max(np.abs(total)))
     sf.write(out, total * min(1.0, 0.97 / peak), SR, subtype="FLOAT")
     return out

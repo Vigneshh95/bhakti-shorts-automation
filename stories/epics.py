@@ -378,7 +378,8 @@ THE SOUND AND CAMERA of every scene:
   Never tell the feeling before the event. The last scenes: wise_ending.
 - ambience (the place): forest_day, night, wind, river, sea, rain, fire, hall (palaces, heavens), none.
 - hit: one stroke just before line number hit_line: drum, thunder, bell, gong, whoosh, heartbeat,
-  riser. At most half of the scenes; "none" in the others. Thunder only for a curse or a catastrophe.
+  riser, conch (a divine court, a war, the arrival of a god), udukkai (Yama, a curse). At most half of
+  the scenes; "none" in the others. Thunder only for a curse or a catastrophe.
 - fx (in the air): embers (fire, anger), dust (sunlight, roads), mist (dawn, hills), rain, glow (the
   divine), none.
 - camera: push_in (into a face or a feeling), pull_out (alone, far away), pan_left, pan_right (a
