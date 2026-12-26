@@ -87,6 +87,7 @@ def test_only_a_sound_and_unchanged_story_is_uploaded(story, monkeypatch, failed
     if changed:
         (folder / "video.mp4").write_bytes(b"another film")
     sent = []
+    monkeypatch.setattr("stories.cloud_paint.ready", lambda: True)
     monkeypatch.setattr(M, "_records", lambda *a: [{"folder": folder, "script": script, "published": None}])
     monkeypatch.setattr(M, "_teasers", lambda *a: None)
     monkeypatch.setattr(M, "_failed_steps", lambda f: failed)
@@ -108,3 +109,10 @@ def test_a_whispered_line_is_brought_up():
     level = lambda a: 20 * np.log10(np.sqrt((y[int(a * S.SR):int((a + 1) * S.SR)] ** 2).mean()))
     assert abs(level(.5) + 17) < 1 and level(3.5) > -20.5 and abs(level(6.5) + 17) < 1
     assert np.abs(y).max() < 1
+
+
+def test_online_the_epics_wait_until_the_painter_has_its_keys(monkeypatch):
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    monkeypatch.setattr("stories.cloud_paint.ready", lambda: False)
+    monkeypatch.setattr(M, "_records", lambda *a: [])
+    assert "CLOUDFLARE_API_TOKEN" in M._run("epics", True, False, {"youtube": {"epics": {}}}, make, RuntimeError)
