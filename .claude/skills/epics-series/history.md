@@ -164,4 +164,6 @@ mongoose spoke to the king in a palace (in the book it speaks to the Brahmanas o
 - Kaggle's graphics cards can queue for over 30 minutes. Depth maps need none: `.cache/depth_cpu.py <pictures> <batch> <of>` runs them on Kaggle's ordinary processor in about 3 minutes and uses no weekly hours.
 - Cloudflare still answered "allowance used up" (429) hours after its renewal at 05:30 IST, with nothing painted that day; cause unknown. Retry one picture every 20 minutes (`.cache/retry_paint.py`).
 - Jobs that wait overnight inside a session can be stopped with it: when a session starts again, look first whether they still run.
-- Version 4 of the sample: the king (scenes 10, 11, 18) wears a sleeved shirt and a pointed crown; a king needs a bare chest with a silk cloth and a rounded Indian crown.
+- The king first wore a sleeved shirt and a pointed European crown; repainted. A king: bare chest, silk cloth over one shoulder, closed carved domed gold crown.
+- Repainting one person in a picture of two dressed the other like him too. Repaint only that person's half (a square crop) and blend it back. An old crown keeps shining through a repaint: when it does, paint the close-up new from the portrait and a piece of the place.
+- Rama's skin: paint him with natural skin first, then in a second step change only the skin to "a deep dusky blue, a blue lotus at dusk, real skin texture", then take some colour out. Asking for blue at once gave neon film-alien skin; "very dark skin" alone gave brown.

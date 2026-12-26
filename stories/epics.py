@@ -394,6 +394,8 @@ of the chapters that describe this person (skin, eyes, hair, beard, age, dress, 
 "" only when the chapters say nothing. The look must follow every one of those words and contradict none; what they leave open
 follows the person's age, rank and life in the text. Never add a crown, a beard or jewels the text's person would not have. Ancient INDIAN dress only: unstitched cloth, a dhoti, a
 cloth over one shoulder, a turban, a saree; no robe, tunic, leather vest or helmet (they look Egyptian, Roman or modern).
+A king: bare chest, a silk cloth over one shoulder, a silk dhoti, and a closed carved domed gold temple crown narrowing to a bud; never sleeves, never
+an open ring of points (that is a European crown).
 Nameless people who appear together in several scenes (robbers, soldiers) are ONE cast member of kind
 "group" (it never speaks), with each person's look.
 thumb_theme: the light and colours of the thumbnail, from THIS story's own place and strongest feeling, never by habit:
