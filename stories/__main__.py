@@ -23,6 +23,7 @@ from datetime import datetime
 from pathlib import Path
 
 from shorts.log import log, setup_logging
+from stories import check
 from stories import publish as P
 from stories import writer
 
@@ -218,6 +219,11 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
 
     if not upload:
         return f"{series}: {folder.name} is made ({folder / 'video.mp4'}); not uploaded"
+    if series == "epics" and (wrong := _failed_steps(folder)):
+        return f"{series}: {folder.name} is made but NOT uploaded, these steps failed the report card: {wrong}"
+    if other := check.changed_since_approval(folder):
+        (folder / "approved.json").replace(folder / "approved_old.json")
+        log.warning("  changed since you approved it: %s", ", ".join(other))
     first = settings["youtube"][series].get("review_first", settings.get("pipeline", {}).get("review_first", True))
     if first and not (folder / "approved.json").exists():
         # Watch first: nothing goes to YouTube until you have seen it and approved it.
@@ -233,6 +239,12 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
         _teasers(settings, [{"folder": folder, "published": record}], interactive)
     return (f"{series}: {folder.name} uploaded https://youtu.be/{record['video_id']} -- public "
             f"{datetime.fromisoformat(record['slot']):%a %d %b %H:%M} IST")
+
+
+def _failed_steps(folder: Path) -> str:
+    from shorts.config import load_config
+
+    return check.failures(check.report(folder, load_config()["paths"]["ffmpeg"]))
 
 
 def _teasers(settings: dict, records: list[dict], interactive: bool) -> None:
@@ -334,7 +346,11 @@ def approve(series: str, interactive: bool = True) -> str:
         folder = ready[0]["folder"]
         if _rework_pending(folder):
             return f"{series}: {folder.name} is still being reworked; approve it when the new version is ready"
-        (folder / "approved.json").write_text(json.dumps({"approved_at": datetime.now(P.IST).isoformat()}), encoding="utf-8")
+        if series == "epics" and (folder / "video.mp4").exists() and (wrong := _failed_steps(folder)):
+            return f"{series}: {folder.name} cannot be approved yet, these steps failed the report card: {wrong}"
+        # the yes is for exactly this video, thumbnail and text (check.changed_since_approval)
+        (folder / "approved.json").write_text(json.dumps({"approved_at": datetime.now(P.IST).isoformat(),
+                                                          "stamp": check.stamp(folder)}), encoding="utf-8")
         if _maker(folder) not in (None, _here()):
             # made on the other machine: its video is there, so it uploads it on its next run
             return (f"{series}: {folder.name} is approved; the {_maker(folder)} has its video and will schedule it on "
@@ -373,6 +389,8 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--no-upload", action="store_true")
     r.add_argument("--scheduled", action="store_true", help="unattended: never open a browser")
     sub.add_parser("status")
+    ck = sub.add_parser("check", help="the report card of a finished epic: one line per step")
+    ck.add_argument("--folder", type=Path, required=True)
     ok = sub.add_parser("approve")
     ok.add_argument("--series", choices=["adults", "kids", "epics"], required=True)
     rw = sub.add_parser("rework", help="send a finished story back: repaint pictures, hear every voice line again")
@@ -390,6 +408,12 @@ def main(argv: list[str] | None = None) -> int:
             log.info("✅ %s", rework(args.series, scenes, args.why))
         elif args.cmd == "approve":
             log.info("✅ %s", approve(args.series))
+        elif args.cmd == "check":
+            _failed_steps(args.folder)
+            rows = json.loads((args.folder / "check.json").read_text(encoding="utf-8"))
+            for row in rows:
+                log.info("%s %s%s", "✅" if row["ok"] else "❌", row["step"], f": {row['why']}" if row["why"] else "")
+            return 0 if all(row["ok"] for row in rows) else 1
         elif args.cmd == "status":
             for line in status():
                 log.info("%s", line)
