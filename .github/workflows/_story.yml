@@ -97,8 +97,10 @@ jobs:
           path: |
             story_episodes
             .cache/story_actor
-          key: stories-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: stories-
+          key: stories-${{ inputs.series }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |      # each series its own: two at once kept only the later one's work
+            stories-${{ inputs.series }}-
+            stories-5
 
       - name: Set up the machine
         if: steps.plan.outputs.todo == 'yes'
@@ -131,9 +133,26 @@ jobs:
           $extra = @("--scheduled"); if ("${{ steps.plan.outputs.upload }}" -ne "true") { $extra += "--no-upload" }
           python -m stories run --series ${{ steps.plan.outputs.series }} @extra 2>&1 | Tee-Object -FilePath story.log
           $code = $LASTEXITCODE
-          $last = (Get-Content story.log | Where-Object { $_ -match "^\d\d:\d\d:\d\d (INFO|WARNING|ERROR)" -and $_ -match "✅|▶|ERROR|WARNING|uploaded|stopped|waiting|scene \d+ of|thumbnail|s of story" } | Select-Object -Last 12) -join "%0A"
+          $last = (Get-Content story.log | Where-Object { $_ -match "^\d\d:\d\d:\d\d (INFO|WARNING|ERROR)" -and $_ -match "✅|▶|ERROR|WARNING|uploaded|stopped|waiting|scene \d+ of|WATCH|Short|painted|thumbnail|s of story" } | Select-Object -Last 12) -join "%0A"
           if ($code -ne 0) { Write-Host "::error title=the story run stopped::$last"; exit $code }
           Write-Host "::notice title=${{ steps.plan.outputs.series }} story::$last"
+
+      - name: Tell the owner that a film waits for a yes (GitHub mails it)
+        if: steps.plan.outputs.todo == 'yes'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $line = Get-Content story.log | Where-Object { $_ -match "WATCH: |these steps failed the report card" } | Select-Object -Last 1
+          if ($line) {
+            $title = if ($line -match "WATCH: ") { "A new film is ready to watch" } else { "A film is stopped by its report card" }
+            $line = $line -replace "^.*?WATCH: ", ""
+            if ($line -match "\w+-\d{4}-\d\d-\d\d") { $title = "${title}: $($Matches[0])" }
+            $open = gh issue list --repo $env:GITHUB_REPOSITORY --state open --json title --jq ".[].title"
+            if ($open -notcontains $title) { gh issue create --repo $env:GITHUB_REPOSITORY --title $title --body $line --assignee $env:GITHUB_REPOSITORY_OWNER }
+            if ($LASTEXITCODE -ne 0) { Write-Host "::warning title=${title}::$line" }
+          }
+          $global:LASTEXITCODE = 0
 
       - name: The finished video and thumbnail (kept 7 days)
         if: always() && steps.plan.outputs.todo == 'yes'
@@ -144,6 +163,7 @@ jobs:
             story_episodes/*/video.mp4
             story_episodes/*/thumbnail.jpg
             story_episodes/*/script.json
+            story_episodes/*/short/video.mp4
             story.log
           retention-days: 7
           if-no-files-found: ignore
@@ -154,10 +174,10 @@ jobs:
         run: |
           # A story that is uploaded no longer needs its pictures and video here (its script and
           # record stay, so its topic and release slot are known to later runs).
-          # (an epic story keeps its video until its teaser Shorts are cut from it: teasers_done)
+          # (an epic story keeps its files until its Short is made with its faces and places: teasers_done)
           Get-ChildItem story_episodes -Directory -ErrorAction SilentlyContinue | Where-Object { (Test-Path "$($_.FullName)/published.json") -and
               (-not $_.Name.StartsWith("epics-") -or (Test-Path "$($_.FullName)/teasers_done")) } | ForEach-Object {
-            Remove-Item "$($_.FullName)/pictures", "$($_.FullName)/video.mp4" -Recurse -Force -ErrorAction SilentlyContinue
+            Remove-Item "$($_.FullName)/pictures", "$($_.FullName)/video.mp4", "$($_.FullName)/short", "$($_.FullName)/places", "$($_.FullName)/cast" -Recurse -Force -ErrorAction SilentlyContinue
           }
           $global:LASTEXITCODE = 0
 
@@ -168,4 +188,4 @@ jobs:
           path: |
             story_episodes
             .cache/story_actor
-          key: stories-${{ github.run_id }}-${{ github.run_attempt }}
+          key: stories-${{ inputs.series }}-${{ github.run_id }}-${{ github.run_attempt }}

@@ -7,7 +7,7 @@ Older notes, kept for their reasons and technical detail. Where they differ from
 The user's plan (Dec 2026, decided in an interview; the user does not review stories one by one):
 - One illustrated story **every Friday 19:00 IST (every second Friday until 26 Dec 2026) on BrahmaNadagam** (free voices), Mahabharata and
   Ramayana in turn, each complete in itself.
-- **2-3 teaser Shorts** cut from it, **07:00 IST** on the Saturday, Monday and Wednesday after
+- **One Short** made for it (not cut from it), **07:00 IST** on the Saturday after
   (after the story is public, so the link in the description works). The daily Short is at 18:30.
 - Sources: **Vyasa's Mahabharata** (K. M. Ganguli, public domain) and **Valmiki's Ramayana**
   (R. T. H. Griffith, books 1-6, public domain), both from Project Gutenberg.
@@ -20,14 +20,15 @@ The user's plan (Dec 2026, decided in an interview; the user does not review sto
   சொல்லப்படாத இதிகாசம் (a little-known episode).
 - **Free**: voices share the stories' free Gemini lines on the days the paused kids' stories used (Tue, Thu, Sat).
   `GEMINI_API_KEY_EPICS` (a paid key) is used if set. Never suggest extra free keys/accounts: Google forbids getting round limits.
-- **Approval first** (`review_first` in `[youtube.epics]`): nothing uploads until the user has watched and approved.
+- **Approval in YouTube Studio** (`review_first = "youtube"` in `[youtube.epics]`): uploaded private, public only when the owner gives it a date there.
 
 ## Where things are
 | What | Where |
 |---|---|
 | Story list, fixed cast (CANON), prompts, checks, faithfulness review | `stories/epics.py` |
 | Source texts split into chapters | `stories/epic_sources.py`; data in the private assets repo `sources/epics/` (`raw/pg*.txt`, `mahabharata.json`, `ramayana.json`); laptop `sources/epics` or `.cache/assets_repo/sources/epics` |
-| Teaser Shorts (cut from video.mp4 via timeline.json, vertical 1080x1920, upload) | `stories/teaser.py` |
+| The one Short (own script, tall pictures, upload) | `stories/teaser.py`, made by `stories/make.py` with `script["vertical"]` |
+| Depth maps on the ordinary processor | `stories/depth.py` |
 | Same people in every scene: portraits first, then scenes painted from them (FLUX.2 Klein 4B, Apache-2.0, both free Kaggle T4s) | `stories/make.py` `_paint_cast` → `shorts/vendor/kaggle_cast_pictures.py`; portraits in the story folder `cast/tale_N.png` (delete one to redraw that person; put `tale_N.from.png` to start from a picture); people of many stories: `epic_cast/<canon>.png` in the assets repo |
 | Picture check (Gemini compares every scene with the portraits, repaints at most twice) | `check_pictures`, `CHECK_CAST` in `stories/make.py` |
 | Film finish (detail, bloom, mood colour, corners) | `finish`, `GRADES` in `stories/cinema.py` |
@@ -60,7 +61,7 @@ until the list runs out (`next_story`).
 - Nothing about a story is invented: the reviewer reads the same chapters and rejects changes.
 - No violence shown, no sexual content, nothing disrespectful; caste only as far as the story needs.
 - Lines are Tamil script only (no digits): chapter numbers are spoken in Tamil words (`tamil_number`).
-- Each upload costs YouTube quota (~1600 units of 10,000/day shared with the daily Short): one teaser per run.
+- Each upload costs YouTube quota (~1600 units of 10,000/day shared with the daily Short).
 - Never delete videos; changing public videos needs the user's OK. Never print or commit keys.
 
 ## Lessons (what went wrong before)
@@ -74,7 +75,7 @@ until the list runs out (`next_story`).
 - ACE-Step needs transformers==4.50.0: with a newer one it runs but ignores the directions (rock drums in every track). `.cache/make_music.py`.
 - Free voices: about 20 requests a day in all, renewed 13:30 IST; one epic needs about 30 (27 scenes = 29).
 
-## Status (2026-12-24: version 3 of the sample made, waiting for the owner's approval)
+## Status (26 Dec 2026: first film approved and scheduled for 1 Jan 2027; the weekly online run is on)
 - The kids' channel pipelines (short-kids, short-krishna, story-kids) are paused at the user's wish. `story-epics` is
   paused until the user approves the first sample (`story_episodes/epics-2026-12-22`, Ani-Mandavya).
 - Optional for the user: playlists "Untold Mahabharata" / "Untold Ramayana" (ids in `[youtube.epics]`).
@@ -171,3 +172,11 @@ mongoose spoke to the king in a palace (in the book it speaks to the Brahmanas o
 - Free painting used up: small drops can be removed on the laptop (thin strokes + cv2.inpaint, `.cache/retouch2.py`). Trying out ideas used the whole day's Cloudflare and Gemini allowance: keep a quarter for repairs.
 - Repainting one person in a picture of two dressed the other like him too. Repaint only that person's half (a square crop) and blend it back. An old crown keeps shining through a repaint: when it does, paint the close-up new from the portrait and a piece of the place.
 - Rama's skin: paint him with natural skin first, then in a second step change only the skin to "a deep dusky blue, a blue lotus at dusk, real skin texture", then take some colour out. Asking for blue at once gave neon film-alien skin; "very dark skin" alone gave brown.
+
+## The online pipeline (26 Dec 2026)
+- No picture goes on unseen: `_approved_pictures` waits a day when the reader has no requests left, repaints up to 4 times, then shows the empty place.
+- When Cloudflare's daily allowance ends the run waits for the next day (3 runs) before it uses Kaggle, whose queue was stuck for hours on 26 Dec.
+- Without the two Cloudflare secrets the epics run stops at once with a notice; `ci/health.py` reports them too.
+- Each series has its own Actions cache key; a shared one lost work when two series ran together.
+- The end of each film promises the NEXT story: when `STORIES` changes, check that the promised one still comes next (Rishyasringa after Mandavya).
+- 147 stories; each one's chapters and key word are tested (`check_stories`).

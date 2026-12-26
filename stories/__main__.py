@@ -163,7 +163,16 @@ def _retry_thumbnails(series: str, settings: dict, records: list[dict], interact
 
 def _run(series: str, upload: bool, interactive: bool, settings: dict, make, VoiceLimit) -> str:
     records = _records(settings, series)
+    if series == "epics" and _here() == "cloud":
+        from stories import cloud_paint
+
+        if not cloud_paint.ready():
+            return ("epics: waiting for the two secrets CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN "
+                    "(GitHub > Settings > Secrets and variables > Actions)")
     if upload:
+        for r in records:
+            if (r["published"] or {}).get("waiting"):
+                r["published"] = P.refresh(r["folder"], settings, interactive)
         _retry_thumbnails(series, settings, records, interactive)
         if series == "epics":
             _teasers(settings, records, interactive)
@@ -178,7 +187,8 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
         current = mine[0]
         folder = current["folder"]
     else:
-        waiting = [r for r in records if r["published"] and datetime.fromisoformat(r["published"]["slot"]) > datetime.now(P.IST)]
+        waiting = [r for r in records if r["published"] and not r["published"].get("rejected")
+                   and (r["published"].get("waiting") or datetime.fromisoformat(r["published"]["slot"]) > datetime.now(P.IST))]
         ahead = int(settings["youtube"][series].get("ahead") or settings.get("pipeline", {}).get("stories_ahead", 2))
         if len(waiting) >= ahead:
             return f"{series}: {len(waiting)} stories are already scheduled; nothing to make today"
@@ -225,7 +235,7 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
         (folder / "approved.json").replace(folder / "approved_old.json")
         log.warning("  changed since you approved it: %s", ", ".join(other))
     first = settings["youtube"][series].get("review_first", settings.get("pipeline", {}).get("review_first", True))
-    if first and not (folder / "approved.json").exists():
+    if first and first != "youtube" and not (folder / "approved.json").exists():
         # Watch first: nothing goes to YouTube until you have seen it and approved it.
         if interactive:
             _open(folder / "video.mp4")
@@ -235,8 +245,9 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
     record = P.publish(folder, settings, interactive)
     if record is None:
         return f"{series}: {folder.name} is made, but this series' YouTube channel is not signed in yet"
-    if series == "epics":
-        _teasers(settings, [{"folder": folder, "published": record}], interactive)
+    if record.get("waiting"):
+        return (f"WATCH: {folder.name} is in YouTube Studio as a PRIVATE video: https://studio.youtube.com/video/{record['video_id']}/edit . "
+                f"If it is good, choose Visibility > Schedule > {datetime.fromisoformat(record['slot']):%a %d %b, 7:00 PM}. Its Short follows the next morning")
     return (f"{series}: {folder.name} uploaded https://youtu.be/{record['video_id']} -- public "
             f"{datetime.fromisoformat(record['slot']):%a %d %b %H:%M} IST")
 
@@ -248,7 +259,7 @@ def _failed_steps(folder: Path) -> str:
 
 
 def _teasers(settings: dict, records: list[dict], interactive: bool) -> None:
-    """The epics' teaser Shorts (stories/teaser.py) for every uploaded story that still lacks them."""
+    """The epics' one Short each (stories/teaser.py) for every uploaded film that still lacks it."""
     from stories import teaser
 
     for r in records:
@@ -257,7 +268,7 @@ def _teasers(settings: dict, records: list[dict], interactive: bool) -> None:
         try:
             teaser.publish(r["folder"], settings, interactive)
         except Exception as e:  # noqa: BLE001 -- the story is up; the teasers are tried again on the next run
-            log.warning("  teasers for %s not made yet (%s)", r["folder"].name, str(e).splitlines()[0][:160])
+            log.warning("  the Short of %s is not finished yet (%s)", r["folder"].name, str(e).splitlines()[0][:160])
 
 
 def _rework_pending(folder: Path) -> bool:

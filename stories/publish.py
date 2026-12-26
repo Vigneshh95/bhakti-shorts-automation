@@ -94,6 +94,7 @@ def publish(folder: Path, settings: dict, interactive: bool = True) -> dict | No
         return None
     taken = [json.loads(p.read_text(encoding="utf-8")).get("slot", "") for p in folder.parent.glob(f"{series}-*/published.json")]
     slot = next_slot(cfg, taken)
+    watch = cfg.get("review_first") == "youtube"      # private, without a date, until the owner gives it one in YouTube Studio
     yt = build("youtube", "v3", credentials=Y._credentials(ch, interactive), cache_discovery=False)
     if cfg.get("channel_id"):   # never a kids' story on the main channel, or the other way round
         mine = yt.channels().list(part="snippet", mine=True).execute()["items"][0]
@@ -103,7 +104,7 @@ def publish(folder: Path, settings: dict, interactive: bool = True) -> dict | No
     body = {"snippet": {"title": script["youtube_title"][:100], "description": description(script, cfg.get("footer", "")),
                         "tags": script.get("tags", [])[:30], "categoryId": "22", "defaultLanguage": "ta",
                         "defaultAudioLanguage": "ta"},
-            "status": {"privacyStatus": "private", "publishAt": slot.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "status": {"privacyStatus": "private", **({} if watch else {"publishAt": slot.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}),
                        "selfDeclaredMadeForKids": bool(cfg["made_for_kids"]), "containsSyntheticMedia": True}}
     request = yt.videos().insert(part="snippet,status", body=body,
                                  media_body=MediaFileUpload(str(folder / "video.mp4"), chunksize=8 * 1024 * 1024, resumable=True))
@@ -113,7 +114,8 @@ def publish(folder: Path, settings: dict, interactive: bool = True) -> dict | No
         if progress:
             log.info("  uploading %d%%", int(progress.progress() * 100))
     video_id = response["id"]
-    record = {"video_id": video_id, "slot": slot.isoformat(), "title": script["youtube_title"], "thumbnail": False, "playlist": False}
+    record = {"video_id": video_id, "slot": slot.isoformat(), "title": script["youtube_title"], "thumbnail": False, "playlist": False,
+              **({"waiting": True} if watch else {})}
     record_path.write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8")   # saved first: never uploaded twice
     thumb = folder / "thumbnail.jpg"
     if thumb.exists():
@@ -131,5 +133,30 @@ def publish(folder: Path, settings: dict, interactive: bool = True) -> dict | No
         except Exception as e:  # noqa: BLE001
             log.warning("  couldn't add to the playlist: %s", str(e)[:120])
     record_path.write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8")
-    log.info("✅ uploaded https://youtu.be/%s -- goes public %s", video_id, slot.strftime("%a %d %b, %H:%M IST"))
+    log.info("✅ uploaded https://youtu.be/%s -- %s", video_id, "PRIVATE until its owner releases it in YouTube Studio" if watch
+             else "goes public " + slot.strftime("%a %d %b, %H:%M IST"))
+    return record
+
+
+def refresh(folder: Path, settings: dict, interactive: bool = False, yt=None) -> dict:
+    """What the owner decided in YouTube Studio about a film that waits there privately: given a date or made public
+    (released), deleted ("rejected"), or nothing yet (still "waiting"). Saved in published.json and returned."""
+    path = folder / "published.json"
+    record = json.loads(path.read_text(encoding="utf-8"))
+    if not record.get("waiting"):
+        return record
+    if yt is None:
+        from googleapiclient.discovery import build
+
+        series = folder.name.split("-")[0]
+        yt = build("youtube", "v3", credentials=Y._credentials(channel(series, settings["youtube"][series]), interactive), cache_discovery=False)
+    items = yt.videos().list(part="status,snippet", id=record["video_id"]).execute().get("items", [])
+    status = items[0]["status"] if items else {}
+    if not items:
+        record.update(waiting=False, rejected=True)
+    elif status.get("publishAt") or status.get("privacyStatus") == "public":
+        at = status.get("publishAt") or items[0]["snippet"]["publishedAt"]
+        record.update(waiting=False, slot=datetime.fromisoformat(at.replace("Z", "+00:00")).astimezone(IST).isoformat())
+        log.info("  %s was released by its owner: %s", folder.name, record["slot"])
+    path.write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8")
     return record

@@ -328,7 +328,7 @@ time = "19:00"                        # evening, when most viewers are on YouTub
 footer = "🙏 முருகன் சொன்ன வழி — வாரம் இரு கதைகள். BrahmaNadagam. Subscribe செய்து பகிருங்கள்."
 [youtube.epics]
 # The untold Mahabharata and Ramayana (stories/epics.py), on BrahmaNadagam: a story every week, the two
-# epics in turn, plus two or three teaser Shorts at 07:00 on the following days (stories/teaser.py).
+# epics in turn, plus one Short made for it, at 07:00 the next morning (stories/teaser.py).
 made_for_kids = false
 channel_id = "UCZcyzGOG0qFhVBlemfhs_Sw"   # BrahmaNadagam
 playlist_mahabharata = ""             # the "Untold Mahabharata" playlist's id, once it exists
@@ -336,6 +336,7 @@ playlist_ramayana = ""                # the "Untold Ramayana" playlist's id
 days = ["fri"]
 gap_days = 7                          # every Friday (the owner, 26 Dec 2026)
 time = "19:00"
-review_first = true                   # nothing is uploaded until the user has watched it and approved it
-ahead = 1                             # one finished story waiting is enough
+review_first = "youtube"              # uploaded PRIVATE; it goes public only when the owner gives it a date in YouTube Studio
+                                      # (from the phone, no laptop). false = every film that passes the report card goes out by itself
+ahead = 2                             # one film in hand, so that a slow week still has its Friday
 footer = "🙏 மகாபாரதம், ராமாயணம் — வாரம் ஒரு கதை, மூல நூலில் உள்ளபடி. BrahmaNadagam. Subscribe செய்து பகிருங்கள்."

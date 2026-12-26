@@ -86,6 +86,17 @@ def huggingface():
         fail("Hugging Face token rejected", f"HTTP {e.code}: make a new read token at huggingface.co/settings/tokens and put it in HF_TOKEN.")
 
 
+def cloudflare():
+    account, tok = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip(), os.environ.get("CLOUDFLARE_API_TOKEN", "").strip()
+    if not account or not tok:
+        return warn("Cloudflare: not set", "The weekly epic film waits until CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN are added as secrets.")
+    try:
+        http(f"https://api.cloudflare.com/client/v4/accounts/{account}/ai/models/search?per_page=1", headers={"Authorization": f"Bearer {tok}"})
+        ok("Cloudflare (the epics' painter) works")
+    except urllib.error.HTTPError as e:
+        fail("Cloudflare key rejected", f"HTTP {e.code}: make a new Workers AI token at dash.cloudflare.com and put it in CLOUDFLARE_API_TOKEN.")
+
+
 def kaggle():
     tok = os.environ.get("KAGGLE_ACCESS_TOKEN", "").strip()
     if not tok:
@@ -128,6 +139,7 @@ for secret, (cid, name, bat) in CHANNELS.items():
 gemini("GEMINI_API_KEY", "Shorts", required=True)
 gemini("GEMINI_API_KEY_STORIES", "Stories", required=False)
 huggingface()
+cloudflare()
 kaggle()
 assets_token()
 print(f"\n{len(failures)} problem(s), {len(warnings)} warning(s)")

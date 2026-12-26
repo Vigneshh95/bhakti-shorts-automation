@@ -255,16 +255,19 @@ def flame_mask(image: np.ndarray, boxes: list, people: list = ()) -> np.ndarray 
     return cv2.GaussianBlur(fire.astype(np.float32) / 255, (0, 0), 9)
 
 
-def plan_cuts(scene: dict, start: float, end: float, line_starts: list[float], seen: dict) -> list[tuple]:
+def plan_cuts(scene: dict, start: float, end: float, line_starts: list[float], seen: dict, quick: bool = False) -> list[tuple]:
     """[(from second, None or (x, y, scale))]: the whole painting first, then, as lines begin, the face
-    of the one who speaks (or the next face), and back. seen: {"people": [{"who", "box"}]}, fractions."""
+    of the one who speaks (or the next face), and back. seen: {"people": [{"who", "box"}]}, fractions.
+    quick: the upright Short, where every line brings a new view (its pictures stood still for ten seconds, 26 Dec 2026)."""
     faces = {p["who"]: p["box"] for p in seen.get("people", [])}
     cuts, turn = [(start, None)], 0
+    if quick and not faces:
+        faces = {"": [.3, .22, .7, .42]}      # upright pictures hold their people large in the upper part
     if not faces:
         return cuts
     for at, line in list(zip(line_starts, scene["lines"]))[1:]:
         at -= .15
-        if at - cuts[-1][0] < 5 or end - at < 3.5:
+        if at - cuts[-1][0] < (1.8 if quick else 5) or end - at < (1.5 if quick else 3.5):
             continue
         if cuts[-1][1] is not None and line["speaker"] not in faces:
             cuts.append((at, None))
@@ -309,6 +312,19 @@ class Scene:
             self.shot = Shot(img, dep, at, until, {**scene, "camera": camera}, W, H, seed, jolts, fl)
             self.now = k
         return self.shot.draw(t)
+
+
+def short_titles(ass: Path, H: int, W: int, hook: str, source: str, end: float) -> None:
+    """The words over an upright Short: the hook while the first line is spoken, the epic's name all through, and at the end
+    where the whole story is. All inside the part of the screen that YouTube's own buttons leave free."""
+    from shorts.stages.captions import escape, ts
+
+    at = lambda y: f"\\an5\\pos({W // 2},{int(H * y)})"
+    ev = [f"Dialogue: 2,{ts(0)},{ts(end)},Hook,,0,0,0,,{{{at(.105)}\\fs46\\bord4\\alpha&H20&}}{escape(source)}",
+          f"Dialogue: 3,{ts(0)},{ts(3.2)},Hook,,0,0,0,,{{{at(.20)}\\fs112\\bord9\\fad(0,250)\\fscx106\\fscy106\\t(0,220,\\fscx100\\fscy100)}}{escape(hook)}",
+          f"Dialogue: 3,{ts(max(0, end - 3.6))},{ts(end)},Hook,,0,0,0,,{{{at(.22)}\\fs92\\bord8\\fad(200,0)}}முழுக் கதை\\N{{\\fs62\\1c&HFFFFFF&}}BrahmaNadagam சேனலில்"]
+    with open(ass, "a", encoding="utf-8") as f:
+        f.write("\n".join(ev) + "\n")
 
 
 def titles(ass: Path, H: int, W: int, title: str, series: str, at: tuple[float, float] | None,

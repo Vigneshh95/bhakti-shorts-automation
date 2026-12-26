@@ -91,6 +91,43 @@ LITTLE_KNOWN = [
     ("kusanabha", "ramayana", 1, 32, 34, "the hundred daughters of Kusanabha, the Wind God's anger, and the sage who healed them", "Kusanabha"),
     ("uttanka_krishna", "mahabharata", 14, 53, 58, "Uttanka, who was angry with Krishna for the war, and the boon of water in the desert", "Utanka"),
     ("bharat_dream", "ramayana", 2, 69, 72, "Bharat's dream far away, and the home he came back to", "dream"),
+    ("sunda_upasunda", "mahabharata", 1, 211, 214, "Sunda and Upasunda, two brothers so close that only each could kill the other, and how the gods used that", "Tilottama"),
+    ("sita_question", "ramayana", 3, 9, 10, "Sita asks Rama why a hermit carries weapons, and tells him of an ascetic whom a sword changed", "sword"),
+    ("fowler", "mahabharata", 3, 205, 206, "the proud Brahmin Kausika whose look burnt a crane, the housewife who did not fear him, and the teacher she sent him to", "fowler"),
+    ("trijata_cows", "ramayana", 2, 32, 32, "the poor old Brahmin Trijata, who threw his staff with all his strength for Rama's cows", "Trijat"),
+    ("umbrella", "mahabharata", 13, 95, 96, "why there are umbrellas and sandals: the sage Jamadagni who aimed his arrows at the Sun", "Jamadagni"),
+    ("krauncha", "ramayana", 1, 2, 2, "the hunter's arrow, the crying bird, and how Valmiki's grief became the first verse", "fowler"),
+    ("death_weeps", "mahabharata", 12, 256, 258, "Death, a woman made by Brahma, who wept and refused to kill, and what became of her tears", "tears"),
+    ("javali", "ramayana", 2, 108, 109, "Javali, who told Rama that promises to the dead mean nothing, and Rama's answer", "Javali"),
+    ("chyavana_fish", "mahabharata", 13, 50, 51, "the sage Chyavana, caught in a fishing net, who would not leave the dying fish, and what a king had to pay for him", "fish"),
+    ("ravana_penance", "ramayana", 7, 9, 10, "Ravana as a boy: his mother's words, the heads he cut off, and what Kumbhakarna was tricked into asking", "Kumbhakarna"),
+    ("nachiketa", "mahabharata", 13, 71, 71, "Nachiketa, sent to Death by one angry word of his father, and what he saw there before he came back", "Nachiketa"),
+    ("kailasa", "ramayana", 7, 16, 16, "Ravana lifts Siva's mountain, is pinned beneath it, and how he got his name", "mountain"),
+    ("kausika_truth", "mahabharata", 8, 69, 69, "Arjuna draws his sword on Yudhishthira, and Krishna's tale of the man whose true word sent innocents to their death", "Kausika"),
+    ("anaranya", "ramayana", 7, 19, 19, "King Anaranya of Ayodhya, beaten by Ravana, and the dying words that came true in Rama", "Anaranya"),
+    ("swan_crow", "mahabharata", 8, 41, 41, "the crow that boasted of a hundred and one ways to fly and raced a swan over the sea", "crow"),
+    ("hanuman_child", "ramayana", 7, 35, 36, "the child Hanuman leaps for the Sun, Indra's bolt strikes him, and the Wind stops blowing in the world", "Wind"),
+    ("cat_mouse", "mahabharata", 12, 138, 138, "the mouse who saved the cat in the net, and why he would not become her friend", "mouse"),
+    ("indrajit_name", "ramayana", 7, 33, 34, "how Ravana's son Meghanada took the king of the gods prisoner", "Meghanada"),
+    ("doves", "mahabharata", 12, 143, 149, "a hunter lost in the cold, the wife he had caged, and the dove who had nothing to give his guest but himself", "pigeon"),
+    ("atikaya", "ramayana", 6, 71, 71, "Atikaya, Ravana's giant son in armour given by Brahma, and the one weapon that could reach him", "Atikaya"),
+    ("dadhichi", "mahabharata", 3, 100, 101, "the sage Dadhicha, who gave his own bones so that the gods could make a weapon", "Dadhicha"),
+    ("sun_hymn", "ramayana", 6, 105, 106, "Rama tired in the last battle, and the hymn to the Sun that Agastya gave him", "Sun"),
+    ("nahusha", "mahabharata", 5, 11, 17, "Nahusha, a good man made king of heaven, his pride, and the kick that threw him down as a snake", "Nahusha"),
+    ("nagapasha", "ramayana", 6, 45, 50, "Rama and Lakshmana lie bound by Indrajit's serpent arrows, and the wind of Garuda's wings", "Garuda"),
+    ("iravat", "mahabharata", 6, 91, 91, "Iravat, Arjuna's forgotten son by the snake princess, and his one great day of war", "Iravat"),
+    ("sugriva_leap", "ramayana", 6, 40, 41, "Sugriva leaps alone upon Ravana before the war, and Angada carries Rama's last word into Lanka", "Angada"),
+    ("vabhruvahana", "mahabharata", 14, 79, 81, "Arjuna killed by his own son Vabhruvahana, and the snake princess Ulupi who knew why", "Ulupi"),
+    ("maricha", "ramayana", 3, 35, 41, "Maricha, who had felt Rama's arrow, begs Ravana to turn back, and chooses by whose hand he will die", "Maricha"),
+    ("iron_club", "mahabharata", 16, 1, 4, "a cruel joke on the sages, the iron club that was born of it, and the end of Krishna's people", "iron"),
+    ("hanuman_bharat", "ramayana", 6, 127, 128, "the last day of fourteen years: Bharata waits, and Hanuman comes with the news", "Bharat"),
+    ("risen_dead", "mahabharata", 15, 31, 33, "the night when Vyasa let the fallen of Kurukshetra rise from the Ganga to meet those who wept for them", "Karna"),
+    ("jarasandha_birth", "mahabharata", 2, 17, 18, "Jarasandha, born in two halves of two mothers, and the demon woman who joined them", "Jara"),
+    ("upamanyu", "mahabharata", 1, 3, 3, "the hungry student Upamanyu, blind in a well, and Aruni who held the water with his body", "Upamanyu"),
+    ("dhundhu", "mahabharata", 3, 200, 203, "Dhundhu, the demon who slept under the desert sand and shook the earth once a year", "Dhundhu"),
+    ("sikhandin", "mahabharata", 5, 189, 195, "Sikhandin, the princess brought up as a prince, and the Yaksha who lent a manhood", "Sikhandin"),
+    ("kunti_fire", "mahabharata", 15, 37, 37, "the last fire: how Dhritarashtra, Gandhari and Kunti left the world", "Kunti"),
+    ("sun_vessel", "mahabharata", 3, 3, 3, "Yudhishthira cannot feed those who followed him into exile, and prays to the Sun", "vessel"),
 ]
 # The great moments every Tamil family knows by name (the owner's wish, 26 Dec 2026: "not only unknown stories, but also more
 # interesting stories"). Told from the chapters, they still hold much that viewers never heard.
@@ -115,12 +152,48 @@ FAMOUS = [
     ("bakasura", "mahabharata", 1, 159, 166, "the family that had to send one of its own to a man-eater, and Kunti who sent Bhima instead", "Vaka"),
     ("guha", "ramayana", 2, 50, 52, "Guha, the hunter king who watched through the night by Rama's side and took him over the Ganga", "Guha"),
     ("svayamvara", "mahabharata", 1, 186, 192, "the bow no king could string, and the poor Brahmin who rose from the crowd for Draupadi", "Draupadi"),
+    ("bhima_hanuman", "mahabharata", 3, 145, 151, "Bhima, proud of his strength, cannot move the tail of an old monkey on his path", "Hanuman"),
+    ("siva_bow", "ramayana", 1, 66, 67, "the bow of Siva that no king could lift, and the young prince who broke it", "bow"),
+    ("bhishma_bed", "mahabharata", 6, 120, 122, "Bhishma falls on a bed of arrows, asks for a pillow and for water, and only Arjuna understands", "pillow"),
+    ("savari", "ramayana", 3, 74, 74, "the old ascetic woman Savari who waited all her life for Rama", "Savari"),
+    ("karna_fall", "mahabharata", 8, 90, 91, "Karna's last battle: the wheel the earth swallowed and the question of what is fair", "wheel"),
+    ("ring", "ramayana", 5, 31, 36, "Hanuman before Sita in the Asoka grove: how to win the trust of one whom everyone deceived, and Rama's ring", "ring"),
+    ("sakuntala", "mahabharata", 1, 71, 74, "Sakuntala, who came to a king's court with her son and was told: I do not know you", "Sakuntala"),
+    ("sita_goes", "ramayana", 2, 26, 30, "Rama says goodbye before the forest, and Sita who will not be left behind", "forest"),
+    ("durvasa", "mahabharata", 3, 261, 261, "ten thousand hungry guests, an empty vessel, and the one grain Krishna asked for", "Durvasa"),
+    ("sugriva_friend", "ramayana", 4, 7, 11, "Sugriva, hunted by his own brother, and the friendship he tested before he trusted", "Vali"),
+    ("kirata", "mahabharata", 3, 38, 41, "Arjuna and the hunter who claimed the same boar: a fight with a god he did not know", "Kirata"),
+    ("tataka", "ramayana", 1, 24, 26, "young Rama's first battle: Taraka, once beautiful, and the arrow he did not want to shoot", "Yaksha"),
+    ("lac_house", "mahabharata", 1, 143, 150, "the palace built to burn, the warning no one else understood, and the way out under the floor", "lac"),
+    ("hanuman_seeks", "ramayana", 5, 13, 17, "Hanuman cannot find Sita, thinks of dying rather than bringing such news, and one last garden", "Asoka"),
+    ("sisupala", "mahabharata", 2, 42, 44, "Sisupala, the hundred insults Krishna had promised to forgive, and the one after them", "Sisupala"),
+    ("lakshmana_anger", "ramayana", 4, 30, 36, "Sugriva forgets his promise in his new palace, and Lakshmana comes to his gate", "Tara"),
+    ("ghatotkacha", "mahabharata", 7, 173, 180, "Ghatotkacha's night, the one dart Karna had kept for Arjuna, and why Krishna danced", "Ghatotkacha"),
+    ("surpanakha", "ramayana", 3, 17, 18, "Surpanakha at the hermitage door: the meeting from which the whole war grew", "Lakshmana"),
+    ("drona_fall", "mahabharata", 7, 191, 193, "the death of Drona and the half-truth of a man who had never lied", "Aswatthaman"),
+    ("herb_mountain", "ramayana", 6, 73, 74, "the whole army struck down in one night, and Hanuman's flight to the mountain of herbs", "Hanuman"),
+    ("karna_crown", "mahabharata", 1, 136, 139, "the day of the tournament: a stranger is asked for his father's name, and Duryodhana gives him a crown", "Karna"),
+    ("ravana_disarmed", "ramayana", 6, 59, 59, "Ravana, his bow and crown broken, and Rama who told him to go home and rest", "Ravana"),
+    ("uttara", "mahabharata", 4, 36, 41, "the boasting prince Uttara, his dancing teacher as charioteer, and the bows hidden in a tree", "Uttara"),
+    ("ravana_end", "ramayana", 6, 110, 113, "the last arrow, Vibhishana's tears, and Mandodari's words over Ravana", "Mandodari"),
+    ("duryodhana_lake", "mahabharata", 9, 30, 33, "Duryodhana hidden under the water of a lake, and the last duel", "lake"),
+    ("fire", "ramayana", 6, 115, 118, "after the war: Rama's hard words, and Sita who asked for a fire", "fire"),
+    ("aswatthaman_gem", "mahabharata", 10, 11, 16, "Aswatthaman's weapon against the unborn, the gem on his head, and Krishna's sentence", "gem"),
+    ("rama_birth", "ramayana", 1, 18, 18, "the birth of the four princes, and the sage who came to ask for one of them", "Viswamitra"),
+    ("churning", "mahabharata", 1, 17, 19, "gods and demons churn the ocean: the poison, the nectar, and the one who stole a drop", "Rahu"),
+    ("parikshit", "mahabharata", 1, 40, 44, "King Parikshit, a dead snake laid on a silent sage, and death on the seventh day", "Parikshit"),
+    ("gandhari_curse", "mahabharata", 11, 25, 25, "Gandhari among her hundred dead sons, and the curse Krishna accepted with a smile", "curse"),
+    ("nala", "mahabharata", 3, 69, 76, "Damayanti, left asleep in the forest, finds her Nala again behind another man's face", "Nala"),
+    ("hidimva", "mahabharata", 1, 154, 157, "Hidimva, sent to bring five sleepers for her brother's meal, and what happened when she saw Bhima", "Hidimva"),
+    ("hell", "mahabharata", 18, 2, 3, "Yudhishthira finds his enemies in heaven and his brothers in hell, and his choice", "hell"),
+    ("yayati", "mahabharata", 1, 83, 85, "King Yayati, cursed with old age, who asked his five sons for their youth", "Puru"),
+    ("bhishma_blessing", "mahabharata", 6, 43, 43, "minutes before the war Yudhishthira lays down his weapons and walks alone to the enemy", "Bhishma"),
 ]
 
 
 def _weave() -> list[tuple]:
-    """The sample (Mandavya) first; then in each epic a famous story and a little-known one in turn."""
-    out = [LITTLE_KNOWN[0]]
+    """The first two as announced; then in each epic a famous story and a little-known one in turn."""
+    out = LITTLE_KNOWN[:2]          # the first film ends by promising the second: the boy from the forest and the drought
     for epic in ("mahabharata", "ramayana"):
         famous, little = ([e for e in side if e[1] == epic and e not in out] for side in (FAMOUS, LITTLE_KNOWN))
         for i in range(max(len(famous), len(little))):
@@ -282,16 +355,11 @@ SCHEMA = {
             "required": ["place", "time", "picture", "characters", "shots", "mood", "music", "ambience", "hit", "hit_line", "fx", "camera", "lines"],
             "additionalProperties": False}},
         "events": {"type": "array", "items": {"type": "string"}},
-        "teasers": {"type": "array", "items": {
-            "type": "object",
-            "properties": {"first_scene": {"type": "integer"}, "last_scene": {"type": "integer"},
-                           "title": {"type": "string"}, "hook_ta": {"type": "string"}},
-            "required": ["first_scene", "last_scene", "title", "hook_ta"], "additionalProperties": False}},
         "question_ta": {"type": "string"},
         "youtube_description": {"type": "string"},
         "hashtags": {"type": "array", "items": {"type": "string"}}, "tags": {"type": "array", "items": {"type": "string"}},
     },
-    "required": ["series_name", "title_ta", "title_en", "lesson_ta", "cast", "hero", "places", "thumb_theme", "thumb_pictures", "offers", "scenes", "events", "teasers",
+    "required": ["series_name", "title_ta", "title_en", "lesson_ta", "cast", "hero", "places", "thumb_theme", "thumb_pictures", "offers", "scenes", "events",
                  "question_ta", "youtube_description", "hashtags", "tags"],
     "additionalProperties": False,
 }
@@ -325,6 +393,14 @@ say only that a king sentenced someone, show the sentence and give no reason. If
 keep the setting plain, and the narrator states no hill, forest or season as fact. SMALL facts count as much as big ones: "a little insect" is not
 "a grasshopper", "a long time" is not "the next day", stolen "booty" is not "the king's treasure". List the story's events, in order, in "events", each with the
 chapter it comes from ("MBH 1.107" / "RAM 1.9").
+
+WHY THIS SERIES EXISTS: most viewers know the epics from TV and hearsay; here they meet what {epic_en_full} really says. So:
+- Once or twice, at a turning point, let the narrator name a fact of these chapters that surprises ("வியாசர் எழுதியது இது: ..."). Say only what the
+  chapters say; never claim what "people believe" or that others are wrong, and never mock another version.
+- The viewer should be able to retell the story at dinner: few names, each with who they are ("பாண்டவர்களின் சித்தப்பா"), one clear chain of
+  causes, and one image or sentence that stays.
+- Let people decide things in front of us. A choice with a price holds a viewer; a list of events does not.
+- End with what the story asks of us today as a question, not a sermon.
 
 IT IS A FILM, NOT A SLIDE SHOW (a viewer stopped watching when a sage questioned under a tree sat in
 a palace in the next picture):
@@ -469,10 +545,6 @@ sees them together for one second and asks "do I have to know this?". So:
 title_ta: the name of the episode for the title card inside the video, at most 30 letters. youtube_description: 3-4 Tamil sentences that make a reader
 curious, without giving the end away. hashtags: 5-8 (#Mahabharata or #Ramayana, #TamilStories...).
 tags: 10-15 search phrases in Tamil and English.
-teasers: two or three moments for vertical Shorts, each a run of 2-4 consecutive scenes (about 30-50
-seconds) that stands on its own, ends on an unanswered question, and does not give away the end.
-title: a Short title of at most 70 characters ending with " #Shorts"; hook_ta: a 2-6 word Tamil line
-shown above the picture.
 Nothing disrespectful to any god, sage, faith or group; nothing about caste beyond what the story
 itself needs; no sexual content (a story with such parts tells them only as "they married" or
 "she was cursed").
@@ -655,15 +727,6 @@ def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
             errors.append(f"offer {i}: no scene keeps its promise")
         if not 1 <= o.get("picture", 0) <= len(data.get("thumb_pictures", [])):
             errors.append(f"offer {i}: picture must be the number of one of the thumb_pictures")
-    teasers = data.get("teasers", [])
-    if not 2 <= len(teasers) <= 3:
-        errors.append("give two or three teasers")
-    for t in teasers:
-        a, b = t.get("first_scene", 0), t.get("last_scene", 0)
-        if not (1 <= a <= b <= len(scenes) and b - a <= 4) or b > len(scenes) - 4:
-            errors.append(f"teaser {a}-{b}: 1-5 consecutive scenes, not from the last four (the end is not given away)")
-        if len(t.get("title", "")) > 95:
-            errors.append("a teaser title is too long")
     return errors
 
 

@@ -16,8 +16,8 @@ Read this page first. Open the page of the step you are working on; open code on
 | [history.md](history.md) | what went wrong before and technical details (Kaggle, Cloudflare, voices, tests) |
 
 ## What the series is
-One Tamil illustrated film of 8-10 minutes every Friday 19:00 IST, Mahabharata and Ramayana in turn, then 2-3 teaser Shorts
-(Sat, Mon, Wed 07:00). Famous stories and little-known ones in turn (owner, 26 Dec 2026: `FAMOUS` and `LITTLE_KNOWN` in `stories/epics.py`), each complete in itself. Viewers: Tamil families, 15 to 80.
+One Tamil illustrated film of 8-10 minutes every Friday 19:00 IST, Mahabharata and Ramayana in turn, then ONE Short
+(Saturday 07:00) made for it. Famous stories and little-known ones in turn (owner, 26 Dec 2026: `FAMOUS` and `LITTLE_KNOWN` in `stories/epics.py`), each complete in itself. Viewers: Tamil families, 15 to 80.
 First film: `epics-2026-12-22`, Ani-Mandavya (approved 26 Dec 2026).
 
 ## The owner's laws (never break one)
@@ -46,10 +46,18 @@ First film: `epics-2026-12-22`, Ani-Mandavya (approved 26 Dec 2026).
 | 9 | Thumbnail and title | thumbnail.md | the strict judge and your own eyes say "I would tap" |
 | 9b | Report card | `python -m stories check --folder <folder>` | every step has a tick; a failed step blocks approval and upload |
 | 10 | Owner | send video, thumbnail, title, and anything the book left open | explicit yes |
-| 11 | Upload, teasers | `stories/publish.py`, `stories/teaser.py` | scheduled, checked |
+| 11 | Upload, Short | `stories/publish.py`, `stories/teaser.py` | scheduled, checked |
+
+**All of this runs online without the laptop** (`.github/workflows/story-epics.yml`, Tue/Thu/Sat 01:00 and 07:00 IST; a film takes several runs). The finished
+film is uploaded PRIVATE and a GitHub issue tells the owner; in YouTube Studio on the phone they watch it and choose Visibility > Schedule > Friday 19:00.
+That is the yes. The next run sees the date and schedules the Short. A deleted video counts as "no". The Short itself is not shown to the owner first.
+
+## The one Short (owner, 26 Dec 2026: "one is enough... it should make people click the full video")
+A small upright film of its own, never a cut from the film: 5-7 new tall pictures with the film's faces and places, 30-50 seconds. Line 1 is the most
+impossible moment; every line adds a fact; it stops at the one question only the film answers. Model: `epics-2026-12-22/short/script.json`.
 
 Free limits: Cloudflare about 80 pictures a day (renews 05:30 IST); Gemini renews 13:30 IST and Kaggle's 30 GPU hours a week (Sat 05:30 IST)
-are shared with the daily Shorts. The laptop must be awake for long jobs.
+are shared with the daily Shorts. Work done by hand on the laptop needs it awake; the weekly run does not.
 
 ## Before showing the owner anything
 - Did I open the verse for each person and for this moment? Can I name the chapter?
@@ -61,11 +69,11 @@ are shared with the daily Shorts. The laptop must be awake for long jobs.
 ## What the owner gives (ask only for these, short and in plain English)
 | When | What |
 |---|---|
-| each video | yes / no / "change this at 2:15", for video, thumbnail and title |
+| each video | the date in YouTube Studio = yes; or "change this at 2:15" for video, thumbnail and title |
 | when the books differ | nothing, unless it matters: we follow the South Indian version and say so |
 | once | a Tamil reader for scripts; favourite reference scenes or songs for the feeling |
 | once, before cloud runs | the two Cloudflare keys as GitHub secrets, entered by the owner |
-| always | laptop on and awake when a long job is announced |
+| each Short, if they like | YouTube Studio > the Short > Related video > the film: the only link viewers can tap in a Short |
 
 The owner's yes counts only for the exact video, thumbnail and text they watched (fingerprint in `approved.json`): after any change, show it and ask again.
 

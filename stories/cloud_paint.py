@@ -111,5 +111,5 @@ def cast_and_scenes(jobs: dict, out: Path) -> None:
         many(rest, out)
         places.update({p["id"]: Image.open(f).convert("RGB") for p in todo if (f := out / f"place_{p['id']}.png").exists()})
     many([(s["name"] + (f"~{k + 1}" if k else ""), s["prompt"], [portraits[c] for c in s["cast"] if c in portraits]
-           + ([places[s["place"]]] if s.get("place") in places else []), SCENE, s["seed"] + 131 * k)
+           + ([places[s["place"]]] if s.get("place") in places else []), tuple(jobs.get("size", SCENE)), s["seed"] + 131 * k)
           for k in range(int(jobs.get("variants", 1))) for s in jobs["scenes"]], out)

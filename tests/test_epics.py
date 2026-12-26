@@ -36,7 +36,8 @@ def test_famous_and_little_known_stories_take_turns():
         told.append(X.next_story(told)[0])
     for epic in ("mahabharata", "ramayana"):
         kinds = [i in X.FAMOUS_IDS for i in told[1:] if next(e[1] for e in X.STORIES if e[0] == i) == epic]
-        assert kinds == [True, False] * 3, (epic, told)
+        assert kinds == ([True, False] * 3 if epic == "mahabharata" else [False, True] * 3), (epic, told)
+    assert told[1] == "ramayana_rishyasringa"                  # the first film announces it
 
 
 def test_citation_is_spoken_in_tamil_words():
@@ -78,9 +79,9 @@ def test_a_story_without_the_citation_or_with_unknown_people_is_rejected():
              "lines": [{"speaker": "narrator", "text": "ஒரு முனிவர் இருந்தார்."}] * 3}
     data = {"cast": [{"id": "tale_1", "canon": "other", "kind": "old_man", "name": "மாண்டவ்யர்",
                       "look": "an old sage with matted grey hair and a thin body"}],
-            "hero": "tale_1", "scenes": [scene] * 27, "teasers": [], "offers": [OFFER, {**OFFER, "title": "யமனுக்கே சாபம் கொடுத்த முனிவர்"}]}
+            "hero": "tale_1", "scenes": [scene] * 27, "offers": [OFFER, {**OFFER, "title": "யமனுக்கே சாபம் கொடுத்த முனிவர்"}]}
     errors = " ".join(X.validate(data, st, entry))
-    assert "word for word" in errors and "five offers" in errors and "teasers" in errors
+    assert "word for word" in errors and "five offers" in errors
     assert "offer 2: the title repeats" in errors and "offer 1" not in errors.replace("offer 1: picture", "")
     assert "thumb_theme" in errors
     data["scenes"] = [scene] * 23 + [{**scene, "lines": [{"speaker": "tale_9", "text": "யார்?"}] * 3}] * 4
@@ -156,13 +157,80 @@ def test_the_writer_gets_a_new_shape_and_the_next_story_each_time(monkeypatch):
     assert second[5] in seen[0]                                        # the end points to the story that comes next
 
 
-def test_teasers_go_out_after_the_story():
-    from datetime import datetime
+def test_the_short_goes_out_the_morning_after_the_film():
     from stories import teaser
 
-    times = teaser.slots("2027-01-08T19:00:00+05:30")
-    assert [t.strftime("%a %H:%M") for t in times] == ["Sat 07:00", "Mon 07:00", "Wed 07:00"]
-    assert all(t > datetime.fromisoformat("2027-01-08T19:00:00+05:30") for t in times)
+    assert teaser.slot("2027-01-08T19:00:00+05:30").strftime("%a %d %H:%M") == "Sat 09 07:00"
+
+
+def test_the_short_stops_before_the_answer_and_is_a_film_of_its_own():
+    from stories import teaser as T
+
+    film = {"tale_cast": [{"id": "tale_1", "name": "முனிவர்", "look": "an old sage"}], "places": [], "style": "x, wide 16:9 composition", "style_scenery": "y",
+            "scenes": [{"place": "hut", "time": "dusk", "lines": [{"speaker": "narrator", "text": "அ"}], "shots": []}]}
+    line = lambda who, text: {"speaker": who, "text": text}
+    scene = {"place": "hut", "time": "dusk", "picture": "The old sage stands large in front of the hut and looks at us.", "characters": ["tale_1"],
+             "lines": [line("narrator", "செய்யாத குற்றத்துக்கு அவருக்குத் தண்டனை கிடைத்தது.")]}
+    good = {"hook_ta": "ஏன் இந்த மௌனம்?", "title": "செய்யாத குற்றத்துக்கு தண்டனையா?",
+            "scenes": [scene] * 4 + [{**scene, "lines": [line("tale_1", "நான் செய்த பாவம் என்ன? சொல்!")]}, {**scene, "lines": [line("narrator", "யமன் என்ன சொன்னார்?")]}]}
+    assert T.validate(good, film) == []
+    bad = " ".join(T.validate({**good, "title": "#Shorts", "scenes": [{**scene, "place": "sea"}] * 5}, film))
+    assert all(w in bad for w in ("open question", "spoken by a person", "painted places", "title"))
+    made = T.to_script(good, film)
+    assert made["vertical"] and "9:16" in made["style"] and made["tale_cast"] == film["tale_cast"] and made["scenes"][0]["shots"] == []
+
+
+def test_the_owner_releases_a_film_from_the_phone(tmp_path):
+    import json
+
+    from stories import publish as P
+
+    folder = tmp_path / "epics-2027-01-02"
+    folder.mkdir()
+
+    def after(items):
+        (folder / "published.json").write_text(json.dumps({"video_id": "x", "slot": "2027-01-08T19:00:00+05:30", "waiting": True}), encoding="utf-8")
+
+        class YT:
+            videos = lambda self: self
+            list = lambda self, **k: self
+            execute = lambda self: {"items": items}
+        return P.refresh(folder, {}, yt=YT())
+    assert after([{"status": {"privacyStatus": "private"}, "snippet": {}}])["waiting"]
+    dated = after([{"status": {"privacyStatus": "private", "publishAt": "2027-01-15T13:30:00Z"}, "snippet": {}}])
+    assert not dated["waiting"] and dated["slot"] == "2027-01-15T19:00:00+05:30"
+    assert after([])["rejected"]
+
+
+def test_no_epic_picture_goes_on_unseen_and_a_hopeless_one_becomes_its_empty_place(tmp_path, monkeypatch):
+    from PIL import Image
+    from stories import make
+
+    story = tmp_path / "s"
+    (story / "places").mkdir(parents=True)
+    Image.new("RGB", (16, 9), "green").save(story / "places" / "hut_dusk.png")
+    script = {"series": "epics", "tale_cast": [], "scenes": [{"place": "hut", "time": "dusk", "picture": "p", "characters": [], "lines": []}] * 2}
+    painted = []
+
+    def paint(script, folder, work, attempt=0):
+        out = []
+        for n in ("scene_01", "scene_02"):
+            p = folder / "pictures" / f"{n}.png"
+            p.parent.mkdir(exist_ok=True)
+            if not p.exists():
+                painted.append(n)
+                Image.new("RGB", (16, 9), "red").save(p)
+            out.append(p)
+        return out
+    monkeypatch.setattr(make, "paint", paint)
+    monkeypatch.setattr(make, "check_pictures", lambda s, p, st, only: {n: {"issue": "three legs", "fix": "two legs"} for n in only if n == "scene_02"})
+    make._approved_pictures(script, story, tmp_path, {})
+    assert painted.count("scene_01") == 1 and painted.count("scene_02") == make.ROUNDS
+    assert Image.open(story / "pictures" / "scene_02.png").getpixel((0, 0)) == (0, 128, 0) and script["empty_places"] == ["scene_02"]
+    monkeypatch.undo()
+    monkeypatch.setattr(writer, "ask", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("no quota")))
+    with pytest.raises(make.PicturesWait):
+        make.check_pictures(script, [story / "pictures" / "scene_01.png", story / "pictures" / "scene_02.png"], {}, only={"scene_01"})
 
 
 def test_epics_come_every_friday_and_wait_for_approval():
@@ -170,7 +238,7 @@ def test_epics_come_every_friday_and_wait_for_approval():
     from stories import publish as P
 
     cfg = writer.load_settings()["youtube"]["epics"]
-    assert cfg["review_first"] is True
+    assert cfg["review_first"] == "youtube"
     now = datetime(2027, 1, 6, 12, 0, tzinfo=P.IST)
     first = P.next_slot(cfg, [], now)
     assert first.strftime("%a %d") == "Fri 08" and P.next_slot(cfg, [first.isoformat()], now).strftime("%a %d") == "Fri 15"
@@ -252,6 +320,14 @@ def test_every_scene_is_painted_from_the_same_portraits(tmp_path, monkeypatch):
     paths[1].unlink()                                                   # a scene painted again: the kept portraits
     make.paint(script, tmp_path / "story", tmp_path / "work")
     assert not sent[1]["sheets"] and set(sent[1]["portraits"]) == {"tale_1", "tale_2"} and len(sent[1]["scenes"]) == 1
+
+
+def test_every_line_of_the_short_brings_a_new_view():
+    from stories import cinema
+
+    scene = {"lines": [{"speaker": "narrator"}, {"speaker": "narrator"}]}
+    assert len(cinema.plan_cuts(scene, 0, 6, [0, 3], {})) == 1
+    assert [round(c[0], 2) for c in cinema.plan_cuts(scene, 0, 6, [0, 3], {}, quick=True)] == [0, 2.85]
 
 
 def test_the_camera_cuts_to_the_speaker_as_lines_begin():
@@ -454,8 +530,12 @@ def test_pictures_are_painted_on_cloudflare_and_the_rest_on_kaggle(tmp_path, mon
     scene = {"characters": ["tale_1"], "lines": [{"text": "x"}]}
     script = {"tale_cast": [{"id": "tale_1", "look": "an old man"}], "style": "Oil.", "style_scenery": "Oil.",
               "scenes": [{**scene, "picture": "the first"}, {**scene, "picture": "the second"}]}
+    for todo in ({"scene_01": 1, "scene_02": 2}, {"scene_02": 2}, {"scene_02": 2}):      # Cloudflare's allowance renews daily: Kaggle only after three days
+        with pytest.raises(make.PicturesWait):
+            make._paint_cast(script, todo, tmp_path, tmp_path, 1)
+    assert not kaggle and len(calls) == 5                   # what is painted is not painted again
     with pytest.raises(RuntimeError, match="stop here"):
-        make._paint_cast(script, {"scene_01": 1, "scene_02": 2}, tmp_path, tmp_path, 1)
+        make._paint_cast(script, {"scene_02": 2}, tmp_path, tmp_path, 1)
     assert (tmp_path / "pictures" / "scene_01.png").exists() and (tmp_path / "cast" / "tale_1.png").exists()
-    assert sorted(calls) == [0, 1, 1]                       # the portrait, then each scene with it
+    assert sorted(calls) == [0, 1, 1, 1, 1, 1]              # the portrait once, then each scene with it
     assert "the second" in kaggle[0] and "the first" not in kaggle[0]

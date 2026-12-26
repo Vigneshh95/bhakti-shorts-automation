@@ -23,5 +23,7 @@ jobs:
           GEMINI_API_KEY_STORIES: ${{ secrets.GEMINI_API_KEY_STORIES }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           KAGGLE_ACCESS_TOKEN: ${{ secrets.KAGGLE_ACCESS_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           ASSETS_TOKEN: ${{ secrets.ASSETS_TOKEN }}
         run: python3 ci/health.py
