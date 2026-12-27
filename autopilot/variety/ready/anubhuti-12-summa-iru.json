@@ -1,0 +1,214 @@
+{
+ "title": "முருகன் சொன்ன உபதேசம்: சும்மா இரு",
+ "description_ta": "நாம் தினமும் வீட்டில் சொல்லும் சொல், கந்தர் அநுபூதியில் ஓர் உபதேசமாக வருகிறது. சொல்லும் அடங்கிய ஆழ்ந்த மௌனத்தை அருணகிரிநாதர் பாடும் வரி இது.",
+ "description_en": "Summa iru, the words every Tamil home shouts at its children, is Murugan's own teaching of deep silence in Kandar Anubhuti 12.",
+ "hook": "சும்மா இரு!",
+ "tag": "கந்தர் அநுபூதி",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of about fifty, low, warm, close to the ear, never hurried",
+   "look": ""
+  },
+  {
+   "id": "mum",
+   "name": "Amma",
+   "voice": "Aoede",
+   "who": "a harassed mother of thirty-four in a noisy kitchen, at the end of her patience",
+   "look": "Full-length portrait of a Tamil mother of about thirty-four: tired pretty brown face, black hair in a messy bun, a small red pottu, an orange cotton sari with a dark blue border and a dark blue blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "son",
+   "name": "Paiyan",
+   "voice": "Zephyr",
+   "who": "",
+   "look": "Full-length portrait of a mischievous Tamil boy of about eight: round brown face, untidy short black hair, a red cotton shirt and khaki half trousers, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "mum",
+   "text": "டேய்! கொஞ்ச நேரம் சும்மா இரு!",
+   "tone": "shouting over the clatter of a kitchen",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "mum",
+   "text": "குக்கர் ஒரு பக்கம், நீ ஒரு பக்கம். என் தலையே வெடிக்குது!",
+   "tone": "breathless, comic despair",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "நம் வீட்டில் தினமும் கேட்கும் சொல்.",
+   "tone": "smiling, calm after the noise",
+   "gap": 0.6,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இதே சொல்லை, முருகன் ஒருவருக்குச் சொல்கிறார்.",
+   "tone": "dropping low, a door opening",
+   "gap": 1.2,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "murugan",
+   "text": "சும்மா இரு.",
+   "tone": "not playful now: very soft, slow and kind, like a hand laid on the head",
+   "gap": 1.8,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அதட்டல் இல்லை. அது உபதேசம்.",
+   "tone": "almost whispered",
+   "gap": 0.9,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வேலை செய்யாதே என்று பொருள் இல்லை. சொல் அடங்கட்டும் என்று பொருள்.",
+   "tone": "slow, simple",
+   "gap": 1.2,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கேட்ட அந்த நொடியில் என்ன நடந்தது?",
+   "tone": "a breath of wonder",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "கந்தர் அநுபூதியில் அருணகிரிநாதர் பாடுகிறார்.",
+   "tone": "quiet and clear",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "'சும்மா இரு சொல்லற' என்றலுமே அம்மா பொருள் ஒன்றும் அறிந்திலனே!",
+   "tone": "amazed and very still; 'அம்மா' is a gasp of wonder, not a call",
+   "gap": 2.8,
+   "facts": [
+    1,
+    3
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "mum"
+   ],
+   "prompt": "Morning in a busy small Tamil kitchen: {mum} turns round from the stove with a harassed face and wide eyes, one hand holding a steel ladle, the other hand on her forehead. Steam everywhere. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Morning, the hall of a small Tamil house: {son} jumps in the air laughing, beating a steel plate with a spoon like a drum; toys, a rolling steel tumbler and a fallen cushion on the floor around him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "A steaming pressure cooker on a gas stove in a small Tamil kitchen, a jet of white steam shooting up, steel vessels crowded all around it, a dripping tap. Bright busy morning light. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Deep blue dusk by a wide still lake at the foot of a dark hill in the Tamil country: not a ripple on the water, one small lamp burning on a stone at the shore, the first star mirrored in the lake. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture in deep blue dusk: {god} with calm, wise, loving eyes looks straight at the viewer, one hand raised in blessing, a faint golden light around him, everything behind him dark and still. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Dusk at the shore of a still lake: {god} sits cross-legged on a smooth rock with his eyes closed, both hands resting on his knees, his golden vel standing upright beside him, the blue peacock sitting quietly with folded tail. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 5,
+   "cast": [],
+   "prompt": "One single drop has fallen on a perfectly still dark lake: one wide ring spreads slowly over the water, golden evening light on its edge. Nothing else. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "The same busy small Tamil kitchen, now quiet: the stove is off, one thin last thread of steam in a ray of light, a steel tumbler standing still, dust floating in the sun. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "mum"
+   ],
+   "prompt": "Quiet morning light in a small Tamil house: {mum} sits on the floor by an open window with her eyes closed and her hands resting in her lap, her face at peace. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 4,
+   "cast": [],
+   "prompt": "Night: a wide sky full of stars above a dark still lake that mirrors every star, so that sky and water are one; one small golden light, the tip of a vel, stands upright on the far shore. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "hermitage_1",
+   "line": 3
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  4,
+  9
+ ],
+ "search_words": [
+  "சும்மா இரு",
+  "கந்தர் அநுபூதி",
+  "கந்தர் அநுபூதி விளக்கம்",
+  "அருணகிரிநாதர்",
+  "summa iru meaning",
+  "kandar anubhuti",
+  "murugan upadesam"
+ ]
+}

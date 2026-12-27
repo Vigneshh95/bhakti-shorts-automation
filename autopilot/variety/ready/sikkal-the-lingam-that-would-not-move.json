@@ -1,0 +1,222 @@
+{
+ "title": "சிக்கல் என்ற ஊரில் சிக்கியது வெண்ணெய்தான்",
+ "description_ta": "சிக்கல் என்ற ஊருக்கு அந்தப் பெயர் வந்த கதையும், சிங்காரவேலன் தன் தாயிடம் வேல் பெற்ற கதையும். இரண்டும் தல வரலாறு சொல்பவை.",
+ "description_en": "The legends of Sikkal: the butter lingam that stuck fast, and the Vel that Singaravelan is said to have received from his mother.",
+ "hook": "என்ன சிக்கல்?",
+ "tag": "சிக்கல் சிங்காரவேலன்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Paatti",
+   "voice": "Gacrux",
+   "who": "a sharp, cheerful old village woman of seventy, home Tamil, loves a pun and knows it; grows tender at the end",
+   "look": ""
+  },
+  {
+   "id": "sage",
+   "name": "Vasishta",
+   "voice": "Algenib",
+   "who": "not heard",
+   "look": "Full-length portrait of the sage Vasishta: a dignified old man with a long white beard, white matted hair tied in a knot on top of the head, three white ash lines on the forehead, a plain ochre cotton cloth around the waist and over one shoulder, brown rudraksha beads, bare feet. Plain pale background."
+  },
+  {
+   "id": "mother",
+   "name": "Parvati",
+   "voice": "Aoede",
+   "who": "not heard",
+   "look": "Full-length portrait of the goddess Parvati in South Indian temple painting style: a graceful radiant woman, warm green-golden skin, large kind eyes, long black hair, tall golden crown, a red silk sari with a wide gold border, a green silk blouse, gold necklaces and bangles, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "எல்லாருக்கும் சிக்கல் வரும். இங்க ஊர் பேரே சிக்கல்!",
+   "tone": "sly, enjoying her own pun",
+   "gap": 0.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அங்க என்ன சிக்குச்சு தெரியுமா? வெண்ணெய்!",
+   "tone": "teasing, then popping the word",
+   "gap": 0.5,
+   "facts": [
+    3,
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "காமதேனுவோட பால், ஒரு குளம் நிறைய நின்னுச்சாம். அதுல வெண்ணெய் திரண்டுச்சாம்.",
+   "tone": "wide-eyed storytelling",
+   "gap": 0.3,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வசிஷ்ட முனிவர் அந்த வெண்ணெயிலயே சிவலிங்கம் செஞ்சு, பூஜை பண்ணினாராம்.",
+   "tone": "respectful, slower",
+   "gap": 0.4,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பூஜை முடிஞ்சுது. லிங்கத்தை நகர்த்தப் பார்த்தார். ம்ஹூம்! சிக்கிக்கிச்சு!",
+   "tone": "calm, then effort, then a delighted cluck",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அதனாலதான் ஊர் பேரு சிக்கல்னு சொல்வாங்க.",
+   "tone": "satisfied, as if done",
+   "gap": 0.7,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆனா இன்னொரு விஷயமும் அங்கதான் நடந்துச்சாம்.",
+   "tone": "a finger raised, quieter",
+   "gap": 0.5,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சூரபத்மனை எதிர்க்கப் போகணும். சிங்காரவேலன், அம்மா முன்னாடி வந்து நிக்கிறார்.",
+   "tone": "low, tense, loving",
+   "gap": 0.7,
+   "facts": [
+    5,
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அம்மா என்ன குடுத்தாங்க?",
+   "tone": "whisper",
+   "gap": 1.0,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சிக்கல்லதான், வேல் கிடைச்சுதாம்!",
+   "tone": "slow, both meanings heard, a warm glow, final",
+   "gap": 2.5,
+   "facts": [
+    4,
+    5
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning in the Kaveri delta of Tamil Nadu: a tall South Indian stepped temple gopuram rises over bright green rice fields and coconut palms, reflected in a still pond. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one big round lump of fresh pale yellow butter lies on a green banana leaf in a simple brass bowl, shining in morning light. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Mythical time, soft dawn: a large square temple pond with stone steps, filled with pure white milk instead of water, pale yellow butter floating together in its middle; on the bank stands one gentle white cow with golden horns and a flower garland. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "sage"
+   ],
+   "prompt": "Mythical time, on the stone steps of a pond white with milk: {sage} sits cross-legged on the ground before a smooth rounded pale yellow pillar of butter as high as his chest, both his palms resting on its sides, shaping it, his face full of devotion. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 2,
+   "cast": [
+    "sage"
+   ],
+   "prompt": "Mythical time, under a tree beside a pond: {sage} stands bent forward, both palms against the side of a smooth rounded pale yellow Shiva lingam of butter that stands on the ground with a few flowers at its foot; his eyebrows are raised in astonishment because it does not move. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture, warm lamp light in a granite shrine: a smooth rounded pale yellow Shiva lingam stands firm on a round stone base, a garland of white flowers and green bilva leaves around it. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night, a dim South Indian granite temple corridor with carved pillars; far at its end another shrine doorway shines with strong golden light, a blue peacock stands in front of it. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "god",
+    "mother"
+   ],
+   "prompt": "In a golden-lit granite temple hall: {god} stands small and upright with empty hands, palms pressed together at his chest, looking up at {mother}, who stands before him and looks down at him with deep love, her arms resting at her sides. No spear anywhere. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "mother"
+   ],
+   "prompt": "Close picture in a granite temple hall: the face of {mother}, eyes full of love looking down, a gentle smile, strong golden light rising from below on her crown and cheeks. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "mother",
+    "god"
+   ],
+   "prompt": "In radiant golden light in a granite temple hall: {mother} stands holding one tall shining golden vel upright with one hand, giving it to {god}, who stands before her with one hand already on its shaft, his face bright and brave. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "hero_motif_1",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "சிக்கல் சிங்காரவேலன் கோவில்",
+  "சிக்கல் கோவில் வரலாறு",
+  "வேல் வாங்கிய கதை",
+  "முருகன் வேல்",
+  "Sikkal Singaravelan temple",
+  "Murugan Vel story Tamil",
+  "Sikkal temple history"
+ ]
+}

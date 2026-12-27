@@ -1,0 +1,197 @@
+{
+ "title": "ஒரு ஏணியால ஒரு வருஷம் பேசாத அண்ணன் தம்பி",
+ "description_ta": "யார் முதலில் பேசுவது என்று ஒரு வருடமாகக் காத்திருக்கும் அண்ணன். சண்டைக்குக் காரணமான ஏணி இப்போது எங்கே இருக்கிறது என்று குட்டி முருகன் கேட்கிறான்.",
+ "description_en": "Two village brothers have not spoken for a year over a ladder; one old photo without a word goes from one house to the other (Tamil comedy with baby Murugan).",
+ "hook": "ஒரு ஏணி சண்டை",
+ "tag": "",
+ "cast": [
+  {
+   "id": "anna",
+   "name": "Elder brother",
+   "voice": "Charon",
+   "who": "a village farmer of fifty-two, loud, proud, stubborn, with a soft heart",
+   "look": "Full-length portrait of a Tamil man of fifty-two: strong dark brown face, big black moustache with some grey, short grey hair, plain white cotton veshti, a green cotton towel on his left shoulder, plain white cotton vest, bare feet. Plain pale background."
+  },
+  {
+   "id": "thambi",
+   "name": "Younger brother",
+   "voice": "Iapetus",
+   "who": "a man of forty-six, loud and cheerful, mock-angry, very glad to be here",
+   "look": "Full-length portrait of a Tamil man of forty-six: round brown face, thin black moustache, curly black hair, plain orange cotton shirt with half sleeves, plain cream cotton veshti, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "anna",
+   "text": "நான் அண்ணன்! நான்தான் முதல்ல பேசணுமா? முடியாது!",
+   "tone": "thundering, chest out, comic pride",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "யாருகிட்ட பேச முடியாது?",
+   "tone": "small and calm after the thunder",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "anna",
+   "text": "என் தம்பிகிட்டதான். ஒரு வருஷமா பேச்சு வார்த்தையே இல்ல.",
+   "tone": "grim, almost proud of it",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அம்மாடி! அவ்வளவு பெரிய சண்டையா? எதுக்கு?",
+   "tone": "deeply impressed, expecting a great war",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "anna",
+   "text": "ஒரு ஏணிக்கு! என் ஏணியை அவன் கேட்டான்... இல்ல, அவன் ஏணியை நான்...",
+   "tone": "starts furious, gets lost, mumbles",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "சரி, அந்த ஏணி இப்ப எங்க?",
+   "tone": "practical, curious",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "anna",
+   "text": "அதுவா? அது கரையான் அரிச்சு, எப்பவோ போயிடுச்சு.",
+   "tone": "offhand, then hears how silly it is",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஏணியே இல்லையா? அப்போ நீ எப்படிக் கீழ இறங்கி வருவ?",
+   "tone": "worried for him, completely innocent",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "anna",
+   "text": "ஒரு பழைய போட்டோ இருக்கு. நானும் அவனும். ஒண்ணும் எழுதல, அப்படியே குடுத்து விட்டேன்.",
+   "tone": "quiet, all the thunder gone",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "thambi",
+   "text": "அண்ணே! அந்த போட்டோல நீ போட்டிருக்கிறது என் சட்டை! எப்ப திருப்பித் தருவ?",
+   "tone": "shouting from the gate, mock-angry, voice breaking into laughter",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "anna"
+   ],
+   "prompt": "Morning, the front yard of a Tamil village house with a tiled roof and whitewashed walls: {anna} stands with his chest out and both fists on his hips, chin high, glaring proudly at the viewer. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Morning, the raised verandah of a Tamil village house with a tiled roof and whitewashed walls: {god} sits cross-legged, looking up calmly with a small smile, both hands in his lap; his tall golden vel leans against the wooden pillar beside him, one blue peacock sits behind him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning, a village lane in Tamil Nadu: two small whitewashed houses with tiled roofs stand side by side, a low mud wall between them, both wooden front doors shut, a neem tree above. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture on the verandah of a Tamil village house with a tiled roof and whitewashed walls: {god} with very wide amazed eyes and an open mouth, both hands on his cheeks. Morning light. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "anna"
+   ],
+   "prompt": "On the verandah of a Tamil village house with a tiled roof and whitewashed walls: {anna} looks upward, confused, trying to remember, one hand scratching his grey hair, the other hand on his hip. Morning light. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "In a sunny village backyard beside a whitewashed wall: the last remains of an old wooden ladder lie on the ground, two short crumbling pieces of brown wood eaten by termites, dry earth and a few green weeds growing over them. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture on the verandah of a Tamil village house with a tiled roof and whitewashed walls: {god} tilts his head back and looks up high with worried innocent eyes, one hand shading his eyes, the other hand on his knee. Morning light. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "anna"
+   ],
+   "prompt": "Inside a Tamil village house with a tiled roof and whitewashed walls, soft light from a small window: {anna} sits on the floor beside an open old wooden trunk, holding one small old photograph in both hands, its plain pale back towards the viewer, and looks at it with a tender sad smile. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "thambi"
+   ],
+   "prompt": "Late afternoon golden light, the front yard of a Tamil village house with a tiled roof and whitewashed walls: {thambi} stands at the open wooden gate, laughing, one arm raised high in greeting, the other arm at his side. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 7,
+   "cast": [
+    "anna",
+    "thambi"
+   ],
+   "prompt": "Late afternoon golden light, the front yard of a Tamil village house with a tiled roof and whitewashed walls: {anna} on the left and {thambi} on the right stand face to face and laugh with wet eyes, {anna} with one hand on his brother's shoulder and his other arm hanging down, {thambi} with both arms at his sides. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 8
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "அண்ணன் தம்பி பாசம்",
+  "அண்ணன் தம்பி சண்டை",
+  "கிராமத்து கதை",
+  "annan thambi tamil",
+  "brothers reunion tamil",
+  "tamil village comedy",
+  "குட்டி முருகன்"
+ ]
+}

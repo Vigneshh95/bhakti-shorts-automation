@@ -1,0 +1,201 @@
+{
+ "title": "பிரம்மா பதில் சொல்ல முடியாத ஒரு கேள்வி",
+ "description_ta": "வேதத்தின் முதல் சொல்லுக்குப் பொருள் கேட்ட குழந்தை முருகனையும், நின்றுவிட்ட பிரம்மாவையும் பற்றிக் கந்தபுராணம் சொல்லும் கதை. பிரம்மாவே நினைத்துப் பார்ப்பது போலச் சொல்லியிருக்கிறோம்.",
+ "description_en": "The Kandapuranam story of the child Murugan asking Brahma the meaning of the first word of the Veda, told here as Brahma might remember it.",
+ "hook": "பொருள் என்ன?",
+ "tag": "கந்தபுராணம்",
+ "cast": [
+  {
+   "id": "brahma",
+   "name": "Brahma",
+   "voice": "Charon",
+   "who": "the ancient creator of the worlds, very old, grave and gentle, telling quietly of the hour that humbled him; never comic",
+   "look": "Full-length portrait of the god Brahma of old Indian tradition: a majestic old man with a long white beard, one face looking forward and two more bearded faces in profile at the left and right of the same head, a golden crown, a white silk veshti with a gold border, a red cloth over one shoulder, golden necklaces, bare feet. Plain pale background."
+  },
+  {
+   "id": "teller",
+   "name": "Meena",
+   "voice": "Sulafat",
+   "who": "a warm woman storyteller of about forty-five, simple and close, never hurried",
+   "look": ""
+  }
+ ],
+ "lines": [
+  {
+   "who": "brahma",
+   "text": "உலகங்களைப் படைத்தவன் நான். ஒரே ஒரு சொல்லில் நின்றுவிட்டேன்.",
+   "tone": "deep, calm, an old greatness that has learned something",
+   "gap": 0.8,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "brahma",
+   "text": "கைலாயத்தில் குழந்தை முருகனைப் பார்த்தேன். உரிய மரியாதையை நான் காட்டவில்லை.",
+   "tone": "honest, without excuses",
+   "gap": 0.5,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "brahma",
+   "text": "வேதம் சொல்லச் சொன்னார். முறைப்படி தொடங்கினேன்... ஓம்.",
+   "tone": "easy, a trace of the old pride; then a full, resonant Om",
+   "gap": 1.4,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "brahma",
+   "text": "உடனே நிறுத்தினார். அந்த முதல் சொல்லுக்கு, என்ன பொருள் என்று கேட்டார்.",
+   "tone": "slowing; the ground gives way",
+   "gap": 1.0,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "brahma",
+   "text": "எத்தனையோ முறை சொல்லியிருக்கிறேன். பொருள்... சொல்ல முடியவில்லை.",
+   "tone": "almost a whisper, naked truth",
+   "gap": 1.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "brahma",
+   "text": "என்னைக் காவலில் வைத்தார். படைக்கும் வேலையை, அவரே அமைதியாகச் செய்தார்.",
+   "tone": "quiet wonder at the child",
+   "gap": 0.8,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "brahma",
+   "text": "சிவபெருமான் கேட்டுக்கொண்டபின், என்னை விட்டார். என் கர்வம் கழுவிப் போயிருந்தது.",
+   "tone": "light, washed clean, grateful",
+   "gap": 1.1,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நாமும் தினமும் சொல்கிறோம்... ஓம்.",
+   "tone": "very soft, close to the ear; the last word long, then silence",
+   "gap": 2.7,
+   "facts": [
+    7
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "brahma"
+   ],
+   "prompt": "Close picture, soft dusk light among snow mountains: {brahma} looks at the viewer with deep calm eyes, a little sad, a little smiling, his long white beard moving in the wind. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god",
+    "brahma"
+   ],
+   "prompt": "The snowy slopes of Mount Kailasa in golden morning light: {god} sits on a flat rock with a gentle serious look, his golden vel beside him; in front, a few steps away, {brahma} walks past with his head held high, a small bundle of palm leaves in one hand, not looking at the child. Only these two people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "brahma"
+   ],
+   "prompt": "On the snowy slope of Mount Kailasa: {brahma} sits upright on a flat rock, a small bundle of palm leaves resting in his lap under one hand, his eyes closed, his lips just opening to chant. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 5,
+   "cast": [],
+   "prompt": "Wide view over endless snow mountains at dawn: rings of soft golden light spread through the sky and the mist like waves on water, as if one deep sound filled the whole world. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture on Mount Kailasa: {god} has raised one small open hand, palm forward, to say stop; his look is gentle, clear and very serious. Snow light behind him. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "brahma"
+   ],
+   "prompt": "Close picture: {brahma}, the bundle of palm leaves sinking in his hand, eyes lowered, silent, searching inside himself; snowflakes in the still air. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "brahma"
+   ],
+   "prompt": "A quiet stone chamber in a snow mountain: {brahma} sits cross-legged on the floor behind an open stone doorway, his hands resting on his knees, thoughtful and dignified; a tall golden vel stands upright outside the doorway like a guard. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 3,
+   "cast": [
+    "god"
+   ],
+   "prompt": "A green valley among snow mountains: {god} sits on the grass and holds out one small open palm, on which stands a tiny newly made blue bird; young deer and fresh flowers glow around him in golden light. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "brahma",
+    "god"
+   ],
+   "prompt": "Morning on the snowy slope of Mount Kailasa: {brahma} stands with both palms pressed together and his head bowed low before {god}, who smiles up at him warmly, his hands at his sides. Only these two people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Early morning in a simple Tamil home: one small brass oil lamp has just been lit on a clean floor, a thin thread of smoke rising straight up from it, first grey light in the window. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hermitage_1",
+   "line": 0
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 5
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  4,
+  7
+ ],
+ "search_words": [
+  "பிரணவப் பொருள் கதை",
+  "பிரம்மா முருகன் கதை",
+  "ஓம் என்பதன் பொருள்",
+  "murugan brahma om story",
+  "pranava mantra murugan",
+  "kandapuranam story tamil",
+  "கந்தபுராணம் பிரம்மா"
+ ]
+}

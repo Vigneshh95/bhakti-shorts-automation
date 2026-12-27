@@ -1,0 +1,189 @@
+{
+ "title": "அரியானா பக்கம் ஒரு பழைய காசு. அதில் வேலும் மயிலும்!",
+ "description_ta": "ஏறக்குறைய இரண்டாயிரம் ஆண்டுகளுக்கு முன், வடமேற்கு இந்தியாவில் யௌதேயர்கள் என்ற மக்கள் கார்த்திகேயனைத் தங்கள் காசில் பதித்தார்கள். கையில் ஈட்டியும் பக்கத்தில் மயிலும் கொண்ட அந்த உருவம் நமக்கும் தெரிந்ததுதான்.",
+ "description_en": "Nearly two thousand years ago the Yaudheyas of north-west India put Karttikeya, with his spear and peacock, on their coins.",
+ "hook": "யார் இது?",
+ "tag": "யௌதேயர் நாணயம்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Storyteller",
+   "voice": "Charon",
+   "who": "man, deep voice, hushed, like someone bending over a small treasure by lamp light",
+   "look": ""
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "கொஞ்சம் கிட்டே வாருங்கள். இந்தக் காசைப் பாருங்கள்.",
+   "tone": "hushed, drawing the listener close",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "தேய்ந்துபோன உலோகம். வயது, ஏறக்குறைய இரண்டாயிரம் ஆண்டு.",
+   "tone": "slow, weighing it in his palm",
+   "gap": 0.5,
+   "facts": [
+    3,
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நடுவில் ஒருவர் நிற்கிறார். கையில் ஓர் ஈட்டி.",
+   "tone": "peering, finding it bit by bit",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவர் பக்கத்தில்... ஒரு மயில்!",
+   "tone": "a held breath, then quiet delight",
+   "gap": 1.0,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பழனியில் கிடைத்ததா? திருச்செந்தூரிலா? இல்லை.",
+   "tone": "teasing the guess, then a soft no",
+   "gap": 0.5,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இன்றைய அரியானா, பஞ்சாப் பக்கம். அங்கே வாழ்ந்த யௌதேயர்கள் என்ற மக்களின் காசு இது.",
+   "tone": "opening out, far horizon in the voice",
+   "gap": 0.6,
+   "facts": [
+    1,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இன்னொரு காசைத் திருப்பினால், அதே உருவத்துக்கு ஆறு முகம்!",
+   "tone": "turning it over, wonder growing",
+   "gap": 1.0,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவர்களுக்கு அவர் கார்த்திகேயன். நமக்கு, முருகன்.",
+   "tone": "simple, respectful",
+   "gap": 0.6,
+   "facts": [
+    2,
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஊர் வேறு. பெயர் வேறு. மயில், அதே மயில்.",
+   "tone": "slow, warm, letting each short phrase land",
+   "gap": 2.6,
+   "facts": [
+    3,
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one small worn round ancient copper coin lies on a dark wooden table in the light of one brass oil lamp, so worn that only a faint raised shape can be seen. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Very close picture of the rough edge and worn brown-green surface of an ancient round copper coin, scratches and tiny pits, warm light sliding across the metal; no letters. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Very close picture of a worn ancient copper coin: a small simple raised figure of a standing man holding one upright spear in his hand, softened by age, side light; no letters. No people."
+  },
+  {
+   "line": 3,
+   "word": 2,
+   "cast": [],
+   "prompt": "Very close picture of a worn ancient copper coin: a small simple raised peacock with a long tail, softened by age, golden side light; no letters. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "A South Indian hill temple with one stepped gopuram tower at dusk, seen from far away across green fields and palm trees. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Ancient north-west India, wide golden wheat fields under a huge pale sky, a broad calm river, a small old town with mud-brick walls far away, winter morning mist. No palm trees. No people."
+  },
+  {
+   "line": 5,
+   "word": 5,
+   "cast": [],
+   "prompt": "Ancient north-west India, a coin maker's yard with mud-brick walls: one bearded craftsman in a white turban and a plain brown wool shawl sits beside a small charcoal fire, one flat round blank copper disc on the anvil stone in front of him, his hands resting on his knees. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 3,
+   "cast": [],
+   "prompt": "Very close picture of a second worn ancient copper coin: a small simple raised standing figure with six small faces, three above and three below, holding one upright spear, softened by age, golden side light; no letters. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "{god} stands in a golden wheat field under a wide pale sky, smiling, one hand holding his tall golden vel upright, one blue peacock beside him; soft winter morning light. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 2,
+   "cast": [],
+   "prompt": "One blue peacock stands on a low mud-brick wall and looks at the viewer, its long tail hanging down, golden wheat fields and a wide sunrise sky behind. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  3
+ ],
+ "search_words": [
+  "முருகன் பழைய நாணயம்",
+  "கார்த்திகேயன் நாணயம்",
+  "யௌதேயர்கள்",
+  "பழங்கால நாணயங்கள்",
+  "வட இந்தியாவில் முருகன்",
+  "Yaudheya coin Karttikeya",
+  "ancient Murugan coin",
+  "Kartikeya in north India"
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "title": "குகையில் கடைசியாக அடைக்கப்பட்டவர் பாடிய பாட்டு",
+ "description_ta": "இருட்டுக் குகையில் அடைபட்ட நக்கீரர் முருகனை நினைத்துத் திருமுருகாற்றுப்படை பாடினார் என்பது ஐதீகம். பிற்காலத்தில் சொல்லப்பட்ட கதை இது; அந்தப் பாட்டில் குகையைப் பற்றி எதுவும் இல்லை.",
+ "description_en": "Tradition says the poet Nakkeerar, the last prisoner shut in a dark cave, sang Tirumurugatruppadai there and Murugan came.",
+ "hook": "கடைசி ஆள்",
+ "tag": "திருமுருகாற்றுப்படை",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of about fifty, low and gripping",
+   "look": ""
+  },
+  {
+   "id": "captive",
+   "name": "Captive",
+   "voice": "Orus",
+   "who": "a man of thirty-five long shut in a dark cave, worn out, close to tears, not cruel",
+   "look": "Full-length portrait of a weary Tamil man of about thirty-five of ancient times: hollow brown face, tangled black hair and short beard, a torn dusty brown cotton veshti, bare chest, bare feet. Plain pale background."
+  },
+  {
+   "id": "nakkeerar",
+   "name": "Nakkeerar",
+   "voice": "Charon",
+   "who": "",
+   "look": "Full-length portrait of the ancient Tamil poet Nakkeerar: a lean dignified man of about fifty, calm deep eyes, black and grey hair tied in a knot on top, short grey beard, three white sacred ash lines on the forehead, a plain white cotton veshti, a white cloth over one shoulder, brown rudraksha beads, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "captive",
+   "text": "ஏன்? நீங்கள் ஏன் இங்கே வந்தீர்கள்?",
+   "tone": "crying out in the dark, blaming, close to tears",
+   "gap": 0.7,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இருட்டுக் குகை. உள்ளே பலர் அடைபட்டிருந்தார்கள்.",
+   "tone": "low, eyes getting used to the dark",
+   "gap": 0.5,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "captive",
+   "text": "எண்ணிக்கை நிறையட்டும் என்று பூதம் காத்திருந்தது. கடைசி ஆள்... நீங்கள்தான்!",
+   "tone": "trembling, the last words broken",
+   "gap": 1.1,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அந்தக் கடைசி ஆள், புலவர் நக்கீரர். யாத்திரை போனவரை, ஒரு பூதம் பிடித்து அடைத்ததாம்.",
+   "tone": "telling it plainly, a legend by the fire",
+   "gap": 0.6,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "எல்லோரும் அழுதார்கள். அவரைக் குறை சொன்னார்கள்.",
+   "tone": "quiet, heavy",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவர் முருகனை வேண்டினார். இருட்டிலேயே பாடத் தொடங்கினார்.",
+   "tone": "very soft, something begins",
+   "gap": 1.0,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகனிடம் போகும் வழியைக் காட்டும் பாட்டு. திருமுருகாற்றுப்படை.",
+   "tone": "warm and rising",
+   "gap": 0.8,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "captive",
+   "text": "வெளிச்சம்... அதோ, வெளிச்சம்!",
+   "tone": "disbelief turning into joy",
+   "gap": 1.0,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகன் வந்தார். யாரைக் குறை சொல்லி அழுதார்களோ, அவர் பாட்டால் எல்லோரும் வெளியே நடந்தார்கள் என்பார்கள்.",
+   "tone": "full of wonder, slowing to a quiet end",
+   "gap": 2.6,
+   "facts": [
+    3,
+    5
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "captive"
+   ],
+   "prompt": "Almost dark inside a rocky mountain cave: {captive} kneels on the stone floor, looking at the viewer with a tear-stained despairing face, both palms open in front of him. One thin line of grey light from above. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "The inside of a deep dark rocky cave: far off the entrance is closed by one gigantic round boulder, with only a hair-thin line of daylight around its edge; a few clay water pots and rough mats lie on the stone floor. No people."
+  },
+  {
+   "line": 2,
+   "word": 5,
+   "cast": [
+    "captive"
+   ],
+   "prompt": "Close picture in a dark cave: the frightened face of {captive}, one hand pointing towards the viewer, dim grey light on one side of his face. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "nakkeerar"
+   ],
+   "prompt": "Morning in ancient Tamil country, before the cave: {nakkeerar} walks alone on a rocky path below a big bare granite hill, holding one long walking staff, calm and unsuspecting. Behind him a huge dark shadow without a clear shape lies across the hillside. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "nakkeerar"
+   ],
+   "prompt": "Inside a dark rocky cave: in front {nakkeerar} stands quietly with lowered eyes, his arms at his sides; behind him in the deep shadow only a few dim outlines of sitting people with bowed heads can be guessed. Thin grey light. Only one person is clearly seen."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "nakkeerar"
+   ],
+   "prompt": "Inside the dark cave: {nakkeerar} sits cross-legged on the stone floor with closed eyes and palms pressed together at his chest, his lips open in song; the smallest warm glow lies on his face. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "A lonely stone path in the ancient Tamil hills winding up through dark forest towards a far hilltop where one warm golden light shines, moonlit clouds around it; a blue peacock stands on the path as if to show the way. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Seen from inside the dark cave: the gigantic boulder at the entrance has rolled aside, and brilliant golden light bursts in through the opening over the wet rock walls and floating dust. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "god",
+    "nakkeerar"
+   ],
+   "prompt": "In the bright opening of a rocky cave, golden light all around: {god} stands on the rock smiling, his tall golden vel in one hand, the other hand raised in blessing; {nakkeerar} kneels before him with palms pressed together, looking up with wet eyes. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 6,
+   "cast": [
+    "captive"
+   ],
+   "prompt": "Morning light outside a big granite hill in ancient Tamil country: {captive} steps out of the dark mouth of a cave, his face lifted to the sun with closed eyes, both arms hanging loose, a wide amazed smile; green fields far below. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 5
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  2
+ ],
+ "search_words": [
+  "நக்கீரர் கதை",
+  "திருமுருகாற்றுப்படை வரலாறு",
+  "நக்கீரர் குகை",
+  "nakkeerar story",
+  "thirumurugatrupadai history",
+  "murugan story tamil",
+  "முருகன் கதைகள்"
+ ]
+}

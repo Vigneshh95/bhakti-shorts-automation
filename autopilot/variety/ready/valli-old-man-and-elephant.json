@@ -1,0 +1,224 @@
+{
+ "title": "யானைக்குப் பயந்து ஓடிய வள்ளி யாரிடம் நின்றாள்?",
+ "description_ta": "பசி என்று வந்த முதியவர், தேனும் தினைமாவும் கொடுத்த வள்ளி, காட்டிலிருந்து வந்த ஒரு யானை; வள்ளி திருமணக் கதையின் இனிய விளையாட்டு இது. முடிவில் தந்தை நம்பிராஜனே வள்ளியை முருகனுக்குக் கொடுக்கிறார்.",
+ "description_en": "Valli runs from a wild elephant to the old holy man she had just fed, and neither the elephant nor the old man is who he seems.",
+ "hook": "ஐயோ, யானை!",
+ "tag": "வள்ளி திருமணம்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of about fifty, low, warm, close to the ear, never hurried",
+   "look": ""
+  },
+  {
+   "id": "valli",
+   "name": "Valli",
+   "voice": "Autonoe",
+   "who": "a brave, kind, quick young woman of the hills",
+   "look": "Full-length portrait of Valli, a graceful young woman of the ancient Tamil hills: warm brown face, large dark eyes, long black hair with wild red and white flowers, a leaf-green cotton cloth wrapped as a full-length sari with a red blouse, red and white bead necklaces, bare feet. Plain pale background."
+  },
+  {
+   "id": "elder",
+   "name": "Muthiyavar",
+   "voice": "Algenib",
+   "who": "an old wandering holy man, frail, sweet, with a secret joke behind every word",
+   "look": "Full-length portrait of a thin old wandering holy man of ancient Tamil country: long white beard, white hair tied on top, twinkling dark eyes, three white sacred ash lines on the forehead, a plain ochre cotton veshti and an ochre cloth over one shoulder, brown rudraksha beads, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "valli",
+   "text": "ஐயோ, யானை! ஐயா, காப்பாற்றுங்கள்!",
+   "tone": "breathless, running, real fright",
+   "gap": 0.6,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வள்ளி ஓடி வந்து நின்றது, ஒரு முதியவர் பக்கத்தில். சற்று முன்புதான் அவரைப் பார்த்தாள்.",
+   "tone": "a quick smile, then turning back in time",
+   "gap": 0.6,
+   "facts": [
+    3,
+    5
+   ]
+  },
+  {
+   "who": "elder",
+   "text": "பசிக்கிறது.",
+   "tone": "frail, pitiful, a shade too pitiful",
+   "gap": 0.3,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "தேன் கலந்த தினைமாவு கொடுத்தாள்.",
+   "tone": "warm",
+   "gap": 0.4,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "elder",
+   "text": "தாகமாக இருக்கிறது.",
+   "tone": "the same trick again, sweetly",
+   "gap": 0.3,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சுனைக்கு அழைத்துப் போனாள். திரும்பும்போதுதான், அந்த யானை!",
+   "tone": "light, then quick",
+   "gap": 0.9,
+   "facts": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அது காட்டு யானையே இல்லை. தம்பி மனதில் நினைத்தார். அண்ணன் விநாயகர் வந்துவிட்டார்!",
+   "tone": "letting the secret out, delighted",
+   "gap": 1.1,
+   "facts": [
+    4,
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அப்படியானால், அந்த முதியவர்?",
+   "tone": "slow, smiling",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "வள்ளி எப்போதும் வேண்டிய முருகன்தான், அவள் முன் நின்றார் என்பார்கள்.",
+   "tone": "hushed wonder",
+   "gap": 1.0,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மலைமக்கள் முன்னால், தந்தையே வள்ளியை முருகனுக்கு மணமுடித்துக் கொடுத்தார்.",
+   "tone": "full, happy, a wedding in the voice",
+   "gap": 2.5,
+   "facts": [
+    7
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "valli"
+   ],
+   "prompt": "A green forest edge in the ancient Tamil hills: {valli} runs towards the viewer, looking back over her shoulder with wide frightened eyes, her hair flying; far behind her among the dark trees the big grey shape of an elephant. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "elder"
+   ],
+   "prompt": "Beside a green millet field in the ancient Tamil hills: {elder} stands leaning on his wooden stick with both hands, quite calm, a small secret smile in his white beard, looking at the viewer. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 7,
+   "cast": [],
+   "prompt": "A slope of ripe green-gold millet in the ancient Tamil hills with a high wooden watch platform under a small leaf roof, parrots flying over the field, morning mist. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "valli",
+    "elder"
+   ],
+   "prompt": "At the edge of a millet field: on the left {valli} stands and holds out one small cup made of a green leaf in both hands; on the right, a step away, {elder} leans on his stick with one hand and rubs his empty stomach with the other. Only these two people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "elder"
+   ],
+   "prompt": "Close picture: {elder} with a pitiful thirsty face, one hand at his throat, his eyes twinkling. Millet stalks behind him. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "A clear small spring between mossy rocks in a shady hill forest, sunlight dancing on the water, an empty green leaf cup lying on the stone at its edge. No people."
+  },
+  {
+   "line": 5,
+   "word": 3,
+   "cast": [],
+   "prompt": "A huge grey elephant steps out from between dark forest trees, ears spread wide, trunk lifted, dust and leaves in the air, sunlight behind it. No people."
+  },
+  {
+   "line": 6,
+   "word": 7,
+   "cast": [],
+   "prompt": "Close picture: a big gentle grey elephant in golden forest light, its small wise eye full of mischief, a red hibiscus flower on its forehead, its trunk curled in a friendly way. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "valli"
+   ],
+   "prompt": "Golden light in a forest clearing by a millet field: {valli} stands with both palms pressed together at her chest, her face lifted and lit, tears of joy in her eyes, looking at a brilliant light outside the picture; the old wooden stick lies forgotten on the grass. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening in an ancient Tamil hill village decorated with mango leaves and flower strings: under a leaf-thatched wedding canopy a tall golden vel stands upright, two fresh garlands of red and white flowers hanging on it together, a blue peacock beside it, many small lamps. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "childhood_1",
+   "line": 2
+  },
+  {
+   "track": "miracle_1",
+   "line": 8
+  }
+ ],
+ "ambience": "forest_day",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "வள்ளி திருமணம் கதை",
+  "முருகன் வள்ளி கதை",
+  "விநாயகர் யானை வள்ளி",
+  "valli murugan love story tamil",
+  "valli thirumanam",
+  "murugan old man story",
+  "முருகன் கதைகள்"
+ ]
+}

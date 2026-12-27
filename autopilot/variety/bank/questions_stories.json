@@ -1,0 +1,4319 @@
+[
+ {
+  "id": "six-faces-six-jobs",
+  "kind": "question",
+  "subject_ta": "ஆறுமுகம்",
+  "subject_en": "What the six faces of Murugan do",
+  "hook": "Everyone knows Murugan has six faces, but the oldest poem about him says each face is busy with its own work.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Tirumurugatruppadai, the ancient Tamil guide-poem to Murugan, does not only count his six faces; it says what each one does.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "One face shines out so that a world wrapped in darkness may be lit.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "One face turns to those who praise him in love, and gladly gives them what they ask.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "One watches over worship done by the right rule, and one makes clear the deep meanings that seekers cannot reach.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "One is set on battle against those who do harm.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "And the last face simply smiles, in the company of Valli, the girl of the hill people.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0067.html",
+    "title": "Tirumurugatruppadai, Tamil text, Project Madurai",
+    "evidence": "காதலின் உவந்து வரங்கொடுத் தன்றே"
+   },
+   {
+    "n": 2,
+    "url": "https://www.tiruchendur.org/tirumurukarrupatai.htm",
+    "title": "Tirumurugatruppadai, English translation (1937), Tiruchendur site",
+    "evidence": "one dwelleth smiling with slender-waisted Vedda maid"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Valli": "வள்ளி",
+   "Tirumurugatruppadai": "திருமுருகாற்றுப்படை",
+   "Nakkeerar": "நக்கீரர்"
+  },
+  "careful": [
+   "Say 'the poem says'. Kandapuranam gives a different account of the six faces: six forms of the child joined into one.",
+   "Do not match each face to a particular temple; that is a later scheme.",
+   "Scholars differ on the poem's date; say 'very old', not a year."
+  ],
+  "show": "Six-faced, twelve-armed Murugan seated on a peacock, all six faces calm and young, sacred ash on each brow; one face turned with a smile to Valli in simple hill dress with flowers.",
+  "confidence": "high"
+ },
+ {
+  "id": "rooster-flag-who-was-it",
+  "kind": "question",
+  "subject_ta": "சேவற்கொடி",
+  "subject_en": "Who the rooster on the flag was before Surapadman",
+  "hook": "The rooster on Murugan's flag is said to be half of Surapadman, yet a rooster was already with Murugan before that battle ended.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "In Kandapuranam, when Murugan gets ready for the war, the gods ask Agni, the god of fire, to be his banner.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Agni takes the shape of a rooster and rises on the flag of Murugan's chariot.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "A much older Tamil poem, the fifth song of Paripadal, also says that the fire god gave Murugan a rooster out of his own body.",
+    "type": "text",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "n": 4,
+    "text": "At the end of the war Surapadman is split by the vel and rises as a rooster and a peacock.",
+    "type": "text",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Murugan takes that rooster as his flag, and tells Agni he may go back to his own form.",
+    "type": "text",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "n": 6,
+    "text": "So the poems know two roosters: first a god who came to serve, then an enemy who was changed by grace.",
+    "type": "text",
+    "sources": [
+     1,
+     4
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0293_03.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (war canto)",
+    "evidence": "வாவு குக்குட மாண்கொடி யாகியே"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0087.html",
+    "title": "Paripadal, song 5, Project Madurai",
+    "evidence": "செல்வ வாரணம் கொடுத்தோன்"
+   },
+   {
+    "n": 3,
+    "url": "https://murugan.org/research/kalidos.htm",
+    "title": "Raju Kalidos, Iconography of Murugan",
+    "evidence": "Agni offered the Lord a rooster, Indra a peacock"
+   },
+   {
+    "n": 4,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0293_03.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (fall of Surapadman)",
+    "evidence": "சேவலும் மயிலு மாகிச் சினங்கொடு"
+   }
+  ],
+  "names_ta": {
+   "Agni": "அக்கினி",
+   "Murugan": "முருகன்",
+   "Surapadman": "சூரபத்மன்",
+   "Kandapuranam": "கந்தபுராணம்",
+   "Paripadal": "பரிபாடல்"
+  },
+  "careful": [
+   "Paripadal says Agni GAVE a rooster; Kandapuranam says Agni BECAME the rooster on the flag. Keep the two apart.",
+   "No gore when Surapadman is split.",
+   "This is sacred story, not history."
+  ],
+  "show": "A tall red banner with a proud golden-red rooster on it above a chariot; behind it the faint glow of Agni's flames; Murugan young, crowned, holding the vel.",
+  "confidence": "high"
+ },
+ {
+  "id": "two-peacocks",
+  "kind": "question",
+  "subject_ta": "மயில் வாகனம்",
+  "subject_en": "The peacock that carried Murugan before Surapadman",
+  "hook": "If the peacock is Surapadman, then who carried Murugan into the battle with him?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "In Kandapuranam the peacock that carries Murugan during the last battle is Indra, the king of the gods.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Indra took the shape of a great peacock and bore Murugan on his back.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Paripadal, a far older poem, says Indra gave Murugan a peacock out of his own body.",
+    "type": "text",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "n": 4,
+    "text": "After the battle Surapadman himself stands there as a peacock, his anger gone.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Murugan asks that new peacock to carry him from now on, and lets Indra return to his own form.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "So the one who had fought him became the one who carries him.",
+    "type": "text",
+    "sources": [
+     1,
+     4
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0293_03.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (war canto)",
+    "evidence": "சுந்தர நெடுங்கட் பீலித் தோகைமா மயிலாய்த் தோன்றி"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0087.html",
+    "title": "Paripadal, song 5, Project Madurai",
+    "evidence": "திகழ் பொறிப் பீலி அணி மயில் கொடுத்தோன்"
+   },
+   {
+    "n": 3,
+    "url": "https://murugan.org/research/agneswaran-kunrutoradal.htm",
+    "title": "Agneswaran, Bala Murukan in Kunrutoradal Temples",
+    "evidence": "the first was when Indra gifted one to Murukan"
+   },
+   {
+    "n": 4,
+    "url": "https://en.wikipedia.org/wiki/Vel",
+    "title": "Vel, Wikipedia",
+    "evidence": "the peacock became his vahana or mount"
+   }
+  ],
+  "names_ta": {
+   "Indra": "இந்திரன்",
+   "Murugan": "முருகன்",
+   "Surapadman": "சூரபத்மன்",
+   "Paripadal": "பரிபாடல்",
+   "Kandapuranam": "கந்தபுராணம்"
+  },
+  "careful": [
+   "Paripadal: Indra gives a peacock. Kandapuranam: Indra becomes the peacock. Do not mix them.",
+   "Do not explain peacock colours or omens.",
+   "No gore."
+  ],
+  "show": "A large, noble blue-green peacock with full train carrying the young crowned Murugan with the vel; a second scene of a peacock bowing its neck at his feet.",
+  "confidence": "high"
+ },
+ {
+  "id": "who-gave-the-vel",
+  "kind": "question",
+  "subject_ta": "வேல் கொடுத்தவர் யார்",
+  "subject_en": "Who gave Murugan the vel",
+  "hook": "Ask in a temple who gave Murugan the vel and you will hear 'his mother'; open Kandapuranam and it is his father's hand.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "In temple tradition the goddess Parvati gives the vel to her son before he goes to face Surapadman.",
+    "type": "legend",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "n": 2,
+    "text": "At Sikkal, near Nagapattinam, this is acted out every year: Murugan receives the vel from his mother the day before Soorasamharam.",
+    "type": "custom",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Kandapuranam tells it another way: Shiva makes ready the weapons and then places the vel in his son's hand.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "In that same scene both Shiva and Uma bless him and send him on his way.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Both tellings are loved, and in both the vel comes to him with his parents' blessing.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0241.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (birth canto)",
+    "evidence": "நல்கியே மதலைகைக் கொடுத்தான்"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Vel",
+    "title": "Vel, Wikipedia",
+    "evidence": "the goddess Parvati presented the Vel to her son"
+   },
+   {
+    "n": 3,
+    "url": "https://murugan.org/temples/sikkal.htm",
+    "title": "Sikkal Singaravelavar temple, murugan.org",
+    "evidence": "the Lord received the Vel at Sikkal"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Parvati": "பார்வதி",
+   "Uma": "உமாதேவி",
+   "Shiva": "சிவபெருமான்",
+   "Sikkal": "சிக்கல்",
+   "Surapadman": "சூரபத்மன்",
+   "Nagapattinam": "நாகப்பட்டினம்"
+  },
+  "careful": [
+   "Never say one version is wrong. Give both with their source.",
+   "Do not claim as fact that the image sweats; it is what devotees hold."
+  ],
+  "show": "Parvati in green silk placing a tall golden vel in the hands of young Murugan who bows; Shiva seated beside with matted hair, crescent moon and sacred ash; soft Kailasa light.",
+  "confidence": "high"
+ },
+ {
+  "id": "why-the-name-kandhan",
+  "kind": "question",
+  "subject_ta": "கந்தன்",
+  "subject_en": "Why he is called Kandhan",
+  "hook": "The name Kandhan hides a mother's embrace.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "In Kandapuranam the child first plays on the Saravanam pond as six separate boys.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Shiva and Uma come to the pond, and Uma gets down and hurries towards them full of love.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "She gathers all six in her two arms at once and holds them close.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "In that embrace the six become one child with six faces and twelve arms.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The poet says this is when the son of Gauri got the name Kandhan, the one in whom the many came together as one.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0241.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (Saravanam canto, verses 1034-1035)",
+    "evidence": "கந்தன் என்றுபேர் பெற்றனன் கவுரிதன் குமரன்"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Vaikasi_Visakam",
+    "title": "Vaikasi Visakam, Wikipedia",
+    "evidence": "they were later fused into one by Parvati"
+   }
+  ],
+  "names_ta": {
+   "Kandhan": "கந்தன்",
+   "Uma": "உமாதேவி",
+   "Gauri": "கௌரி",
+   "Shiva": "சிவபெருமான்",
+   "Saravanam": "சரவணப் பொய்கை",
+   "Kandapuranam": "கந்தபுராணம்"
+  },
+  "careful": [
+   "Say 'Kandapuranam explains the name this way'. Sanskrit scholars derive Skanda from other roots.",
+   "Do not give the older Sanskrit birth details."
+  ],
+  "show": "A lotus pond ringed with tall reeds at dawn; Parvati kneeling with open arms gathering six smiling little boys; the next moment one child with six faces in her lap.",
+  "confidence": "high"
+ },
+ {
+  "id": "six-mothers-krittika-day",
+  "kind": "question",
+  "subject_ta": "கார்த்திகை",
+  "subject_en": "Why the Krittika star day belongs to Murugan",
+  "hook": "Six women nursed a child who was not theirs, and were given a whole day of the month in return.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The six Krittika women found the six babies on Saravanam pond and nursed them.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "When Shiva and Uma came for the child, Shiva did not forget the women who had fed him.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "He told them that the boy would be called their son; that is why he bears the name Karthikeyan.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "He also said that those who worship Murugan on their day, the day of the Krittika star, would receive his grace.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "People say these six mothers now shine in the sky as the little cluster of stars called Krittika, the Pleiades.",
+    "type": "legend",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Tamil homes and Murugan temples still keep Krittika day every month.",
+    "type": "custom",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0241.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (Saravanam canto, verse 1044)",
+    "evidence": "மைந்தன்எனும் பெயராகுக மகிழ்வால்எவ ரேனும்"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Krittika",
+    "title": "Krittika, Wikipedia",
+    "evidence": "The six Krittikas who raised the Hindu God Kartikeya"
+   },
+   {
+    "n": 3,
+    "url": "https://en.wikipedia.org/wiki/Karthika_Deepam",
+    "title": "Karthika Deepam, Wikipedia",
+    "evidence": "become eternal stars in the sky as a part of the Pleiades"
+   },
+   {
+    "n": 4,
+    "url": "https://murugan.org/temples/kumarakottam.htm",
+    "title": "Kumarakottam, Kanchipuram, murugan.org",
+    "evidence": "every Krittikai is very auspicious to pray in this temple"
+   }
+  ],
+  "names_ta": {
+   "Krittika women": "கார்த்திகைப் பெண்கள்",
+   "Karthikeyan": "கார்த்திகேயன்",
+   "Shiva": "சிவபெருமான்",
+   "Uma": "உமாதேவி",
+   "Saravanam": "சரவணப் பொய்கை"
+  },
+  "careful": [
+   "Do not promise wishes, wealth or a cure for keeping the day.",
+   "The change into stars comes from story, not from astronomy."
+  ],
+  "show": "Six graceful women in simple bright saris seated among lotuses, each holding a baby boy; above, six close stars in a deep blue sky.",
+  "confidence": "high"
+ },
+ {
+  "id": "sashti-six-days",
+  "kind": "question",
+  "subject_ta": "கந்த சஷ்டி",
+  "subject_en": "Why Kanda Sashti is kept for six days",
+  "hook": "The six-day fast is older than any of us, and in Kandapuranam the first ones to keep it are gods and sages.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Sashti means the sixth: the sixth day of the growing moon.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Kandapuranam tells of a vow kept for six days from the first day of the bright half of the month of Aippasi.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "In that story it is the gods and the sages who fast and worship Murugan through those days, so that they may stand again in their rightful places.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Devotees today keep the same six days with fasting and with songs like Kanda Sashti Kavasam.",
+    "type": "custom",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "On the sixth day, Soorasamharam is acted out before the temples, most famously on the shore at Tiruchendur.",
+    "type": "custom",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "The festival closes with joy, with the divine wedding on the next day.",
+    "type": "custom",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0318_02.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (canto on the vows of Kandan)",
+    "evidence": "முற்பக லாதி யாக மூவிரு வைகல் நோற்றார்"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Kanda_Shasti_Kavasam",
+    "title": "Kanda Shasti Kavasam, Wikipedia",
+    "evidence": "The devas praised Kartikeya and prayed to him for six days"
+   },
+   {
+    "n": 3,
+    "url": "https://en.wikipedia.org/wiki/Tiruchendur_Murugan_Temple",
+    "title": "Tiruchendur Murugan Temple, Wikipedia",
+    "evidence": "A reenactment of Surasamharam"
+   },
+   {
+    "n": 4,
+    "url": "https://murugan.org/kanda.sashti.puja.htm",
+    "title": "Kanda Sashti puja, murugan.org",
+    "evidence": "Soora Samharam (Day 6)"
+   }
+  ],
+  "names_ta": {
+   "Kanda Sashti": "கந்த சஷ்டி",
+   "Aippasi": "ஐப்பசி",
+   "Soorasamharam": "சூரசம்ஹாரம்",
+   "Tiruchendur": "திருச்செந்தூர்",
+   "Kanda Sashti Kavasam": "கந்த சஷ்டி கவசம்"
+  },
+  "careful": [
+   "Tellings differ on how many days the battle took; do not state a length for it.",
+   "No promise of children, health or wealth from the fast.",
+   "No advice on how strictly to fast."
+  ],
+  "show": "Families in plain cotton with sacred ash sitting before a lamp-lit Murugan shrine, singing from small books; the sea and temple tower of Tiruchendur in the evening.",
+  "confidence": "high"
+ },
+ {
+  "id": "which-day-friday",
+  "kind": "question",
+  "subject_ta": "முருகன் விரதம்",
+  "subject_en": "The three vows Kandapuranam names for Murugan",
+  "hook": "Most people think of Tuesday, but the three vows named in Kandapuranam are Friday, Krittika and Sashti.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Kandapuranam has a whole canto on the vows kept for Murugan.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The first it names is the Friday vow, kept in the story by King Bhagiratha.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The second is the Krittika star vow, kept by the sage Narada.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The third is the six-day Sashti vow in the month of Aippasi.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Writers on Murugan worship still list the same three: the bright Sashti, the Krittika star and Fridays.",
+    "type": "custom",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Tuesday is also dear to his devotees today, and temples such as Kumarakottam in Kanchipuram keep it as special.",
+    "type": "custom",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0318_02.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (canto on the vows of Kandan)",
+    "evidence": "கந்த விரதப் படலம்"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/research/kannan2009.htm",
+    "title": "P. R. Kannan, Skanda in the Northern and Southern Recensions",
+    "evidence": "Krittika star and Fridays"
+   },
+   {
+    "n": 3,
+    "url": "https://murugan.org/temples/kumarakottam.htm",
+    "title": "Kumarakottam, Kanchipuram, murugan.org",
+    "evidence": "Every Tuesday and every Krittikai is very auspicious to pray"
+   }
+  ],
+  "names_ta": {
+   "Bhagiratha": "பகீரதன்",
+   "Narada": "நாரதர்",
+   "Kandapuranam": "கந்தபுராணம்",
+   "Krittika": "கார்த்திகை",
+   "Sashti": "சஷ்டி",
+   "Kumarakottam": "குமரகோட்டம்",
+   "Kanchipuram": "காஞ்சிபுரம்"
+  },
+  "careful": [
+   "Do not call Tuesday wrong; it is a living custom.",
+   "Do not promise results from any vow.",
+   "No planet or astrology talk."
+  ],
+  "show": "A quiet home prayer corner on a Friday evening: Murugan picture with fresh flowers, brass lamp, sacred ash; an elder and a child with folded hands.",
+  "confidence": "high"
+ },
+ {
+  "id": "tirumurugatruppadai-what",
+  "kind": "question",
+  "subject_ta": "திருமுருகாற்றுப்படை",
+  "subject_en": "What kind of poem Tirumurugatruppadai is",
+  "hook": "In old Tamil, a poet who had been given gifts would show a poorer poet the road to the giver; one poet used that same form to show the road to a god.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "An 'arruppadai' is an old kind of Tamil poem in which one person guides another to a generous king.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "In Tirumurugatruppadai the one being guided is a devotee, and the giver at the end of the road is Murugan.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The poem, by Nakkeerar, is 317 lines long and stands first among the Ten Idylls of Sangam literature.",
+    "type": "history",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "n": 4,
+    "text": "It walks through his homes one by one: Tirupparankundram, Alaivai by the sea, Avinankudi, Erakam, the hills, and Pazhamudircholai.",
+    "type": "text",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Shaivites also placed it in the eleventh Tirumurai, so it is at once a classic and a prayer.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "At the end the seeker is told how the god himself will come and speak kindly to him.",
+    "type": "text",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://murugan.org/research/jeya_arunagirinathan.htm?amp=1",
+    "title": "Tirumurugatruppadai as a protective hymn, murugan.org",
+    "evidence": "one would advise the other to visit a certain king"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Tirumurukāṟṟuppaṭai",
+    "title": "Tirumurukarruppatai, Wikipedia",
+    "evidence": "not only a part of the Sangam literature"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0067.html",
+    "title": "Tirumurugatruppadai, Tamil text, Project Madurai",
+    "evidence": "பலர்புகழ் நன்மொழிப் புலவர் ஏறே"
+   }
+  ],
+  "names_ta": {
+   "Nakkeerar": "நக்கீரர்",
+   "Tirumurugatruppadai": "திருமுருகாற்றுப்படை",
+   "Murugan": "முருகன்",
+   "Tirupparankundram": "திருப்பரங்குன்றம்",
+   "Alaivai": "திருச்சீரலைவாய்",
+   "Avinankudi": "திருவாவினன்குடி",
+   "Erakam": "திருவேரகம்",
+   "Pazhamudircholai": "பழமுதிர்சோலை",
+   "Ten Idylls": "பத்துப்பாட்டு",
+   "Tirumurai": "திருமுறை"
+  },
+  "careful": [
+   "Scholars do not agree on the date; say 'very old'. ",
+   "Whether this Nakkeerar is the same as the Sangam poet of that name is debated.",
+   "The poem also describes old hill rites; leave those out."
+  ],
+  "show": "An old Tamil poet with palm-leaf book, plain cloth and sacred ash, pointing a younger seeker down a forest road towards a hill shrine with a rooster flag.",
+  "confidence": "high"
+ },
+ {
+  "id": "fifth-home-every-hill",
+  "kind": "question",
+  "subject_ta": "குன்றுதோறாடல்",
+  "subject_en": "The home of Murugan that is not one place",
+  "hook": "Of the six homes in the ancient poem, the fifth is not a temple you can find on a map.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Tirumurugatruppadai names the places where Murugan lives.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The fifth heading is Kunruthoradal, which means dancing or playing on every hill.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "So the poem does not tie that home to one town: wherever there is a hill, it is his playground.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "In later times Tiruttani came to be counted as the fifth of the six abodes.",
+    "type": "custom",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The poem goes even further: he is present wherever those who love him praise him.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "By that line, the place where someone sings to him tonight is also his home.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0067.html",
+    "title": "Tirumurugatruppadai, Tamil text, Project Madurai",
+    "evidence": "ஆர்வலர் ஏத்த மேவரும் நிலையினும்"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Six_Abodes_of_Murugan",
+    "title": "Six Abodes of Murugan, Wikipedia",
+    "evidence": "These are Thiruparankundram, Tiruchendur, Palani, Swamimalai, Tiruttani, and Pazhamudircholai"
+   }
+  ],
+  "names_ta": {
+   "Kunruthoradal": "குன்றுதோறாடல்",
+   "Tiruttani": "திருத்தணி",
+   "Tirumurugatruppadai": "திருமுருகாற்றுப்படை",
+   "Murugan": "முருகன்"
+  },
+  "careful": [
+   "Do not say Tiruttani is not a true abode. Say it came to be honoured as the fifth.",
+   "Leave out the old rites the poem describes on the hills."
+  ],
+  "show": "A line of green Tamil hills at sunrise, a small lamp-lit shrine on each, and the light figure of young Murugan with the vel and peacock above them.",
+  "confidence": "high"
+ },
+ {
+  "id": "kadamban",
+  "kind": "question",
+  "subject_ta": "கடம்பன்",
+  "subject_en": "Why he is called Kadamban",
+  "hook": "One of Murugan's old names is really the name of a flower.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The kadambu is a tree with round, sweet-smelling blossoms.",
+    "type": "text",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 2,
+    "text": "At the very start of Tirumurugatruppadai, Murugan wears a garland of kadambu flowers rolling on his chest.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The same poem says he lives in the freshly flowering kadambu tree.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Another old song, in Paripadal, also ends by calling him the one with the rich kadambu garland.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The tree is still held sacred to him; at Kataragama in Sri Lanka one stands near Valli's shrine.",
+    "type": "custom",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0067.html",
+    "title": "Tirumurugatruppadai, Tamil text, Project Madurai",
+    "evidence": "புதுப்பூங் கடம்பும்"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0087.html",
+    "title": "Paripadal, song 5, Project Madurai",
+    "evidence": "உருள் இணர்க் கடம்பின் ஒலி தாரோயே"
+   },
+   {
+    "n": 3,
+    "url": "https://en.wikipedia.org/wiki/Kataragama_temple",
+    "title": "Kataragama temple, Wikipedia",
+    "evidence": "a Kadamba tree that is sacred to Murugan"
+   }
+  ],
+  "names_ta": {
+   "Kadamban": "கடம்பன்",
+   "Kadambu": "கடம்பு",
+   "Murugan": "முருகன்",
+   "Kataragama": "கதிர்காமம்",
+   "Valli": "வள்ளி",
+   "Paripadal": "பரிபாடல்"
+  },
+  "careful": [
+   "Do not claim the Kadamba kings take their name from him.",
+   "No medicine claims for the tree."
+  ],
+  "show": "Young Murugan with a thick garland of round golden-orange kadambu balls on his chest, standing under a flowering kadambu tree with a peacock.",
+  "confidence": "high"
+ },
+ {
+  "id": "hill-god-seyon",
+  "kind": "question",
+  "subject_ta": "சேயோன்",
+  "subject_en": "Why the hills belong to Murugan",
+  "hook": "The oldest Tamil grammar shares out the land among the gods, and gives the hills to one of them.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Tolkappiyam, the oldest Tamil grammar we have, sorts the land for poetry into kinds such as hill, forest, field and shore.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "It says the world of dark, cloud-covered hills is where Seyon dwells.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Seyon, the red or ruddy one, is an old name of Murugan.",
+    "type": "history",
+    "sources": [
+     2,
+     4
+    ]
+   },
+   {
+    "n": 4,
+    "text": "This hill land is called Kurinji, after a hill flower.",
+    "type": "history",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The purple-blue Kurinji that covers the Western Ghats flowers together only once in twelve years.",
+    "type": "reported",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Nakkeerar too calls him the lord of Kurinji.",
+    "type": "text",
+    "sources": [
+     5
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0100.html",
+    "title": "Tolkappiyam, Project Madurai",
+    "evidence": "சேயோன் மேய மை வரை உலகமும்"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikipedia.org/wiki/குறிஞ்சி_(திணை)",
+    "title": "Kurinji thinai, Tamil Wikipedia",
+    "evidence": "குறிஞ்சி நிலத்திற்கு சேயோன் தெய்வமாக"
+   },
+   {
+    "n": 3,
+    "url": "https://en.wikipedia.org/wiki/Strobilanthes_kunthiana",
+    "title": "Strobilanthes kunthiana, Wikipedia",
+    "evidence": "purplish blue flower"
+   },
+   {
+    "n": 4,
+    "url": "https://en.wikipedia.org/wiki/Murugan_Temple,_Saluvankuppam",
+    "title": "Murugan Temple, Saluvankuppam, Wikipedia",
+    "evidence": "Tamil deity Murugan (also known as Seyyon)"
+   },
+   {
+    "n": 5,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0067.html",
+    "title": "Tirumurugatruppadai, Tamil text, Project Madurai",
+    "evidence": "குறிஞ்சிக் கிழவ"
+   }
+  ],
+  "names_ta": {
+   "Seyon": "சேயோன்",
+   "Murugan": "முருகன்",
+   "Tolkappiyam": "தொல்காப்பியம்",
+   "Kurinji": "குறிஞ்சி",
+   "Nakkeerar": "நக்கீரர்",
+   "Western Ghats": "மேற்குத் தொடர்ச்சி மலை"
+  },
+  "careful": [
+   "Do not give an exact date for Tolkappiyam.",
+   "The land kinds are a poetic order, not a map of tribes or castes."
+  ],
+  "show": "Misty blue hills covered in purple-blue kurinji flowers; a ruddy, glowing young Murugan with the vel on a rock; a waterfall and millet field below.",
+  "confidence": "high"
+ },
+ {
+  "id": "hill-god-by-the-sea",
+  "kind": "question",
+  "subject_ta": "திருச்செந்தூர்",
+  "subject_en": "Why the god of the hills lives by the sea at Tiruchendur",
+  "hook": "The god of the hills has a great home where waves reach almost to the wall.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Murugan's shrines are mostly on hills and among forests.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Tiruchendur is different: its temple stands on the seashore, by the Gulf of Mannar.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Tradition says this is because Surapadman's stronghold lay out in the ocean, and Murugan camped here with his army.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "After the victory he worshipped Shiva at this same place.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Nakkeerar's old poem already counts it among his homes, calling it Alaivai, the place of the waves.",
+    "type": "text",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "A few steps from the salt sea is a small spring of fresh water, the Nazhi Kinaru; devotees say it rose where he planted his vel.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://murugan.org/temples/tiruchendur.htm",
+    "title": "Tiruchendur, murugan.org",
+    "evidence": "remarkable spring of fresh crystal water"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Tiruchendur",
+    "title": "Tiruchendur, Wikipedia",
+    "evidence": "The temple, which is built near the seashore"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0067.html",
+    "title": "Tirumurugatruppadai, Tamil text, Project Madurai",
+    "evidence": "திருச்சீர் அலைவாய்"
+   }
+  ],
+  "names_ta": {
+   "Tiruchendur": "திருச்செந்தூர்",
+   "Alaivai": "திருச்சீரலைவாய்",
+   "Nazhi Kinaru": "நாழிக் கிணறு",
+   "Surapadman": "சூரபத்மன்",
+   "Shiva": "சிவபெருமான்",
+   "Nakkeerar": "நக்கீரர்",
+   "Gulf of Mannar": "மன்னார் வளைகுடா"
+  },
+  "careful": [
+   "Do not say it is the only seaside Murugan temple in the world; Saluvankuppam also stands near the sea.",
+   "Do not claim the well water cures anything."
+  ],
+  "show": "The tall pale tower of Tiruchendur beside a green-blue sea at sunrise, pilgrims in wet cotton clothes on the sand, a small stone-lined well.",
+  "confidence": "high"
+ },
+ {
+  "id": "palani-staff",
+  "kind": "question",
+  "subject_ta": "தண்டாயுதபாணி",
+  "subject_en": "Why Murugan stands with only a staff at Palani",
+  "hook": "The god who commands an army of the gods stands on Palani hill with a loincloth, a shaven head and a stick.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "On Palani hill Murugan is Dandayudhapani, the one with the staff in his hand.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "He wears just a loincloth and looks like a young hermit who has put away crown, jewels and weapon.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Temple tradition says he came here after leaving his parents' home when the prize fruit went to his brother.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Those who love him read the form as a silent teaching: let go of everything, and you reach me.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Below the hill is another, older-known shrine, Tiru Avinankudi, and it is this one that Nakkeerar's ancient poem names.",
+    "type": "history",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Pilgrims usually greet him at the foot first and then climb.",
+    "type": "custom",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://murugan.org/temples/palani.htm",
+    "title": "Palani, murugan.org",
+    "evidence": "He has just a loincloth besides the baton"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Palani_Murugan_Temple",
+    "title": "Palani Murugan Temple, Wikipedia",
+    "evidence": "armed only with a staff (dhandam) as a monk"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikipedia.org/wiki/பழனி_முருகன்_கோவில்",
+    "title": "Palani Murugan temple, Tamil Wikipedia",
+    "evidence": "நக்கீரர் குறிப்பிடுவது ஆவினன்குடியே ஆகும்"
+   }
+  ],
+  "names_ta": {
+   "Palani": "பழனி",
+   "Dandayudhapani": "தண்டாயுதபாணி",
+   "Tiru Avinankudi": "திருவாவினன்குடி",
+   "Nakkeerar": "நக்கீரர்",
+   "Murugan": "முருகன்"
+  },
+  "careful": [
+   "No claim that the image or its bathing water cures illness.",
+   "The making of the image by Bhogar is tradition; do not state its materials as tested fact.",
+   "Do not show him as sulking or foolish."
+  ],
+  "show": "A slender young ascetic Murugan with shaven head, sacred ash on the brow, plain loincloth, right hand holding a tall staff, left hand on the hip, on a hilltop at dawn.",
+  "confidence": "high"
+ },
+ {
+  "id": "karthigai-lamps-old",
+  "kind": "question",
+  "subject_ta": "கார்த்திகை விளக்கு",
+  "subject_en": "How old the Karthigai lamps are",
+  "hook": "When you set out clay lamps in Karthigai, you are doing something a Sangam poem already describes.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Akananuru, one of the Sangam collections, has a song that looks forward to this festival.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The rains are over, the sky is clear, the moon is full and joins the six stars: that is Krittika.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Lamps are placed along the streets and garlands are hung.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The whole old town comes together to share the festival.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Later, in his song at Mylapore, the child saint Sambandar also names the lamp festival of the old Karthigai day.",
+    "type": "text",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Those same six stars are the mothers who, in story, nursed Murugan.",
+    "type": "legend",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0229.html",
+    "title": "Akananuru, song 141, Project Madurai",
+    "evidence": "மறுகுவிளக் குறுத்து, மாலை தூக்கிப்"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Karthika_Deepam",
+    "title": "Karthika Deepam, Wikipedia",
+    "evidence": "One of the earliest references to the festival is found in"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0157.html",
+    "title": "Sambandar Tevaram, second Tirumurai, Project Madurai",
+    "evidence": "விளக்கீடு காணாதே போதியோ பூம்பாவாய்"
+   }
+  ],
+  "names_ta": {
+   "Karthigai": "கார்த்திகை",
+   "Akananuru": "அகநானூறு",
+   "Sambandar": "திருஞானசம்பந்தர்",
+   "Mylapore": "மயிலாப்பூர்",
+   "Murugan": "முருகன்",
+   "Krittika stars": "கார்த்திகை விண்மீன்கள்"
+  },
+  "careful": [
+   "The Akananuru song does not name Murugan; do not say it does.",
+   "Do not give the song an exact year."
+  ],
+  "show": "An old Tamil street at dusk, rows of small clay lamps on doorsteps, flower garlands, a full moon near a tight cluster of six stars, families in simple cotton.",
+  "confidence": "high"
+ },
+ {
+  "id": "meaning-of-vel",
+  "kind": "question",
+  "subject_ta": "வேலின் பொருள்",
+  "subject_en": "What the shape of the vel is saying",
+  "hook": "Devotees do not see the vel as only a weapon; they see in its shape the way a mind should be.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The vel is Murugan's spear, and it is worshipped in its own right.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Its point is sharp, its blade is broad, its shaft is long.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "People read this as wisdom: understanding should be sharp, wide and tall in the same way.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Such knowledge is what cuts through the darkness of not knowing.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "So the vel is also called Jnana Vel, the spear of wisdom.",
+    "type": "custom",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "At Tirupparankundram the bathing ceremony is done to the vel itself, not to the image cut in the rock.",
+    "type": "custom",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://en.wikipedia.org/wiki/Vel",
+    "title": "Vel, Wikipedia",
+    "evidence": "wisdom/knowledge should be sharp"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/bhaktas/tiruppugazh.htm",
+    "title": "Tiruppugazh, murugan.org",
+    "evidence": "it is believed to radiate the light of knowledge"
+   },
+   {
+    "n": 3,
+    "url": "https://murugan.org/research/duraiswamy-vaikasi-visakam.htm",
+    "title": "S. Duraiswamy, Vaikasi Visakam and Lord Murukan",
+    "evidence": "The Vel represents wisdom"
+   },
+   {
+    "n": 4,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=1072",
+    "title": "Tirupparankundram temple, Dinamalar",
+    "evidence": "Abishek is performed only to the Vel weapon of Lord Muruga"
+   }
+  ],
+  "names_ta": {
+   "Vel": "வேல்",
+   "Jnana Vel": "ஞானவேல்",
+   "Murugan": "முருகன்",
+   "Tirupparankundram": "திருப்பரங்குன்றம்"
+  },
+  "careful": [
+   "This is how devotees read the shape; do not say it was designed for that reason.",
+   "No piercing or body rites."
+  ],
+  "show": "A tall golden vel with a broad leaf-shaped blade marked with three lines of sacred ash and a red dot, standing upright with a simple jasmine garland, lamp light around it.",
+  "confidence": "high"
+ },
+ {
+  "id": "vaikasi-visakam",
+  "kind": "question",
+  "subject_ta": "வைகாசி விசாகம்",
+  "subject_en": "Why Murugan is also called Visakan",
+  "hook": "One of his names is simply the name of a star.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Vaikasi Visakam falls when the moon meets the star Visakam in the month of Vaikasi.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "It is kept as Murugan's birthday.",
+    "type": "custom",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 3,
+    "text": "From that star he has the name Visakan.",
+    "type": "custom",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Its few stars together are said to look like a decorated gateway, a thoranam.",
+    "type": "custom",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "In Kandapuranam the poet himself uses the name Visakan for him.",
+    "type": "text",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "n": 6,
+    "text": "So on this day the full moon stands near his own gate in the sky.",
+    "type": "custom",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://en.wikipedia.org/wiki/Vaikasi_Visakam",
+    "title": "Vaikasi Visakam, Wikipedia",
+    "evidence": "the birth anniversary of Hindu god Murugan"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/research/duraiswamy-vaikasi-visakam.htm",
+    "title": "S. Duraiswamy, Vaikasi Visakam and Lord Murukan",
+    "evidence": "considered to be the birth star of Murukan"
+   },
+   {
+    "n": 3,
+    "url": "https://murugan.org/research/kannan2009.htm",
+    "title": "P. R. Kannan, Skanda in the Northern and Southern Recensions",
+    "evidence": "celebrated as the birthday of Skanda"
+   },
+   {
+    "n": 4,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0318_02.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (Valli canto)",
+    "evidence": "விசாகன்மீண்"
+   }
+  ],
+  "names_ta": {
+   "Vaikasi Visakam": "வைகாசி விசாகம்",
+   "Visakan": "விசாகன்",
+   "Murugan": "முருகன்",
+   "Vaikasi": "வைகாசி",
+   "thoranam": "தோரணம்"
+  },
+  "careful": [
+   "No horoscope or birth-star talk.",
+   "Do not give a year of birth.",
+   "Do not use the web page's remarks on the equinox; they are not sound astronomy."
+  ],
+  "show": "A bright full moon over a temple tower, an arch-like group of stars beside it, devotees carrying milk pots on their heads in the evening light.",
+  "confidence": "high"
+ },
+ {
+  "id": "panguni-uthiram-weddings",
+  "kind": "question",
+  "subject_ta": "பங்குனி உத்திரம்",
+  "subject_en": "Why Panguni Uthiram is a day of weddings",
+  "hook": "On one full moon day Tamil temples remember not one divine wedding but several.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Panguni Uthiram is the full moon day of the month of Panguni, when the moon is with the star Uthiram.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "It is kept as the wedding day of Murugan and Deivanai.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "It is also remembered as the wedding day of Shiva and Parvati, and of Rama and Sita.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Kandapuranam places Murugan's wedding with Deivanai at Tirupparankundram, after the war is over.",
+    "type": "text",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "So this day is not about battle but about homes and families beginning.",
+    "type": "custom",
+    "sources": [
+     1,
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://en.wikipedia.org/wiki/Panguni_Uthiram",
+    "title": "Panguni Uthiram, Wikipedia",
+    "evidence": "Shiva and Parvati, Rama and Sita, Murugan and Deivanai"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/research/kannan2009.htm",
+    "title": "P. R. Kannan, Skanda in the Northern and Southern Recensions",
+    "evidence": "when the marriages with Devasena and Valli are celebrated"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0304.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (Deva Kandam)",
+    "evidence": "தெய்வயானையம்மை திருமணப் படலம்"
+   }
+  ],
+  "names_ta": {
+   "Panguni Uthiram": "பங்குனி உத்திரம்",
+   "Murugan": "முருகன்",
+   "Deivanai": "தெய்வானை",
+   "Shiva": "சிவபெருமான்",
+   "Parvati": "பார்வதி",
+   "Rama": "இராமபிரான்",
+   "Sita": "சீதாதேவி",
+   "Tirupparankundram": "திருப்பரங்குன்றம்"
+  },
+  "careful": [
+   "Do not promise that praying on this day brings marriage.",
+   "Kandapuranam does not itself name this day for the wedding; that is temple custom.",
+   "No body piercing."
+  ],
+  "show": "Murugan and Deivanai as bride and groom with flower garlands, Indra giving her hand, Shiva and Parvati blessing; full moon over a rock hill temple.",
+  "confidence": "high"
+ },
+ {
+  "id": "northern-coins-karttikeya",
+  "kind": "question",
+  "subject_ta": "வடநாட்டு நாணயங்கள்",
+  "subject_en": "Murugan on ancient coins of the far north",
+  "hook": "Nearly two thousand years ago, a people in what is now Haryana and Punjab put him on their money.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The Yaudheyas were an ancient people of north-west India.",
+    "type": "history",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 2,
+    "text": "They honoured Karttikeya as their guardian god.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Their coins show him standing with a spear in his hand and a peacock at his side.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Some coins show him with one face and some with six.",
+    "type": "history",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The writing around one of them reads: Victory to the Yaudheya people.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "So the lord of the Tamil hills was, by another name, also dear to people far to the north.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://en.wikipedia.org/wiki/Yaudheya",
+    "title": "Yaudheya, Wikipedia",
+    "evidence": "Karttikeya standing facing, holding a spear"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Kartikeya",
+    "title": "Kartikeya, Wikipedia",
+    "evidence": "He was historically the patron deity of the Yaudheyas"
+   },
+   {
+    "n": 3,
+    "url": "https://www.mintageworld.com/media/detail/5018-demystifying-history-behind-yaudheyan-coins/",
+    "title": "Mintage World on Yaudheya coins",
+    "evidence": "The obverse of the coin has a six-headed standing Karttikeya"
+   }
+  ],
+  "names_ta": {
+   "Yaudheyas": "யௌதேயர்கள்",
+   "Karttikeya": "கார்த்திகேயன்",
+   "Murugan": "முருகன்",
+   "Haryana": "அரியானா",
+   "Punjab": "பஞ்சாப்"
+  },
+  "careful": [
+   "Coin dates differ between sources (from about 100 BCE to the 4th century CE); say 'nearly two thousand years ago'.",
+   "Do not argue about whether Skanda or Murugan came first.",
+   "Avoid any north against south tone."
+  ],
+  "show": "Close view of a worn round copper coin with a standing figure holding a spear and a small peacock beside him, held in an open palm.",
+  "confidence": "high"
+ },
+ {
+  "id": "brahma-cannot-answer",
+  "kind": "story",
+  "subject_ta": "பிரணவப் பொருள்",
+  "subject_en": "Brahma is asked one word",
+  "hook": "A child stopped the creator of the worlds with a question about a single syllable.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "In Kandapuranam, Brahma meets the young Murugan on Kailasa and does not show him real respect.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Murugan asks him to recite the Veda, and Brahma begins, as is right, with Om.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "At once the child stops him: tell me the meaning of that first word.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Brahma, who had spoken it countless times, cannot say what it means.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Murugan puts him under guard and quietly does the work of creation himself.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "When Shiva asks for his release, Brahma is freed, and says that this has washed the pride out of him.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 7,
+    "text": "The story stays with us because we too say great words every day without stopping over them.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0241.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (birth canto, verses 1205-1240)",
+    "evidence": "ஓமெ னப்படும் மொழிப்பொருள் இயம்புகென் றுரைத்தான்"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/research/kannan2009.htm",
+    "title": "P. R. Kannan, Skanda in the Northern and Southern Recensions",
+    "evidence": "performing with ease the creative function of Brahma"
+   }
+  ],
+  "names_ta": {
+   "Brahma": "பிரம்மா",
+   "Murugan": "முருகன்",
+   "Shiva": "சிவபெருமான்",
+   "Om": "ஓம்",
+   "Kandapuranam": "கந்தபுராணம்"
+  },
+  "careful": [
+   "Do not make Brahma a fool or a figure of fun.",
+   "Leave out the blow on the head told in some versions.",
+   "Give the child's words only as reported speech, not as a quotation."
+  ],
+  "show": "Four-faced, white-bearded Brahma with palm-leaf Veda, thoughtful and quiet, before a radiant small boy Murugan with a gentle, serious look; Kailasa slopes behind.",
+  "confidence": "high"
+ },
+ {
+  "id": "om-whispered-to-shiva",
+  "kind": "story",
+  "subject_ta": "சுவாமிநாதன்",
+  "subject_en": "The son who taught his father",
+  "hook": "A father bent his ear to his little son, and the son became his teacher.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "After Brahma is released, Shiva seats Murugan on his lap and asks whether he can tell the meaning of Om.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The child answers that such a thing should not be said aloud for all to hear; it must be given as a secret.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Shiva smiles and lends his ear.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Murugan tells him the meaning, and Shiva is filled with joy.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Kandapuranam does not reveal to us what was said.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "At Swamimalai near Kumbakonam, temple tradition says it happened there, and so he is Swaminathan, the teacher of the Lord.",
+    "type": "legend",
+    "sources": [
+     2,
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0241.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (birth canto, verses 1259-1263)",
+    "evidence": "தன்றிருச் செவியை நல்கச் சண்முகன் குடிலை யென்னும்"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Swamimalai_Murugan_Temple",
+    "title": "Swaminatha Swamy Temple, Wikipedia",
+    "evidence": "extolled the meaning of the Pranava Mantra (Om) to his father Shiva"
+   },
+   {
+    "n": 3,
+    "url": "https://murugan.org/research/kannan2009.htm",
+    "title": "P. R. Kannan, Skanda in the Northern and Southern Recensions",
+    "evidence": "He thus became Swaminatha"
+   }
+  ],
+  "names_ta": {
+   "Shiva": "சிவபெருமான்",
+   "Murugan": "முருகன்",
+   "Swaminathan": "சுவாமிநாதன்",
+   "Swamimalai": "சுவாமிமலை",
+   "Kumbakonam": "கும்பகோணம்",
+   "Brahma": "பிரம்மா",
+   "Om": "ஓம்"
+  },
+  "careful": [
+   "Kandapuranam sets this on Kanda hill near Kailasa, not at Swamimalai; say 'temple tradition' for Swamimalai.",
+   "Shiva asks out of love; never say he did not know.",
+   "Do not invent what was whispered."
+  ],
+  "show": "Shiva seated cross-legged, matted hair, crescent, sacred ash, eyes closed, leaning his ear to little Murugan on his lap, whose hand is cupped as he whispers.",
+  "confidence": "high"
+ },
+ {
+  "id": "surapadman-changed",
+  "kind": "story",
+  "subject_ta": "சூரபத்மன் அருள் பெற்றது",
+  "subject_en": "The enemy who was not destroyed but changed",
+  "hook": "At the end of the war the enemy opened his eyes and found that he was no longer angry.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "In the last battle Surapadman hides in the sea as a great mango tree.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The vel divides the tree, and he rises again as a rooster and a peacock, still full of rage.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Then Murugan looks at him with kindness.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Kandapuranam says his hatred left him in that moment, as if black iron had turned into red gold.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Murugan asks the rooster to stand on his flag and the peacock to carry him.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "The poet adds: even one who has done wrong becomes pure when he comes before Murugan.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 7,
+    "text": "That is why the two old enemies are now the closest to him in every shrine.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0293_03.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (fall of Surapadman)",
+    "evidence": "தீயவை புரிந்தா ரேனுங் குமரவேள் திருமுன் உற்றால்"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Kartikeya",
+    "title": "Kartikeya, Wikipedia",
+    "evidence": "took the form of a large mango tree"
+   }
+  ],
+  "names_ta": {
+   "Surapadman": "சூரபத்மன்",
+   "Murugan": "முருகன்",
+   "Kandapuranam": "கந்தபுராணம்"
+  },
+  "careful": [
+   "No blood, no wounds, no severed body.",
+   "Do not say he is punished for ever.",
+   "Say 'the poem says' for the iron and gold image."
+  ],
+  "show": "A golden-leaved mango tree parting in light over a dark sea, a rooster and a peacock coming out of it and bowing towards young Murugan whose hand is raised in blessing.",
+  "confidence": "high"
+ },
+ {
+  "id": "envoy-and-the-throne",
+  "kind": "story",
+  "subject_ta": "வீரவாகு தூது",
+  "subject_en": "The envoy who was given no seat",
+  "hook": "The king did not offer him a chair, so a throne came by itself.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Before any battle, Murugan sends Veerabahu to Surapadman with a message of peace: free the imprisoned gods.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Veerabahu enters the splendid court, and nobody offers him a seat.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "He will not stand like a servant, for he speaks in Murugan's name; and he will not push another man out of his place.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "He simply thinks of Murugan.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "A throne of gold and gems appears in the middle of the hall, and he sits down in it, calm and equal.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Only then does he give his message.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 7,
+    "text": "Surapadman refuses, but the peace had been offered first.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0286_01.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (Veerabahu in the court of Surapadman)",
+    "evidence": "கனக மாமணித் தவிசொன்று போந்தது கடிதின்"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Virabahu",
+    "title": "Virabahu, Wikipedia",
+    "evidence": "Virabahu conjured a magnificent throne"
+   }
+  ],
+  "names_ta": {
+   "Veerabahu": "வீரவாகு தேவர்",
+   "Surapadman": "சூரபத்மன்",
+   "Murugan": "முருகன்",
+   "Mahendrapuri": "வீரமகேந்திரபுரம்"
+  },
+  "careful": [
+   "Stop before the fighting that follows.",
+   "Do not invent the words of the message as a quotation."
+  ],
+  "show": "A vast golden court by the sea; a noble bearded warrior with sacred ash and a sword at rest, seated upright on a glowing throne, while courtiers stare.",
+  "confidence": "high"
+ },
+ {
+  "id": "brother-who-said-stop",
+  "kind": "story",
+  "subject_ta": "சிங்கமுகன் அறிவுரை",
+  "subject_en": "The brother who told the truth",
+  "hook": "Inside the enemy's own palace, one voice said: let the prisoners go.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "When Murugan's envoy had gone, Surapadman called his court together.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "His younger brother Singamukan spoke against the war.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "He said the one they called a child was in truth the Supreme, and that the imprisoned gods should be freed.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Surapadman laughed at him; he had beaten great gods, he said, and would not fear a small boy.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Singamukan had spoken what was right, though his brother mocked him for it.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Out of love for his brother he still did not leave him.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 7,
+    "text": "Good advice had come from the nearest person, and it was not heard.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0286_02.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (council canto, verses 1115-1185)",
+    "evidence": "விடுதல் செய்குதி யென்றனன் அறிஞரின் மிக்கான்"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/research/kannan2009.htm",
+    "title": "P. R. Kannan, Skanda in the Northern and Southern Recensions",
+    "evidence": "Surapadma rejected the advice of his brother Simhamukha"
+   }
+  ],
+  "names_ta": {
+   "Singamukan": "சிங்கமுகன்",
+   "Surapadman": "சூரபத்மன்",
+   "Murugan": "முருகன்"
+  },
+  "careful": [
+   "Report the speeches; do not put invented lines in quotation marks.",
+   "Do not show his later end in battle."
+  ],
+  "show": "A grand court at night; a broad-shouldered lion-faced warrior king standing with one open hand, speaking earnestly to his crowned elder brother who turns away.",
+  "confidence": "high"
+ },
+ {
+  "id": "ram-of-the-fire",
+  "kind": "story",
+  "subject_ta": "ஆட்டுக்கடா வாகனம்",
+  "subject_en": "The ram that came out of the fire",
+  "hook": "Before the peacock, the child Murugan rode something much harder to hold.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "In Kandapuranam the sage Narada performs a great fire ceremony.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Out of the fire springs a huge red ram, and it runs wild through the worlds.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The frightened sages and gods run to Murugan on Kailasa.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "He sends Veerabahu, who catches the ram and brings it to him.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Murugan does not harm it; he climbs on its back and it becomes calm.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "From then on the wild ram was his mount.",
+    "type": "text",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 7,
+    "text": "At Tirupparankundram the ram is still carved with him, beside the elephant.",
+    "type": "custom",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0241.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (ram canto, verses 1180-1204)",
+    "evidence": "உவகையால் அனைய மேடம் ஊர்ந்தனன் ஊர்தி யாக"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/research/balambal.htm",
+    "title": "Balambal, on Murugan, murugan.org",
+    "evidence": "controlled the audacious ram and made it his mount"
+   },
+   {
+    "n": 3,
+    "url": "https://murugan.org/research/kannan2009.htm",
+    "title": "P. R. Kannan, Skanda in the Northern and Southern Recensions",
+    "evidence": "The goat became his first vehicle"
+   },
+   {
+    "n": 4,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=1072",
+    "title": "Tirupparankundram temple, Dinamalar",
+    "evidence": "the sheep and the elephant are below Him"
+   }
+  ],
+  "names_ta": {
+   "Narada": "நாரதர்",
+   "Veerabahu": "வீரவாகு தேவர்",
+   "Murugan": "முருகன்",
+   "Kailasa": "கயிலை",
+   "Tirupparankundram": "திருப்பரங்குன்றம்"
+  },
+  "careful": [
+   "Do not describe animal offering.",
+   "Some tellings say goat, others ram; the Tamil poem's word means ram."
+  ],
+  "show": "A great red-brown ram with curling horns, sparks fading from its coat, standing quietly with a laughing boy Murugan on its back; sages with folded hands.",
+  "confidence": "high"
+ },
+ {
+  "id": "six-fish-boys",
+  "kind": "story",
+  "subject_ta": "ஆறு மீன்கள்",
+  "subject_en": "Six boys who waited as fish",
+  "hook": "Six fish in a pond waited for one child to be fed.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Kandapuranam tells of six sons of the sage Parasara who were cursed to live as fish in Saravanam pond.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "They waited there until Uma came to the pond and fed the child Murugan.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Some of her milk fell into the water, the six fish drank it, and they became boys again.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "They were told to go to Tirupparankundram, pray there, and wait for Murugan.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "They waited through the whole of the great war.",
+    "type": "text",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "On his way back from Tiruchendur he came to that hill, and the six went out to greet him.",
+    "type": "text",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "n": 7,
+    "text": "They asked him to stay, and he stayed.",
+    "type": "text",
+    "sources": [
+     2,
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0241.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (Saravanam canto, verses 1044-1048)",
+    "evidence": "புகும்பாலினை மிசைந்தார்"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/temples/parankundram.htm",
+    "title": "Tirupparankundram, murugan.org",
+    "evidence": "The six sons of sage Parasara were cursed to become fishes"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0304.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (Tirupparankundram canto)",
+    "evidence": "பராசர முனிசி றார்களுஞ"
+   }
+  ],
+  "names_ta": {
+   "Parasara": "பராசர முனிவர்",
+   "Saravanam": "சரவணப் பொய்கை",
+   "Uma": "உமாதேவி",
+   "Tirupparankundram": "திருப்பரங்குன்றம்",
+   "Tiruchendur": "திருச்செந்தூர்",
+   "Murugan": "முருகன்"
+  },
+  "careful": [
+   "Do not dwell on the reason for the curse.",
+   "Tell the milk scene simply, as 'the milk she gave the child'."
+  ],
+  "show": "A clear lotus pond with six golden fish near the surface looking up; then six young ascetic boys with folded hands at the foot of a rock hill as Murugan arrives on the peacock.",
+  "confidence": "high"
+ },
+ {
+  "id": "valli-found-among-vines",
+  "kind": "story",
+  "subject_ta": "வள்ளி பிறப்பு",
+  "subject_en": "How Valli got her name",
+  "hook": "A hunter chief who longed for a daughter found one lying among the roots of a wild vine.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Kandapuranam sets the story near Vallimalai, in the old Tondai country.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Nambi, the chief of the hill hunters, had sons but no daughter, and longed for one.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "One day he and his wife found a baby girl in a pit where the women had dug up valli, the wild yam.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "So they called her Valli.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "She grew up among the hill people, loved by all.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "When she was a girl she was sent to guard the millet field, sitting on a high platform and calling 'aalolam' to send the birds away.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 7,
+    "text": "It was in that field that Murugan would come looking for her.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0318_02.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (Valli canto, verses 1801-1870)",
+    "evidence": "வள்ளியெனக் கூறினரே"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/research/zvelebil.murugan.valli1.htm",
+    "title": "Kamil Zvelebil, Valli and Murugan",
+    "evidence": "they took the little girl to their hut and named her Valli"
+   }
+  ],
+  "names_ta": {
+   "Valli": "வள்ளி",
+   "Nambi": "நம்பிராஜன்",
+   "Vallimalai": "வள்ளிமலை",
+   "Tondai country": "தொண்டை நாடு",
+   "Murugan": "முருகன்"
+  },
+  "careful": [
+   "Do not tell how she was conceived; simply say she was found.",
+   "Do not mention her age together with romance.",
+   "Speak of the hill people with full respect."
+  ],
+  "show": "A smiling hunter chief and his wife in simple hill dress lifting a baby girl from among green heart-leaved vines and freshly dug earth; soft forest light.",
+  "confidence": "high"
+ },
+ {
+  "id": "valli-old-man-and-elephant",
+  "kind": "story",
+  "subject_ta": "வள்ளி திருமணம்",
+  "subject_en": "Millet flour, spring water and an elephant",
+  "hook": "The greatest of heroes came to Valli's field disguised as a thirsty old man.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Murugan first came to Valli's millet field as a young hunter; when her father arrived he stood there as a vengai tree.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "When the hunters came again, he became an old holy man who gave her father sacred ash.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "He said he was hungry, and Valli gave him millet flour with honey; he said he was thirsty, and she led him to a spring.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "When she turned to go, he thought of his elder brother Ganesha.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Ganesha came as a wild elephant, and Valli ran back to the old man for shelter.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Then he showed her who he truly was, and the one she had always prayed for was before her.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 7,
+    "text": "Her father himself gave her hand to Murugan in marriage, before all the hill people.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0318_02.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (Valli canto, verses 1870-2010)",
+    "evidence": "கன்னிகை கரத்தை நல்கி"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Valli",
+    "title": "Valli, Wikipedia",
+    "evidence": "she gave him a mixture of the millet flour and honey"
+   }
+  ],
+  "names_ta": {
+   "Valli": "வள்ளி",
+   "Murugan": "முருகன்",
+   "Ganesha": "விநாயகர்",
+   "Nambi": "நம்பிராஜன்",
+   "vengai tree": "வேங்கை மரம்"
+  },
+  "careful": [
+   "Tell it as gentle play that ends in marriage with the family's blessing; no pressing or touching.",
+   "Leave out the fight and the fallen kinsmen.",
+   "Do not mention age."
+  ],
+  "show": "A green millet field with a wooden platform; Valli in simple hill dress with flowers offering a leaf cup to a white-bearded old man leaning on a stick; an elephant's shape among the trees.",
+  "confidence": "high"
+ },
+ {
+  "id": "deivanai-name",
+  "kind": "story",
+  "subject_ta": "தெய்வானை பெயர்",
+  "subject_en": "The girl brought up by a white elephant",
+  "hook": "Ask what the name Deivayanai means and the answer has a trunk and four tusks.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "In Kandapuranam she is first Amudavalli, a daughter of Vishnu, who does penance to be Murugan's bride.",
+    "type": "text",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 2,
+    "text": "She is told to grow up as the daughter of Indra.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Indra calls his white elephant Airavata and says: she is our child, look after her with love.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The elephant carries her to the heavenly city and brings her up.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Because the divine elephant raised her, she is Deivayanai: 'deiva' is divine and 'yanai' is elephant.",
+    "type": "text",
+    "sources": [
+     1,
+     2,
+     4
+    ]
+   },
+   {
+    "n": 6,
+    "text": "When the war was over, Indra gave her to Murugan in marriage at Tirupparankundram.",
+    "type": "text",
+    "sources": [
+     2,
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0241.html",
+    "title": "Kandapuranam of Kachiyappa Sivachariyar, Project Madurai (verses 1266-1276)",
+    "evidence": "தெய்வ யானைஎன் றொருபெயர் எய்தியே"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/temples/parankundram.htm",
+    "title": "Tirupparankundram, murugan.org",
+    "evidence": "one who was brought up by the heavenly elephant of Indra"
+   },
+   {
+    "n": 3,
+    "url": "https://en.wikipedia.org/wiki/Tiruttani_Murugan_Temple",
+    "title": "Tiruttani Murugan Temple, Wikipedia",
+    "evidence": "Deivanai was brought up by Indra, the king of devas"
+   },
+   {
+    "n": 4,
+    "url": "https://en.wikipedia.org/wiki/Devasena",
+    "title": "Devasena, Wikipedia",
+    "evidence": "she was raised by Indra"
+   }
+  ],
+  "names_ta": {
+   "Deivayanai": "தெய்வயானை",
+   "Deivanai": "தெய்வானை",
+   "Amudavalli": "அமுதவல்லி",
+   "Vishnu": "திருமால்",
+   "Indra": "இந்திரன்",
+   "Airavata": "ஐராவதம்",
+   "Tirupparankundram": "திருப்பரங்குன்றம்",
+   "Murugan": "முருகன்"
+  },
+  "careful": [
+   "In Sanskrit books she is Devasena, 'army of the gods'; that is another explanation.",
+   "Do not set Deivanai against Valli."
+  ],
+  "show": "A little girl in silk and small jewels laughing beside a huge gentle white elephant with four tusks in a garden of the gods; later as a bride beside Murugan before a rock hill.",
+  "confidence": "high"
+ },
+ {
+  "id": "nakkeerar-in-the-cave",
+  "kind": "story",
+  "subject_ta": "நக்கீரர் குகையில்",
+  "subject_en": "The poem sung inside a cave",
+  "hook": "One prisoner in a dark cave began to sing, and that song is still sung today.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Tradition says the poet Nakkeerar was on a pilgrimage when a giant spirit caught him and shut him in a mountain cave.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Many others were already held there, waiting for the number to be full, and he was the last to complete it.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "They wept and blamed him for coming.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Nakkeerar prayed to Murugan and sang Tirumurugatruppadai, the poem that shows the road to him.",
+    "type": "legend",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Murugan came, and every prisoner in the cave walked free.",
+    "type": "legend",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Since then people have recited the poem as a song of protection.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 7,
+    "text": "Many point to the hill of Tirupparankundram as the place.",
+    "type": "legend",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://murugan.org/research/jeya_arunagirinathan.htm?amp=1",
+    "title": "Tirumurugatruppadai as a protective hymn, murugan.org",
+    "evidence": "a hymn for protection for the devotees"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/research/navaratnam_murugatruppadai.htm",
+    "title": "Navaratnam, on Tirumurugatruppadai",
+    "evidence": "a mountainous cave on the top of"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0591.html",
+    "title": "Ki. Va. Jagannathan, commentary on Tirumurugatruppadai, Project Madurai",
+    "evidence": "மலைக்குகையிலே பாதுகாத்ததும்"
+   }
+  ],
+  "names_ta": {
+   "Nakkeerar": "நக்கீரர்",
+   "Murugan": "முருகன்",
+   "Tirumurugatruppadai": "திருமுருகாற்றுப்படை",
+   "Tirupparankundram": "திருப்பரங்குன்றம்"
+  },
+  "careful": [
+   "This is later legend; the poem itself does not mention a cave.",
+   "The number of prisoners differs: 100 in one telling, 1,000 in another. Say 'many'.",
+   "Do not say what the giant meant to do with them.",
+   "No promise that reciting it protects from harm."
+  ],
+  "show": "A torch-dark cave with many weary people in plain cloth; a lean poet with sacred ash and palm-leaf book singing with eyes closed; bright light breaking in at the mouth of the cave.",
+  "confidence": "high"
+ },
+ {
+  "id": "kachiyappar-first-line",
+  "kind": "story",
+  "subject_ta": "கச்சியப்பர்",
+  "subject_en": "The line a priest did not write himself",
+  "hook": "The first words of Kandapuranam, tradition says, were not chosen by its poet.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Kachiyappa Sivachariyar was a priest at the Kumarakottam temple in Kanchipuram.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Tradition says Murugan came in a dream, asked him to sing his story in Tamil, and gave him the first line himself.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "It is said that he wrote each day and laid the leaves in the shrine at night, and in the morning found them corrected.",
+    "type": "legend",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 4,
+    "text": "When he read the work before the scholars, one objected that the very first line broke the rules of grammar.",
+    "type": "legend",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The answer was found in an old grammar called Virasoliyam, and the line stood.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "The great poem that grew from it has more than ten thousand verses.",
+    "type": "reported",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://murugan.org/bhaktas/kachchiappa.htm",
+    "title": "Kachiyappa Sivachariyar, murugan.org",
+    "evidence": "the grammar for it could be found in Virasolliyam"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Kachiyapper",
+    "title": "Kachiyappar, Wikipedia",
+    "evidence": "was written by Kachiyappar's patron deity"
+   },
+   {
+    "n": 3,
+    "url": "https://murugan.org/temples/kumarakottam.htm",
+    "title": "Kumarakottam, Kanchipuram, murugan.org",
+    "evidence": "would modify Kacciappa's manuscript with His own corrections"
+   },
+   {
+    "n": 4,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0615.html",
+    "title": "R. P. Sethu Pillai, Velin Vetri, Project Madurai",
+    "evidence": "பத்தாயிரத்திற்கு மேற்பட்ட பாடல்களை உடையது"
+   }
+  ],
+  "names_ta": {
+   "Kachiyappa Sivachariyar": "கச்சியப்ப சிவாச்சாரியார்",
+   "Kumarakottam": "குமரகோட்டம்",
+   "Kanchipuram": "காஞ்சிபுரம்",
+   "Kandapuranam": "கந்தபுராணம்",
+   "Virasoliyam": "வீரசோழியம்",
+   "Murugan": "முருகன்"
+  },
+  "careful": [
+   "His date is disputed, from the 8th to the 17th century; give no date.",
+   "If the first line is shown, use exactly: திகட சக்கரச் செம்முக மைந்துளான்.",
+   "The line itself praises Ganesha."
+  ],
+  "show": "A lean priest with sacred ash and tied-up hair writing on palm leaves by a small brass lamp inside a stone temple; the shrine door half open, warm light.",
+  "confidence": "high"
+ },
+ {
+  "id": "arunagiri-first-words",
+  "kind": "story",
+  "subject_ta": "முத்தைத்தரு",
+  "subject_en": "The poet who said: how shall I sing?",
+  "hook": "A broken young man at Tiruvannamalai was told to sing, and he did not know how to begin.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Arunagirinathar's own songs speak with sorrow of a wasted early life, and of being saved by grace.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Tradition says that at Tiruvannamalai Murugan appeared to him and told him to sing of his feet.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Arunagiri asked, bewildered: how can I sing your praise?",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Murugan gave him the first words, 'Muthaitharu', and vanished.",
+    "type": "legend",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "From those words the song burst out of him, and he never stopped.",
+    "type": "legend",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Tradition counts sixteen thousand songs; a little over thirteen hundred have reached us.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0400_03.html",
+    "title": "V. S. Chengalvaraya Pillai, study of Arunagirinathar, Project Madurai",
+    "evidence": "அடி எடுத்துத் தந்து மறைந்தார்"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Arunagirinathar",
+    "title": "Arunagirinathar, Wikipedia",
+    "evidence": "composed 16,000 songs"
+   },
+   {
+    "n": 3,
+    "url": "https://www.kaumaram.com/thiru/nnt0006_u.html",
+    "title": "Tiruppugazh 6, Muthaitharu, kaumaram.com",
+    "evidence": "முத்தைத்தரு (திருவருணை)"
+   }
+  ],
+  "names_ta": {
+   "Arunagirinathar": "அருணகிரிநாதர்",
+   "Tiruvannamalai": "திருவண்ணாமலை",
+   "Murugan": "முருகன்",
+   "Tiruppugazh": "திருப்புகழ்",
+   "Muthaitharu": "முத்தைத்தரு"
+  },
+  "careful": [
+   "Nothing is certain about his family or early years; say only what his songs confess.",
+   "Never mention jumping from the tower or any self-harm.",
+   "No talk of women or illness."
+  ],
+  "show": "A thin young man in a plain worn cloth sitting at the foot of a great temple tower at night, looking up in wonder at young Murugan on the peacock in golden light.",
+  "confidence": "high"
+ },
+ {
+  "id": "arunagiri-court-dance",
+  "kind": "story",
+  "subject_ta": "மயிலாடிய சபை",
+  "subject_en": "The day a king asked to see Murugan",
+  "hook": "A king's court fell silent, waiting to see whether a god would come when a poet called.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Arunagirinathar lived in the fifteenth century, when a ruler named Prabhudeva governed the Tiruvannamalai country.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Tradition says a rival scholar at the court challenged him to make Murugan appear before everyone.",
+    "type": "legend",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Arunagirinathar did not argue; he sang.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "In the song he asks Murugan to come dancing, with the peacock dancing too, and to make the king's heart dance.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The king's name, Prabhudeva, stands in the song itself.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Tradition says the peacock came, and Murugan with it, before all who were there.",
+    "type": "legend",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 7,
+    "text": "The song, 'Athala sedanaraada', can still be heard today.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0400_03.html",
+    "title": "V. S. Chengalvaraya Pillai, study of Arunagirinathar, Project Madurai",
+    "evidence": "உதய தாம மார்பான ப்ரபுட தேவ மாராஜன்"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0191.html",
+    "title": "Tiruppugazh, songs 1052-, Project Madurai",
+    "evidence": "அதல சேட னாராட அகில மேரு மீதாட"
+   },
+   {
+    "n": 3,
+    "url": "https://murugan.org/research/balambal.htm",
+    "title": "Balambal, on Murugan, murugan.org",
+    "evidence": "the Lord appeared before all to save his devotee"
+   }
+  ],
+  "names_ta": {
+   "Arunagirinathar": "அருணகிரிநாதர்",
+   "Prabhudeva Maharaja": "பிரபுடதேவ மகாராஜா",
+   "Tiruvannamalai": "திருவண்ணாமலை",
+   "Murugan": "முருகன்"
+  },
+  "careful": [
+   "The challenge and the appearance are tradition; the king's name in the song is what the text shows.",
+   "Do not mock the rival or his worship of the Goddess."
+  ],
+  "show": "A pillared royal hall, king on a low throne, scholars standing; the poet singing with raised hands; a peacock spreading its feathers in a burst of light.",
+  "confidence": "high"
+ },
+ {
+  "id": "arunagiri-spares-the-loser",
+  "kind": "story",
+  "subject_ta": "கருணைக்கு அருணகிரி",
+  "subject_en": "The contest where the winner asked for mercy",
+  "hook": "In this contest of poets the loser was supposed to pay with his ears.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Tradition tells of a proud and brilliant poet, Villiputturar, who challenged scholars; whoever lost would have his ears cut.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "He met Arunagirinathar, who sang verse after verse, and he explained each one.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Then came a verse, the fifty-fourth of Kandar Anthathi, made only with letters of the 'tha' family.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Villiputturar could not explain it, and he had lost.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Arunagirinathar would not touch his ears; he asked him only to give up that cruel custom.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "From this, elders say, came the saying: for compassion, Arunagiri.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0400_03.html",
+    "title": "V. S. Chengalvaraya Pillai, study of Arunagirinathar, Project Madurai",
+    "evidence": "இவ்வழக்கத்தை நீங்கள் விட்டுவிட வேண்டும்"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/bhaktas/arunagirinathar.paramasivam.htm",
+    "title": "Paramasivam, Arunagirinathar, murugan.org",
+    "evidence": "graciously permitted by the saint to keep his ears intact"
+   }
+  ],
+  "names_ta": {
+   "Arunagirinathar": "அருணகிரிநாதர்",
+   "Villiputturar": "வில்லிபுத்தூரார்",
+   "Kandar Anthathi": "கந்தர் அந்தாதி"
+  },
+  "careful": [
+   "This is tradition, not recorded history.",
+   "Villiputturar is the honoured poet of the Tamil Bharatham; speak of him with respect.",
+   "No sect against sect.",
+   "If the saying is used in Tamil: கருணைக்கு அருணகிரி."
+  ],
+  "show": "Two poets seated on mats facing each other in a temple hall with palm-leaf books, listeners around; one gently holding out his open hand to the other.",
+  "confidence": "high"
+ },
+ {
+  "id": "lost-songs-of-tiruppugazh",
+  "kind": "story",
+  "subject_ta": "திருப்புகழ் மீட்பு",
+  "subject_en": "The clerk who went looking for lost songs",
+  "hook": "Four lines of a song, heard in a law court, changed one clerk's whole life.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "In the 1870s V. T. Subramania Pillai was working in the district court at Manjakuppam near Cuddalore.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "In a case there, the Chidambaram priests quoted lines from an old Tiruppugazh song about themselves.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The beauty of the lines caught him, and from 1871 he began to gather palm-leaf books of the songs.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Once, from a leaf book of 780 songs, he found only one that was new to him.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "When the first volume was printed he wrote sadly in his diary that after twenty-four years only half the work was done.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "The second volume came out some years later, and his son carried the work on.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 7,
+    "text": "Many of the songs we sing today reached us through his search.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0397_02.html",
+    "title": "V. S. Chengalvaraya Pillai, life of his father V. T. Subramania Pillai, Project Madurai",
+    "evidence": "24 வருஷத்துக்கு முன் ஆரம்பித்த வேலை முடிய"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Arunagirinathar",
+    "title": "Arunagirinathar, Wikipedia",
+    "evidence": "he made it his life's mission to collect and publish"
+   }
+  ],
+  "names_ta": {
+   "V. T. Subramania Pillai": "வ. த. சுப்பிரமணிய பிள்ளை",
+   "Chengalvaraya Pillai": "வ. சு. செங்கல்வராய பிள்ளை",
+   "Arunagirinathar": "அருணகிரிநாதர்",
+   "Tiruppugazh": "திருப்புகழ்",
+   "Manjakuppam": "மஞ்சக்குப்பம்",
+   "Cuddalore": "கடலூர்",
+   "Chidambaram": "சிதம்பரம்"
+  },
+  "careful": [
+   "Volume dates differ: 1894 and 1901 on the books, 1895 and 1902 in the diary. Say 'some years later'.",
+   "Do not say every song was saved."
+  ],
+  "show": "A thin man of the 1870s with sacred ash, turban and coat, copying by an oil lamp from old palm-leaf bundles tied with string; a small Murugan picture with camphor flame.",
+  "confidence": "high"
+ },
+ {
+  "id": "kumaraguruparar-first-words",
+  "kind": "story",
+  "subject_ta": "குமரகுருபரர்",
+  "subject_en": "The child who had never spoken",
+  "hook": "For five years his parents had waited to hear one word.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Kumaraguruparar was born in Srivaikuntam, on the bank of the Tamirabarani, in the seventeenth century.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Until he was five he did not speak.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "His parents took him to Murugan at Tiruchendur and prayed there.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Tradition says that there, before Murugan, the child opened his mouth, and what came out was a poem.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The poem is Kandar Kalivenba, which begins with the words 'Poomevu sengamala'.",
+    "type": "text",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "He grew up to be one of the great poets of Tamil, and sang Meenakshi of Madurai as a little child.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://murugan.org/bhaktas/kumaragurupara.htm",
+    "title": "Kumaraguruparar, murugan.org",
+    "evidence": "until his fifth year showed no signs of speech"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikipedia.org/wiki/குமரகுருபரர்",
+    "title": "குமரகுருபரர், Tamil Wikipedia",
+    "evidence": "ஐந்து வயது வரை பேசும் திறன் அற்று இருந்தார்"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0144.html",
+    "title": "Kandar Kalivenba, Project Madurai",
+    "evidence": "பூமேவு செங்கமலப்"
+   }
+  ],
+  "names_ta": {
+   "Kumaraguruparar": "குமரகுருபரர்",
+   "Srivaikuntam": "ஸ்ரீவைகுண்டம்",
+   "Tamirabarani": "தாமிரபரணி",
+   "Tiruchendur": "திருச்செந்தூர்",
+   "Kandar Kalivenba": "கந்தர் கலிவெண்பா",
+   "Meenakshi": "மீனாட்சியம்மன்",
+   "Madurai": "மதுரை"
+  },
+  "careful": [
+   "Never present it as a cure others can expect.",
+   "Leave out the part of the story about the parents and the sea.",
+   "Do not use the word 'dumb' or anything that hurts people who do not speak."
+  ],
+  "show": "A small boy with sacred ash and folded hands, mouth just open, before the bright doorway of a seaside shrine; his mother's hands at her lips, his father weeping with joy.",
+  "confidence": "high"
+ },
+ {
+  "id": "pamban-never-went-to-palani",
+  "kind": "story",
+  "subject_ta": "பாம்பன் சுவாமிகளும் பழனியும்",
+  "subject_en": "The devotee who never went to Palani",
+  "hook": "One of Murugan's greatest devotees never once set foot in Palani, and it was because of a single word.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Pamban Swamigal loved Murugan so much that he resolved to go to Palani and give up family life.",
+    "type": "legend",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 2,
+    "text": "A friend asked him: is this truly Murugan's command?",
+    "type": "legend",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 3,
+    "text": "He answered yes, though no command had come.",
+    "type": "legend",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 4,
+    "text": "His life story says that Murugan then appeared to him, asked why he had said what was not so, and told him not to come to Palani until called.",
+    "type": "legend",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The call never came, and he never went, to the end of his life.",
+    "type": "legend",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "But he sang ten verses on the Palani hill, asking in them: when will you call me to Palani?",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://murugan.org/bhaktas/pamban_swami.htm",
+    "title": "Pamban Swami, murugan.org",
+    "evidence": "Pamban Swami never went to Palani"
+   },
+   {
+    "n": 2,
+    "url": "https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/-biography-of-kumaragurupara-pamban-swami--/3672030",
+    "title": "Life of Pamban Swamigal, Dinamalar",
+    "evidence": "அவரும் பழனிக்கு செல்ல முடியாமல் போயிற்று"
+   },
+   {
+    "n": 3,
+    "url": "http://tamilonline.com/thendral/article.aspx?aid=11549",
+    "title": "Pamban Swamigal, Thendral magazine",
+    "evidence": "தங்களின் துறவு விருப்பம் முருகனின் கட்டளைதானா?"
+   }
+  ],
+  "names_ta": {
+   "Pamban Swamigal": "பாம்பன் சுவாமிகள்",
+   "Palani": "பழனி",
+   "Murugan": "முருகன்"
+  },
+  "careful": [
+   "Do not show Murugan as cruel or punishing; tell it as a promise kept.",
+   "Whether he slipped or meant it differs between tellings; say only that he answered yes.",
+   "From his devotional biography, not from records."
+  ],
+  "show": "A saint of the 1890s, dark, white cloth over the head and shoulder, sacred ash, sitting on an upper terrace at dusk looking towards a far-off hill with a tiny temple light.",
+  "confidence": "high"
+ },
+ {
+  "id": "stranger-at-kumarakottam",
+  "kind": "story",
+  "subject_ta": "குமரகோட்டம் காட்டியவர்",
+  "subject_en": "The stranger who asked one question",
+  "hook": "His bag was packed and he was leaving Kanchipuram when a stranger asked him: have you seen them all?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Pamban Swamigal had visited the temples of Kanchipuram and was setting out for home.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "A man of about thirty, with a white cloth tied round his head, stopped him and asked if he had seen Kumarakottam.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The saint had not; he did not even know where it was.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Come, it is close by, said the man, and walked ahead.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "At the temple he pointed to the flagstaff, and then he was nowhere to be seen.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "The saint understood who had been his guide, and went in to worship.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 7,
+    "text": "Kumarakottam is the temple where Kandapuranam was written.",
+    "type": "legend",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/news_detail.php?id=36505",
+    "title": "Pamban Swamigal, Dinamalar temple pages",
+    "evidence": "இதுதான் குமரக்கோட்டம் என்று சுவாமிகளுக்குக் காட்டிய புதியவர்"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/bhaktas/pamban_swami.htm",
+    "title": "Pamban Swami, murugan.org",
+    "evidence": "a 30-year old man with a turban and asked if he had"
+   }
+  ],
+  "names_ta": {
+   "Pamban Swamigal": "பாம்பன் சுவாமிகள்",
+   "Kanchipuram": "காஞ்சிபுரம்",
+   "Kumarakottam": "குமரகோட்டம்",
+   "Kandapuranam": "கந்தபுராணம்"
+  },
+  "careful": [
+   "Another telling makes the guide a cart driver.",
+   "Give the guide's words as reported speech, not as an exact quotation.",
+   "This is the saint's devotional life story."
+  ],
+  "show": "A Kanchipuram street in the 1890s; a saint in white with a small cloth bag; a fair young man in white with a white head-cloth pointing to a temple flagstaff.",
+  "confidence": "high"
+ },
+ {
+  "id": "devaraya-kavasam-chennimalai",
+  "kind": "story",
+  "subject_ta": "கந்த சஷ்டி கவசம்",
+  "subject_en": "The hill hidden inside Kanda Sashti Kavasam",
+  "hook": "One word in this well-loved hymn is the name of a real hill, and many who sing it do not know.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Kanda Sashti Kavasam was composed by Devaraya Swamigal in the nineteenth century.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "It is held to have been composed at the Murugan temple on Chennimalai, near Erode.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The hymn calls Murugan 'Siragiri Velavan', the lord of the vel on the hill Siragiri.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Siragiri is another name of the Chennimalai hill.",
+    "type": "text",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "A kavasam is an armour, and the singer asks the vel to guard him part by part, from head to foot.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Devaraya Swamigal wrote six such hymns, for different homes of Murugan.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://en.wikipedia.org/wiki/Kanda_Shasti_Kavasam",
+    "title": "Kanda Shasti Kavasam, Wikipedia",
+    "evidence": "in the hymn refers to the lord of Chennimalai"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0034_02.html",
+    "title": "The six Kandar Kavasams of Devaraya Swamigal, Project Madurai",
+    "evidence": "சிரகிரி வேலவன் சீக்கிரம் வருக"
+   },
+   {
+    "n": 3,
+    "url": "https://murugan.org/temples/chennimalai.htm",
+    "title": "Chennimalai, murugan.org",
+    "evidence": "This hill is also called Sigaragiri, Pushpagiri and Siragiri"
+   }
+  ],
+  "names_ta": {
+   "Devaraya Swamigal": "தேவராய சுவாமிகள்",
+   "Chennimalai": "சென்னிமலை",
+   "Siragiri": "சிரகிரி",
+   "Erode": "ஈரோடு",
+   "Kanda Sashti Kavasam": "கந்த சஷ்டி கவசம்"
+  },
+  "careful": [
+   "His birth year is given differently (about 1820, or 1857); give no year.",
+   "Do not promise protection or healing from singing it.",
+   "Do not repeat the story that he wrote it to be cured."
+  ],
+  "show": "A quiet green hill with many steps and a small temple on top at dawn; a poet in white with sacred ash writing on palm leaf under a tree.",
+  "confidence": "high"
+ },
+ {
+  "id": "mute-boy-judge",
+  "kind": "story",
+  "subject_ta": "உருத்திரசன்மர்",
+  "subject_en": "The silent boy who judged the poets",
+  "hook": "The greatest poets of Madurai could not agree, so they were sent to a little boy who never spoke.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The poets of the Madurai Sangam each believed his own work was the best, and they quarrelled.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "They were told by the god of the temple to seek a boy named Rudrasarman, who did not speak.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "They seated him high with honour, sat below him, and read their works one by one.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "For most he sat still, but for the best, Nakkeerar's above all, his face and body showed his joy.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The quarrel ended there.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "The old commentary says this child was Kumara himself, Murugan, born among men.",
+    "type": "legend",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0497.html",
+    "title": "Tiruvilaiyadal Puranam of Paranjothi Munivar, Project Madurai",
+    "evidence": "ஊமனைக் கொண்டு பாடல் உணர்த்திய ஒழுக்கம்"
+   },
+   {
+    "n": 2,
+    "url": "https://jainqq.org/explore/032529/210",
+    "title": "Indian Antiquary vol. 37 (1908), translating the commentary on Iraiyanar Akapporul",
+    "evidence": "tears will come into his eyes"
+   }
+  ],
+  "names_ta": {
+   "Rudrasarman": "உருத்திரசன்மர்",
+   "Nakkeerar": "நக்கீரர்",
+   "Kapilar": "கபிலர்",
+   "Paranar": "பரணர்",
+   "Madurai": "மதுரை",
+   "Murugan": "முருகன்"
+  },
+  "careful": [
+   "The two old books differ: in one he judges commentaries on a grammar and is a village headman's son, in the other he judges poems and is a merchant's son.",
+   "In Tiruvilaiyadal the poems of Nakkeerar, Kapilar and Paranar please him.",
+   "Speak of the boy's silence with respect."
+  ],
+  "show": "A five-year-old boy with bright eyes and a tear on his cheek, seated on a high carved seat; elderly poets with palm-leaf books sitting on the floor beneath him.",
+  "confidence": "high"
+ },
+ {
+  "id": "vallalar-lamp-and-mirror",
+  "kind": "story",
+  "subject_ta": "வள்ளலார் கண்ட கண்ணாடி",
+  "subject_en": "The boy who prayed to a mirror",
+  "hook": "A boy who would not go to school asked his family for only three things: a room, a lamp and a mirror.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Ramalingam, later loved as Vallalar, lived as a boy in Chennai near the Kandakottam temple of Murugan.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "He was not drawn to lessons, and his elder brother was strict with him.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "His kind sister-in-law quietly gave him food and begged him to study at home.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "He agreed, and asked for a room of his own, a lighted lamp and a mirror.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "He set the lamp before the mirror and sat gazing at the light, and it is told that he saw Murugan there.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "In a poem on Murugan of Tiruttani he sings of the six divine faces, the twelve shoulders, the vel, the peacock and the rooster flag, and says: my eyes have seen them.",
+    "type": "text",
+    "sources": [
+     1,
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://en.wikipedia.org/wiki/Ramalinga_Swamigal",
+    "title": "Ramalinga Swamigal, Wikipedia",
+    "evidence": "lighted lamp and mirror"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Kandaswami_Temple,_Georgetown",
+    "title": "Kandaswami Temple, George Town, Wikipedia",
+    "evidence": "is associated with the life of the saint Ramalinga Swamigal"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0018_01.html",
+    "title": "Tiruvarutpa, Prarthanai Malai verse 1, Project Madurai",
+    "evidence": "சீர்கொண்ட தெய்வ வதனங்கள் ஆறும் திகழ்கடப்பந்"
+   }
+  ],
+  "names_ta": {
+   "Ramalingam": "இராமலிங்கம்",
+   "Vallalar": "வள்ளலார்",
+   "Kandakottam": "கந்தகோட்டம்",
+   "Chennai": "சென்னை",
+   "Tiruttani": "திருத்தணி"
+  },
+  "careful": [
+   "The mirror vision is from his life story; the poem itself does not mention a mirror and names Tiruttani (Tanigai).",
+   "Do not tell children to skip school.",
+   "Do not make the brother a villain.",
+   "Stay with Murugan; leave out later disputes about his teaching."
+  ],
+  "show": "A small bare room at night; a boy of about nine in plain white cloth sitting before a brass lamp and a wall mirror full of golden light in which the six-faced Murugan can just be seen.",
+  "confidence": "high"
+ },
+ {
+  "id": "dikshitar-sugar-candy",
+  "kind": "story",
+  "subject_ta": "முத்துசுவாமி தீட்சிதர்",
+  "subject_en": "The old man with a piece of sugar candy",
+  "hook": "Open your mouth, said an old man on the hill, and Carnatic music was never the same.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Muthuswami Dikshitar went to Tiruttani to worship Murugan, as his teacher had told him to.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "There an old man came to him and asked him to open his mouth.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "He placed a piece of sugar candy on his tongue and was gone.",
+    "type": "legend",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 4,
+    "text": "At once Dikshitar began to sing: his first song, 'Srinathadi Guruguho', was born.",
+    "type": "legend",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "He became one of the three great composers of Carnatic music.",
+    "type": "history",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "In song after song he signed himself 'Guruguha', a name of Murugan.",
+    "type": "reported",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://ta.wikipedia.org/wiki/முத்துசுவாமி_தீட்சிதர்",
+    "title": "முத்துசுவாமி தீட்சிதர், Tamil Wikipedia",
+    "evidence": "ஒரு கற்கண்டைப் போட்டு ஆசீர்வதித்து மறைந்து விட்டார்"
+   },
+   {
+    "n": 2,
+    "url": "https://advaita-vedanta.org/archives/advaita-l/2017-October/047271.html",
+    "title": "Life of Dikshitar, translated from an older biography, Advaita-L archive",
+    "evidence": "put some sugar candy in his mouth, and disappeared"
+   },
+   {
+    "n": 3,
+    "url": "https://en.wikipedia.org/wiki/Muthuswami_Dikshitar",
+    "title": "Muthuswami Dikshitar, Wikipedia",
+    "evidence": "is said to have placed a piece of sugar candy in"
+   }
+  ],
+  "names_ta": {
+   "Muthuswami Dikshitar": "முத்துசுவாமி தீட்சிதர்",
+   "Tiruttani": "திருத்தணி",
+   "Murugan": "முருகன்",
+   "Srinathadi Guruguho": "ஸ்ரீநாதாதி குருகுஹோ",
+   "Guruguha": "குருகுஹ"
+  },
+  "careful": [
+   "One telling sets it on the climb, another inside the shrine; say 'at Tiruttani'.",
+   "This is tradition."
+  ],
+  "show": "A young musician with veena over his shoulder, sacred ash, white cloth, on old stone steps of a green hill; a smiling white-haired old man holding a shining piece of sugar candy; a peacock on a rock.",
+  "confidence": "high"
+ },
+ {
+  "id": "new-year-on-tiruttani-steps",
+  "kind": "story",
+  "subject_ta": "திருத்தணி படிவிழா",
+  "subject_en": "Greet the Lord first on New Year",
+  "hook": "On New Year's Day people went with garlands to greet the officers, and one swami asked: why not greet God first?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "In British days many went on the first of January with fruit and garlands to greet high officers.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Sachidananda Swami of Vallimalai thought the first greeting of the year should be to Murugan.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "In 1917, with just a few disciples, he began to climb the Tiruttani hill on the last night of December.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "They sang a Tiruppugazh at each of the 365 steps, one for every day of the year.",
+    "type": "history",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "He was not born to Tamil: he had cooked in the Mysore palace, and learned the language from a small boy so that he could understand Tiruppugazh.",
+    "type": "reported",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "n": 6,
+    "text": "The step festival he began still goes on.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://murugan.org/temples/tiruttani-padivizha.htm",
+    "title": "Tiruttani Tiruppugazh step festival, murugan.org",
+    "evidence": "in the year 1917 with just a few disciples"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/research/krishnaiyer.htm",
+    "title": "Memoir of a devotee of Vallimalai Swami",
+    "evidence": "during the Step Festival initiated by Swami in the year"
+   },
+   {
+    "n": 3,
+    "url": "https://en.wikipedia.org/wiki/Tiruttani_Murugan_Temple",
+    "title": "Tiruttani Murugan Temple, Wikipedia",
+    "evidence": "There are 365 steps which represent the days of a normal"
+   },
+   {
+    "n": 4,
+    "url": "https://archive.arunachala.org/ramana/devotees/vallimalai-sw",
+    "title": "Vallimalai Swami, Sri Ramanasramam archive",
+    "evidence": "an eight-year-old boy named Mani and learned"
+   }
+  ],
+  "names_ta": {
+   "Sachidananda Swami": "வள்ளிமலை சச்சிதானந்த சுவாமிகள்",
+   "Vallimalai": "வள்ளிமலை",
+   "Tiruttani": "திருத்தணி",
+   "Tiruppugazh": "திருப்புகழ்",
+   "Mysore": "மைசூர்"
+  },
+  "careful": [
+   "No bitterness towards the officers or any people.",
+   "Leave out the story of his illness being cured."
+  ],
+  "show": "Lamp-lit stone steps on a hill at night around 1917; a bearded swami in simple cloth with cymbals leading a few singers; the temple above, first light in the east.",
+  "confidence": "high"
+ },
+ {
+  "id": "the-hunter-called-egg",
+  "kind": "story",
+  "subject_ta": "பொய்யாமொழிப் புலவர்",
+  "subject_en": "The poet who refused the chick and sang for the egg",
+  "hook": "I have sung the hen, said the poet; shall I now sing the chick? Then he met a hunter with a very odd name.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Poyyamozhi Pulavar was a poet who sang only of the Goddess.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Asked to sing of Murugan, he refused, saying that one who had sung the hen would not sing the chick.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Later, on a forest path, a hunter stopped him and asked for a verse about himself.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The poet asked his name, and the hunter said: Muttai, which means egg.",
+    "type": "legend",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "So he sang a verse with the name in it.",
+    "type": "legend",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "The hunter was Murugan: the poet who would not sing the chick had sung the egg.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 7,
+    "text": "Arunagirinathar remembers this play in one of his songs.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://ta.wikipedia.org/wiki/பொய்யாமொழிப்_புலவர்",
+    "title": "பொய்யாமொழிப் புலவர், Tamil Wikipedia",
+    "evidence": "கோழியையும் பாடிக் குஞ்சையும் பாடுவனோ"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/பக்கம்:தமிழ்_நாவலர்_சரிதை.pdf/85",
+    "title": "Tamil Navalar Charithai, note to verse 74, Tamil Wikisource",
+    "evidence": "முருகவேள் ஒரு வேட்டுவன் வடி"
+   }
+  ],
+  "names_ta": {
+   "Poyyamozhi Pulavar": "பொய்யாமொழிப் புலவர்",
+   "Murugan": "முருகன்",
+   "Muttai": "முட்டை",
+   "Arunagirinathar": "அருணகிரிநாதர்"
+  },
+  "careful": [
+   "Told by mouth for generations; say 'they tell'.",
+   "Keep it a loving joke; no disrespect to the Goddess.",
+   "Leave out the story of the poet's death."
+  ],
+  "show": "A dignified poet with palm-leaf book on a thorny forest path; before him a handsome young hunter with bow, peacock feather in his hair, trying not to smile.",
+  "confidence": "high"
+ },
+ {
+  "id": "mango-and-the-hill",
+  "kind": "story",
+  "subject_ta": "ஞானப்பழம்",
+  "subject_en": "What his parents told him at Palani",
+  "hook": "He flew round the whole world for a fruit, and at the end was told that he himself was the fruit.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Tradition tells that the sage Narada brought Shiva and Parvati one rare fruit that could not be cut and shared.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "It was to go to whichever son first went round the world.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Murugan flew off on his peacock; Ganesha walked round his parents, saying they were his world, and received the fruit.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Murugan came back, left everything behind, and went to stand alone on the hill of Palani.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Shiva and Parvati came after him and said: 'Pazham nee', you yourself are the fruit.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Many people hear the name Palani in those two words.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 7,
+    "text": "Most tell it as a mango, but Arunagirinathar in one song makes it a pomegranate.",
+    "type": "text",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://murugan.org/temples/palani.htm",
+    "title": "Palani temple, murugan.org",
+    "evidence": "'You are the Fruit'"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Kartikeya",
+    "title": "Kartikeya, Wikipedia",
+    "evidence": "circumambulated them, and won the fruit"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0400_03.html",
+    "title": "V. S. Chengalvaraya Pillai, study of Arunagirinathar, Project Madurai",
+    "evidence": "விநாயகர் பரிசு பெற்ற கனி 'மாதுளங்கனி' என்றது"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Ganesha": "விநாயகர்",
+   "Shiva": "சிவபெருமான்",
+   "Parvati": "பார்வதி",
+   "Narada": "நாரதர்",
+   "Palani": "பழனி"
+  },
+  "careful": [
+   "Say 'tradition tells'; do not say Kandapuranam tells it, for we did not find it in Kachiyappar's text.",
+   "'Pazham nee' is the loved explanation of the name, not proven word history.",
+   "Never say cheated, or show him as sulking; say he chose to stand alone.",
+   "Do not set the brothers against each other."
+  ],
+  "show": "Young Murugan with a staff on a rocky hilltop at sunrise, calm; Shiva and Parvati arriving with tender faces, Parvati's hand out to him.",
+  "confidence": "high"
+ }
+]

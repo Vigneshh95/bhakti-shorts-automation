@@ -1,0 +1,210 @@
+{
+ "title": "முருகனுக்கு உகந்த நாள் செவ்வாய் மட்டும்தானா?",
+ "description_ta": "முருகனுக்குரிய மூன்று விரதங்களைக் கந்தபுராணம் வரிசையாகச் சொல்கிறது. பூக்கடையில் நடக்கும் ஒரு சின்னப் பேச்சில் அந்த வரிசை.",
+ "description_en": "At a flower stall, a girl who keeps Tuesdays for Murugan learns which three vows Kandapuranam names, and which comes first.",
+ "hook": "எந்த நாள்?",
+ "tag": "கந்தபுராணம்",
+ "cast": [
+  {
+   "id": "girl",
+   "name": "Nila",
+   "voice": "Autonoe",
+   "who": "young woman of twenty, quick, cheerful, in a hurry; home Tamil",
+   "look": "Full-length portrait of a Tamil young woman of twenty: bright face, long black plait, small red pottu, a sky blue cotton half-sari over a white blouse and a dark blue skirt, bare feet. Plain pale background."
+  },
+  {
+   "id": "seller",
+   "name": "Poongodi",
+   "voice": "Sulafat",
+   "who": "flower seller of fifty, earthy, teasing, warm; home Tamil",
+   "look": "Full-length portrait of a Tamil flower seller of fifty: broad smiling face, grey-black hair in a bun with a string of jasmine, large red pottu, a deep pink cotton sari with a yellow border and a yellow blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "girl",
+   "text": "இன்னைக்கு வெள்ளி. முருகனுக்கு எதுக்கு மாலை, அக்கா?",
+   "tone": "breezy, sure the seller has mixed up her days",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "seller",
+   "text": "ஏம்மா, முருகனுக்கு எந்த நாளாம்?",
+   "tone": "amused, not looking up from her work",
+   "gap": 0.2,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "செவ்வாய்க்கிழமைதான்!",
+   "tone": "quick, proud",
+   "gap": 0.3,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "seller",
+   "text": "அதுவும் விசேஷம்தான். ஆனா கந்தபுராணத்துல, விரதத்துக்குன்னே ஒரு படலம் இருக்கு. அதுல மூணு விரதம்.",
+   "tone": "kindly, then drawing her in",
+   "gap": 0.4,
+   "facts": [
+    1,
+    6
+   ]
+  },
+  {
+   "who": "seller",
+   "text": "மூணாவது, ஐப்பசி மாசம் ஆறு நாள் சஷ்டி.",
+   "tone": "counting backwards, enjoying it",
+   "gap": 0.3,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "girl",
+   "text": "அது எங்க அம்மா இருப்பாங்க!",
+   "tone": "delighted to know one",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "seller",
+   "text": "ரெண்டாவது, கார்த்திகை நட்சத்திரம். நாரதர் இருந்த விரதம்.",
+   "tone": "a little slower",
+   "gap": 0.3,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "girl",
+   "text": "அப்போ முதல்ல சொன்னது?",
+   "tone": "impatient, leaning in",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "seller",
+   "text": "பகீரத ராஜா இருந்த விரதம். வெள்ளிக்கிழமை!",
+   "tone": "a grand pause before the last word, then beaming",
+   "gap": 0.9,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "girl",
+   "text": "ஐயோ, அந்த மாலையை எனக்கே குடுங்கக்கா!",
+   "tone": "caught out, laughing",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "seller",
+   "text": "செவ்வாய்க்கும் வாம்மா. அதுவும் அவரோட நாள்தான்.",
+   "tone": "chuckling, warm, calling after her",
+   "gap": 2.4,
+   "facts": [
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Early evening, a small flower stall on a street near a South Indian temple with a gopuram tower: {girl} stands in front of the stall, head tilted, puzzled smile, one hand pointing to one thick orange marigold garland that hangs from a wooden bar. Warm light. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "seller"
+   ],
+   "prompt": "{seller} sits on a low wooden plank behind a wide cane basket of white jasmine at a small flower stall, both hands resting on the rim of the basket, looking up sideways with a teasing smile. Warm evening light. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: an old closed bundle of brown palm-leaf manuscript tied with a red string lies on a wooden stand, three fresh flowers laid in front of it: one red, one white, one yellow; one brass oil lamp burning. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dusk on a Tamil sea shore: six small brass oil lamps burn in a row on the sand, a tall golden vel stands upright behind them, calm waves and the last orange light. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Close picture at the flower stall: {girl} laughs with bright eyes, one hand on her chest. Warm evening light, garlands soft behind her. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night in an ancient forest clearing: the sage Narada, a slim holy man with a topknot, white ash and sandal paste on his forehead, a plain saffron cloth and a flower garland, sits cross-legged with eyes closed and joined palms; above him a tight cluster of six bright stars. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "girl",
+    "seller"
+   ],
+   "prompt": "Evening at the flower stall: {girl} on the left leans forward eagerly with both hands on her knees; {seller} on the right sits behind her cane basket of jasmine, one finger raised, smiling with a secret. Warm lamp light. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Ancient time, a simple stone shrine at dawn: King Bhagiratha, a noble man with a short black beard, gold crown, white silk veshti and gold armlets, kneels with joined palms before one tall golden vel that stands upright with a flower garland. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Close picture at the flower stall in lamp light: {girl} hugs one thick orange marigold garland against herself with both arms, laughing. Only one person."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "seller"
+   ],
+   "prompt": "Evening at the flower stall: {seller} laughs with her head a little back, one hand raised to wave goodbye, the other hand on the rim of her basket of jasmine, a small oil lamp burning beside her; the temple gopuram glows behind. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "முருகனுக்கு உகந்த நாள்",
+  "முருகன் விரதம்",
+  "வெள்ளிக்கிழமை விரதம் முருகன்",
+  "செவ்வாய்க்கிழமை முருகன்",
+  "கார்த்திகை விரதம்",
+  "கந்த சஷ்டி விரதம்",
+  "Murugan viratham days",
+  "best day to worship Murugan"
+ ]
+}

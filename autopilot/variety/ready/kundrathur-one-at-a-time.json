@@ -1,0 +1,214 @@
+{
+ "title": "மூவரும் ஒன்றாகத் தெரியாத குன்றத்தூர் சன்னதி",
+ "description_ta": "சென்னைக்கு அருகே குன்றத்தூர் மலைக்கோவிலில், முருகனோடு வள்ளியும் தெய்வானையும் இருக்கிறார்கள். ஒரு நேரத்தில் ஒரு தேவியோடுதான் அவரைப் பார்க்க முடியும்.",
+ "description_en": "At the hill temple of Kundrathur near Chennai, Murugan is seen with only one goddess at a time.",
+ "hook": "மூவரில் ஒருவர் எங்கே?",
+ "tag": "குன்றத்தூர், சென்னை அருகே",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Nila",
+   "voice": "Autonoe",
+   "who": "a lively young woman of twenty-four leading a friend by the sleeve inside a temple; half-whispering, playful, then suddenly touched",
+   "look": ""
+  },
+  {
+   "id": "girl",
+   "name": "Girl",
+   "voice": "Aoede",
+   "who": "not heard",
+   "look": "Full-length portrait of a young Tamil woman of about twenty-four: bright curious face, long black braid with jasmine flowers, a small red dot on the forehead, a green cotton sari with a mustard yellow border and a mustard yellow blouse, thin silver anklets, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "உள்ள மூணு பேர். சேர்த்துப் பார்க்கவே முடியாது!",
+   "tone": "excited half-whisper",
+   "gap": 0.4,
+   "facts": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சென்னை பக்கத்துல, குன்றத்தூர் மலைக்கோவில். வாங்க, சன்னதிக்கு முன்னாடி நில்லுங்க.",
+   "tone": "brisk, pulling the listener along",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நேரா பார்த்தா, முருகன் மட்டும்தான் தெரிவார்னு சொல்றாங்க.",
+   "tone": "looking hard, puzzled",
+   "gap": 0.5,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அப்ப வள்ளி எங்க? தெய்வானை எங்க?",
+   "tone": "searching left and right",
+   "gap": 0.5,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஒரு பக்கமா நகருங்க. இன்னும் கொஞ்சம். இன்னும் கொஞ்சம்...",
+   "tone": "small steps, tiptoe, slower each time",
+   "gap": 0.7,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அதோ! முருகன் பக்கத்துல வள்ளி!",
+   "tone": "delighted gasp, still whispering",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இப்ப மறுபக்கம் வாங்க. வள்ளி தெரியல. தெய்வானை வந்துட்டாங்க!",
+   "tone": "quick, laughing at the trick",
+   "gap": 0.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மாயம் எல்லாம் இல்ல. கருவறையை அப்படி அமைச்சிருக்காங்களாம்.",
+   "tone": "honest, admiring",
+   "gap": 0.5,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கல்லுலயே ஒரு கண்ணாமூச்சி!",
+   "tone": "a giggle",
+   "gap": 0.7,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆனா ஒண்ணு கவனிச்சீங்களா?",
+   "tone": "suddenly quiet",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "எந்தப் பக்கம் போனாலும், முருகன் மட்டும் மறையவே இல்ல.",
+   "tone": "slow, touched, very soft",
+   "gap": 2.5,
+   "facts": [
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Inside an old South Indian granite temple: one narrow dark stone doorway with carved door posts, warm golden lamp light glowing out of it, what is inside not yet seen; three small brass oil lamps burn in a row on the threshold. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning, a small green hill near Chennai in Tamil Nadu with a broad flight of stone steps going up to a small South Indian temple with a colourful stepped gopuram tower. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Seen exactly from the front through a narrow carved stone doorway: in warm lamp light stands one dark granite sculpture of a young god with a tall crown and a tall spear, a marigold garland on his chest; on both sides only the thick stone door posts. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "In a granite temple hall: {girl} stands before a narrow lit stone doorway, seen from the side, leaning a little with her head tilted, curious, both hands clasped behind her back. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "In a dark granite temple hall, seen at a slight slant: a narrow carved stone doorway full of golden lamp light, its thick door post hiding half of what is inside; only the tall spear and one shoulder of a dark granite sculpture of a young god can be seen; a slanting bar of light lies on the stone floor. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Seen at a slant through a narrow carved stone doorway, warm lamp light: a dark granite sculpture of a young god with a tall crown and a spear, and close beside him one dark granite sculpture of a slender goddess with a red silk cloth and a jasmine garland; the stone door post hides the rest. No people."
+  },
+  {
+   "line": 6,
+   "word": 3,
+   "cast": [],
+   "prompt": "Seen at a slant from the opposite side through a narrow carved stone doorway, warm lamp light: a dark granite sculpture of a young god with a tall crown and a spear, and close beside him one dark granite sculpture of a crowned goddess with a green silk cloth and a lotus garland; the stone door post hides the rest. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Playful warm lamp light in a South Indian temple hall: {god} peeps out from behind a thick carved granite pillar, one hand resting on the pillar, his face half hidden, a mischievous smile; his other hand is behind the pillar. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Seen from far back in a dark pillared granite temple hall: a small doorway shines with golden lamp light in the distance, and the long line of light on the floor reaches all the way to the viewer. No people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture in golden lamp light: the calm smiling face of a dark granite sculpture of a young god with a tall crown, three white ash lines on the forehead, a marigold garland below, looking straight at the viewer. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 9
+  }
+ ],
+ "ambience": "hall",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "குன்றத்தூர் முருகன் கோவில்",
+  "குன்றத்தூர் கோவில் சிறப்பு",
+  "சென்னை முருகன் கோவில்",
+  "வள்ளி தெய்வானை முருகன்",
+  "Kundrathur Murugan temple",
+  "Murugan temple near Chennai"
+ ]
+}

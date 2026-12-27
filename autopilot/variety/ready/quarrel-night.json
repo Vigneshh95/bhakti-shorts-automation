@@ -1,0 +1,214 @@
+{
+ "title": "தூங்குற மாதிரி நடிச்ச தாத்தா, ராத்திரி கத்தின தவளை",
+ "description_ta": "வத்தக்குழம்பில் உப்பு இல்லை என்று ஒரு சண்டை, பேசாமல் படுத்த தாத்தாவும் பாட்டியும். நடு ராத்திரியில் வீட்டுக்குள் ஒரு தவளை சத்தம் கேட்டது.",
+ "description_en": "An old couple goes to bed without a word over a kuzhambu without salt, and then a frog is heard inside the house (Tamil comedy with baby Murugan).",
+ "hook": "தாத்தா தூங்கல!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "patti",
+   "name": "Grandmother",
+   "voice": "Gacrux",
+   "who": "a village grandmother of seventy, sharp-tongued, sulking, whispering, tender underneath",
+   "look": "Full-length portrait of a Tamil woman of seventy: wrinkled lively brown face, white hair in a small bun, small red dot on her forehead, plain dark green cotton sari, plain maroon blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "thatha",
+   "name": "Grandfather",
+   "voice": "Algenib",
+   "who": "a grandfather of seventy-five, stubborn, dry, speaks little, a rascal's twinkle",
+   "look": "Full-length portrait of a Tamil man of seventy-five: long wrinkled brown face, white moustache, thin white hair, plain white cotton veshti, plain white cotton vest, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "murugan",
+   "text": "பாட்டி! தாத்தா தூங்கல. தூங்குற மாதிரி நடிக்கிறாரு!",
+   "tone": "a loud thrilled whisper, a little spy reporting",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "நடிக்கட்டும்! நானும் தூங்கிட்டேன்னு போய்ச் சொல்லு.",
+   "tone": "whispering, sulky, chin up",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்படி என்ன சண்டை?",
+   "tone": "settling down to hear it",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "என் வத்தக்குழம்புல உப்பே இல்லையாம்! ஒரு வாய் கூட சாப்பிடாம, போய்ப் படுத்துட்டாரு.",
+   "tone": "furious whisper, insulted cook",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "பாட்டி... வீட்டுக்குள்ள ஒரு தவளை கத்துது. கேக்குதா?",
+   "tone": "hushed, listening hard",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "அது தவளை இல்ல, கண்ணா. அவரு வயிறு.",
+   "tone": "listens, then her anger melts",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "ஏங்க... சாப்பிடுறீங்களா?",
+   "tone": "into the dark, shy, gruff",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "நீ சாப்பிட்டியா?",
+   "tone": "awake at once, low and gentle",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "இல்ல.",
+   "tone": "tiny, like a girl",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "அப்போ வா, சேர்ந்தே சாப்பிடலாம்.",
+   "tone": "warm, getting up with a small groan",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "ம்ம்... குழம்புல உப்பு சரியாத்தான் இருக்கு.",
+   "tone": "chewing, very solemn, lying bravely",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "பொய்! நானும் ருசி பாத்துட்டேன். உப்பே இல்ல!",
+   "tone": "pounces, then laughs like a girl",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Night in an old Tamil village house with red-oxide floor and thick wooden pillars, blue moonlight: {god} peeps out from behind a thick wooden pillar, one hand on the pillar, one finger of his other hand on his smiling lips, eyes full of mischief. His tall golden vel leans against the wall behind him. Only one person."
+  },
+  {
+   "line": 0,
+   "word": 3,
+   "cast": [
+    "thatha"
+   ],
+   "prompt": "Night in an old Tamil village house with red-oxide floor and thick wooden pillars, blue moonlight from a window: {thatha} lies on his side on a palm-leaf mat with one eye shut and one eye open, his head on a small pillow, one arm along his side. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "patti"
+   ],
+   "prompt": "Night in an old Tamil village house with red-oxide floor and thick wooden pillars, dim light of one small oil lamp: {patti} sits upright on a palm-leaf mat with a sulky face and raised chin, arms folded. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night in the kitchen of an old Tamil village house with red-oxide floor and thick wooden pillars, light of one small oil lamp: a clay pot of dark brown kuzhambu, and beside it on the floor one full steel plate of white rice, untouched, and a steel tumbler of water. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night, the small open courtyard inside an old Tamil village house with red-oxide floor and thick wooden pillars, bright blue moonlight: a big round clay water pot beside a tulsi plant, a small puddle shining on the stone floor, deep quiet shadows all around. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "patti"
+   ],
+   "prompt": "Close picture at night, soft light of one small oil lamp: {patti} looks to the side with softened worried eyes and the beginning of a smile, one hand on her cheek. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "patti",
+    "thatha"
+   ],
+   "prompt": "Night in an old Tamil village house with red-oxide floor and thick wooden pillars, light of one small oil lamp on the floor between two palm-leaf mats: {patti} sits on the mat on the left and looks shyly at the back of {thatha}, who lies on the mat on the right, turned away from her, his eyes open. Only these two people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "thatha"
+   ],
+   "prompt": "Close picture at night, soft lamp light: {thatha} has sat up on his palm-leaf mat and looks to the side with gentle eyes, both hands resting on his knees. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "thatha",
+    "patti"
+   ],
+   "prompt": "Night in the kitchen of an old Tamil village house with red-oxide floor and thick wooden pillars, warm lamp light: {thatha} on the left and {patti} on the right sit cross-legged on the floor, one steel plate of rice with dark brown kuzhambu before each of them; {thatha} chews with a very solemn face, his right hand resting on the edge of his plate; {patti} watches him closely, her hands in her lap. Only these two people."
+  },
+  {
+   "line": 11,
+   "word": 0,
+   "cast": [
+    "patti",
+    "thatha"
+   ],
+   "prompt": "Night in the kitchen of an old Tamil village house with red-oxide floor and thick wooden pillars, warm golden lamp light: {patti} on the right laughs with her mouth open, one finger pointing at {thatha}; {thatha} on the left laughs with squeezed eyes, both hands on his knees; two steel plates of rice on the floor before them. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_2",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 6
+  }
+ ],
+ "ambience": "night",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "தாத்தா பாட்டி",
+  "தாத்தா பாட்டி சண்டை",
+  "வத்தக்குழம்பு",
+  "கணவன் மனைவி பாசம்",
+  "thatha patti comedy tamil",
+  "old couple love tamil",
+  "tamil family comedy",
+  "baby murugan"
+ ]
+}

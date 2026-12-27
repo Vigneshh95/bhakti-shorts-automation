@@ -62,6 +62,18 @@ tone = "a giggling whisper, very pleased with himself"
 gap = 1.0
 chunk = 2
 [[lines]]
+who = "murugan"
+text = "தினமும் ராத்திரி, அக்கா தங்கை வீட்டுக்கு. தங்கை அக்கா வீட்டுக்கு. யாருக்கும் தெரியாம!"
+tone = "whispering the secret, pointing one way and then the other, giggling on the last words"
+gap = 0.9
+chunk = 2
+[[lines]]
+who = "narrator"
+text = "ஆத்திசூடியில், ஔவையாரின் முதல் வரியே இதுதான்."
+tone = "quiet and warm, leaning in"
+gap = 0.6
+chunk = 2
+[[lines]]
 who = "narrator"
 text = "அறம் செய விரும்பு."
 tone = "slow, clear and warm, a line that has lived for centuries"
@@ -106,7 +118,17 @@ at = 4
 cast = ["god"]
 prompt = "Night: {god} peeps out from behind a thick tree trunk. His right hand covers his smiling mouth, his left hand rests on the tree trunk; these are his only two hands. His eyes shine with mischief, soft golden light around him. His tall golden vel stands by itself, leaning against the tree, nobody holds it; one blue peacock stands on the ground a little away from him. Only one person."
 [[shots]]
+pic = "d"
+at = [5, 2]
+cast = ["elder"]
+again = true
+[[shots]]
+pic = "e"
+at = [5, 5]
+cast = ["younger"]
+again = true
+[[shots]]
 pic = "h"
-at = 5
+at = 6
 cast = ["elder", "younger"]
 prompt = "Night, full moon, on the path between two mud houses: {elder} and {younger} hug each other, laughing with happy tears, white rice spilled at their feet; the oil lamp glows in the stone niche beside them. Only these two people."

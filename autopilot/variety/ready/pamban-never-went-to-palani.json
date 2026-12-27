@@ -1,0 +1,212 @@
+{
+ "title": "பழனிக்கே போகாத பாம்பன் சுவாமிகள்",
+ "description_ta": "முருகன் மீது பேரன்பு கொண்ட பாம்பன் சுவாமிகள் வாழ்நாள் முழுவதும் பழனிக்குப் போகவே இல்லை என்கிறது அவர் வாழ்க்கை வரலாறு. பழனி மலையைப் பற்றி அவர் பாடிய பத்துப் பாடல்களில் ஒரு கேள்வி இருக்கிறது.",
+ "description_en": "The devotional life story of Pamban Swamigal tells why this great lover of Murugan never went to Palani, and what he asked in his ten verses.",
+ "hook": "ஆம் என்றார்",
+ "tag": "பாம்பன் சுவாமிகள்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of about fifty, low, warm, close to the ear, never hurried",
+   "look": ""
+  },
+  {
+   "id": "friend",
+   "name": "Nanbar",
+   "voice": "Orus",
+   "who": "a sensible, caring friend of about forty-five, asking seriously",
+   "look": "Full-length portrait of a kind Tamil man of about forty-five of the 1890s: round brown face, thick black moustache, hair tied in a small knot, sandal paste mark on the forehead, a white veshti with a thin green border and a white cloth over one shoulder, bare feet. Plain pale background."
+  },
+  {
+   "id": "swami",
+   "name": "Pamban Swamigal",
+   "voice": "Algenib",
+   "who": "a saint of about forty-five, few words, a deep quiet voice; at the end all longing",
+   "look": "Full-length portrait of the Tamil saint Pamban Swamigal in the 1890s: a dark-skinned dignified man of about forty-five, calm intense eyes, short black beard, three white sacred ash lines on the forehead, a plain white cotton cloth draped over his head and shoulders, a white veshti, brown rudraksha beads, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "நண்பர் கேட்டார்: இது முருகன் கட்டளையா?",
+   "tone": "close and serious, a friend looking him in the eye",
+   "gap": 0.7,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "swami",
+   "text": "ஆம்.",
+   "tone": "one short word, a little too quick",
+   "gap": 1.3,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆனால் அப்படி ஒரு கட்டளை வரவே இல்லை.",
+   "tone": "very low, a small shock",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவர் பாம்பன் சுவாமிகள். முருகன் மேல் அத்தனை அன்பு. இல்லறம் துறந்து, பழனிக்குப் போக முடிவு செய்தார்.",
+   "tone": "warm, on his side",
+   "gap": 0.7,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அப்போது முருகனே அவர் முன் தோன்றினார் என்கிறது அவர் வரலாறு.",
+   "tone": "hushed",
+   "gap": 0.6,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "murugan",
+   "text": "இல்லாததை ஏன் சொன்னாய்? நான் கூப்பிடும்போது பழனிக்கு வா.",
+   "tone": "gentle and a little sad, not angry, a child who loves him",
+   "gap": 1.4,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவர் காத்திருந்தார். அழைப்பு வரவில்லை. அவர் போகவும் இல்லை. கடைசி வரைக்கும்.",
+   "tone": "slow; each short sentence is years",
+   "gap": 1.3,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆனால் அந்தப் பழனி மலையைப் பற்றி, பத்துப் பாட்டுப் பாடினார். அதில் ஒரு கேள்வி.",
+   "tone": "tender, leaning closer",
+   "gap": 0.8,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "swami",
+   "text": "பழனிக்கு என்னை எப்போது அழைப்பாய்?",
+   "tone": "old now, all the longing of a life in a quiet voice",
+   "gap": 2.8,
+   "facts": [
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "friend",
+    "swami"
+   ],
+   "prompt": "The 1890s, evening, the raised verandah of a simple tiled-roof Tamil house: {friend} sits on the left, leaning forward, one hand on his knee, asking seriously; {swami} sits on the right, straight and still, both hands resting in his lap. Only these two people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "swami"
+   ],
+   "prompt": "Close picture, evening light: the face of {swami}, white cloth over his head, eyes turned a little away, lips just closed after one word. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dusk, the silent courtyard of a simple old Tamil house: a tall golden vel stands upright beside a tulsi plant, one oil lamp not yet lit before it, not a leaf moving. No people."
+  },
+  {
+   "line": 3,
+   "word": 3,
+   "cast": [
+    "swami"
+   ],
+   "prompt": "The 1890s, dawn: {swami} stands on a sandy path by the sea with palmyra palms, a small cloth bundle in one hand, looking far inland with shining eyes. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night, a bare small room of an old Tamil house: a door stands half open and strong soft golden light pours through the gap over the floor and the wall; the oil lamp beside it looks pale. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god",
+    "swami"
+   ],
+   "prompt": "Night, soft golden light in a bare small room: {god} stands holding his tall golden vel, looking up with a gentle, slightly sad smile, his other hand open; before him {swami} kneels with palms pressed together and bowed head. Only these two people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "swami"
+   ],
+   "prompt": "Dusk, the flat upper terrace of an old Tamil house in the 1890s: {swami} sits cross-legged, seen from the side, his hands in his lap, looking towards a far-off dark hill with one tiny golden temple light on its top. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 4,
+   "cast": [],
+   "prompt": "The same far-off dark hill with one tiny golden temple light on its top, now under heavy rain clouds, seen across an empty terrace with a rolled mat lying by the wall. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "swami"
+   ],
+   "prompt": "Night by a small brass oil lamp: {swami} sits on the floor and sings softly with closed eyes, one long palm leaf resting in his lap under his hands, his face lit gently, a tear on his cheek. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night full of stars: a long empty stone stairway climbs a rocky hill in the Tamil country to a small South Indian temple with one gopuram tower and golden lamps at the very top; a blue peacock sits on the lowest step, looking out as if waiting for someone. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 6
+  }
+ ],
+ "ambience": "night",
+ "quiet": [
+  1
+ ],
+ "search_words": [
+  "பாம்பன் சுவாமிகள் வரலாறு",
+  "பாம்பன் சுவாமிகள் பழனி",
+  "பழனி முருகன்",
+  "pamban swamigal history",
+  "pamban swamigal palani",
+  "murugan devotee story",
+  "முருகன் அடியார்கள்"
+ ]
+}

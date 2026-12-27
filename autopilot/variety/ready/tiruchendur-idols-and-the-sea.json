@@ -1,0 +1,209 @@
+{
+ "title": "எலுமிச்சம்பழமும் பருந்தும் காட்டிய கடல் ரகசியம்",
+ "description_ta": "திருச்செந்தூர் விக்ரகங்களை டச்சு நிறுவனம் கொண்டுபோனது வரலாறு; கடலில் தேடி எடுத்தது கோவில் மரபில் வரும் கதை. பேச்சுவார்த்தையில் திரும்பி வந்தன என்று எழுதிய வரலாற்று ஆசிரியரும் உண்டு.",
+ "description_en": "The Dutch company took the Tiruchendur images in the 1640s; the search in the sea is temple tradition, while a historian wrote that they came back through negotiation.",
+ "hook": "கடலுக்கு அடியில்",
+ "tag": "திருச்செந்தூர் கோவில் மரபு",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Durai",
+   "voice": "Charon",
+   "who": "a deep-voiced man of fifty by the night sea; slow, dark, holding something back",
+   "look": ""
+  },
+  {
+   "id": "diver",
+   "name": "Diver",
+   "voice": "Orus",
+   "who": "not heard",
+   "look": "Full-length portrait of a lean strong Tamil pearl diver of the seventeenth century, about thirty: dark sunburnt skin, short wet black hair, thin moustache, bare chest, a short plain white cotton loincloth tied at the waist down to the knees, bare feet. Plain pale background."
+  },
+  {
+   "id": "nayak",
+   "name": "Nayak",
+   "voice": "Orus",
+   "who": "not heard",
+   "look": "Full-length portrait of Tirumalai Nayak, a dignified South Indian ruler of the seventeenth century, about fifty: broad face, thick grey-black moustache, a tall soft red and gold cloth cap, pearl earrings, a long cream silk veshti with a gold border, a gold-edged shawl over the shoulders, a pearl necklace, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "கடலில் ஓர் எலுமிச்சம்பழம். அதன் மேலே வட்டமிடும் பருந்து.",
+   "tone": "very low, slow, watching it happen",
+   "gap": 0.7,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அதற்குக் கீழே, ஆழத்தில் இருப்பது யார்?",
+   "tone": "almost a whisper",
+   "gap": 0.9,
+   "facts": [
+    5,
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சுமார் முந்நூற்று எண்பது ஆண்டுகளுக்கு முன், டச்சு நிறுவனம் திருச்செந்தூர் கோவிலைக் கைப்பற்றியது.",
+   "tone": "plain and grave, a chronicle",
+   "gap": 0.3,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "போகும்போது, சுவாமி விக்ரகங்களைக் கொண்டுபோனது. திருப்பித் தர, பெரும் பணம் கேட்டது!",
+   "tone": "tight, contained anger",
+   "gap": 0.4,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மதுரைத் திருமலை நாயக்கர் விடவில்லை. திருப்பிக் கொடு என்றார்.",
+   "tone": "firm, royal",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கடலில் புயல். பயந்த மாலுமிகள், முருகனை அங்கேயே விட்டுவிட்டார்கள் என்கிறது கோவில் மரபு.",
+   "tone": "faster, wind in it, then falling away",
+   "gap": 0.6,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அத்தனை பெரிய கடல். எங்கே தேடுவது?",
+   "tone": "lost, small",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "அப்போது ஒரு கனவு. பழம் மிதக்கும் இடம். பருந்து சுற்றும் இடம்.",
+   "tone": "hushed; the pieces fall into place",
+   "gap": 0.6,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அங்கே மூழ்கினார்களாம்.",
+   "tone": "breath held",
+   "gap": 1.3,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகனோடு மேலே வந்தார்கள்.",
+   "tone": "quiet, overwhelmed, final",
+   "gap": 2.5,
+   "facts": [
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Early morning on a wide calm green-blue sea: one bright green-yellow lime floats alone on the water in the foreground; high above it one brahminy kite, a chestnut-brown bird of prey with a white head, circles in the pale sky. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Under the sea, looking down: long pale sunbeams sink through blue-green water into complete darkness far below, a few tiny bubbles, nothing else to be seen. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "The seventeenth century, dusk: the pale stepped gopuram tower of a South Indian temple stands on a sandy seashore; one old European wooden sailing ship with three masts and furled sails lies at anchor close to the shore under dark clouds. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "The seventeenth century, inside a dim granite shrine of a South Indian temple: an empty round stone pedestal with a few fallen jasmine flowers on it, one small oil lamp still burning beside it. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "nayak"
+   ],
+   "prompt": "The seventeenth century, a pillared palace hall in Madurai with high white arches, warm daylight: {nayak} stands upright, one hand resting on a carved wooden chair, the other arm stretched out with an open palm in a firm demand, stern face. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "The seventeenth century: one old European wooden sailing ship with torn sails tilts on huge dark waves in a storm at sea, rain and one far lightning in black clouds. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "After the storm, grey dawn: an endless empty sea to the horizon, seen from a sandy shore where one small empty wooden fishing boat lies. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night over a calm dark sea under many stars, like a dream: a softly glowing pale green lime floats on the black water in a small circle of light, and the faint glowing shape of a circling kite bird hangs in the sky right above it. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "diver"
+   ],
+   "prompt": "Under the sea: {diver} swims straight down through a sunbeam in deep blue-green water, both arms stretched ahead, bubbles rising behind him, darkness below. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "diver"
+   ],
+   "prompt": "Golden sunrise on a calm sea: {diver} stands chest-deep in the shining water and holds up in front of him, with both hands, one small old bronze sculpture of a standing young god with a tall spear; water runs off it like light; his face is full of awe. Far above, one brown and white kite in the sky. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 8
+  }
+ ],
+ "ambience": "sea",
+ "quiet": [],
+ "search_words": [
+  "திருச்செந்தூர் முருகன் கோவில் வரலாறு",
+  "திருச்செந்தூர் டச்சுக்காரர்கள்",
+  "வடமலையப்ப பிள்ளை",
+  "Tiruchendur Dutch occupation",
+  "Tiruchendur Murugan idol sea story",
+  "திருமலை நாயக்கர் திருச்செந்தூர்"
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "title": "கடலோரத்தில் இனிக்கும் தண்ணீர்: நாழிக்கிணறு",
+ "description_ta": "திருச்செந்தூர் கடற்கரையில் இருக்கும் நாழிக்கிணற்றின் கதை. வேலால் நீர் வந்தது என்பது தல வரலாறு; முருகன் இங்கே வேலைக் கழுவினார் என்றும் சொல்வார்கள்.",
+ "description_en": "The story told of Nazhi Kinaru, the sweet well a short walk from the sea at Tiruchendur.",
+ "hook": "இனிக்கும் கிணறு",
+ "tag": "திருச்செந்தூர் நாழிக்கிணறு",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Meena",
+   "voice": "Sulafat",
+   "who": "a warm woman of forty who grew up by this sea; hushed and delighted, as if showing a friend a secret place",
+   "look": ""
+  },
+  {
+   "id": "soldier",
+   "name": "Soldier",
+   "voice": "Orus",
+   "who": "not heard",
+   "look": "Full-length portrait of a young warrior of ancient Tamil country, about twenty-five: strong, dusty, short black beard, black hair tied back with a red cloth band, a simple bronze chest plate, a dark red knee-length cloth with a leather belt, bare feet. Plain pale background."
+  },
+  {
+   "id": "pilgrim",
+   "name": "Pilgrim",
+   "voice": "Iapetus",
+   "who": "not heard",
+   "look": "Full-length portrait of a Tamil pilgrim of about forty-five: friendly face, short black hair with some grey, black moustache, bare chest, a plain green cotton veshti down to the ankles, a small green cloth over one shoulder, a string of brown beads around the neck, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "பக்கத்திலேயே கடல். ஆனால் இந்தத் தண்ணீர் இனிக்கிறது!",
+   "tone": "hushed delight, straight in; surprise on the last word",
+   "gap": 0.4,
+   "facts": [
+    1,
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "திருச்செந்தூர் கோவிலுக்குத் தெற்கே இருக்கும் நாழிக்கிணறு இது.",
+   "tone": "easy and warm, pointing the way",
+   "gap": 0.3,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "படி இறங்கினால், ஒரு பெரிய கிணறு. அந்தத் தண்ணீர் உப்பு என்கிறார்கள்.",
+   "tone": "walking down step by step, a slight grimace on the salt",
+   "gap": 0.4,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அதற்குள்ளேயே இன்னொரு கிணறு. ரொம்பச் சின்னது. அதில்தான் நல்ல தண்ணீராம்!",
+   "tone": "leaning in, quieter, then wonder",
+   "gap": 0.6,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சூரபத்மனோடு நடந்த போர் முடிந்ததும், முருகனின் வீரர்களுக்குத் தாகமாம்.",
+   "tone": "slower, story voice, dry and tired on the last word",
+   "gap": 0.4,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "எதிரே எவ்வளவு தண்ணீர்! ஆனால் அது கடல்.",
+   "tone": "wide, then a helpless little drop",
+   "gap": 0.7,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகன் தன் வேலாயுதத்தைத் தரையில் ஊன்றினாராம்.",
+   "tone": "quiet and firm",
+   "gap": 0.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இந்த முறை, போருக்காக இல்லை. தாகத்துக்காக.",
+   "tone": "tender, slow; this is the turn",
+   "gap": 0.9,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "தண்ணீர் பொங்கி வந்ததாம்!",
+   "tone": "joy rising",
+   "gap": 0.6,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கடலில் குளித்த பக்தர்கள், இங்கேயும் வந்து குளிப்பார்கள்.",
+   "tone": "calm, today again",
+   "gap": 0.4,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முதலில் உப்பு. பிறகு இனிப்பு. அதன் பிறகு, முருகன்.",
+   "tone": "very slow, three steps, a smile that melts on the last word",
+   "gap": 2.5,
+   "facts": [
+    3,
+    5,
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Sunrise on the Tamil Nadu coast: one small shining brass pot full to the brim with clear sparkling water stands on the worn granite rim of an old stone-lined well; the blue sea with soft white waves lies close behind it. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Early morning, wide view: the tall pale stepped gopuram tower of the South Indian temple of Tiruchendur stands right on the sandy seashore, blue sea on one side, golden light. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Looking down into a large square old well lined with grey granite, a flight of worn stone steps going down along one side to dark greenish water; pale beach sand around the rim, morning light on the upper steps. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture inside a large square granite well: in its stone floor is one very small square opening, only as wide as a bucket, filled with clear bright water that catches a ray of sun; the wet stones around it are dark. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "soldier"
+   ],
+   "prompt": "Ancient times, late afternoon on a wide sandy seashore: {soldier} sits tired on a rock, both hands resting on his knees, lips dry, looking down at the hot sand; his round bronze shield lies on the sand beside him. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "soldier"
+   ],
+   "prompt": "Ancient times, seen from behind on a sandy shore: {soldier} stands with both arms hanging down and looks out at an endless glittering sea under a hot white sky. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Ancient times, golden evening light on a sandy seashore: {god} stands barefoot with feet apart, calm and sure, one hand holding his tall golden vel upright, its lower end standing in the sand, its leaf-shaped point up to the sky; the other hand rests on his hip. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 4,
+   "cast": [],
+   "prompt": "Close picture, golden light: clear fresh water bubbles up out of pale beach sand around the lower end of a tall golden spear standing upright in the sand, drops shining like glass, a small pool forming. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "pilgrim"
+   ],
+   "prompt": "Morning today at the Tamil Nadu seashore: {pilgrim} walks out of the shallow sea with wet clothes and wet hair, palms pressed together at his chest, small waves around his ankles, the pale stepped temple gopuram far behind him. Only one person."
+  },
+  {
+   "line": 10,
+   "word": 4,
+   "cast": [],
+   "prompt": "Dawn at the end of a long dim granite temple corridor of a South Indian temple with carved pillars: far inside, warm golden lamp light glows from a small doorway; wet footprints on the stone floor lead towards the light. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 7
+  }
+ ],
+ "ambience": "sea",
+ "quiet": [],
+ "search_words": [
+  "திருச்செந்தூர் நாழிக்கிணறு",
+  "நாழிக்கிணறு வரலாறு",
+  "திருச்செந்தூர் முருகன் கோவில்",
+  "Nazhi Kinaru Tiruchendur",
+  "Tiruchendur sweet water well",
+  "Tiruchendur Murugan temple history in Tamil"
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "title": "வழி தெரியாத அருணகிரிநாதரும் ஒரு வேடனும்",
+ "description_ta": "வயலூரிலிருந்து விராலிமலைக்குப் புறப்பட்ட அருணகிரிநாதரைப் பற்றி மரபில் வரும் கதை இது. மயில்கள் நிறைந்த இந்த மலையில் அவர் பாடிய பாடல்கள் திருப்புகழில் உள்ளன.",
+ "description_en": "The legend of the hunter who led the poet Arunagirinathar to Viralimalai, the hill of peacocks.",
+ "hook": "யார் அந்த வேடன்?",
+ "tag": "விராலிமலை",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Orus",
+   "who": "a man in his thirties telling it as they walk, footsteps in the rhythm; patient, watchful, a smile saved for the end",
+   "look": ""
+  },
+  {
+   "id": "poet",
+   "name": "Arunagiri",
+   "voice": "Algenib",
+   "who": "not heard",
+   "look": "Full-length portrait of the Tamil saint-poet Arunagirinathar, dignified, about fifty: lean kind face, grey beard, grey hair tied in a knot on top of the head, three white ash lines on the forehead, brown rudraksha beads around the neck, a simple white cotton cloth around the waist down to the ankles and a white cloth over one shoulder, bare feet. Plain pale background."
+  },
+  {
+   "id": "hunter",
+   "name": "Hunter",
+   "voice": "Charon",
+   "who": "not heard",
+   "look": "Full-length portrait seen from behind of a strong young Tamil forest hunter of old times: dark skin, long black curly hair tied back with one peacock feather in it, a plain brown knee-length cloth around the waist, a plain wooden bow hanging over one shoulder, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "வரச் சொன்னது முருகன். ஆனால் வழி தெரியவில்லை!",
+   "tone": "straight in, a worried traveller",
+   "gap": 0.5,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வயலூரில், விராலிமலைக்கு வா என்று முருகன் சொன்னாராம்.",
+   "tone": "gentle, remembering the call",
+   "gap": 0.3,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அருணகிரிநாதர் கிளம்பிவிட்டார். நடந்தார். நடந்தார். மலை மட்டும் வரவில்லை.",
+   "tone": "the rhythm of tired steps",
+   "gap": 0.6,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அப்போது, எதிரே ஒரு வேடன்.",
+   "tone": "sudden stillness, lower",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வேடன் முன்னால். புலவர் பின்னால்.",
+   "tone": "footsteps again, steady, trusting",
+   "gap": 0.6,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முதலில் ஒரு மயில். பாறை மேல் இன்னொன்று. அப்புறம், எங்கு பார்த்தாலும் மயில்கள்!",
+   "tone": "slow at first, then opening into wonder",
+   "gap": 0.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "விராலிமலை வந்துவிட்டது!",
+   "tone": "relief and joy",
+   "gap": 0.5,
+   "facts": [
+    3,
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அங்கே அவர் பாடிய பாடல்கள், இன்றும் திருப்புகழில் இருக்கின்றன.",
+   "tone": "calm, respectful",
+   "gap": 0.7,
+   "facts": [
+    7
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சரி. வழி காட்டிய அந்த வேடன் யார்?",
+   "tone": "turning back, curious",
+   "gap": 0.9,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வா என்று அழைத்தவர், பாதி வழியில் விட்டுவிடுவாரா?",
+   "tone": "tender, a smile appearing",
+   "gap": 0.9,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவரேதான் வேடனாக வந்தாராம்.",
+   "tone": "very soft, sure, final",
+   "gap": 2.5,
+   "facts": [
+    3
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "Old Tamil country, hot afternoon: a dusty path splits into two among dry thorn bushes and palmyra palms; {poet} stands where it splits, one hand shading his eyes, the other arm hanging down, looking for the way. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dawn, a small old South Indian granite temple with a low stepped tower among green rice fields, a golden spear with a leaf-shaped blade shining in the lamp light of its open doorway. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "Old Tamil country, late afternoon, long shadows: {poet} walks alone along a stony path through dry scrubland, tired, both hands holding one plain wooden walking staff. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "hunter",
+    "poet"
+   ],
+   "prompt": "Forest path in evening light, seen from behind: {hunter} walks ahead with his back to us, a bow over his shoulder, one arm pointing forward; a few steps behind him walks {poet} with his plain wooden staff in one hand. Only these two people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one splendid blue peacock with a long green tail stands on a grey boulder in golden evening light, its head turned to the viewer. No people."
+  },
+  {
+   "line": 5,
+   "word": 7,
+   "cast": [],
+   "prompt": "Wide view in golden light: a bare rocky grey hill with boulders, wild blue peacocks standing on many of the rocks, one with its tail spread like a fan, a small South Indian temple tower on the very top of the hill. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "On a rocky hilltop in Tamil Nadu at sunrise: {poet} sits cross-legged on a flat rock, singing with closed eyes and a lifted face, both palms pressed together at his chest; one blue peacock stands near him listening. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture on a forest path at dusk: a row of bare footprints in the dust, and beside the footprints one long shining peacock feather. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "hunter"
+   ],
+   "prompt": "Deep dusk where a forest path bends: {hunter}, seen from behind, stands still beside a tree, one hand resting on its trunk, a bow over his shoulder, as if waiting for someone; a soft golden glow on the leaves around him. Only one person."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Golden dawn on a grey boulder on a rocky hill: {god} sits smiling with a loving mischievous look at the viewer, both hands resting on his knees; a plain wooden hunting bow lies on the rock beside him, his tall golden vel leans against the boulder, one blue peacock stands behind him. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "painful_journey_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 5
+  }
+ ],
+ "ambience": "forest_day",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "விராலிமலை முருகன் கோவில்",
+  "அருணகிரிநாதர் கதை",
+  "திருப்புகழ் அருணகிரிநாதர்",
+  "விராலிமலை மயில்",
+  "Viralimalai Murugan temple",
+  "Arunagirinathar story in Tamil",
+  "Thiruppugazh"
+ ]
+}

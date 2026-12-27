@@ -1,0 +1,229 @@
+{
+ "title": "முருகனைச் செல்லமாகக் கேலி செய்த தோழி",
+ "description_ta": "தலைவியின் காதலை நோய் என்று நினைத்த வீட்டார் முருகனை அழைக்க, உண்மை தெரிந்த தோழி அவரைச் செல்லமாகக் கேலி செய்கிறாள். நற்றிணை முப்பத்து நான்காம் பாடல், பாடியவர் பிரமசாரி.",
+ "description_en": "In Natrinai 34 a lovesick girl's friend affectionately teases Murugan for coming when he knows the sickness is not his doing.",
+ "hook": "நோயா? காதலா?",
+ "tag": "நற்றிணை",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of about fifty, low, warm, close to the ear, never hurried",
+   "look": ""
+  },
+  {
+   "id": "friend",
+   "name": "Thozhi",
+   "voice": "Autonoe",
+   "who": "a quick, loving, cheeky young woman of about twenty, talking to God as to someone of her own house",
+   "look": "Full-length portrait of a lively young Tamil woman of about twenty of the ancient hill country: bright dark eyes, long black braid with small white flowers, a leaf-green cotton cloth wrapped as a full-length sari with a plain dark red blouse, simple shell bangles, bare feet. Plain pale background."
+  },
+  {
+   "id": "girl",
+   "name": "Thalaivi",
+   "voice": "Aoede",
+   "who": "",
+   "look": "Full-length portrait of a gentle young Tamil woman of about twenty of the ancient hill country: dreamy sad eyes, loose long black hair, a pale yellow cotton cloth wrapped as a full-length sari with a plain brown blouse, one thin bead necklace, bare feet. Plain pale background."
+  },
+  {
+   "id": "velan",
+   "name": "Velan",
+   "voice": "Charon",
+   "who": "",
+   "look": "Full-length portrait of an ancient Tamil hill priest of about fifty: dark strong face, grey hair tied in a knot, three white ash lines on the forehead, a red cotton veshti tied at the waist, a garland of round pale golden kadambu flowers, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "friend",
+   "text": "முருகா! இங்கே உனக்கு என்ன வேலை?",
+   "tone": "hands on hips, cheeky, full of affection",
+   "gap": 0.6,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஒரு வீட்டில், மகள் வாடிப்போயிருக்கிறாள். முருகன்தான் காரணம் என்று வீட்டார் நினைத்தார்கள்.",
+   "tone": "quiet, setting the room",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வேலனை அழைத்தார்கள். வெறியாட்டம் தொடங்கியது. முருகனையும் வீட்டுக்கு அழைத்தார்கள்.",
+   "tone": "a drum in the voice, quicker",
+   "gap": 0.6,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "friend",
+   "text": "எனக்குத்தான் தெரியும். இது நோயே இல்ல. காதல்!",
+   "tone": "a whispered secret, then a giggle on the last word",
+   "gap": 0.8,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "friend",
+   "text": "இது உன் வேலை இல்லைன்னு, உனக்கும் தெரியும்தானே?",
+   "tone": "teasing, narrowing her eyes at him",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "friend",
+   "text": "தெரிஞ்சும், கடம்பு சூடி, தலை நிமிர்ந்து வந்துட்டியே!",
+   "tone": "mock scolding, laughing inside",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கோபம் இல்லை. செல்லக் கேலி. மறைவில் காதலன் கேட்டுக்கொண்டிருந்தான் என்றும் சொல்வார்கள்.",
+   "tone": "smiling, letting the listener in on it",
+   "gap": 0.7,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "friend",
+   "text": "நீ கடவுளாவே இரு. ஆனாலும், ஒண்ணுமே தெரியாத பிள்ளை நீ!",
+   "tone": "tender, as one scolds a beloved child",
+   "gap": 0.8,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நற்றிணையில், அந்தத் தோழி சொன்னது இப்படி.",
+   "tone": "soft, a smile still in the voice",
+   "gap": 0.7,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கடவுள் ஆயினும் ஆக மடவை மன்ற, வாழிய முருகே!",
+   "tone": "slow, clear, loving; the last two words are a blessing",
+   "gap": 2.6,
+   "facts": [
+    4
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "friend"
+   ],
+   "prompt": "Night, the courtyard of an ancient Tamil hill village: {friend} stands facing the viewer with both hands on her hips, chin up, eyebrows raised, a cheeky loving smile. Behind her a thatched mud house and one burning oil torch on a post. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Evening, inside a thatched mud house of the ancient Tamil hills: {girl} sits on a palm-leaf mat, leaning against the mud wall, both hands resting in her lap, gazing out of a small window with longing eyes. A small clay lamp beside her. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "velan"
+   ],
+   "prompt": "Night, a sanded courtyard of an ancient Tamil hill village under a leaf-thatched canopy: {velan} dances with one knee lifted, holding one tall golden vel upright in his right hand, his left arm stretched out, eyes closed. Warm torchlight, flying dust. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "friend"
+   ],
+   "prompt": "Night, close picture beside a mud wall: {friend} leans towards the viewer with one finger near her smiling lips, eyes shining with a secret. Soft lamplight. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Night in the lamp-lit courtyard: {god} has just arrived, standing with his head held high and a big innocent smile, a garland of round pale golden kadambu flowers on his chest, one hand holding his tall golden vel, the other hand on his hip; one blue peacock behind him. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "friend",
+    "god"
+   ],
+   "prompt": "Night in the lamp-lit courtyard of a thatched hill house: on the left {friend} stands with one hand on her hip, scolding with a laughing face; on the right, much smaller, {god} looks up at her with wide innocent eyes, a garland of round pale golden kadambu flowers on his chest, his arms at his sides. Only these two people."
+  },
+  {
+   "line": 6,
+   "word": 4,
+   "cast": [],
+   "prompt": "Night, the edge of a millet field in the ancient Tamil hills: behind a thick tree trunk only the dark outline of one young man is seen, standing still and listening, one hand resting on the bark; far behind, the small golden light of a house. Moonlight. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture, warm lamplight: {god} laughs happily with closed eyes, a kadambu flower tucked behind his ear, both hands on his cheeks. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "friend"
+   ],
+   "prompt": "Night, the lamp-lit courtyard of a thatched hill house: {friend} stands with both palms pressed together at her chest and her head a little tilted, smiling with shining eyes, no longer scolding. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night turning to dawn over the ancient Tamil hills: millet fields on a slope, one thatched house with a small light in its window, a blue peacock standing on the thatched roof against the pale sky. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_2",
+   "line": 0
+  },
+  {
+   "track": "childhood_1",
+   "line": 4
+  }
+ ],
+ "ambience": "night",
+ "quiet": [],
+ "search_words": [
+  "நற்றிணை பாடல்",
+  "சங்க இலக்கியத்தில் முருகன்",
+  "வெறியாட்டம் என்றால் என்ன",
+  "natrinai 34",
+  "sangam poem murugan",
+  "veriyattam velan",
+  "சங்க கால காதல் கவிதை"
+ ]
+}

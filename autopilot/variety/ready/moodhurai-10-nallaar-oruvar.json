@@ -1,0 +1,206 @@
+{
+ "title": "விடியும் முன்னே கேட்ட துடைப்பச் சத்தம்",
+ "description_ta": "தினமும் சுத்தமாக இருந்த குழாயடி ஒருநாள் அழுக்கானபோதுதான், தெரு ஒரு கேள்வி கேட்டது; இது கற்பனைக் காட்சி. முடிவில் வருவது, ஔவையாரின் மூதுரை.",
+ "description_en": "A street never wonders who keeps its common tap clean until the day she is away, and then comes Avvaiyar's line from Moodhurai.",
+ "hook": "யார் செய்தது?",
+ "tag": "மூதுரை",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of about fifty, low, warm, close to the ear, never hurried",
+   "look": ""
+  },
+  {
+   "id": "lady",
+   "name": "Kala",
+   "voice": "Aoede",
+   "who": "a quick-tongued neighbour of thirty-eight, complaining, later small and moved",
+   "look": "Full-length portrait of a Tamil woman of about thirty-eight: sharp lively brown face, black hair in a loose bun, a small red pottu, a violet cotton sari with a thin yellow border and a yellow blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "granny",
+   "name": "Paatti",
+   "voice": "Gacrux",
+   "who": "",
+   "look": "Full-length portrait of a small thin old Tamil woman of about seventy-five: deeply wrinkled gentle face, white hair in a tiny bun, three faint ash lines on the forehead, a plain faded brick-red cotton sari with a white blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "lady",
+   "text": "ஐயே! குழாயடி ஏன் இவ்வளவு அழுக்கா இருக்கு?",
+   "tone": "disgusted, loud, early morning",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "lady",
+   "text": "தினமும் பளிச்சுனு இருக்குமே! இன்னைக்கு யாரும் சுத்தம் பண்ணலையா?",
+   "tone": "scolding the whole street",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "lady",
+   "text": "அது சரி... தினமும் யாரு சுத்தம் பண்றாங்க?",
+   "tone": "slowing down, puzzled by her own question",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "தெருவில் யாருக்கும் தெரியவில்லை.",
+   "tone": "quiet, plain",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "நாலாம் நாள். விடியும் முன்னே, துடைப்பத்தின் சத்தம்.",
+   "tone": "hushed, listening",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "கடைசி வீட்டுப் பாட்டி. ஊருக்குப் போய்த் திரும்பியிருந்தார்.",
+   "tone": "soft, letting it be understood",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "lady",
+   "text": "பாட்டி... நீங்களா? ஒருநாள்கூடச் சொல்லலையே!",
+   "tone": "almost no voice, ashamed and moved",
+   "gap": 1.5,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "நெல்லுக்குப் பாயும் நீர், வழியில் இருக்கும் புல்லுக்கும் கிடைக்கும்.",
+   "tone": "gentle, looking at the field",
+   "gap": 0.8,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அதைச் சொல்லிவிட்டு, மூதுரையில் ஔவையார் சொல்கிறார்.",
+   "tone": "warm, simple",
+   "gap": 0.7,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நல்லார் ஒருவர் உளரேல் அவர்பொருட்டு எல்லார்க்கும் பெய்யும் மழை",
+   "tone": "slow and clear, like the first drops of rain",
+   "gap": 2.6,
+   "facts": [
+    3
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "lady"
+   ],
+   "prompt": "Early morning, narrow Tamil street with tiled-roof houses: {lady} stands beside a public water tap on a short stone post whose square stone floor is covered with green slime, mud and dry leaves, holding one empty brass water pot against her hip, her nose wrinkled in disgust, looking down at the dirty floor. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "lady"
+   ],
+   "prompt": "Morning, narrow Tamil street with tiled-roof houses: {lady} stands in the middle of the street, one hand on her hip, the other arm thrown up, scolding loudly at all the closed doors. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "lady"
+   ],
+   "prompt": "Close picture: {lady} stops, mouth half open, eyes to one side, one finger on her chin, suddenly puzzled. Soft morning light. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening, a narrow Tamil street with old tiled-roof houses and empty raised verandahs; at the far end one small house stands dark with a closed door. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dark blue hour before dawn in the narrow Tamil street: thin mist, one yellow street lamp, near the stone water tap a small bent figure is seen only as a dark outline, sweeping with one long broom held in both hands. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "granny"
+   ],
+   "prompt": "Dawn at the stone water tap: {granny} bends and sweeps the wet stone floor with one long coconut-leaf broom held in both hands, calm and careful, the stones shining clean around her bare feet. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "lady",
+    "granny"
+   ],
+   "prompt": "Dawn at the shining clean stone water tap: on the left {lady} stands with an empty brass pot against her hip, her other hand on her heart, eyes wet; on the right {granny} looks up from her sweeping, holding her broom, with a small shy smile. Only these two people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning in the Tamil countryside: clear water runs along a narrow mud channel into a bright green paddy field; along both edges of the channel wild grass with tiny flowers grows thick and fresh from the same water. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "A wide green paddy field in the Tamil country under a darkening sky, big soft grey rain clouds gathering over a line of palmyra palms, one white egret standing in the field, the first wind bending the rice. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Soft rain falls on the narrow Tamil street: tiled roofs, the clean stone water tap, a small pot of tulsi, a sleeping dog under a verandah, a calf, all of it wet and shining alike, the grey sky brightening. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 4
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  2,
+  6
+ ],
+ "search_words": [
+  "மூதுரை பாடல் விளக்கம்",
+  "ஔவையார் பாடல்",
+  "நல்லார் ஒருவர் உளரேல்",
+  "moodhurai avvaiyar",
+  "avvaiyar quotes tamil",
+  "நல்ல மனிதர் கதை",
+  "tamil moral story"
+ ]
+}

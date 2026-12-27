@@ -19,7 +19,7 @@ KINDS = {"story", "question", "problem", "temple", "old_line"}
 DAY = date(2026, 12, 29)
 
 
-def _kit(settings, name, kind="story", dur=16.0):
+def _kit(settings, name, kind="story", dur=30.0):
     folder = settings["paths"]["kits"] / name
     folder.mkdir(parents=True)
     for n, c in (("a", "orange"), ("b", "navy")):
@@ -83,7 +83,7 @@ def test_a_failed_upload_does_not_post_a_second_short(settings, monkeypatch):
 
 
 def test_film_from_a_kit_is_the_right_size_length_and_loudness(settings, tmp_path):
-    folder, t = _kit(settings, "01"), np.arange(48000 * 16) / 48000
+    folder, t = _kit(settings, "01"), np.arange(48000 * 30) / 48000
     tone = .1 * np.sin(2 * np.pi * 300 * t) * (.6 + .4 * np.sin(2 * np.pi * 1.5 * t))
     sf.write(tmp_path / "s.wav", np.stack([tone, tone], 1), 48000)
     from shorts import ffmpeg
@@ -107,7 +107,7 @@ def test_scripts_are_complete(path):
         chunks.setdefault(l.get("chunk", 0), set()).add(l["who"])
     assert all(len(who) <= 2 for who in chunks.values())                   # the speech model's limit
     for x in s["shots"]:
-        make._prompt(s, x)                                                 # raises if someone isn't in the shot's cast
+        x.get("again") or make._prompt(s, x)                                                 # raises if someone isn't in the shot's cast
 
 
 def test_quoted_old_lines_are_exactly_the_sources():

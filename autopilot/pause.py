@@ -24,6 +24,7 @@ PIPELINES = {
     "story-adults": "Story - Grown-ups (BrahmaNadagam)",
     "story-kids": "Story - Kids (kids' channel)",
     "story-epics": "Story - Untold Mahabharata / Ramayana (BrahmaNadagam, Fridays)",
+    "murugan-kits": "Murugan Shorts - making the next ones in advance",
     "all": "ALL pipelines at once",
 }
 

@@ -1,0 +1,201 @@
+{
+ "title": "வழக்கில் கேட்ட திருப்புகழ், வாழ்நாள் முழுக்கத் தேடல்",
+ "description_ta": "நீதிமன்றத்தில் கேட்ட சில வரிகளால் ஈர்க்கப்பட்டு, வ. த. சுப்பிரமணிய பிள்ளை திருப்புகழ் ஓலைச் சுவடிகளைத் தேடத் தொடங்கினார். இன்று நாம் பாடும் பல பாடல்கள் அந்தத் தேடலால் நமக்குக் கிடைத்தவை.",
+ "description_en": "Lines of Tiruppugazh quoted in a court case near Cuddalore sent V. T. Subramania Pillai searching for the old palm-leaf songs, many of which we sing today.",
+ "hook": "வழக்கில் திருப்புகழ்!",
+ "tag": "திருப்புகழ் மீட்பு",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of about fifty, low, warm, close to the ear, never hurried",
+   "look": ""
+  },
+  {
+   "id": "pillai",
+   "name": "Pillai",
+   "voice": "Orus",
+   "who": "a thin, modest court officer in his forties, quiet, precise, burning inside",
+   "look": "Full-length portrait of a thin dignified Tamil gentleman of the 1870s, about thirty-five: narrow face with a black moustache, three white sacred ash lines on the forehead, a neat white turban, a long buttoned cream cotton coat over a white veshti, bare feet. Plain pale background."
+  },
+  {
+   "id": "old",
+   "name": "Pillai old",
+   "voice": "Algenib",
+   "who": "",
+   "look": "Full-length portrait of a thin dignified Tamil gentleman of about sixty of the 1890s: narrow lined face with a grey moustache, three white sacred ash lines on the forehead, a neat white turban, a long buttoned cream cotton coat over a white veshti, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "ஒரு நீதிமன்றத்தில், வழக்கின் நடுவே திருப்புகழ்!",
+   "tone": "surprised, bright, in the middle of it",
+   "gap": 0.5,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கடலூர் பக்கம், மஞ்சக்குப்பம். சிதம்பரத்து அர்ச்சகர்கள், தங்களைப் பற்றிய பழைய வரிகளைச் சொன்னார்கள்.",
+   "tone": "setting the scene, quick",
+   "gap": 0.5,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அங்கே வேலை பார்த்த ஒருவரை, அந்த அழகு பிடித்துக்கொண்டது. சுப்பிரமணிய பிள்ளை.",
+   "tone": "slowing, tender respect on the name",
+   "gap": 0.7,
+   "facts": [
+    1,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஓலைச் சுவடிகளைத் தேடினார். ஒரு சுவடியில் எழுநூற்று எண்பது பாட்டு. அதில் அவருக்குப் புதியது... ஒன்றே ஒன்றாம்!",
+   "tone": "building up, then the drop: only one",
+   "gap": 0.9,
+   "facts": [
+    3,
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இருபத்து நான்கு வருடம் கழித்து, முதல் புத்தகம். நாட்குறிப்பில் எழுதினாராம்.",
+   "tone": "proud, then hushed",
+   "gap": 0.6,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "pillai",
+   "text": "பாதி வேலைதான் முடிந்திருக்கிறது.",
+   "tone": "tired, sad, honest",
+   "gap": 1.3,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இரண்டாம் புத்தகமும் வந்தது. மகனும் தொடர்ந்தார்.",
+   "tone": "steady, the work goes on",
+   "gap": 0.7,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இன்று நீங்கள் பாடும் திருப்புகழ், அவர் தேடிய ஓலையில் இருந்திருக்கலாம்.",
+   "tone": "very warm, close to the ear, open ending",
+   "gap": 2.5,
+   "facts": [
+    7
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "South India in the 1870s: a courtroom with whitewashed walls, a high wooden judge's bench, heavy wooden chairs and a hanging cloth fan, strong sunlight through tall shuttered windows; on the front table lies one small bundle of old palm leaves tied with string. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "South India in the 1870s: a long whitewashed colonial court building with a pillared verandah and a tiled roof, under big old rain trees, a bullock cart waiting in the shade, bright morning. No people."
+  },
+  {
+   "line": 1,
+   "word": 3,
+   "cast": [],
+   "prompt": "South India in the 1870s, inside a whitewashed courtroom: one dignified temple priest of Chidambaram, with his long hair tied in a knot, sacred ash on his forehead, a white veshti and bare chest, stands upright at a wooden rail, one hand resting on it, reciting with half-closed eyes. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "pillai"
+   ],
+   "prompt": "Inside the whitewashed courtroom of the 1870s: {pillai} sits at a small wooden side table, his pen forgotten in his hand, his head lifted, listening with wide shining eyes, a ray of sunlight on his face. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture on a mat by a small brass oil lamp: a high stack of many bundles of old brown palm leaves, tied with string, some with broken and worm-eaten edges, dust in the light. No people."
+  },
+  {
+   "line": 3,
+   "word": 11,
+   "cast": [
+    "pillai"
+   ],
+   "prompt": "Night, by a brass oil lamp: {pillai} holds one single long palm leaf up in both hands and looks at it with a tired, overjoyed smile. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "old"
+   ],
+   "prompt": "The 1890s, night, a simple study: {old} sits on the floor at a low wooden desk with an oil lamp, one hand holding a pen, the other hand resting on a new thick book with a plain blank cover, his face thoughtful and sad. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "old"
+   ],
+   "prompt": "Close picture, night, soft oil-lamp light: the tired lined face of {old}, eyes lowered, a small sad smile under his grey moustache. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night, the low wooden desk with a brass oil lamp burning low: two new thick books with plain blank covers lie side by side, and next to them a waiting bundle of old palm leaves tied with string; a small camphor flame on a brass plate behind. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Early morning in a simple Tamil home of today: a lit brass lamp, a small golden vel with white jasmine flowers on a low wooden shelf, sunlight through the window, and one old brown palm leaf lying in front of the lamp. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 5
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "திருப்புகழ் வரலாறு",
+  "வ. த. சுப்பிரமணிய பிள்ளை",
+  "அருணகிரிநாதர் திருப்புகழ்",
+  "thiruppugazh history",
+  "who found thiruppugazh songs",
+  "palm leaf manuscripts tamil",
+  "ஓலைச் சுவடி"
+ ]
+}

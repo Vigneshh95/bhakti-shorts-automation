@@ -1,0 +1,202 @@
+{
+ "title": "தினமும் ஒரு பஸ் கூட்டத்தையே வீட்டுக்குக் கூட்டிட்டு வர்ற அப்பா",
+ "description_ta": "அப்பா வந்தாலே பிள்ளைகள் ஒளிந்துகொள்கிறார்கள். ஒரு பஸ் கண்டக்டர் தன் வீட்டு வாசலில் கடைசி ஸ்டாப் போட்ட கதை இது.",
+ "description_en": "A bus conductor brings the whole day's shouting home with him, until he makes his doorstep the last stop (Tamil short film with baby Murugan).",
+ "hook": "அப்பா வந்துட்டாரு!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "girl",
+   "name": "Daughter",
+   "voice": "Zephyr",
+   "who": "a girl of seven, a frightened whisper at first, later curious and overjoyed",
+   "look": "Full-length portrait of a Tamil girl of seven: small round brown face, black hair in two short plaits with red ribbons, plain yellow cotton frock, bare feet. Plain pale background."
+  },
+  {
+   "id": "father",
+   "name": "Father",
+   "voice": "Orus",
+   "who": "a town bus conductor of thirty-eight, hoarse and tired, a natural joker when the tiredness falls off",
+   "look": "Full-length portrait of a Tamil man of thirty-eight: tired square brown face, thick black moustache, short black hair, plain khaki shirt with half sleeves, plain khaki trousers, a small brown leather bag on a strap across his chest, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "girl",
+   "text": "ஷ்ஷ்! அப்பா வந்துட்டாரு. எல்லாரும் ஒளிஞ்சுக்கோங்க!",
+   "tone": "urgent frightened whisper",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "கேட்டியா முருகா? நான் வந்தாலே பசங்க ஓடுறாங்க. நான் என்ன புலியா?",
+   "tone": "tired and stung, hoarse",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "வந்ததும் நீ உறுமினியா?",
+   "tone": "interested, as if tigers were normal",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "கத்தினேன்தான். நாள் முழுக்க பஸ்ல எல்லாரும் என்கிட்ட கத்துறாங்க. சில்லறை இல்ல, இடம் இல்ல, லேட்டுன்னு!",
+   "tone": "ashamed, then all of the day pours out",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அவங்க எல்லாரும் உன்கூடவே வீட்டுக்கு வந்துட்டாங்களா?",
+   "tone": "looks behind him for the crowd, amazed",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "ஆமா... தினமும் கூட்டிட்டு வந்துடுறேன் போல.",
+   "tone": "slow, struck by it, very quiet",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "சரி, கொஞ்சம் இங்கேயே உக்காந்துக்கறேன். எல்லாரும் இறங்குங்க! கடைசி ஸ்டாப்!",
+   "tone": "sits down with a long breath, then his cheerful conductor's call",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "அப்பா... யாரை இறங்கச் சொல்றீங்க?",
+   "tone": "peeping out, careful, curious",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "பஸ் காலி ஆயிடுச்சு, கண்ணு. நீ ஏறிக்கோ!",
+   "tone": "warm, laughing, a new man",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "ஐ! ரைட்! ரைட்!",
+   "tone": "shrieks with joy, calling like a bus conductor",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Evening, inside a small row house in a Tamil town with a tiled roof and a low front step: {girl} crouches behind a big brass water pot, one finger on her lips, frightened wide eyes, her other hand on the pot. Dim lamp light. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "father"
+   ],
+   "prompt": "Evening, outside the open front door of a small row house in a Tamil town with a tiled roof and a low front step: {father} stands with dropped shoulders and a tired hurt face, both arms hanging, looking at the viewer. This khaki uniform is asked for. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Evening, the front step of a small row house in a Tamil town with a tiled roof and a low front step: {god} sits on the step, chin raised, curious bright eyes, both hands on his knees; his tall golden vel leans against the house wall beside him. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "father"
+   ],
+   "prompt": "Evening, the front step of a small row house in a Tamil town with a tiled roof and a low front step: {father} sits on the step and talks with a pained tired face, one hand on his forehead, the other hand on his knee. This khaki uniform is asked for. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 7,
+   "cast": [],
+   "prompt": "Dusk, a dusty small-town road in Tamil Nadu: one old red and cream country bus stands under a big tamarind tree, seen from behind at a distance, dust hanging golden in the air. This old bus is asked for. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Evening, the front step of a small row house in a Tamil town with a tiled roof and a low front step: {god} leans to one side and peers past the viewer with amazed round eyes, one hand on the step, the other hand on his knee; the empty street lies behind him in dusk light. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening, inside a small row house in a Tamil town with a tiled roof and a low front step, dim lamp light: a floor left in haste, one small painted wooden toy horse lying on its side, two small pairs of children's sandals scattered, a dark empty doorway beyond. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "father"
+   ],
+   "prompt": "Dusk, the front step of a small row house in a Tamil town with a tiled roof and a low front step: {father} sits relaxed on the step, a brown leather bag lying beside him, one arm stretched out to the street as if calling people to step down, the other hand on his knee, beginning to smile. This khaki uniform is asked for. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Evening, the front door of a small row house in a Tamil town with a tiled roof and a low front step: {girl} peeps out from behind the half-open wooden door, one hand on its edge, curious careful eyes, warm lamp light behind her. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 4,
+   "cast": [
+    "girl",
+    "father"
+   ],
+   "prompt": "Early night, the yard of a small row house in a Tamil town with a tiled roof and a low front step, warm lamp light: {girl} sits on the shoulders of {father} and laughs with one arm raised to the sky, her other hand on his hair; {father} stands and laughs, both his hands holding her ankles. This khaki uniform is asked for. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "childhood_1",
+   "line": 1
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 8
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "அப்பா மகள்",
+  "அப்பா கோபம்",
+  "பஸ் கண்டக்டர்",
+  "வேலை முடிந்து வீடு",
+  "appa ponnu tamil",
+  "tired father tamil short film",
+  "tamil family story",
+  "baby murugan"
+ ]
+}

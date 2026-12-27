@@ -1,0 +1,200 @@
+{
+ "title": "இந்தக் கோடு எங்க போகுது? சைக்கிள் ஏறின ஒரு கோலம்",
+ "description_ta": "விடியற்காலையில் எழுந்து போட்ட கோலத்தின் நடுவே ஒரு சக்கரத் தடம். அந்தக் கோடு எங்கே போகிறது என்று குட்டி முருகன் கேட்டான்.",
+ "description_en": "A bicycle runs over a little girl's kolam at dawn, and she finds something growing in the tyre mark (Tamil short film with baby Murugan).",
+ "hook": "என் கோலம்!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "girl",
+   "name": "Girl",
+   "voice": "Zephyr",
+   "who": "a village girl of ten, sobbing and furious, later bossy and thrilled",
+   "look": "Full-length portrait of a Tamil girl of ten: thin bright brown face, black hair in one oiled plait with a white jasmine string, small dot on her forehead, plain red cotton long skirt, plain white cotton blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "thatha",
+   "name": "Milkman",
+   "voice": "Algenib",
+   "who": "an old milkman of sixty-five, breathless, truly sorry, then astonished",
+   "look": "Full-length portrait of a Tamil man of sixty-five: thin wrinkled dark brown face, white moustache, short white hair, plain white cotton veshti, plain light brown cotton shirt, a red cotton towel around his neck, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "girl",
+   "text": "என் கோலத்து மேல சைக்கிள் ஏறிடுச்சு, முருகா!",
+   "tone": "a wail, half sob and half fury",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அச்சச்சோ! யாரு ஏத்தினது?",
+   "tone": "shocked, on her side at once",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "பால்கார தாத்தா! இருட்டுல எழுந்து, புள்ளி வெச்சு, அழகாப் போட்டேன். இப்பப் பாரு, நடுவுல ஒரு கோடு!",
+   "tone": "counting off her labour, crying again at the end",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "இந்தக் கோடு எங்க போகுது?",
+   "tone": "crouching over it, following it with his eyes",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "எங்கயோ போகுது! தெருக்கோடி வரைக்கும் போகுது!",
+   "tone": "cross, sniffing",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "பாவம்... அவ்வளவு தூரம் தனியாவா? ஒரு இலை கூட இல்லாம?",
+   "tone": "tender pity for the line itself",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "இலையா? இரு... இரு! என் கோலமாவு எங்க?",
+   "tone": "stops crying mid-breath; an idea",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "அம்மாடி, மன்னிச்சுக்கோ! பனியில கோலம் கண்ணுக்கே தெரியல... அட! இது என்ன, பூங்கொடியா?",
+   "tone": "breathless apology, then stops dead in wonder",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "தாத்தா, நாளைக்கும் இதுக்கு மேலயே சைக்கிள்ல வாங்க!",
+   "tone": "bossy, shining",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "அடுத்த தெரு வரைக்கும் கொடி விடணும்!",
+   "tone": "huge plans, laughing",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Misty early morning in a quiet village street in Tamil Nadu with small tiled houses: {girl} kneels on the swept earth before a house door, crying loudly, both hands on her knees; on the ground before her a round white rice-flour kolam with one dark bicycle track running straight through its middle. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Misty early morning in a quiet village street in Tamil Nadu with small tiled houses: {god} stands beside a house step with a shocked open mouth, both hands on his cheeks; his tall golden vel leans against the house wall behind him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture from above in misty morning light: a round white kolam of dots and curved lines on dark swept earth, one bicycle tyre track cutting straight through its middle and smearing the white lines. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Misty early morning in a quiet village street in Tamil Nadu with small tiled houses: {god} crouches low on the earth, both hands on his knees, his head turned to follow one long thin bicycle track that runs away along the street. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture, soft morning light: {god} looks down at the ground with tender pitying eyes, one hand on his heart, the other hand on his knee. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Morning light in a quiet village street in Tamil Nadu with small tiled houses: {girl} looks up with wet cheeks and suddenly shining eyes, mouth open with an idea, holding one small coconut-shell bowl of white rice flour in both hands. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "thatha"
+   ],
+   "prompt": "Morning light in a quiet village street in Tamil Nadu with small tiled houses: {thatha} stands beside his old black bicycle with one brass milk can hanging from its handlebar, one hand on the handlebar, the other hand open, looking down at the ground with raised eyebrows and open mouth. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 7,
+   "cast": [],
+   "prompt": "Close picture from above in golden morning light: along one thin bicycle track in dark swept earth, white rice-flour leaves, curling tendrils and small flowers are drawn on both sides, so that the track has become the stem of a long flowering creeper growing out of a round white kolam. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "girl",
+    "thatha"
+   ],
+   "prompt": "Golden morning light in a quiet village street in Tamil Nadu with small tiled houses, a long white rice-flour creeper with leaves drawn along the ground: {girl} stands on the left, laughing, one arm pointing down the street, the other arm at her side; {thatha} stands on the right beside his old black bicycle, one hand on its handlebar, laughing. Only these two people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Golden sunrise, a long view down a quiet village street in Tamil Nadu with small tiled houses: white rice-flour creepers with leaves and small flowers run along the dark swept earth past the house doors far into the distance. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "childhood_1",
+   "line": 3
+  },
+  {
+   "track": "miracle_1",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "கோலம்",
+  "மார்கழி கோலம்",
+  "புள்ளி கோலம்",
+  "கிராமத்து காலை",
+  "kolam tamil",
+  "kolam story",
+  "village girl tamil short",
+  "baby murugan"
+ ]
+}

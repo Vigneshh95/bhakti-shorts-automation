@@ -1,0 +1,197 @@
+{
+ "title": "அம்மாவைக் கூப்பிட ஒரு காரணம் வேணுமா?",
+ "description_ta": "வெளியூரில் தனியாக ரசம் வைக்கும் ஒரு மகன். அம்மாவிடம் பேச விஷயமே இல்லை என்று நினைத்தவனுக்கு, அடுப்பிலேயே ஒரு விஷயம் கிடைத்தது.",
+ "description_en": "A son far from home has nothing special to tell his mother, so he asks her about rasam (Tamil short film with baby Murugan).",
+ "hook": "இது ரசமா?",
+ "tag": "",
+ "cast": [
+  {
+   "id": "son",
+   "name": "Son",
+   "voice": "Orus",
+   "who": "a man of twenty-six living alone in a big city, tired, easy humour, softens when he speaks to his mother",
+   "look": "Full-length portrait of a Tamil man of twenty-six: lean brown face, short black hair, light short beard, plain grey cotton shirt with half sleeves, blue checked cotton lungi, bare feet. Plain pale background."
+  },
+  {
+   "id": "amma",
+   "name": "Mother",
+   "voice": "Sulafat",
+   "who": "a mother of fifty-five in a small town, surprised, overjoyed, hiding how much she missed him",
+   "look": "Full-length portrait of a Tamil woman of fifty-five: soft brown face with fine wrinkles, greying black hair in a bun, small red dot on her forehead, plain maroon cotton sari, cream blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "murugan",
+   "text": "இது ரசமா? இல்ல, வாசல்ல தேங்கின மழைத் தண்ணியா?",
+   "tone": "peering into the pot, honest curiosity, very funny",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "ரசம்தான், முருகா! எங்க அம்மா வைக்கிற மாதிரி வரவே மாட்டேங்குது.",
+   "tone": "hurt pride, then a tired sigh",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்போ அம்மாகிட்டயே கேளேன்!",
+   "tone": "as if it were the simplest thing",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "நான் கூப்பிட்டே மூணு வாரம் ஆச்சு. திடீர்னு என்னன்னு பேசுறது? விசேஷமா ஒண்ணும் இல்லையே.",
+   "tone": "uneasy, making excuses",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அம்மா கூப்பிட்டா, என்ன விசேஷம் சொல்வாங்க?",
+   "tone": "light and curious",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "அம்மாவா? சாப்பிட்டியா, தூங்கினியான்னு... எப்பவும் அதேதான்.",
+   "tone": "begins laughing at it, slows, and hears himself",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "அம்மா... ரசத்துக்குப் புளி எவ்வளவும்மா போடணும்?",
+   "tone": "on the phone, shy, like a small boy",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "டேய், நீயா ரசம் வைக்கிற? ஒரு நெல்லிக்கா அளவு போதும்டா.",
+   "tone": "bright with surprise and joy, a laugh in the voice",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "சரிம்மா. அவ்வளவுதான். வெச்சிடவா?",
+   "tone": "awkward, about to end the call",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "வெச்சிடாத! ரசம் நுரை கட்டுற வரைக்கும், ஏதாவது பேசுடா.",
+   "tone": "quick, then very soft; a smile with wet eyes",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In the corner kitchen of a very small rented room of a young bachelor, plain pale blue wall, evening: {god} kneels on the stone counter and peers down into a small steel pot, nose wrinkled, eyebrows raised, both hands resting on his knees; his tall golden vel leans against the wall behind him. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "In the corner kitchen of a very small rented room of a young bachelor, plain pale blue wall, evening: {son} stands facing the viewer with a hurt comic face, holding one steel ladle in his right hand, his left hand resting on the counter beside a small steel pot. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture against a plain pale blue wall, warm evening light: {god} looks at the viewer with a bright simple smile, both hands open on his lap. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "In a very small rented room of a young bachelor, plain pale blue wall: {son} sits on a rolled mat on the floor, elbows on his knees, looking down uneasily at one small plain black mobile phone lying face down on the floor in front of him. This phone is asked for. Dim evening light from a window. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a very small rented room of a young bachelor, plain pale blue wall: {god} sits on a low wooden stool, chin on one hand, the other hand on his knee, listening with shining curious eyes. Dim warm evening light. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 3,
+   "cast": [],
+   "prompt": "Quiet evening at the front of an old small-town Tamil house with a tiled roof: an empty wooden chair on the red-oxide verandah beside the open door, one small brass oil lamp burning on the step, a steel tumbler on the floor. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "In the corner kitchen of a very small rented room of a young bachelor, plain pale blue wall, evening: {son} holds one small plain black mobile phone to his ear with his right hand, his left hand resting on the counter, a shy boyish smile. This phone is asked for. A small steel pot beside him. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "In the kitchen of an old small-town Tamil house, brass pots on a wooden shelf, warm lamp light: {amma} holds one small plain black mobile phone to her ear with her right hand, her left hand on her chest, face glowing with surprise and joy. This phone is asked for. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture of a small steel pot on a small plain gas stove with a low blue flame (this stove is asked for): thin brown rasam with green curry leaves and a light golden froth just beginning at the edge, soft steam rising. Warm light. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "In the kitchen of an old small-town Tamil house, warm lamp light: {amma} sits on a low wooden stool, one small plain black mobile phone held to her ear with her right hand, her left hand resting on her lap, eyes wet and smiling, looking far away. This phone is asked for. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "அம்மா பாசம்",
+  "ரசம் வைப்பது எப்படி",
+  "அம்மா மகன் கதை",
+  "வெளியூர் வாழ்க்கை",
+  "amma sentiment tamil",
+  "tamil bachelor cooking",
+  "mother son phone call tamil",
+  "baby murugan"
+ ]
+}

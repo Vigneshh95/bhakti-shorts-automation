@@ -1,0 +1,199 @@
+{
+ "title": "நடு இரவில் கதவைத் தட்டிய நாலு பயங்கள்",
+ "description_ta": "கெட்ட நாள், பழைய வினை, கோள், எமன் என்று மனிதன் அஞ்சும் நான்கையும் பார்த்து அருணகிரிநாதர் கேட்கும் கேள்வி இது. முருகன் தன் முன்னே தோன்றினால் என்று சொல்லிவிட்டே இதைக் கேட்கிறார்.",
+ "description_en": "In Kandar Alankaram 38, Arunagirinathar names the four things people fear most and asks what they can do to him if Murugan appears before him.",
+ "hook": "நாலு பேர்!",
+ "tag": "கந்தர் அலங்காரம்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of about fifty, low, warm, close to the ear, never hurried",
+   "look": ""
+  },
+  {
+   "id": "man",
+   "name": "Man",
+   "voice": "Orus",
+   "who": "",
+   "look": "Full-length portrait of an ordinary Tamil villager of about forty: lean brown face, short black hair, thin moustache, a plain white cotton veshti and a faded brown cotton towel over one bare shoulder, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "நடு இரவு. நாலு பேர் கதவைத் தட்டுகிறார்கள்.",
+   "tone": "almost a whisper, straight into the fear",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "முதலில் நிற்பது, ஒரு கெட்ட நாள்.",
+   "tone": "low, counting the first one",
+   "gap": 0.7,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அதன் பின்னால், என்றோ செய்த வினை.",
+   "tone": "lower, heavier",
+   "gap": 0.7,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மூன்றாவது, ஒரு கோள். வானத்தை விட்டு, உங்களையே தேடி வந்த கிரகம்.",
+   "tone": "slow dread, a cold little wonder",
+   "gap": 0.7,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நாலாவதாக நிற்பவர்... எமன்.",
+   "tone": "a long breath before the last word, then very quiet",
+   "gap": 1.4,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆனால் அதே வாசலில், முருகன் வந்து நின்றால்?",
+   "tone": "the voice lifts and warms, light coming in",
+   "gap": 1.2,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சிலம்பணிந்த இரண்டு பாதம். ஆறு முகம். பன்னிரண்டு தோள். கடம்ப மாலை.",
+   "tone": "tender, seeing each thing one after the other",
+   "gap": 0.7,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவர் என் முன்னே தோன்றினால்... என்று சொல்லி, கந்தர் அலங்காரத்தில் அருணகிரிநாதர் கேட்கிறார்.",
+   "tone": "quiet and steady, leaning in",
+   "gap": 0.8,
+   "facts": [
+    1,
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நாள் என் செயும்? வினைதான் என் செயும்? எனை நாடி வந்த கோள் என் செயும்? கொடும் கூற்று என் செயும்?",
+   "tone": "fearless and calm, each question a little stronger than the last, never shouted",
+   "gap": 2.5,
+   "facts": [
+    1,
+    2
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Midnight in an old Tamil village: the closed heavy wooden front door of a simple tiled-roof house, seen from the dark street. Four long soft shadows fall across the door and the mud wall beside it, cast by the moonlight. One tiny clay oil lamp burns in a wall niche. Deep blue night, a held breath. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "man"
+   ],
+   "prompt": "Night, inside a simple old Tamil house with mud walls: {man} sits upright on a palm-leaf mat on the floor, both hands resting on his knees, turning his worried face towards a closed wooden door. One small brass oil lamp on the floor lights him from below. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night, a long narrow mud path between palmyra palms leading straight to the door of one small tiled-roof Tamil house; a single line of old footprints in the dust comes from far away and ends at the doorstep. Moonlight, thin mist. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night sky over the tiled roofs of a sleeping old Tamil village: one large dull red planet hangs low, much too near, above a single small house, its red glow lying on the roof tiles. A few stars. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night, thick mist at the end of a village path: the dark outline of one big black water buffalo with wide curved horns stands completely still, facing the viewer, the moon behind it. Quiet and solemn, not frightening. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Night: the wooden door of a simple old Tamil house stands open and warm golden light pours in from outside across the floor. On the threshold stands {god}, small and radiant, smiling gently, one hand raised in blessing, the other hand holding his tall golden vel; behind him the night is clear. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Very close picture near the ground: the two small bare feet of a divine child wearing golden anklets with tiny bells, standing on an old stone doorstep; a few round, pale golden kadambu flowers lie on the stone beside them. Soft golden light. Only the feet are seen."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Early dawn, the open door of a simple old Tamil house seen from inside: outside the street is empty, the four shadows are gone, one blue peacock stands calmly on the doorstep, pale gold light in the sky. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dawn, open sky over a wide quiet village: a tall golden vel stands upright on a small rocky rise, the first sunlight shining on its leaf-shaped blade, a garland of round pale golden kadambu flowers hanging from its shaft. No people."
+  },
+  {
+   "line": 8,
+   "word": 9,
+   "cast": [
+    "man"
+   ],
+   "prompt": "Dawn: {man} stands in the open doorway of his simple tiled-roof house, back straight, both palms pressed together at his chest, his calm face lit by the rising sun. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 5
+  }
+ ],
+ "ambience": "night",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "கந்தர் அலங்காரம்",
+  "நாள் என் செயும் வினைதான் என் செயும்",
+  "அருணகிரிநாதர் பாடல்",
+  "முருகன் பாடல் வரிகள் பொருள்",
+  "naal en seyum vinai than en seyum",
+  "kandar alangaram meaning",
+  "arunagirinathar songs"
+ ]
+}

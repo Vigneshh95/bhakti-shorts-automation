@@ -1,0 +1,362 @@
+[
+ {
+  "id": "phone-dinner",
+  "kind": "problem",
+  "subject_en": "At dinner everyone looks at their own phone and nobody talks.",
+  "step": "One person puts the phone in a basket first, without telling anyone else to."
+ },
+ {
+  "id": "mother-call",
+  "kind": "problem",
+  "subject_en": "A son in another city keeps putting off calling his mother because he has nothing special to say.",
+  "step": "He calls just to ask how to make her rasam."
+ },
+ {
+  "id": "exam-compare",
+  "kind": "problem",
+  "subject_en": "A mother compares her daughter's marks with the neighbour's child.",
+  "step": "She asks which question her daughter enjoyed most."
+ },
+ {
+  "id": "saree-wait",
+  "kind": "problem",
+  "subject_en": "A woman keeps her best saree and best plates for a special day that never comes.",
+  "step": "She uses one of them today, on an ordinary day."
+ },
+ {
+  "id": "husband-help",
+  "kind": "problem",
+  "subject_en": "A husband says he will help at home if only his wife tells him what to do.",
+  "step": "He chooses one job that is his every day, without being asked."
+ },
+ {
+  "id": "sorry-first",
+  "kind": "problem",
+  "subject_en": "Two brothers have not spoken for a year over a small thing neither remembers well.",
+  "step": "One sends an old photo of both of them, with no words."
+ },
+ {
+  "id": "tired-anger",
+  "kind": "problem",
+  "subject_en": "A father shouts at the children the moment he comes home from work.",
+  "step": "He sits five minutes at the door before going in."
+ },
+ {
+  "id": "old-father-phone",
+  "kind": "problem",
+  "subject_en": "An old father asks the same question about his phone again and again and the son is irritated.",
+  "step": "The son remembers how many times he himself asked 'what is that?' as a child."
+ },
+ {
+  "id": "neighbour-noise",
+  "kind": "problem",
+  "subject_en": "A neighbour's noise at night has turned into a silent war.",
+  "step": "She takes a bowl of payasam and talks first about something else."
+ },
+ {
+  "id": "no-time-prayer",
+  "kind": "problem",
+  "subject_en": "A young woman feels guilty because she has no time to pray.",
+  "step": "She lights one lamp and stands one quiet minute."
+ },
+ {
+  "id": "wedding-gossip",
+  "kind": "problem",
+  "subject_en": "Relatives at a wedding keep asking a young man when he will marry.",
+  "step": "He asks the uncle to tell the story of his own wedding."
+ },
+ {
+  "id": "savings",
+  "kind": "problem",
+  "subject_en": "Money is gone by the twentieth of every month and nobody knows where.",
+  "step": "They write down only the small spends for one week."
+ },
+ {
+  "id": "child-lie",
+  "kind": "problem",
+  "subject_en": "A child hides a broken pot and says the wind did it.",
+  "step": "The mother tells about something she herself broke and hid."
+ },
+ {
+  "id": "grandma-story",
+  "kind": "problem",
+  "subject_en": "Children are bored and grandmother sits alone in the next room.",
+  "step": "They ask her what she was scolded for at their age."
+ },
+ {
+  "id": "first-job",
+  "kind": "problem",
+  "subject_en": "A girl is afraid on the night before her first job.",
+  "step": "She lays out her clothes and writes one question to ask tomorrow."
+ },
+ {
+  "id": "lost-interview",
+  "kind": "problem",
+  "subject_en": "A young man failed an interview and will not come out of his room.",
+  "step": "His friend comes only to share a tea, not to give advice."
+ },
+ {
+  "id": "plant",
+  "kind": "problem",
+  "subject_en": "A boy plants a seed and digs it up every day to see if it has grown.",
+  "step": "He waters it and looks away; the same with learning."
+ },
+ {
+  "id": "queue",
+  "kind": "problem",
+  "subject_en": "A man in a hurry pushes ahead in the ration queue.",
+  "step": "He sees an old man with a stick behind him and gives his place."
+ },
+ {
+  "id": "snacks-share",
+  "kind": "problem",
+  "subject_en": "A girl hides her snack box so she need not share it.",
+  "step": "Her friend shares half a guava with her first."
+ },
+ {
+  "id": "morning-late",
+  "kind": "problem",
+  "subject_en": "The whole house shouts every morning because everybody is late.",
+  "step": "Two things are kept ready the night before."
+ },
+ {
+  "id": "father-silent",
+  "kind": "problem",
+  "subject_en": "A daughter thinks her father does not care because he never says it.",
+  "step": "She notices he checks the tyre air of her cycle every morning."
+ },
+ {
+  "id": "sister-toy",
+  "kind": "problem",
+  "subject_en": "A brother and sister fight over one toy, and the toy breaks.",
+  "step": "They repair it together and the fight is forgotten."
+ },
+ {
+  "id": "salt",
+  "kind": "problem",
+  "subject_en": "A new daughter-in-law cooked with too much salt, and everybody is silent at the meal.",
+  "step": "The grandfather asks for more buttermilk and tells what his wife once burnt."
+ },
+ {
+  "id": "water-pot",
+  "kind": "problem",
+  "subject_en": "A girl is ashamed that she is slower than others in class.",
+  "step": "Murugan shows how a drop at a time fills the pot."
+ },
+ {
+  "id": "borrowed-book",
+  "kind": "problem",
+  "subject_en": "A man never returned a borrowed book and now avoids his friend.",
+  "step": "He returns it with one honest sentence."
+ },
+ {
+  "id": "tea-shop",
+  "kind": "problem",
+  "subject_en": "A tea seller counts a wrong change of a hundred rupees given to him by mistake.",
+  "step": "He runs after the customer."
+ },
+ {
+  "id": "gold-chain",
+  "kind": "problem",
+  "subject_en": "A woman lies awake because her cousin has a bigger house.",
+  "step": "She counts who would come if she called at midnight."
+ },
+ {
+  "id": "old-shirt",
+  "kind": "problem",
+  "subject_en": "A boy is teased for his old shirt on the first day of school.",
+  "step": "Another boy sits next to him and asks his name."
+ },
+ {
+  "id": "too-many-tasks",
+  "kind": "problem",
+  "subject_en": "A mother does ten things at once and finishes none.",
+  "step": "She finishes the smallest one, and then breathes."
+ },
+ {
+  "id": "fear-dark",
+  "kind": "problem",
+  "subject_en": "A little girl is afraid to go to the back yard at night.",
+  "step": "Her brother goes with her and they count the stars."
+ },
+ {
+  "id": "hospital-visit",
+  "kind": "problem",
+  "subject_en": "Visitors at a sickbed keep telling frightening stories.",
+  "step": "One of them brings a joke and stays only ten minutes."
+ },
+ {
+  "id": "son-abroad",
+  "kind": "problem",
+  "subject_en": "Parents wait at the phone for a son abroad and say 'we are fine' when they are lonely.",
+  "step": "This time the mother says 'I miss you'."
+ },
+ {
+  "id": "bus-seat",
+  "kind": "problem",
+  "subject_en": "A tired student pretends to sleep so as not to give up a bus seat.",
+  "step": "He opens his eyes and gets up."
+ },
+ {
+  "id": "hot-word",
+  "kind": "problem",
+  "subject_en": "A woman typed an angry message and her thumb is on the send button.",
+  "step": "She reads it aloud once before sending, and deletes it."
+ },
+ {
+  "id": "rain-farmer",
+  "kind": "problem",
+  "subject_en": "A farmer looks at the sky every hour for the rain.",
+  "step": "He mends the channel so that the rain finds its way when it comes."
+ },
+ {
+  "id": "grandpa-walk",
+  "kind": "problem",
+  "subject_en": "A grandfather was told to walk but has no one to walk with.",
+  "step": "The grandson asks him to come and show him the old well."
+ },
+ {
+  "id": "cricket-window",
+  "kind": "problem",
+  "subject_en": "Boys broke a window at cricket and all ran away.",
+  "step": "One goes back and rings the bell."
+ },
+ {
+  "id": "birthday-poor",
+  "kind": "problem",
+  "subject_en": "A father cannot buy the birthday gift his son asked for.",
+  "step": "They make a kite together out of old paper."
+ },
+ {
+  "id": "late-learner",
+  "kind": "problem",
+  "subject_en": "A woman of fifty is shy to learn to ride a scooter.",
+  "step": "Her daughter runs behind her, as she once ran behind the daughter's cycle."
+ },
+ {
+  "id": "gossip",
+  "kind": "problem",
+  "subject_en": "Two friends stopped talking because of something a third person said.",
+  "step": "One asks the other directly what really happened."
+ },
+ {
+  "id": "wasted-food",
+  "kind": "problem",
+  "subject_en": "After a function a heap of good food is about to be thrown away.",
+  "step": "The cook calls the neighbours with their own vessels."
+ },
+ {
+  "id": "exam-fear",
+  "kind": "problem",
+  "subject_en": "A boy knows the answers at home and forgets them in the hall.",
+  "step": "He writes the one answer he is sure of first."
+ },
+ {
+  "id": "new-baby",
+  "kind": "problem",
+  "subject_en": "An elder child feels forgotten after a baby is born.",
+  "step": "The mother asks him to choose the lullaby."
+ },
+ {
+  "id": "debt-friend",
+  "kind": "problem",
+  "subject_en": "A man lent money to a friend, and now both avoid each other.",
+  "step": "They agree on a very small sum every month and drink tea again."
+ },
+ {
+  "id": "retired",
+  "kind": "problem",
+  "subject_en": "A man just retired feels nobody needs him any more.",
+  "step": "A neighbour's child asks him to teach the multiplication tables."
+ },
+ {
+  "id": "kolam",
+  "kind": "problem",
+  "subject_en": "A girl's kolam was spoiled by a cycle, and she cries.",
+  "step": "She turns the tyre mark into a creeper."
+ },
+ {
+  "id": "promise",
+  "kind": "problem",
+  "subject_en": "A father promised the beach every Sunday and it has not happened.",
+  "step": "He tells the true day this time and goes, even for half an hour."
+ },
+ {
+  "id": "online-price",
+  "kind": "problem",
+  "subject_en": "A man spends two hours to save ten rupees online.",
+  "step": "His daughter asks what two hours are worth with her."
+ },
+ {
+  "id": "praise",
+  "kind": "problem",
+  "subject_en": "A cook at home never hears a good word, only what was missing.",
+  "step": "The son says exactly what he liked in the sambar."
+ },
+ {
+  "id": "stage-fear",
+  "kind": "problem",
+  "subject_en": "A girl forgets her lines on the school stage.",
+  "step": "Her teacher smiles and mouths the first word."
+ },
+ {
+  "id": "photo-moment",
+  "kind": "problem",
+  "subject_en": "A family sees the whole temple festival through the phone screen.",
+  "step": "They take one picture and put it away."
+ },
+ {
+  "id": "first-salary",
+  "kind": "problem",
+  "subject_en": "A young man wants to spend his first salary on himself and feels odd.",
+  "step": "He buys his mother the slippers she never buys for herself."
+ },
+ {
+  "id": "quarrel-night",
+  "kind": "problem",
+  "subject_en": "A couple goes to bed without speaking.",
+  "step": "One asks 'have you eaten?', which is how we say sorry."
+ },
+ {
+  "id": "bird-water",
+  "kind": "problem",
+  "subject_en": "It is a hot summer, and a sparrow keeps knocking at the window.",
+  "step": "A bowl of water is put on the wall."
+ },
+ {
+  "id": "elder-listen",
+  "kind": "problem",
+  "subject_en": "A granddaughter finishes grandmother's slow sentences for her.",
+  "step": "She waits once, and hears something new."
+ },
+ {
+  "id": "missed-bus",
+  "kind": "problem",
+  "subject_en": "A man missed his bus by one minute and shouts at everyone.",
+  "step": "He ends up sharing the wait and an orange with a stranger."
+ },
+ {
+  "id": "hand-writing",
+  "kind": "problem",
+  "subject_en": "A boy is scolded daily for bad handwriting.",
+  "step": "His sister asks him to write her a secret letter."
+ },
+ {
+  "id": "mother-rest",
+  "kind": "problem",
+  "subject_en": "Mother has fever and still cooks.",
+  "step": "The children make kanji, badly, and she smiles."
+ },
+ {
+  "id": "wrong-turn",
+  "kind": "problem",
+  "subject_en": "A father refuses to ask the way and they are lost.",
+  "step": "He asks an old flower seller, who also tells them a short cut."
+ },
+ {
+  "id": "two-chairs",
+  "kind": "problem",
+  "subject_en": "An old couple talks less and less after the children left.",
+  "step": "He brings the second chair out to the verandah."
+ }
+]

@@ -59,7 +59,8 @@ def resolve(model: str, key: str, kind: str = "text") -> str:
 
 
 def complete_json(model: str, system: str, user: str, schema: dict,
-                  images: list[tuple[str, bytes]] | None = None, key_name: str = "GEMINI_API_KEY") -> dict:
+                  images: list[tuple[str, bytes]] | None = None, key_name: str = "GEMINI_API_KEY",
+                  retries: int = 3) -> dict:
     """images: optional (label, jpeg bytes) pairs, each sent right after its label so the
     model can refer to them by label. key_name: which key in .env to use (the free quota is per
     Google Cloud project, so a second project's key gives a second daily allowance)."""
@@ -75,7 +76,7 @@ def complete_json(model: str, system: str, user: str, schema: dict,
     }
     key = require_key(key_name, "The Gemini provider")
     headers = {"x-goog-api-key": key}
-    resp = post_json(f"{BASE}/{resolve(model, key)}:generateContent", body, headers)
+    resp = post_json(f"{BASE}/{resolve(model, key)}:generateContent", body, headers, retries=retries)
     cand = (resp.get("candidates") or [{}])[0]
     text = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
     if not text:

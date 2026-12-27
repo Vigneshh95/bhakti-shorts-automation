@@ -1,0 +1,203 @@
+{
+ "title": "சூரபத்மனுக்கு முன்னால், முருகனைச் சுமந்த இன்னொரு மயில்",
+ "description_ta": "கோவில் படியில் உட்கார்ந்த இரண்டு நண்பர்களுக்கு ஒரு சந்தேகம். முருகனைச் சுமந்த மயில் ஒன்றல்ல, இரண்டு என்கிறது கந்தபுராணம்.",
+ "description_en": "Two friends on the temple steps work out a puzzle: in Kandapuranam, two different peacocks carry Murugan.",
+ "hook": "எந்த மயில்?",
+ "tag": "கந்தபுராணம்",
+ "cast": [
+  {
+   "id": "mani",
+   "name": "Mani",
+   "voice": "Orus",
+   "who": "man of thirty, playful, loves an argument, home Tamil",
+   "look": "Full-length portrait of a Tamil man of thirty: thin cheerful face, curly black hair, thin moustache, a light blue cotton shirt with folded sleeves and a white cotton veshti, bare feet. Plain pale background."
+  },
+  {
+   "id": "velu",
+   "name": "Velu",
+   "voice": "Iapetus",
+   "who": "man of forty, slow, good-natured, enjoys telling; home Tamil",
+   "look": "Full-length portrait of a Tamil man of forty: broad calm face, thick black moustache, short hair with a little grey, three lines of white ash on his forehead, a cream cotton shirt and a white veshti with a green border, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "mani",
+   "text": "சூரனோட சண்டைக்கு, சூரன் மேலயே ஏறிப் போனாரா?",
+   "tone": "sudden, cheeky, as if he has caught the whole world out",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "velu",
+   "text": "என்னடா கேக்குற?",
+   "tone": "startled, half laughing",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "mani",
+   "text": "முருகனோட மயில், சூரபத்மன்தானே? அப்போ சண்டையில அவரைச் சுமந்தது யாரு?",
+   "tone": "pressing his point, delighted",
+   "gap": 0.9,
+   "facts": [
+    4,
+    5
+   ]
+  },
+  {
+   "who": "velu",
+   "text": "அட! அது வேற மயில்டா. கந்தபுராணத்துல இருக்கு. அந்த மயில், இந்திரன்!",
+   "tone": "a beat, then remembering, proud of the answer",
+   "gap": 0.5,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "mani",
+   "text": "தேவர்களோட ராஜாவா?",
+   "tone": "disbelief, almost a squeak",
+   "gap": 0.3,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "velu",
+   "text": "ஆமா. பெரிய மயிலா மாறி, முருகனைத் தன் முதுகுலயே சுமந்தாரு.",
+   "tone": "warm, painting it in the air",
+   "gap": 0.4,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "mani",
+   "text": "சரி. அப்போ சூரன் எப்போ மயிலானான்?",
+   "tone": "hooked now, quieter",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "velu",
+   "text": "சண்டை முடிஞ்ச அப்புறம். கோபமெல்லாம் போய், மயிலா நின்னான்.",
+   "tone": "slower, softer",
+   "gap": 0.6,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "velu",
+   "text": "முருகன் இந்திரனை அனுப்பி வெச்சாரு. புது மயிலைப் பார்த்து, இனிமே நீ என்னைச் சுமந்துட்டு வான்னாரு.",
+   "tone": "tender, the Lord's words very simply",
+   "gap": 1.0,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "mani",
+   "text": "எதிர்த்து நின்னவனையே, கூட வெச்சுக்கிட்டாரா!",
+   "tone": "all the cheek gone, hushed and moved",
+   "gap": 2.5,
+   "facts": [
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "mani"
+   ],
+   "prompt": "Evening on the broad stone steps of a South Indian temple tank: {mani} sits on a step, leaning forward with raised eyebrows and a cheeky grin, one finger raised, looking at the viewer. A stepped gopuram tower behind, warm light. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "velu",
+    "mani"
+   ],
+   "prompt": "Evening on the stone steps of a South Indian temple tank: {velu} sits on the left and turns his head in surprise, hands on his knees; {mani} sits on the right, grinning, hands on his knees. Warm light. Only these two people."
+  },
+  {
+   "line": 2,
+   "word": 3,
+   "cast": [],
+   "prompt": "Close picture: one blue peacock stands on a stone temple wall at dusk and looks straight at the viewer, its long tail hanging down, a carved gopuram tower soft behind it. No people."
+  },
+  {
+   "line": 3,
+   "word": 6,
+   "cast": [],
+   "prompt": "Heavenly golden clouds: a gold crown with jewels rests on a cloud, and beside it rises one very large noble blue-green peacock made half of light, its great tail opening. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "mani"
+   ],
+   "prompt": "Close picture, evening on temple steps: {mani} with wide eyes and an open mouth, one hand on his own head in astonishment. Warm light. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "{god} sits on the back of one very large blue-green peacock that flies through a bright sky with golden clouds, its long tail streaming; he holds his tall golden vel upright in one hand, face calm and brave. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "After a storm, a quiet sea shore in golden light: one blue peacock stands alone on wet sand with its neck bowed low, its tail folded and resting on the ground, soft mist around it. No people."
+  },
+  {
+   "line": 8,
+   "word": 3,
+   "cast": [
+    "god"
+   ],
+   "prompt": "On the quiet sea shore in golden light: {god} stands in front of one blue peacock that bows its neck, his one hand resting gently on its head, his other hand holding his tall golden vel upright; he smiles. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "mani"
+   ],
+   "prompt": "Dusk on the temple steps: {mani} sits still, eyes wet and shining, looking up at the evening sky, both hands resting on his knees; one brass oil lamp burns on the step beside him. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  2
+ ],
+ "search_words": [
+  "முருகன் மயில் வாகனம்",
+  "சூரபத்மன் மயில்",
+  "இந்திரன் மயில்",
+  "கந்தபுராணம் கதை",
+  "முருகன் மயில் கதை",
+  "Murugan peacock story Tamil",
+  "Surapadman peacock",
+  "Indra as peacock Kandapuranam"
+ ]
+}

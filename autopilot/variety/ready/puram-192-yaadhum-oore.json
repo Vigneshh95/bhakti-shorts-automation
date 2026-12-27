@@ -1,0 +1,206 @@
+{
+ "title": "யாரையும் தெரியாத ஊரில், ஒரு தட்டு இட்லி",
+ "description_ta": "புது ஊரில் மழையில் நின்ற ஒரு பையனும், அவனை உள்ளே அழைத்த ஒரு பெண்ணும்; இது கற்பனைக் காட்சி. முடிவில் வருவது புறநானூற்றில் கணியன் பூங்குன்றனார் பாடிய வரி; பெரியோரை வியப்பதும் இல்லை, சிறியோரை இகழ்வதும் இல்லை என்று முடியும் பாட்டு அது.",
+ "description_en": "A stranger, a rainy night and a plate of idlis, and then the famous line of Kaniyan Poongundranar from Purananuru 192.",
+ "hook": "யாரையும் தெரியாது",
+ "tag": "புறநானூறு",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Meena",
+   "voice": "Sulafat",
+   "who": "a warm woman storyteller of about forty-five, simple and close, never hurried",
+   "look": ""
+  },
+  {
+   "id": "lad",
+   "name": "Kumar",
+   "voice": "Orus",
+   "who": "a shy young man of twenty-one from a village, tired, wet, very polite",
+   "look": "Full-length portrait of a shy young Tamil man of about twenty-one: thin brown face, short wet black hair, light moustache, a plain light-blue cotton shirt with rolled sleeves and grey trousers, bare feet. Plain pale background."
+  },
+  {
+   "id": "aunt",
+   "name": "Rukmini",
+   "voice": "Gacrux",
+   "who": "a woman of sixty who runs a tiny idli shop, gruff and motherly, never sentimental",
+   "look": "Full-length portrait of a sturdy Tamil woman of about sixty: broad kind face, grey hair in a tight bun, a big red pottu, a mustard-yellow cotton sari with a dark green border and a dark green blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "lad",
+   "text": "இந்த ஊர்ல எனக்கு யாரையுமே தெரியாது.",
+   "tone": "very quiet, to himself, rain around him",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "aunt",
+   "text": "ஏன் தம்பி மழையில நிக்கிறே? உள்ளே வா.",
+   "tone": "calling out, gruff, as if to her own son",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "lad",
+   "text": "பரவாயில்லைங்க. நான் இந்த ஊர் இல்ல.",
+   "tone": "embarrassed, stepping back",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "aunt",
+   "text": "அதனால என்ன? உட்காரு. இட்லி சூடா இருக்கு.",
+   "tone": "brushing it aside",
+   "gap": 1.3,
+   "facts": []
+  },
+  {
+   "who": "lad",
+   "text": "எவ்வளவு ஆச்சுங்க?",
+   "tone": "mouth just emptied, reaching for his pocket",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "aunt",
+   "text": "வீட்டுல சாப்பிட்டா, யாராவது காசு கொடுப்பாங்களா?",
+   "tone": "pretending to be cross",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "lad",
+   "text": "உங்களை... நான் என்னன்னு கூப்பிடறது?",
+   "tone": "hesitating, his voice a little thick",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "aunt",
+   "text": "அத்தைன்னு கூப்பிடு.",
+   "tone": "so simple, already turning back to her stove, warm",
+   "gap": 1.6,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "பழைய தமிழில், கேளிர் என்றால் உறவினர். புறநானூற்றில், கணியன் பூங்குன்றனார் பாடுகிறார்.",
+   "tone": "soft and near",
+   "gap": 0.8,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "யாதும் ஊரே; யாவரும் கேளிர்",
+   "tone": "slow and clear, each half given its own breath",
+   "gap": 2.7,
+   "facts": [
+    1
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "lad"
+   ],
+   "prompt": "Rainy night in a small Tamil town: {lad} stands alone under the edge of a closed shop's tiled roof, wet, holding one brown cloth bag against his chest, looking at the empty shining street. One yellow street lamp. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "aunt"
+   ],
+   "prompt": "Rainy night: in the lit doorway of a tiny Tamil idli shop with a tiled roof {aunt} stands, one hand resting on the door post, her other arm stretched out, beckoning, her face firm and kind. Steam and yellow light behind her. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "lad"
+   ],
+   "prompt": "Close picture, rain: {lad} with wet hair looks up shyly, one hand holding the strap of his brown cloth bag, drops running down his face, yellow light on one cheek. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 3,
+   "cast": [],
+   "prompt": "Close picture on a plain wooden bench: a green banana leaf with four soft white steaming idlis, a little white coconut chutney and a small steel cup of sambar, warm yellow lamplight, rain blurred in the doorway behind. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "lad"
+   ],
+   "prompt": "Inside a tiny old Tamil eating shop with smoke-dark walls, yellow lamplight: {lad} sits on a wooden bench at a plain table, eating one idli from a banana leaf with his right hand, his left hand resting on the table, eyes lowered, hungry and grateful. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "aunt"
+   ],
+   "prompt": "Inside the tiny shop, warm yellow light: {aunt} stands with both hands on her hips and a pretended frown, a smile hiding in her eyes; a steaming idli pot on the clay stove behind her. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "lad"
+   ],
+   "prompt": "Close picture, warm yellow light: {lad} looks up from the bench with wet shining eyes, wanting to say something. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "aunt",
+    "lad"
+   ],
+   "prompt": "Inside the tiny shop, warm yellow light: on the left {aunt} stands at the clay stove, looking back over her shoulder with a small smile; on the right {lad} sits on the bench, his hands on the table, looking at her and smiling for the first time. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Rainy night seen from the street: one tiny tiled-roof shop glowing golden among dark closed houses, its door wide open, its light lying long on the wet street. A brown cloth bag leans against the wall just inside the door. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "First light after rain over a small Tamil town: many tiled roofs side by side, thin smoke rising from them, a wide pale gold sky, a river shining far behind. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 3
+  }
+ ],
+ "ambience": "rain",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "யாதும் ஊரே யாவரும் கேளிர்",
+  "கணியன் பூங்குன்றனார்",
+  "புறநானூறு பாடல்",
+  "yaadhum oore yaavarum kelir meaning",
+  "purananuru 192",
+  "தமிழ் குறும்படம்",
+  "tamil short story"
+ ]
+}

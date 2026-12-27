@@ -1,0 +1,211 @@
+{
+ "title": "முதல் வரியிலேயே பிழை! கந்தபுராணத்தின் கதை",
+ "description_ta": "கந்தபுராணத்தின் முதல் அடியே இலக்கணப்படி தவறு என்று ஓர் அறிஞர் எழுந்தாராம். அந்த அடியைக் கொடுத்தது யார் என்பதைக் குமரகோட்டத்து ஐதீகம் சொல்கிறது.",
+ "description_en": "Tradition says a scholar objected to the grammar of the very first line of Kandapuranam, a line its poet Kachiyappar had not written himself.",
+ "hook": "முதல் வரியே தவறா?",
+ "tag": "குமரகோட்டம், காஞ்சிபுரம்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Meena",
+   "voice": "Sulafat",
+   "who": "a warm woman storyteller of about forty-five, simple and close, never hurried",
+   "look": ""
+  },
+  {
+   "id": "scholar",
+   "name": "Pandithar",
+   "voice": "Charon",
+   "who": "a stern learned man of sixty in an assembly, sure of himself, not a villain",
+   "look": "Full-length portrait of a stern old Tamil scholar of about sixty: grey hair tied in a knot, clean-shaven strong face, three white ash lines on the forehead, a cream silk veshti with a dark red border and a dark red cloth over one shoulder, bare feet. Plain pale background."
+  },
+  {
+   "id": "poet",
+   "name": "Kachiyappar",
+   "voice": "Algenib",
+   "who": "",
+   "look": "Full-length portrait of the Tamil temple priest and poet Kachiyappa Sivachariyar: a lean gentle man of about forty-five, black hair tied in a knot at the back, short black beard, three white sacred ash lines on the forehead, a plain white cotton veshti, bare chest with a white sacred thread and brown rudraksha beads, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "scholar",
+   "text": "நிறுத்துங்கள்! முதல் வரியிலேயே பிழை!",
+   "tone": "a ringing voice that cuts through a full hall",
+   "gap": 0.8,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கந்தபுராணம் அரங்கேறும் நேரம். பாடியவர், காஞ்சிபுரம் குமரகோட்டத்து அர்ச்சகர், கச்சியப்ப சிவாச்சாரியார்.",
+   "tone": "quick and tense, drawing the scene",
+   "gap": 0.5,
+   "facts": [
+    1,
+    4
+   ]
+  },
+  {
+   "who": "scholar",
+   "text": "இலக்கணம் இதை ஏற்காது!",
+   "tone": "firm, final",
+   "gap": 0.9,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆனால் அந்த வரி... அவர் எழுதியதே இல்லையாம்!",
+   "tone": "a secret, almost whispered",
+   "gap": 1.3,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவர் தினமும் எழுதிய ஓலைகளை, இரவில் சன்னதியில் வைப்பாராம். காலையில் பார்த்தால், திருத்தியிருக்குமாம்!",
+   "tone": "hushed night voice, then wonder",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கடைசியில், வீரசோழியம் என்ற பழைய இலக்கண நூலில் விடை கிடைத்ததாம். அந்த வரியே நிலைத்ததாம்.",
+   "tone": "relief, a small triumph",
+   "gap": 0.8,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அப்படியானால், அதைக் கொடுத்தது யார்?",
+   "tone": "soft, a real question",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "முன்பு ஒருநாள், அவர் கனவில் முருகன் வந்தாராம்.",
+   "tone": "very tender",
+   "gap": 0.6,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "murugan",
+   "text": "என் கதையைத் தமிழில் பாடு. முதல் வரியை நான் தருகிறேன்!",
+   "tone": "sweet and sure, a child giving a gift",
+   "gap": 2.6,
+   "facts": [
+    2
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "scholar"
+   ],
+   "prompt": "Inside a pillared granite hall of an old South Indian temple, daylight between the pillars: {scholar} has risen to his feet, one arm stretched out with an open palm to say stop, his face severe. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "Inside the same pillared granite temple hall: {poet} sits cross-legged on a low wooden seat, a small bundle of palm leaves resting on his knees under his two hands, looking up, startled in the middle of his reading. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 5,
+   "cast": [],
+   "prompt": "An old South Indian temple in Kanchipuram seen from the street in warm morning light: one stepped gopuram tower with weathered carved figures, a granite gateway, two coconut palms, a blue peacock on the wall. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "scholar"
+   ],
+   "prompt": "Close picture in the pillared temple hall: the stern face of {scholar}, eyebrows drawn together, chin raised, his arms folded across his chest. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "Close picture in the pillared temple hall: {poet} lowers his eyes to the bundle of palm leaves in his hands, silent and calm, as if he alone knows something. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night in a dark stone temple: a small neat stack of long narrow palm leaves tied with string lies on the granite threshold of a half-open wooden shrine door; warm golden lamplight falls out through the gap onto the leaves. No people."
+  },
+  {
+   "line": 4,
+   "word": 7,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "Early morning in the stone temple: {poet} kneels before the open shrine door, holding one long palm leaf in both hands close to his eyes, his mouth open in wonder. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture on a low wooden desk by a window: a very old thick bundle of brown palm leaves between two worn wooden covers lies untied, its cord loose beside it, dust shining in a ray of sunlight. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "Night, the small bare stone room of a temple priest: {poet} lies asleep on his back on a palm-leaf mat, one arm on his chest, while a soft golden light begins to fill the room from the open door. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "A dream full of soft golden mist: {god} stands smiling with shining eyes, stretching out one hand, open palm up, towards the viewer as if giving something, the other hand holding his tall golden vel, the blue peacock behind him. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "royal_judgment_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  3
+ ],
+ "search_words": [
+  "கச்சியப்ப சிவாச்சாரியார்",
+  "கந்தபுராணம் கதை",
+  "குமரகோட்டம் காஞ்சிபுரம்",
+  "kandapuranam tamil story",
+  "kachiyappar",
+  "kumarakottam murugan temple",
+  "kanda puranam first line"
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "title": "\"அறிவுரை மட்டும் வேண்டாம்!\" சாத்தின கதவும் ரெண்டு டீயும்",
+ "description_ta": "இன்டர்வியூவில் தோற்றுவிட்டு, அறைக்குள் கதவைச் சாத்திக்கொண்ட ஒருவன். நண்பன் அறிவுரை கொண்டு வரவில்லை, டீ கொண்டு வந்தான்.",
+ "description_en": "After a failed interview a young man shuts his door on all advice, and his friend brings only tea (Tamil comedy with baby Murugan).",
+ "hook": "அறிவுரை வேண்டாம்!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "guy",
+   "name": "Young man",
+   "voice": "Orus",
+   "who": "a man of twenty-three, sulking, dramatic, a born comedian who has forgotten it today",
+   "look": "Full-length portrait of a Tamil man of twenty-three: thin brown face, untidy black hair, light moustache, plain white cotton shirt with half sleeves, plain dark blue cotton lungi, bare feet. Plain pale background."
+  },
+  {
+   "id": "friend",
+   "name": "Friend",
+   "voice": "Iapetus",
+   "who": "his friend of twenty-four, slow, easy, dry humour",
+   "look": "Full-length portrait of a Tamil man of twenty-four: chubby cheerful brown face, short curly black hair, clean-shaven, plain maroon cotton shirt with half sleeves, plain cream cotton veshti, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "guy",
+   "text": "கதவைத் திறக்க மாட்டேன்! யாரும் அறிவுரை சொல்லாதீங்க!",
+   "tone": "shouting at the shut door, dramatic, wounded",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "சரி, சொல்லல. ஆனா நான் உள்ளதான் இருக்கேன்.",
+   "tone": "cheerful, right beside him",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "guy",
+   "text": "முருகா... வேலை கிடைக்கல. இன்டர்வியூல சொதப்பிட்டேன்.",
+   "tone": "collapses, small voice",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "சொதப்பலா? எப்படி, எப்படி?",
+   "tone": "delighted, as if a great story were coming",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "guy",
+   "text": "பேரைக் கேட்டாங்க, பேரே மறந்துடுச்சு! கதவைத் திறந்து, வணக்கம் சொல்லிட்டு வெளிய போனேன்...",
+   "tone": "miserable, reliving it step by step",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்புறம்?",
+   "tone": "breathless",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "guy",
+   "text": "அது கதவு இல்ல. அலமாரி!",
+   "tone": "flat, dead serious",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "friend",
+   "text": "டேய், நான்தான். அறிவுரை எல்லாம் இல்ல. ரெண்டு டீ இருக்கு, ஒண்ணு ஆறிப்போகுது.",
+   "tone": "from outside the door, unhurried",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "guy",
+   "text": "வாடா... டேய், நான் அலமாரிக்கு வணக்கம் சொன்னேன்டா!",
+   "tone": "opens, sighs, then the laugh starts to break through",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "friend",
+   "text": "அலமாரி என்ன சொல்லுச்சு?",
+   "tone": "completely serious, sipping",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "guy",
+   "text": "இடம் காலி இல்லைன்னு சொல்லுச்சு!",
+   "tone": "explodes with laughter",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "guy"
+   ],
+   "prompt": "In a small upstairs room in a Tamil town, plain pale green wall, dim daylight: {guy} sits on the floor with his back against a shut wooden door, knees drawn up, arms folded, sulking angry face. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a small upstairs room in a Tamil town, plain pale green wall, dim daylight: {god} sits comfortably on a wooden cot, legs dangling, a cheerful smile at the viewer, both hands on the edge of the cot; his tall golden vel leans against the wall beside him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "guy"
+   ],
+   "prompt": "In a small upstairs room in a Tamil town, plain pale green wall, dim daylight: {guy} sits on the floor beside a wooden cot, head bowed, both hands on his knees, a sad defeated face. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture against a plain pale green wall: {god} leans forward, eyes sparkling, a wide expectant smile, both fists under his chin. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "guy"
+   ],
+   "prompt": "In a small upstairs room in a Tamil town, plain pale green wall: {guy} sits on the floor and tells his story with a miserable face, both palms turned up in front of him. Dim daylight from a small window. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 6,
+   "cast": [],
+   "prompt": "In a plain old office room with cream walls: one large closed wooden double door, brown, with two round brass handles, seen straight from the front, daylight falling across the floor towards it. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "guy"
+   ],
+   "prompt": "In a plain old office room with cream walls: {guy} stands with palms pressed together in greeting before a tall open wooden cupboard full of old brown bundles of cloth-tied papers; his face, seen from the side, is frozen in surprise. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "On a sunny outside stair landing before a shut old wooden door: two small glasses of milky tea stand side by side on a small round steel plate on the stone step, a little steam rising from one of them. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "guy",
+    "friend"
+   ],
+   "prompt": "In a small upstairs room in a Tamil town, plain pale green wall, the wooden door now open and bright daylight coming in: {guy} on the left and {friend} on the right sit side by side on the floor, each holding one small glass of milky tea in one hand, the other hand on the knee; {guy} is beginning to smile. Only these two people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "guy",
+    "friend"
+   ],
+   "prompt": "In a small upstairs room in a Tamil town, plain pale green wall, bright daylight from the open door: {guy} on the left and {friend} on the right sit on the floor and laugh with heads thrown back and eyes squeezed shut, their hands on their own knees, two small glasses of tea on the floor before them. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "childhood_1",
+   "line": 3
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "வேலை தேடும் இளைஞர்",
+  "இன்டர்வியூ காமெடி",
+  "நண்பன்",
+  "நட்பு கதை",
+  "interview comedy tamil",
+  "friendship tamil short",
+  "job rejection tamil",
+  "baby murugan"
+ ]
+}

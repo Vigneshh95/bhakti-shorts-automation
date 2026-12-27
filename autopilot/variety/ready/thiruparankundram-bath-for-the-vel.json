@@ -1,0 +1,204 @@
+{
+ "title": "இங்கே பால் அபிஷேகம் முருகனுக்கு இல்லை! யாருக்கு?",
+ "description_ta": "திருப்பரங்குன்றத்தில் மூலவர் மலைப் பாறையிலேயே செதுக்கப்பட்டவர். அதனால் அபிஷேகம் முருகனின் வேலுக்கு நடக்கிறது.",
+ "description_en": "Why the abhishekam at Thiruparankundram is done to the Vel and not to the main image of Murugan.",
+ "hook": "பால் யாருக்கு?",
+ "tag": "திருப்பரங்குன்றம்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kayal",
+   "voice": "Aoede",
+   "who": "a woman in her thirties, close to the ear, reverent and secretive, never hurried",
+   "look": ""
+  },
+  {
+   "id": "priest",
+   "name": "Priest",
+   "voice": "Iapetus",
+   "who": "not heard",
+   "look": "Full-length portrait of a dignified Tamil temple priest of about fifty: calm round face, grey-black hair tied in a small knot at the back, three white ash lines on the forehead, bare chest with a thin white sacred thread, a clean white cotton veshti with a narrow red border, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "இங்கே மூலவர் முருகனுக்குப் பால் அபிஷேகம் கிடையாது!",
+   "tone": "low, direct, a little shocking",
+   "gap": 0.6,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "திருப்பரங்குன்றம். காரணம், அவருக்குப் பின்னால் இருக்கிறது.",
+   "tone": "slower, drawing the listener in",
+   "gap": 0.6,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பின்னால் இருப்பது சுவர் இல்லை. மலை!",
+   "tone": "quiet discovery",
+   "gap": 0.6,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அந்த மலைப் பாறையிலேயே செதுக்கிய திருவுருவம் இது. மலையும் அவரும் ஒரே கல்.",
+   "tone": "wonder, hands almost feeling the stone",
+   "gap": 0.6,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அதனால் மூலவர் மேல் பால் ஊற்றுவதில்லை. வாசனையான புனுகு மட்டும் சாத்துகிறார்கள்.",
+   "tone": "soft, practical, tender",
+   "gap": 0.4,
+   "facts": [
+    2,
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அப்படியென்றால், அபிஷேகப் பால் யாருக்கு?",
+   "tone": "a real question, light",
+   "gap": 0.7,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகனுக்குப் பதிலாக ஏற்றுக்கொள்ள, இங்கே ஒருவர் உண்டு.",
+   "tone": "secretive, a smile hidden",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இங்கே நடந்த திருமணத்துக்கு முன், போரை வென்று தந்தவர் என்பது ஐதீகம்.",
+   "tone": "proud, a clue given slowly",
+   "gap": 0.7,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பாலும் திருநீறும் வழிகின்றன...",
+   "tone": "very slow, trailing off",
+   "gap": 0.9,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகனின் வேல் மேலே.",
+   "tone": "a breath, reverent, final",
+   "gap": 2.5,
+   "facts": [
+    3
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture in a dim granite temple room: one polished brass pot full to the brim with fresh white milk stands on a wet dark stone floor, untouched, one oil lamp glowing beside it. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dawn: one huge bare rounded grey rock hill rises over the plain near Madurai in Tamil Nadu; at its foot a South Indian temple with a tall stepped gopuram tower built right against the rock, soft mist. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Inside a dark temple cave cut into a hill: rough natural grey rock wall with chisel marks and one crack, lit from the side by a single oil lamp; the front of the picture has two smooth carved granite pillars. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "In a dim rock-cut shrine: a stone sculpture of a seated young god with a tall crown, carved in relief out of the living grey rock, his back and the rock wall one and the same stone; warm oil-lamp light from below, deep shadows. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture on a dark granite ledge in warm lamp light: one small open silver bowl with thick golden-brown scented paste, a few jasmine flowers beside it, a thin thread of incense smoke. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "priest"
+   ],
+   "prompt": "A dim granite temple corridor in Tamil Nadu: {priest} walks towards the viewer, both hands holding one polished brass pot of white milk in front of his chest, eyes lowered, lamp light on the carved pillars. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture on a dark granite ledge in warm lamp light: one small brass plate heaped with fine white sacred ash, a single red hibiscus flower on top, deep shadow behind. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "A festive old South Indian temple wedding hall with carved granite pillars, evening lamp light: garlands of marigold and jasmine hang from the pillars, two tall brass oil lamps burn, a blue peacock stands on the stone floor. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Very close picture against a dark background: a thin stream of white milk falls from above through golden lamp light, bright drops in the air, a wide brass basin below catching it. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "In a dim granite shrine: one tall all-gold spear with a broad leaf-shaped golden blade stands upright in a wide brass basin, white milk flowing down over the shining blade, three soft lines of white ash across it, golden lamp light all around. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 8
+  }
+ ],
+ "ambience": "hall",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "திருப்பரங்குன்றம் முருகன் கோவில்",
+  "வேல் அபிஷேகம்",
+  "திருப்பரங்குன்றம் கோவில் வரலாறு",
+  "முருகன் வேல்",
+  "Thiruparankundram Murugan temple",
+  "Vel abhishekam",
+  "Murugan temple Madurai"
+ ]
+}

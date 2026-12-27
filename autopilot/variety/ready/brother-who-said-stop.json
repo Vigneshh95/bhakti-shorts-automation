@@ -1,0 +1,208 @@
+{
+ "title": "சூரபத்மனின் சபையில் உண்மையைச் சொன்ன தம்பி",
+ "description_ta": "போர் வேண்டாம், சிறையில் இருக்கும் தேவர்களை விட்டுவிடு என்று சூரபத்மனிடம் சொன்னது அவனுடைய சொந்தத் தம்பி சிங்கமுகன். கந்தபுராணம் சொல்லும் அந்தச் சபைக் காட்சி இது.",
+ "description_en": "In Kandapuranam it is Surapadman's own brother Singamukan who tells him to free the gods and not to fight Murugan.",
+ "hook": "எதிரியின் தம்பி",
+ "tag": "கந்தபுராணம்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Charon",
+   "who": "a deep-voiced storyteller of fifty-five, grave, on the edge of a great war, with pity in his voice",
+   "look": ""
+  },
+  {
+   "id": "lion",
+   "name": "Singamukan",
+   "voice": "Orus",
+   "who": "",
+   "look": "Full-length portrait of Singamukan, a noble broad-shouldered warrior prince of old Indian legend with the head and golden mane of a lion and the body of a strong man: wise sad amber eyes, a gold armlet, a deep red silk veshti with a gold belt, bare feet. Plain pale background."
+  },
+  {
+   "id": "king",
+   "name": "Surapadman",
+   "voice": "Algenib",
+   "who": "",
+   "look": "Full-length portrait of Surapadman, a mighty proud asura king of old Indian legend: tall and powerful, dark skin, thick black curled moustache, long black hair, a high golden crown, heavy gold necklaces, a royal purple silk veshti with a gold belt, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "எதிரியின் அரண்மனையில், ஒரே ஒரு குரல் முருகனைப் புரிந்துகொண்டது.",
+   "tone": "deep, slow, straight into the secret",
+   "gap": 0.7,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகனின் தூதுவர் வந்து போய்விட்டார். சூரபத்மன் சபையைக் கூட்டினான்.",
+   "tone": "tight, a storm coming",
+   "gap": 0.5,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "போர் வேண்டாம் என்றான் ஒருவன். சிங்கமுகன். மன்னனின் சொந்தத் தம்பி!",
+   "tone": "the name rings out; surprise on the last words",
+   "gap": 0.8,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நீங்கள் குழந்தை என்று நினைப்பவர்தான் பரம்பொருள் என்றான். அடைத்து வைத்த தேவர்களை விடுங்கள் என்றான்.",
+   "tone": "earnest, a brother pleading",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சூரபத்மன் சிரித்தான். பெரிய தேவர்களையே வென்றவன், ஒரு சின்னப் பையனுக்குப் பயப்படுவேனா என்றான்.",
+   "tone": "cold, proud, amused",
+   "gap": 0.6,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "தம்பி சொன்னது சரி. ஆனால் அண்ணன் கேட்கவில்லை.",
+   "tone": "quiet, sorry",
+   "gap": 1.1,
+   "facts": [
+    5,
+    7
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "எது சரி என்று சிங்கமுகனுக்குத் தெரியும். அண்ணனை விட்டுப் போய்விட்டானா?",
+   "tone": "slow, holding the question",
+   "gap": 1.4,
+   "facts": [
+    3,
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இல்லை. பாசம்... அவனைப் போக விடவில்லை.",
+   "tone": "very low, with pity; stop there",
+   "gap": 2.7,
+   "facts": [
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night: a vast dark golden palace on a cliff above the sea in old Indian legend, hundreds of tiny lamps in its windows, heavy storm clouds; in one single high window a calm warm white light. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "king"
+   ],
+   "prompt": "Night in a grand palace hall of old Indian legend with tall golden pillars and oil lamps: {king} sits upright on a high golden throne, both hands gripping its armrests, his face dark and thoughtful. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "lion"
+   ],
+   "prompt": "Night, the grand palace hall: {lion} has risen from his seat and stands straight between two golden pillars, one open hand held out in front of him, speaking earnestly, lamplight on his golden mane. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture: a glowing vision in the dark: {god} smiling gently, small and radiant, his golden vel in one hand, endless stars all around him in the deep blue. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 6,
+   "cast": [],
+   "prompt": "Night, a dark stone passage under a palace: a heavy closed prison door with iron bars, a soft divine white light shining out from between the bars onto the wet floor. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "king"
+   ],
+   "prompt": "Night, the grand palace hall: {king} throws his head back on his golden throne and laughs loudly, one fist resting on the armrest, the other hand waving the words away. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "king",
+    "lion"
+   ],
+   "prompt": "Night, the grand palace hall: in front {king} turns his back, arms folded, chin high; behind him {lion} stands with his open hand slowly sinking, his amber eyes sad. Only these two people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "lion"
+   ],
+   "prompt": "Night, a high palace balcony above the dark sea: {lion} stands alone, seen from the side, one hand on the stone railing, looking at a far golden light on the horizon, wind in his mane. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 5,
+   "cast": [],
+   "prompt": "Night: the great golden gate of a palace stands wide open, a moonlit road leads out of it to the far hills, completely empty. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "king",
+    "lion"
+   ],
+   "prompt": "Night, the grand palace hall, almost dark: {king} sits on his golden throne staring ahead; {lion} stands close behind the throne like a guard, one hand resting on its back, his head bowed. One last oil lamp burns. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "royal_judgment_1",
+   "line": 0
+  },
+  {
+   "track": "lonely_grief_1",
+   "line": 5
+  }
+ ],
+ "ambience": "wind",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "சிங்கமுகன் கதை",
+  "சூரபத்மன் சிங்கமுகன்",
+  "கந்தபுராணம்",
+  "சூரசம்ஹாரம் கதை",
+  "singamugan surapadman brother",
+  "kanda puranam tamil story",
+  "soorasamharam story"
+ ]
+}

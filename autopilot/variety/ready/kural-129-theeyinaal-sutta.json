@@ -1,0 +1,213 @@
+{
+ "title": "அம்மா சிரித்துக்கொண்டே சொன்ன ஒரு பதில்",
+ "description_ta": "ஒரே நாளில் அம்மாவுக்கு இரண்டு காயம்; ஒன்றுதான் கண்ணுக்குத் தெரிந்தது. கற்பனைக் காட்சியும், திருவள்ளுவரின் நூற்று இருபத்தொன்பதாம் குறளும்.",
+ "description_en": "One day leaves a mother two burns, and ten years later only one of them has healed: Tirukkural 129.",
+ "hook": "இன்னும் வலிக்குதா?",
+ "tag": "திருக்குறள்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of about fifty, low, warm, close to the ear, never hurried",
+   "look": ""
+  },
+  {
+   "id": "daughter",
+   "name": "Priya",
+   "voice": "Autonoe",
+   "who": "a daughter: first a furious girl of seventeen, afterwards a cheerful, loving woman of twenty-seven",
+   "look": "Full-length portrait of a cheerful Tamil woman of twenty-seven: oval brown face, long black hair in a loose braid over one shoulder, a small red pottu, a peacock-blue cotton sari with a silver-grey border and a grey blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "girl",
+   "name": "Priya young",
+   "voice": "Zephyr",
+   "who": "",
+   "look": "Full-length portrait of a Tamil girl of seventeen: oval brown face, two tight black braids with ribbons, a cream-coloured half-sari with a red skirt and a red blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "mother",
+   "name": "Amma",
+   "voice": "Gacrux",
+   "who": "a mother of fifty-five, soft-spoken, hides things behind a smile",
+   "look": "Full-length portrait of a gentle Tamil mother of about fifty: soft tired brown face, black hair with some grey in a low bun, a red pottu, a plain olive-green cotton sari with a brown border and a brown blouse, two thin bangles, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "daughter",
+   "text": "உனக்கு ஒண்ணுமே தெரியாதும்மா!",
+   "tone": "seventeen, furious, shouting as she walks out",
+   "gap": 1.4,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "அன்றைக்கே, அம்மாவின் கையை அடுப்பும் சுட்டது.",
+   "tone": "very quiet after the shout",
+   "gap": 1.3,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "பத்து வருடம் ஓடிப்போனது.",
+   "tone": "light, time passing",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "daughter",
+   "text": "அம்மா, இந்தத் தழும்பு இன்னும் வலிக்குதா?",
+   "tone": "twenty-seven now, tender, touching the old mark",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "mother",
+   "text": "இல்லடா கண்ணு. அது அப்பவே ஆறிடுச்சு.",
+   "tone": "smiling, truly easy about it",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "daughter",
+   "text": "சரி, சொல்லு! இந்த ரெண்டு புடவையில எது நல்லா இருக்கு?",
+   "tone": "bright, happy, holding up saris",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "mother",
+   "text": "எனக்கு என்னம்மா தெரியும்? நீயே பாரு.",
+   "tone": "gentle, smiling, without any reproach; that is what hurts",
+   "gap": 1.8,
+   "facts": []
+  },
+  {
+   "who": "daughter",
+   "text": "அம்மா...",
+   "tone": "she has remembered; hardly any voice",
+   "gap": 1.6,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "திருவள்ளுவர் எழுதிய குறள்.",
+   "tone": "low, plain",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "தீயினாற் சுட்ட புண் உள்ளாறும் ஆறாதே நாவினாற் சுட்ட வடு",
+   "tone": "slow, bare, with a pause in the middle; no lecturing",
+   "gap": 2.8,
+   "facts": [
+    2
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Evening, inside a simple Tamil house with red-oxide floor: {girl} storms towards the viewer through a doorway, her face angry, mouth open, her fists at her sides; the lit kitchen doorway behind her. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening, a simple Tamil kitchen: a black iron pan on a small burning wood-fire clay stove, a steel ladle fallen on the red-oxide floor beside it, thin smoke in the last light of a window. No people."
+  },
+  {
+   "line": 1,
+   "word": 3,
+   "cast": [
+    "mother"
+   ],
+   "prompt": "Evening, dim kitchen of a simple Tamil house: {mother} stands alone by the window, holding her left forearm with her right hand, looking silently at the empty doorway. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "The inner courtyard of an old Tamil house in clear morning light: a grown mango tree full of leaves above the tiled roof, sun patches on the red-oxide floor, an empty wooden swing seat hanging on chains. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "daughter",
+    "mother"
+   ],
+   "prompt": "Bright morning in an old Tamil house, both sitting on the red-oxide floor: {daughter} on the left looks with concern at a small pale old burn mark on the forearm which {mother}, on the right, rests on her own knee. Only these two people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "daughter"
+   ],
+   "prompt": "Bright room of an old Tamil house: {daughter} stands laughing, a folded mango-yellow silk sari lying over her left arm and a folded deep-pink silk sari lying over her right arm, looking at the viewer. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "mother"
+   ],
+   "prompt": "Bright room of an old Tamil house: {mother} sits on a low wooden stool with her hands folded in her lap, looking down with a small gentle smile that does not reach her eyes. Window light from one side. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "daughter"
+   ],
+   "prompt": "Close picture: {daughter}, her smile gone, eyes wide and filling with tears, looking at someone outside the picture. Soft window light. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening, the same simple Tamil kitchen, quiet: the wood-fire clay stove is cold with grey ash, a clean iron pan beside it; two folded silk saris, mango-yellow and deep pink, lie forgotten on the red-oxide floor in the last light of the window. No people."
+  },
+  {
+   "line": 9,
+   "word": 5,
+   "cast": [
+    "daughter",
+    "mother"
+   ],
+   "prompt": "Evening light in an old Tamil house, seen from behind: {daughter} sits on the floor close beside {mother}, her head resting on her mother's shoulder, both quiet, looking out at the courtyard. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  0,
+  6
+ ],
+ "search_words": [
+  "திருக்குறள் விளக்கம்",
+  "தீயினால் சுட்ட புண்",
+  "அம்மா மகள் கதை",
+  "kural 129 meaning",
+  "theeyinal sutta pun",
+  "thirukkural story tamil",
+  "அம்மா பாசம்"
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "title": "வேல் கொடுத்தது அம்மாவா, அப்பாவா? வீட்டில் ஒரு வழக்கு",
+ "description_ta": "முருகனுக்கு அம்மா வேல் கொடுத்ததாகக் கோவில் மரபு சொல்கிறது; சிவபெருமான் கொடுத்ததாகக் கந்தபுராணம் சொல்கிறது. இரண்டிலும் பெற்றோரின் ஆசியோடுதான் வேல் வருகிறது.",
+ "description_en": "Temple tradition says his mother gave Murugan the vel, Kandapuranam says his father did, and in both it comes with his parents' blessing.",
+ "hook": "அம்மாவா? அப்பாவா?",
+ "tag": "சிக்கல், கந்தபுராணம்",
+ "cast": [
+  {
+   "id": "wife",
+   "name": "Meena",
+   "voice": "Aoede",
+   "who": "woman of thirty-three, quick, proud, playful in a quarrel; home Tamil",
+   "look": "Full-length portrait of a Tamil woman of thirty-three: lively face, long black plait with jasmine, small red pottu, a parrot green cotton sari with a red border and a red blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "husband",
+   "name": "Kumar",
+   "voice": "Orus",
+   "who": "man of thirty-eight, stubborn in a friendly way, home Tamil",
+   "look": "Full-length portrait of a Tamil man of thirty-eight: kind square face, neat black moustache, short black hair, a white cotton shirt and a white veshti with a thin brown border, bare feet. Plain pale background."
+  },
+  {
+   "id": "child",
+   "name": "Kavin",
+   "voice": "Zephyr",
+   "who": "boy of eight, in a hurry, innocent, clear voice",
+   "look": "Full-length portrait of a Tamil boy of eight: neatly combed oiled black hair, big eyes, a clean white short-sleeved shirt and khaki shorts, a brown cloth school bag on one shoulder, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "wife",
+   "text": "முருகனுக்கு வேல் கொடுத்தது அம்மாதான்!",
+   "tone": "bursts in, sure of winning",
+   "gap": 0.2,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "husband",
+   "text": "இல்லவே இல்ல. அப்பா!",
+   "tone": "instant, just as sure",
+   "gap": 0.4,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "wife",
+   "text": "சிக்கல் கோவிலுக்கு வந்து பாருங்க. சூரசம்ஹாரத்துக்கு முந்தின நாள், முருகன் அம்மாகிட்டதான் வேல் வாங்குறாரு. வருஷா வருஷம்!",
+   "tone": "playing her best card, a little triumphant at the end",
+   "gap": 0.4,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "husband",
+   "text": "நீ கந்தபுராணத்தைப் பாரு. சிவபெருமான்தான், மகன் கையில வேல் குடுக்குறாரு.",
+   "tone": "calm, playing his own card",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "child",
+   "text": "அப்போ, யார் சொல்றது தப்பு?",
+   "tone": "small, worried, looking from one to the other",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "wife",
+   "text": "தப்பே இல்லடா கண்ணா. கோவில்ல ஒரு விதமாச் சொல்வாங்க, புராணத்துல ஒரு விதம்.",
+   "tone": "softening, the quarrel gone",
+   "gap": 0.3,
+   "facts": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "who": "husband",
+   "text": "ஆனா கந்தபுராணத்துலயும், அம்மா அப்பா ரெண்டு பேரும் ஆசீர்வாதம் பண்ணித்தான் அனுப்புறாங்க.",
+   "tone": "gently, giving in with a smile to his wife",
+   "gap": 0.8,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "child",
+   "text": "அப்போ எனக்கும் ரெண்டு பேரும் திருநீறு வெச்சு விடுங்க. பரீட்சைக்கு நேரமாச்சு!",
+   "tone": "bright, then suddenly in a panic about the time",
+   "gap": 2.4,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "wife"
+   ],
+   "prompt": "Morning in the front room of a simple old Tamil house with red-oxide floor and wooden pillars: {wife} stands with one hand on her hip and her chin up, sure of herself, looking at the viewer. Warm light. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "husband"
+   ],
+   "prompt": "Morning in the front room of a simple old Tamil house: {husband} sits on a wooden swing seat that hangs from the ceiling beam by four brass chains, one finger raised, a stubborn smile. Warm light. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "A South Indian temple with one tall painted gopuram tower in a small town in Tamil Nadu at evening, green palm trees, rows of small oil lamps along its front wall, clear sky. No people."
+  },
+  {
+   "line": 2,
+   "word": 5,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Soft white and golden light of Mount Kailash: the goddess Parvati, a graceful motherly woman in green silk sari with a gold crown, stands on the left and holds one tall golden vel upright; {god} stands on the right before her with joined palms, looking up at her. Only these two people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Snowy Mount Kailash in soft golden light: the god Shiva, calm face, matted hair tied up with a crescent moon, white ash on his skin, a tiger skin cloth, sits on a rock on the left and holds one tall golden vel upright; {god} stands on the right before him with joined palms, looking up at him. Only these two people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "child"
+   ],
+   "prompt": "Close picture, the doorway of a simple old Tamil house in the morning: {child} looks up with big worried eyes, both hands holding the strap of his cloth school bag. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "wife",
+    "child"
+   ],
+   "prompt": "Morning in the front room of a simple old Tamil house: {wife} kneels on the left and looks lovingly at {child}, who stands on the right with his cloth school bag; her one hand rests on his shoulder. Only these two people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one tall golden vel stands upright on a snowy rock in soft golden light, two flower garlands, one white and one red, hang around its shaft, white petals on the snow. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: a small round brass bowl full of white sacred ash stands on a wooden shelf beside one lit brass oil lamp, morning light from a window. No people."
+  },
+  {
+   "line": 7,
+   "word": 6,
+   "cast": [
+    "child"
+   ],
+   "prompt": "The front doorstep of a simple old Tamil house in bright morning light: {child} stands with his cloth school bag, three fresh lines of white ash on his forehead, a big happy grin, looking at the viewer, one hand waving. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 5
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "முருகனுக்கு வேல் கொடுத்தது யார்",
+  "சிக்கல் சிங்காரவேலர்",
+  "வேல் வாங்கும் விழா",
+  "கந்தபுராணம்",
+  "சூரசம்ஹாரம்",
+  "who gave vel to Murugan",
+  "Sikkal Singaravelan temple",
+  "Parvati vel Murugan"
+ ]
+}

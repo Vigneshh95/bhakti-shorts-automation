@@ -1,0 +1,210 @@
+{
+ "title": "புற்றிலிருந்து சென்னைக்கு வந்த முருகன்",
+ "description_ta": "சென்னை ஜார்ஜ் டவுனில் இருக்கும் கந்தகோட்டத்து முருகன் எப்படி வந்தார் என்று மரபில் சொல்லும் கதை. திருப்போரூர் அருகே ஒரு குளக்கரையிலிருந்து கொண்டுவரப்பட்டார் என்று கல்வெட்டுகள் குறிப்பிடுகின்றன.",
+ "description_en": "The tradition of how the Murugan of Kandakottam came from an anthill near Thiruporur to old Madras.",
+ "hook": "புற்றுக்குள் முருகன்",
+ "tag": "கந்தகோட்டம், சென்னை",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Perumal",
+   "voice": "Algenib",
+   "who": "an old Madras man of seventy-five with a worn, loving voice, remembering what his elders told him",
+   "look": ""
+  },
+  {
+   "id": "chetty",
+   "name": "Mari",
+   "voice": "Orus",
+   "who": "not heard",
+   "look": "Full-length portrait of a Tamil devotee of the seventeenth century, about forty-five: kind tired face, greying moustache, hair tied in a small knot at the back, three white ash lines on the forehead, a plain white cotton veshti down to the ankles, a folded cream cloth over one shoulder, bare feet. Plain pale background."
+  },
+  {
+   "id": "friend",
+   "name": "Friend",
+   "voice": "Iapetus",
+   "who": "not heard",
+   "look": "Full-length portrait of a Tamil devotee of the seventeenth century, about thirty-five: slim, clean-shaven, black hair tied in a small knot at the back, white ash on the forehead, a plain pale yellow cotton veshti down to the ankles, a small red-brown cloth over one shoulder, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "கனவில் ஒரு புற்று. அதற்குள்ளே, முருகன்!",
+   "tone": "hoarse wonder, as if just woken",
+   "gap": 0.6,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பதினேழாம் நூற்றாண்டில், மாரி செட்டியாரும் இன்னொரு பக்தரும், மாதாமாதம் திருப்போரூர் போவார்களாம். முருகனைப் பார்க்க.",
+   "tone": "warm, unhurried; love on the last words",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஒரு நாள், குளக்கரை மரத்தடியில் தூங்கிவிட்டார்கள். அப்போதுதான் அந்தக் கனவு.",
+   "tone": "softer, sleepy, then alert",
+   "gap": 0.5,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "எழுந்து தேடினார்கள். பக்கத்திலேயே ஒரு புற்று! உள்ளே, முருகன்!",
+   "tone": "quickening, breathless",
+   "gap": 0.8,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மாதாமாதம் அவரைப் பார்க்கப் போனவர்கள், அன்று அவரோடு வீடு திரும்பினார்களாம்.",
+   "tone": "slow, moved; this is the heart of it",
+   "gap": 0.9,
+   "facts": [
+    1,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவருக்காக மதராஸில் எழுந்த கோவில்தான், இன்றைய கந்தகோட்டம்.",
+   "tone": "proud of his city",
+   "gap": 0.4,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வள்ளலார் சிறு வயதில் தெய்வமணிமாலை பாடியதும் இங்கேதான்.",
+   "tone": "respect, a softer glow",
+   "gap": 0.6,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இத்தனை அன்பையும் சேர்த்த முருகனின் உயரம்?",
+   "tone": "a tender riddle",
+   "gap": 0.8,
+   "facts": [
+    7
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சுமார் இரண்டடிதான்.",
+   "tone": "barely spoken, smiling through wet eyes",
+   "gap": 2.6,
+   "facts": [
+    7
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Mysterious blue dawn light in old Tamil country: one tall reddish-brown anthill of hard earth stands under a neem tree, a thin golden light shining out of a small opening in its side. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "chetty",
+    "friend"
+   ],
+   "prompt": "The seventeenth century, early morning, a sandy country road lined with palmyra palms: {chetty} and {friend} walk side by side towards the viewer, each with one small cloth bundle hanging from the shoulder, peaceful happy faces. Only these two people."
+  },
+  {
+   "line": 1,
+   "word": 6,
+   "cast": [],
+   "prompt": "The seventeenth century, sunrise: a South Indian temple with a stepped gopuram tower seen from far away across green rice fields, a narrow sandy footpath leading to it. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "chetty",
+    "friend"
+   ],
+   "prompt": "The seventeenth century, midday shade beside a quiet village tank with stone steps: {chetty} and {friend} sleep under a big neem tree, each lying on his side on the grass with his head on his own arm, a little apart from each other. Only these two people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "chetty"
+   ],
+   "prompt": "The seventeenth century, afternoon light beside a village tank: {chetty} kneels before a tall reddish-brown anthill, both hands resting on the earth in front of it, looking into an opening in its side with wide amazed eyes, golden light on his face. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "chetty"
+   ],
+   "prompt": "The seventeenth century, golden evening on a sandy country road lined with palmyra palms: {chetty} walks towards the viewer, carrying in both arms against his chest a small bundle wrapped in clean white cloth and marigold flowers, tears of joy in his eyes. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Old Madras, morning: a colourful South Indian stepped temple gopuram rises between crowded old market houses with tiled roofs and wooden balconies, a green temple tank with stone steps in front. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "The nineteenth century, a granite temple hall in old Madras at dusk: one plain white cotton cloth lies neatly folded on the stone floor in front of a small shrine doorway that glows with warm lamp light, a few white jasmine flowers beside it, deep stillness. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: the granite threshold of a small shrine in warm lamp light, many flowers laid on it, jasmine, marigold, red hibiscus, and three small clay lamps burning. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "A wide dark granite shrine with a high doorway and one tall brass lamp, and in the middle, very small in the large space, one little stone sculpture of a standing young god with a tall spear, lower than the brass lamp, shining in golden light with a jasmine garland. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 4
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "கந்தகோட்டம் முருகன் கோவில்",
+  "கந்தகோட்டம் வரலாறு",
+  "சென்னை முருகன் கோவில்",
+  "வள்ளலார் தெய்வமணிமாலை",
+  "Kandakottam Murugan temple Chennai",
+  "Kandaswamy temple George Town",
+  "Vallalar Deivamani Malai"
+ ]
+}

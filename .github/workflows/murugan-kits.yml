@@ -1,0 +1,145 @@
+name: Murugan Shorts - make the next ones
+# Keeps about six ready-made Murugan Shorts waiting (autopilot/variety/refill.py): picks the next checked topic, writes, speaks,
+# paints, films and checks it, and puts it in the private files. short-murugan.yml posts them, one on each of its days.
+# Nobody has to do anything. Stop it: Actions > this pipeline > "..." > Disable workflow, or pipeline_pause.bat (murugan-kits).
+# It uses only what the others leave of the free allowances: evenings of the weekly film's days, and Sundays (see painting_is_free).
+run-name: Murugan Shorts - make the next ones
+on:
+  schedule:
+    - cron: "10 13 * * 0,2,4,6"   # 18:40 IST; GitHub often starts it hours late, which is fine until 05:30 IST
+    - cron: "40 17 * * 0,2,4,6"   # 23:10 IST: carries on
+  workflow_dispatch:
+    inputs:
+      ahead: {description: "How many ready Shorts to keep", default: "6"}
+      most: {description: "How many to make at most in this run", default: "2"}
+permissions:
+  contents: read
+  issues: write
+jobs:
+  kits:
+    runs-on: windows-latest
+    timeout-minutes: 150
+    concurrency: {group: murugan-kits, cancel-in-progress: false}
+    env:
+      PYTHONIOENCODING: utf-8
+      PYTHONPATH: ${{ github.workspace }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Private files and the shared history
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.ASSETS_REPO }}
+          token: ${{ secrets.ASSETS_TOKEN }}
+          path: .cache/assets_repo
+
+      - name: Paused?
+        id: plan
+        shell: pwsh
+        run: |
+          $todo = "yes"; $pauses = ".cache/assets_repo/pauses.json"
+          if (Test-Path $pauses) {
+            $p = Get-Content $pauses -Raw -Encoding utf8 | ConvertFrom-Json
+            if ($p."murugan-kits" -or $p.all) { $todo = "no"; Write-Host "::notice title=murugan-kits::Skipped: PAUSED (pipeline_pause.bat on the laptop resumes it)" }
+          }
+          "todo=$todo" | Add-Content $env:GITHUB_OUTPUT
+
+      - uses: actions/setup-python@v5
+        if: steps.plan.outputs.todo == 'yes'
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: ci/constraints.txt
+
+      - name: FFmpeg and models (kept between runs)
+        if: steps.plan.outputs.todo == 'yes'
+        uses: actions/cache@v4
+        with:
+          path: |
+            checkpoints
+            tools/ffmpeg
+            SadTalker/gfpgan/weights
+          key: models-v1
+
+      - name: Shorts in progress (kept between runs)
+        if: steps.plan.outputs.todo == 'yes'
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            .cache/variety
+            .cache/story_actor
+          key: kits-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: kits-
+
+      - name: Set up the machine
+        if: steps.plan.outputs.todo == 'yes'
+        shell: pwsh
+        run: |
+          try { ./ci/setup.ps1 -NoVoice } catch { Write-Host "::error title=setup failed::$($_ | Out-String)"; exit 1 }
+
+      - name: Put the private files in place
+        if: steps.plan.outputs.todo == 'yes'
+        shell: pwsh
+        run: |
+          robocopy .cache/assets_repo . /E /XD .git /XF README.md /NFL /NDL /NJH /NJS | Out-Null
+          if ($LASTEXITCODE -ge 8) { Write-Host "::error::could not copy the private files"; exit 1 }
+          $global:LASTEXITCODE = 0
+
+      - name: Make the next Shorts
+        if: steps.plan.outputs.todo == 'yes'
+        shell: pwsh
+        env:
+          AHEAD: ${{ inputs.ahead || '6' }}
+          MOST: ${{ inputs.most || '2' }}
+        run: |
+          python -m autopilot.variety.refill --ahead $env:AHEAD --most $env:MOST 2>&1 | Tee-Object -FilePath kits.log
+          $code = $LASTEXITCODE
+          $last = (Get-Content kits.log | Where-Object { $_ -match "✅|▶|⏸|WARNING|ERROR|the editor" } | Select-Object -Last 14) -join "%0A"
+          if ($code -ne 0) { Write-Host "::error title=no new Murugan Shorts::$last"; exit $code }
+          Write-Host "::notice title=murugan-kits::$last"
+
+      - name: Tell the owner when the shelf runs low (GitHub mails it, once)
+        if: steps.plan.outputs.todo == 'yes'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ready = [int]((Get-Content kits.log | Select-String "(\d+) Shorts ready$" | Select-Object -Last 1).Matches.Groups[1].Value)
+          if ($ready -lt 2) {
+            $title = "Few new Murugan Shorts are ready"
+            $open = gh issue list --repo $env:GITHUB_REPOSITORY --state open --json title --jq ".[].title"
+            if ($open -notcontains $title) {
+              gh issue create --repo $env:GITHUB_REPOSITORY --title $title --assignee $env:GITHUB_REPOSITORY_OWNER --body "Only $ready are waiting. Days without one get the usual Murugan Short, so the channel is never empty. What happened: https://github.com/$env:GITHUB_REPOSITORY/actions/runs/$env:GITHUB_RUN_ID"
+            }
+          }
+          $global:LASTEXITCODE = 0
+
+      - name: The new Shorts (kept 14 days, to look at)
+        if: always() && steps.plan.outputs.todo == 'yes'
+        uses: actions/upload-artifact@v4
+        with:
+          name: murugan-kits-${{ github.run_number }}
+          path: |
+            .cache/variety/2*/film.mp4
+            .cache/variety/2*/script.json
+            kits.log
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Keep the work in progress for the next run (finished and given-up work goes)
+        if: always() && steps.plan.outputs.todo == 'yes'
+        shell: pwsh
+        run: |
+          Get-ChildItem .cache/variety -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -eq "given_up" -or (Test-Path "murugan_kits/$($_.Name)/kit.json") } |
+            Remove-Item -Recurse -Force -ErrorAction SilentlyContinue
+          $global:LASTEXITCODE = 0
+      - if: always() && steps.plan.outputs.todo == 'yes'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            .cache/variety
+            .cache/story_actor
+          key: kits-${{ github.run_id }}-${{ github.run_attempt }}

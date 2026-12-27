@@ -1,0 +1,187 @@
+{
+ "title": "முருகன் கொடியில் முதலில் ஏறிய சேவல், சூரபத்மன் இல்லை",
+ "description_ta": "சேவற்கொடியில் இருப்பது சூரபத்மன் என்று நமக்குத் தெரியும். அதற்கு முன்பே அந்தக் கொடியில் இருந்த சேவல் யார் என்பதைக் கந்தபுராணம் சொல்கிறது.",
+ "description_en": "Kandapuranam tells of a rooster on Murugan's flag before Surapadman ever became one: Agni, the god of fire.",
+ "hook": "இரண்டு சேவல்!",
+ "tag": "கந்தபுராணம்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Storyteller",
+   "voice": "Iapetus",
+   "who": "man, storyteller, low and gripping, close to the ear",
+   "look": ""
+  },
+  {
+   "id": "agni",
+   "name": "Agni",
+   "voice": "Charon",
+   "who": "painted only, not heard",
+   "look": "Full-length portrait of Agni, the noble god of fire: a dignified man with golden-red glowing skin, calm eyes, a short dark beard, a gold crown with small flames rising behind it, an orange silk veshti with a gold border, gold necklaces, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "போர் இன்னும் முடியவில்லை. கொடியில் ஏற்கெனவே ஒரு சேவல்!",
+   "tone": "low, quick, already in the middle of it",
+   "gap": 0.6,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகனின் சேவல், சூரபத்மன்தான். அது நமக்குத் தெரியும்.",
+   "tone": "easy, granting what everyone knows",
+   "gap": 0.3,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆனால் அவன் இன்னும் எதிரில் நிற்கிறானே! அப்படியென்றால், இந்தச் சேவல் யார்?",
+   "tone": "leaning in, truly puzzled",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "கந்தபுராணம் சொல்கிறது. போருக்குப் புறப்படும்போது, தேவர்கள் அக்கினியிடம் கேட்டார்கள். முருகனுக்கு நீங்கள் கொடியாக வேண்டும்.",
+   "tone": "telling an old secret, steady",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நெருப்புக் கடவுள், சேவலாக மாறினார். தேரின் கொடியில் ஏறினார்.",
+   "tone": "voice rising with the flame",
+   "gap": 0.7,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "போரின் முடிவில் வேல் பாய்ந்தது. சூரபத்மன், சேவலும் மயிலுமாக எழுந்தான்.",
+   "tone": "fast, then a hush of wonder",
+   "gap": 0.6,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகன் அந்தச் சேவலைக் கொடியாக ஏற்றார். அக்கினியை, சொந்த வடிவத்துக்குப் போகச் சொன்னார்.",
+   "tone": "quiet, kind",
+   "gap": 0.7,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "தேவர் இறங்கிய கொடியில், பழைய எதிரி ஏறினான்.",
+   "tone": "slow, very quiet, each word placed",
+   "gap": 2.6,
+   "facts": [
+    5,
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dawn sky full of red clouds, seen from below: a tall wooden flagpole with a long red silk flag flying in the wind, and on the flag the picture of one proud golden-red rooster; below, only the golden top of an ancient wooden war chariot. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one proud living rooster with shining red, gold and dark green feathers stands on a stone temple wall in Tamil Nadu in early morning light, a carved gopuram tower soft behind it. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dusk, ancient mythical shore: a tall dark fortress of black stone on an island in a stormy sea, one red light burning in its highest window, heavy clouds. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "agni"
+   ],
+   "prompt": "Inside a bright heavenly pillared hall: {agni} stands alone and listens with bowed head, his right hand resting on his chest, soft warm firelight around him, golden pillars behind. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 6,
+   "cast": [],
+   "prompt": "A golden ancient chariot stands ready at dawn on an open plain, its tall flagpole still bare without any flag, golden vel standing upright in the chariot, mist around the wheels. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night sky: a great swirl of orange fire takes the shape of one glorious rooster, wings open, tail feathers made of flame, sparks around it, dark blue sky behind. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "One tall golden vel flies through a stormy dark sky above the sea, shining like lightning, a long trail of golden light behind it. No people."
+  },
+  {
+   "line": 5,
+   "word": 5,
+   "cast": [],
+   "prompt": "After the storm, golden calm light on a sea shore: one rooster with red-gold feathers and one blue peacock stand side by side on the wet sand, both quiet, heads a little bowed; mist and light around them. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "{god} stands on a rock at sunrise with a kind smile, one hand holding his tall golden vel upright, the other arm stretched out; on his forearm sits one red-gold rooster, calm. Sea behind. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Sunrise, clear blue and gold sky: a long red silk flag with the picture of one proud golden-red rooster flies high on a tall pole; far below on the ground one small orange flame drifts away into the morning light. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 5
+  }
+ ],
+ "ambience": "wind",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "சேவற்கொடி",
+  "முருகன் கொடி சேவல்",
+  "சூரபத்மன் கதை",
+  "கந்தபுராணம் கதை",
+  "அக்கினி தேவன்",
+  "Murugan rooster flag story",
+  "Surapadman rooster peacock",
+  "Kandapuranam Tamil"
+ ]
+}

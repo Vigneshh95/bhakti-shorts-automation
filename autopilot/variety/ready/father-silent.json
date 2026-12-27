@@ -1,0 +1,202 @@
+{
+ "title": "அப்பா பேசுறதே ரெண்டு வார்த்தைதான்!",
+ "description_ta": "அப்பாவுக்குப் பாசமே இல்லை என்று ஒரு மகளின் புகார். விடியற்காலையில் வாசலில் கேட்ட சத்தம் வேறு ஒரு கதை சொன்னது.",
+ "description_en": "A daughter is sure her silent father does not care, until she hears a sound at the door before dawn (Tamil short film with baby Murugan).",
+ "hook": "ரெண்டே வார்த்தை",
+ "tag": "",
+ "cast": [
+  {
+   "id": "girl",
+   "name": "Daughter",
+   "voice": "Autonoe",
+   "who": "a girl of sixteen, hot-tempered, hurt, talks fast; later hushed",
+   "look": "Full-length portrait of a Tamil girl of sixteen: bright brown face, black hair in two long plaits, small dot on her forehead, plain sky-blue cotton long skirt and blouse with a white cotton half-sari, bare feet. Plain pale background."
+  },
+  {
+   "id": "father",
+   "name": "Father",
+   "voice": "Charon",
+   "who": "a father of forty-eight, a man of very few words, gruff and shy, love hidden under it",
+   "look": "Full-length portrait of a Tamil man of forty-eight: broad dark brown face, thick greying moustache, short greying hair, plain cream cotton shirt with half sleeves, plain white cotton veshti, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "girl",
+   "text": "எங்க அப்பாவுக்கு என் மேல பாசமே இல்ல!",
+   "tone": "hot and hurt, bursts out",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்படின்னு அவரே சொன்னாரா?",
+   "tone": "wide-eyed, honest question",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "அவர் எங்க சொல்றாரு! தினமும் பேசுறதே ரெண்டு வார்த்தைதான். பாத்துப் போ!",
+   "tone": "mimics a gruff deep voice on the last two words",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "உன் சைக்கிள்ல ஒரு சுத்து போலாமா? சக்கரத்துல காத்து இருக்கா?",
+   "tone": "changes the subject, eager to play",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "அது எப்பவும் இருக்கும்! நான் காத்தே அடிச்சதில்ல. அப்படி ஒரு சைக்கிள்!",
+   "tone": "proud, boasting",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அடிக்காமலே காத்தா? அந்த மாயத்தை நானும் பாக்கணுமே!",
+   "tone": "amazed, a secret smile in the voice",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "இன்னும் விடியவே இல்ல. வாசல்ல என்ன சத்தம்?",
+   "tone": "just woken, whispering",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "அப்பா... தினமும் நீங்கதானா?",
+   "tone": "a hush; it dawns on her",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "ம்... சக்கரம் கொஞ்சம் இறங்கியிருந்துச்சு.",
+   "tone": "caught, gruff, looking away",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "நேரமாச்சு. பாத்துப் போ.",
+   "tone": "the same two words as every day, low and full of love",
+   "gap": 2.8,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Afternoon, the front yard of a simple small-town Tamil house with a tiled roof: {girl} stands with folded arms and an angry hurt face, looking at the viewer. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Afternoon, the red-oxide verandah of a simple small-town Tamil house with a tiled roof: {god} sits on the edge, looking up with wide honest eyes, both hands on his knees; his tall golden vel leans against the wooden pillar beside him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "father"
+   ],
+   "prompt": "Morning, the doorway of a simple small-town Tamil house with a tiled roof: {father} stands in the doorway with a stern closed face, arms hanging at his sides, looking straight ahead. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Afternoon, the front yard of a simple small-town Tamil house with a tiled roof: {god} stands beside an old black bicycle that rests on its stand, one hand on its saddle, the other hand at his side, eager smile. His tall golden vel leans against the house wall behind. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Afternoon, the front yard of a simple small-town Tamil house with a tiled roof: {girl} stands proudly behind an old black bicycle that rests on its stand, both hands on the handlebar, chin up, smiling. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture of the back wheel of an old black bicycle standing in the yard of an old Tamil house in golden afternoon light: a full round tyre, thin shining spokes, its long shadow on the earth. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dark blue hour before dawn inside a simple small-town Tamil house with a tiled roof: a shut old wooden front door seen from within the dark room, thin golden lantern light shining in through the gap under it and falling on the red-oxide floor. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "father"
+   ],
+   "prompt": "Dark blue hour before dawn, the front yard of a simple small-town Tamil house with a tiled roof, one small oil lantern standing on the ground: {father} stands bent beside an old black bicycle, both hands pressing down the wooden handle of one tall old bicycle foot pump that stands on the ground, his face calm and careful. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "father"
+   ],
+   "prompt": "First grey light of dawn, the front yard of a simple small-town Tamil house with a tiled roof: {father} stands beside an old black bicycle and looks away to the side with a shy, caught face, one hand resting on the saddle, the other hand hanging. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "girl",
+    "father"
+   ],
+   "prompt": "Golden sunrise, the front yard of a simple small-town Tamil house with a tiled roof: {girl} stands on the left with both hands on the handlebar of an old black bicycle, wet eyes and a big smile, looking at {father}, who stands on the right with his arms at his sides and the smallest smile under his moustache. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "hiding_2",
+   "line": 6
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 8
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "அப்பா மகள் பாசம்",
+  "அப்பா பாசம்",
+  "அப்பா பற்றி",
+  "சைக்கிள் நினைவுகள்",
+  "appa magal tamil",
+  "father daughter tamil short film",
+  "silent father love",
+  "baby murugan"
+ ]
+}

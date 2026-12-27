@@ -1,0 +1,215 @@
+{
+ "title": "முருகனைப் பாட மறுத்த புலவரை மடக்கிய வேடன்",
+ "description_ta": "முருகனைப் பாட மறுத்த பொய்யாமொழிப் புலவரும், காட்டில் அவர் சந்தித்த வேடனும்; வழிவழியாகச் சொல்லப்படும் கதை இது. இந்த விளையாட்டை அருணகிரிநாதரும் ஒரு பாடலில் நினைக்கிறார்.",
+ "description_en": "They tell how the poet Poyyamozhi, who refused to sing of Murugan, met a hunter in the forest with a very odd name.",
+ "hook": "பாட மாட்டேன்!",
+ "tag": "பொய்யாமொழிப் புலவர்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Meena",
+   "voice": "Sulafat",
+   "who": "a warm woman storyteller of about forty-five, simple and close, never hurried",
+   "look": ""
+  },
+  {
+   "id": "poet",
+   "name": "Pulavar",
+   "voice": "Algenib",
+   "who": "a proud, learned poet of sixty, witty and stubborn, never foolish",
+   "look": "Full-length portrait of a dignified old Tamil court poet of about sixty: strong proud face, white moustache, white hair tied in a knot, a red kumkum mark and sacred ash on the forehead, a cream veshti with a red border and a deep red cloth over one shoulder, gold ear studs, bare feet. Plain pale background."
+  },
+  {
+   "id": "hunter",
+   "name": "Vedan",
+   "voice": "Orus",
+   "who": "a young forest hunter, easy, bold, holding back a laugh all the time",
+   "look": ""
+  }
+ ],
+ "lines": [
+  {
+   "who": "poet",
+   "text": "கோழியைப் பாடிய வாயால், குஞ்சைப் பாடுவேனா?",
+   "tone": "proud, snorting at the very idea",
+   "gap": 0.7,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பொய்யாமொழிப் புலவர் பாடுவது, அம்மனை மட்டும்தான். முருகனைப் பாடுங்கள் என்றதும், இப்படி மறுத்தாராம்.",
+   "tone": "smiling, explaining the riddle",
+   "gap": 0.6,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பிறகு ஒருநாள், காட்டு வழியில், ஒரு வேடன் குறுக்கே வந்து நின்றானாம்.",
+   "tone": "lower, the forest closes in",
+   "gap": 0.7,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "hunter",
+   "text": "புலவரே! என்னைப் பற்றி ஒரு பாட்டுப் பாடுங்கள்.",
+   "tone": "bold, cheerful, blocking the way",
+   "gap": 0.4,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "poet",
+   "text": "சரி. உன் பெயர் என்ன?",
+   "tone": "impatient, wanting to get on",
+   "gap": 0.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "hunter",
+   "text": "முட்டை!",
+   "tone": "perfectly serious for one second, a laugh trapped behind it",
+   "gap": 1.4,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "விசித்திரமான பெயர். ஆனாலும் அந்தப் பெயரை வைத்தே, புலவர் ஒரு பாட்டுப் பாடினார்.",
+   "tone": "amused, unsuspecting",
+   "gap": 0.8,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவருக்குத் தெரியாது... அந்த வேடன் யார் என்று.",
+   "tone": "slow, a smile about to break",
+   "gap": 1.0,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "குஞ்சைப் பாட மாட்டேன் என்றவரை, முட்டையையே பாட வைத்தார்... முருகன்!",
+   "tone": "delighted; a tiny wait before the name, then warm laughter",
+   "gap": 2.6,
+   "facts": [
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "An old Tamil palace garden in daylight: {poet} stands with his chin raised and his face turned aside, one palm held up in refusal, the other hand holding a small bundle of palm leaves against his chest. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "Inside a South Indian temple corridor at evening: {poet} sits cross-legged on the granite floor, singing with closed eyes, one hand on his knee, before a bright brass lamp with red hibiscus flowers around it. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 5,
+   "cast": [],
+   "prompt": "Close picture on a granite ledge of an old Tamil temple: a brown hen stands with one small yellow chick beside her, the chick looking up boldly at the viewer; morning light. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "A narrow thorny forest path in the old Tamil country, deep green shade, shafts of light: {poet} has stopped short, one hand holding his walking staff, looking ahead in surprise at something outside the picture. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "The forest path: a young hunter seen only from behind, dark curly hair with one blue-green peacock feather in it, a brown leaf-pattern cloth at his waist, a wooden bow over one shoulder, stands with feet apart in the middle of the path; his face is not seen. Dappled green light. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "Close picture in the forest: the face of {poet}, one white eyebrow raised, impatient, sizing somebody up. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture on the forest floor: one single smooth white egg lies in a small nest of dry grass between tree roots, a ray of sunlight falling exactly on it, a blue-green peacock feather beside it. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "The forest path: {poet} sits on a fallen tree trunk, singing with one hand raised in the air to the beat, the palm-leaf bundle on his knees, enjoying his own verse. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "The empty forest path in golden evening light: a wooden bow leans alone against a tree trunk, one blue-green peacock feather floats down through the air. No people."
+  },
+  {
+   "line": 8,
+   "word": 7,
+   "cast": [
+    "god"
+   ],
+   "prompt": "On a mossy rock in the golden forest light {god} sits and laughs out loud, head tilted back, both hands holding his belly, his golden vel leaning against the rock, the blue peacock beside him with its neck stretched. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "hiding_1",
+   "line": 2
+  },
+  {
+   "track": "childhood_1",
+   "line": 6
+  }
+ ],
+ "ambience": "forest_day",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "பொய்யாமொழிப் புலவர் கதை",
+  "முருகன் திருவிளையாடல்",
+  "முட்டை பாடிய புலவர்",
+  "poyyamozhi pulavar murugan",
+  "murugan funny story tamil",
+  "முருகன் கதைகள்",
+  "murugan leela"
+ ]
+}

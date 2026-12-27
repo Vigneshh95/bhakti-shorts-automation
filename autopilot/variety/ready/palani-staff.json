@@ -1,0 +1,188 @@
+{
+ "title": "பழனி முருகன் கையில் ஒரு தண்டம் மட்டும். அது சொல்லும் பாடம்",
+ "description_ta": "பழனி மலையில் தண்டாயுதபாணி ஒரு தண்டத்தோடு மட்டும் நிற்கிறார். அந்தக் கோலத்தில் பக்தர்கள் காணும் பாடத்தை, மலை ஏறி வந்த ஒருவர் சொல்வதாக ஒரு கற்பனை.",
+ "description_en": "An imagined pilgrim climbs Palani hill, stands before the Lord who holds just a staff, and does one small thing.",
+ "hook": "வேல் இல்லை!",
+ "tag": "பழனி தண்டாயுதபாணி",
+ "cast": [
+  {
+   "id": "pilgrim",
+   "name": "Pilgrim",
+   "voice": "Orus",
+   "who": "man of forty-five, out of breath, honest, laughing a little at himself, growing quiet",
+   "look": "Full-length portrait of a Tamil man of forty-five: tired honest face, short black hair with grey at the sides, moustache, three lines of white ash on his forehead, a pale green cotton shirt and a white veshti, a saffron cotton towel on one shoulder, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "pilgrim",
+   "text": "கிரீடம் இல்லை. நகை இல்லை. வேலும் இல்லை!",
+   "tone": "breathless astonishment, each a small shock",
+   "gap": 0.6,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "pilgrim",
+   "text": "பழனி மலை ஏறி, மூச்சு வாங்க அவர் முன்னால் நிற்கிறேன்.",
+   "tone": "catching his breath, simple",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "pilgrim",
+   "text": "இடுப்பில் ஒரு கோவணம். கையில் ஒரு தண்டம். அதனால்தான் அவர் தண்டாயுதபாணி.",
+   "tone": "looking closely, lower",
+   "gap": 0.5,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "pilgrim",
+   "text": "பழம் அண்ணனுக்குப் போனதும் இங்கே வந்தார் என்பது தல வரலாறு. அது எல்லோருக்கும் தெரியும்.",
+   "tone": "easy, passing over what everyone knows",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "pilgrim",
+   "text": "ஆனால் இந்தக் கோலமே ஒரு பாடம் என்பார்கள் பக்தர்கள்.",
+   "tone": "leaning in",
+   "gap": 0.6,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "pilgrim",
+   "text": "எல்லாவற்றையும் விட்டுவிடு. என்னிடம் வந்து சேர்வாய்.",
+   "tone": "very quiet, as if hearing it inside",
+   "gap": 1.4,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "pilgrim",
+   "text": "கும்பிடலாம் என்று கையைத் தூக்கப் பார்த்தேன்.",
+   "tone": "moved, beginning to act",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "pilgrim",
+   "text": "முடியவில்லை. இரண்டு கையிலும் பை!",
+   "tone": "caught, a small embarrassed laugh",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "pilgrim",
+   "text": "ஒவ்வொன்றாகக் கீழே வைத்தேன்.",
+   "tone": "slow, light, a weight going down",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: on a flat rock on a hilltop at dawn lie a small gold crown and a heap of gold necklaces, left behind; one golden vel stands upright beside them, leaning against a taller rock, its leaf-shaped blade pointing up; morning mist around them. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "pilgrim"
+   ],
+   "prompt": "Dawn on the long stone stairway of the Palani hill in Tamil Nadu, seen from the side: {pilgrim} climbs the last steps, breathing hard, seen from the chest up so that his hands are out of the picture, sweat on his forehead, green plains far below. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dawn on a rocky hilltop: a slender young hermit boy with a shaven head, seen from behind, wearing a plain saffron loincloth, stands upright; his right hand holds one tall plain wooden staff, his left hand rests on his hip; the wide golden sky in front of him. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one ripe golden mango on a small brass plate on a stone step, soft light. No people."
+  },
+  {
+   "line": 3,
+   "word": 4,
+   "cast": [],
+   "prompt": "Sunrise over the Palani hill in Tamil Nadu: one broad rocky green hill with a long stone stairway climbing up to a South Indian temple with one stepped gopuram tower on its top, mist on the fields below. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one tall plain wooden staff stands upright in a crack of a rock on a hilltop, golden dawn sky behind, a thin line of light along the wood. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "pilgrim"
+   ],
+   "prompt": "Close picture: the face of {pilgrim} in warm golden lamp light, eyes wide and wet, lips a little open, completely still, dark stone pillars behind him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one tall brass temple lamp with small steady flames stands between dark carved stone pillars, a few jasmine flowers on the stone floor before it. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "pilgrim"
+   ],
+   "prompt": "Stone pillared courtyard of a South Indian hilltop temple in morning light: {pilgrim} stands and looks down at himself with an embarrassed smile, both arms hanging straight down, one heavy bulging cloth bag in each hand. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "pilgrim"
+   ],
+   "prompt": "The same stone courtyard, golden morning light: {pilgrim} stands with joined palms before his chest, eyes closed, face at peace; two bulging cloth bags lie on the stone floor beside his feet. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "painful_journey_1",
+   "line": 0
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 5
+  }
+ ],
+ "ambience": "wind",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "பழனி முருகன்",
+  "தண்டாயுதபாணி",
+  "பழனி தல வரலாறு",
+  "பழனி மலை",
+  "முருகன் கையில் தண்டம்",
+  "பழனி ஆண்டவர்",
+  "Palani Murugan story",
+  "Dandayudhapani meaning"
+ ]
+}

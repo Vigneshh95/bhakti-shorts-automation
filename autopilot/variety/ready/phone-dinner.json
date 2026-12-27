@@ -1,0 +1,195 @@
+{
+ "title": "வெங்காயக் கூடைக்கு போன் வந்த கதை",
+ "description_ta": "சாப்பிடும்போது எல்லார் கையிலும் போன். ஒரு அம்மா யாரையும் எதுவும் சொல்லாமல் என்ன செய்தாள் என்று பாருங்கள்.",
+ "description_en": "At dinner a son answers his mother with a thumbs-up on the phone, until she finds a new place for her own (Tamil comedy with baby Murugan).",
+ "hook": "சாம்பாருக்கு லைக்!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "amma",
+   "name": "Mother",
+   "voice": "Aoede",
+   "who": "a Chennai mother of about forty, quick, funny, dramatic, everyday home Tamil",
+   "look": "Full-length portrait of a Tamil woman of forty: warm round brown face, black hair in a low bun, small red dot on her forehead, plain green cotton sari with a thin yellow border, yellow blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "son",
+   "name": "Son",
+   "voice": "Zephyr",
+   "who": "a boy of thirteen, half asleep over his plate, then suddenly wide awake with delight",
+   "look": "Full-length portrait of a Tamil boy of thirteen: slim brown face, short black hair falling on his forehead, plain red cotton shirt with half sleeves, plain brown knee-length shorts, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "amma",
+   "text": "சாம்பார் எப்படின்னு கேட்டேன். என் பையன் லைக் போடுறான், முருகா!",
+   "tone": "outraged and comic, already in the middle of it",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "லைக்கா? அப்படின்னா இன்னொரு கரண்டி ஊத்தணுமா?",
+   "tone": "truly puzzled, trying to help",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "இல்ல முருகா! எதிர்லயே உக்காந்துகிட்டு, போன்ல கட்டை விரலைக் காட்டுறான்!",
+   "tone": "throws up her hands, faster and faster",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஐயோ பாவம்! நீ கேட்டது அவன் காதுல விழலையோ?",
+   "tone": "full of innocent pity",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "அது வந்து... நானும் மெசேஜ்லதான் கேட்டேன்.",
+   "tone": "starts sure, slows down, ends very small and embarrassed",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ரெண்டு அடி தூரத்துக்குக் கடுதாசியா?",
+   "tone": "bursts out giggling",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "சிரிக்காத! இந்த வெங்காயக் கூடையில இடம் இருக்கு. என் போன் இங்கேயே இருக்கட்டும்.",
+   "tone": "trying not to laugh, then quietly decided",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "கண்ணா, சாம்பார் எப்படிடா இருக்கு?",
+   "tone": "at the table now, warm and simple, really asking",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "சூப்பர்ம்மா! ஐயோ... அம்மா, வெங்காயக் கூடைக்கு போன் வருது!",
+   "tone": "mouth full and happy, then hears ringing and is astonished",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "வெங்காயத்தையே பேசச் சொல்லு! நீ சாப்பிடு.",
+   "tone": "carefree, laughing",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "In the kitchen of a small simple city flat with plain cream walls, soft evening light from a window: {amma} stands facing the viewer with a comic look of complaint, her right hand holding one steel ladle upright, her left hand open at her side. A steel pot of sambar stands on the stone counter beside her. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In the kitchen of a small simple city flat with plain cream walls, soft evening light from a window: {god} sits cross-legged on the wide stone counter beside a steel pot, head tilted, puzzled, both hands resting on his knees; his tall golden vel leans against the wall beside him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "At a small wooden dining table in a small simple city flat with plain cream walls, soft evening light from a window: {son} sits behind a steel plate of rice and sambar, eyes lowered to one small plain black mobile phone that he holds in both hands, its dark back towards the viewer; he does not look at the food. This phone is asked for. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture in a simple kitchen with plain cream walls: {god} leans forward with big pitying eyes, one hand on his own cheek, the other hand on his knee. Soft evening light. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Close picture in a simple kitchen with plain cream walls: {amma} bites her lower lip with an embarrassed guilty smile, eyes turned to the side, one hand resting on her cheek, the other arm hanging down. Soft evening light. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a simple kitchen with plain cream walls: {god} laughs with his whole face, eyes squeezed shut, both hands on his belly. Soft evening light. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 1,
+   "cast": [],
+   "prompt": "Close picture of a round cane basket full of red onions on a stone kitchen counter; on top of the onions lies one small plain black mobile phone, face down. This phone is asked for. Soft evening light, plain cream wall behind. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "amma",
+    "son"
+   ],
+   "prompt": "At a small wooden dining table with two steel plates of rice and sambar, plain cream wall behind, soft lamp light: {amma} sits on the left with both forearms resting on the table and looks lovingly at {son}, who sits on the right and looks up at her in surprise, one hand resting beside his plate. The table holds only plates and steel tumblers. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 2,
+   "cast": [],
+   "prompt": "Seen from a dining table through an open kitchen doorway, soft lamp light, plain cream walls: on the stone kitchen counter stands a round cane basket full of red onions, and on top of the onions one small plain black mobile phone lies face down, a soft pale glow around its edges. This phone is asked for. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "amma",
+    "son"
+   ],
+   "prompt": "At a small wooden dining table with two steel plates of rice and sambar, plain cream wall behind, warm soft lamp light: {amma} on the left and {son} on the right look at each other and laugh with open mouths, their hands resting on the table. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "குடும்ப நகைச்சுவை",
+  "சாப்பிடும்போது போன்",
+  "அம்மா மகன்",
+  "குட்டி முருகன்",
+  "phone at dinner table",
+  "tamil family comedy",
+  "amma son tamil short",
+  "baby murugan"
+ ]
+}

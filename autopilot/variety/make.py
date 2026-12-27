@@ -50,7 +50,8 @@ VEL = " His vel is one tall golden spear whose plain leaf-shaped blade is entire
 
 
 def spec(name: str) -> dict:
-    s = tomllib.loads((HERE / "scripts" / f"{name}.toml").read_text(encoding="utf-8"))
+    by_hand = HERE / "scripts" / f"{name}.toml"
+    s = tomllib.loads(by_hand.read_text(encoding="utf-8")) if by_hand.exists() else json.loads((WORK / name / "script.json").read_text(encoding="utf-8"))
     s["id"] = name
     (WORK / name).mkdir(parents=True, exist_ok=True)
     return s
@@ -58,8 +59,12 @@ def spec(name: str) -> dict:
 
 # ---------------------------------------------------------------- sound
 
-def _speak(s: dict) -> list[dict]:
-    """One request per chunk; the clips with word timings."""
+class BadTake(RuntimeError):
+    """The voice did not say what is written, twice."""
+
+
+def _speak(s: dict, strict: bool = False) -> list[dict]:
+    """One request per chunk; the clips with word timings. strict: a clip heard wrongly is spoken once more, then BadTake."""
     from shorts.cache import Cache
     from stories import audit, voice, writer
 
@@ -67,17 +72,23 @@ def _speak(s: dict) -> list[dict]:
     settings["acting"]["keys"] = ["GEMINI_API_KEY"]        # the stories keep their own key's speech for their film
     actor = voice.Actor(settings, Cache(WORK / "cache"), FFMPEG)
     names = {k: c["name"] for k, c in s["cast"].items()}
-    clips, n = [], 0
+    clips = []
+    # one clip a request: heard together, clips got mixed up
+    ears = {"models": {"gemini_text": "gemini-3.5-flash-lite", "gemini_text_fallback": ["gemini-3.1-flash-lite", "gemini-3.5-flash"]}}
     for chunk in sorted({l.get("chunk", 0) for l in s["lines"]}):
-        lines = [dict(speaker=l["who"], text=l["text"], tone=l["tone"]) for l in s["lines"] if l.get("chunk", 0) == chunk]
-        a = actor.speak_scene(lines, names, s["cast"])
+        for take in range(2):
+            lines = [dict(speaker=l["who"], text=l["text"], tone=l["tone"] + " " * take) for l in s["lines"] if l.get("chunk", 0) == chunk]
+            a = actor.speak_scene(lines, names, s["cast"])
+            r = audit.listen([(a.wav_path, a.text)], ears)[0]
+            wrong = "nobody could listen to it" if r["heard"] is None else audit.wrong_words(a.text, r["heard"], []) or ("more was said than written" if r["extra"] else "")
+            log.info("  %s heard: %s%s", s["id"], r["heard"], f"   !! {wrong}" if wrong else "")
+            if strict and r["heard"] is None:
+                raise voice.VoiceLimit("nobody could listen to the take now")          # not its fault: the next run listens
+            if not (wrong and strict):
+                break
+        if wrong and strict:
+            raise BadTake(f"{wrong}: {a.text[:60]}")
         clips.append(dict(wav=str(a.wav_path), dur=a.duration, words=[(w.text, w.start, w.end) for w in a.words], text=a.text))
-    ears = {"models": {"gemini_text": "gemini-3.5-flash-lite", "gemini_text_fallback": ["gemini-3.1-flash-lite"]}}
-    for c in clips:                                        # one clip a request: heard together, clips got mixed up
-        r = audit.listen([(Path(c["wav"]), c["text"])], ears)[0]
-        wrong = audit.wrong_words(c["text"], r["heard"] or "", [])
-        log.info("  %s heard: %s%s", s["id"], r["heard"], f"   !! {wrong}" if wrong or r["extra"] else "")
-        n += 1
     return clips
 
 
@@ -90,10 +101,10 @@ def _pcm(source, af: str | None = None) -> np.ndarray:
     return np.frombuffer(p.stdout, "<f4").copy()
 
 
-def sound(s: dict) -> None:
+def sound(s: dict, strict: bool = False) -> float:
     """Dead air out, each speaker equally loud and at their own pitch, the script's own pauses, music
     and place under it. Writes voice.wav, mix.wav and words.json."""
-    folder, clips = WORK / s["id"], _speak(s)
+    folder, clips = WORK / s["id"], _speak(s, strict)
     lead, tail = float(s.get("lead", .12)), 1.0
     voice, t, words, spans = [np.zeros(int(lead * SR), "f4")], lead, [], []
     pos = {}
@@ -165,6 +176,7 @@ def sound(s: dict) -> None:
                     "[v][d]amix=inputs=2:duration=first:normalize=0,aformat=channel_layouts=stereo[out]",
                     "-map", "[out]", "-c:a", "pcm_f32le", str(folder / "mix.wav")], check=True)
     log.info("✅ %s: %.1f s of sound", s["id"], dur)
+    return dur
 
 
 def _resample(x: np.ndarray, sr: int) -> np.ndarray:
@@ -215,7 +227,7 @@ def paint(specs: list[dict], only: dict[str, set[str]] | None = None, seed: int 
     kid = ref.crop((int(w * .27), int(h * .32), int(w * .86), int(h * .73)))
     sheets, scenes, portraits = [], [], {"kid": _b64(kid)}
     for s in specs:
-        shots = [x for x in s["shots"] if not only or x["pic"] in only.get(s["id"], ())]
+        shots = [x for x in s["shots"] if not x.get("again") and (not only or x["pic"] in only.get(s["id"], ()))]
         for who in sorted({c for x in shots for c in x.get("cast", []) if c not in ("god", "kid")}):
             done = WORK / s["id"] / "pics" / f"cast_{who}.png"
             if done.exists():                              # the same person as in the shots already painted
@@ -290,7 +302,7 @@ def kit(s: dict) -> Path:
         Image.open(work / "pics" / f"{x['pic']}{pick.get(x['pic'], 1)}.png").convert("RGB").save(out / f"{x['pic']}.jpg", quality=92)
         shots.append([f"{x['pic']}.jpg", round(max(0.0, at), 2)])
     subprocess.run([str(FFMPEG), "-y", "-loglevel", "error", "-i", str(work / "mix.wav"), "-c:a", "aac", "-b:a", "224k", str(out / "sound.m4a")], check=True)
-    info = {k: s[k] for k in ("id", "kind", "title", "description", "note", "hashtags", "tags")}
+    info = {k: s[k] for k in ("id", "kind", "title", "description", "note", "hashtags", "tags", "source") if k in s}
     info.update(hook=s.get("hook", ""), tag=s.get("tag", ""), shots=shots, **timing, lines=[l["text"] for l in s["lines"]])
     if s.get("tag"):
         info["tag_span"] = timing["spans"][s.get("tag_line", 1)]

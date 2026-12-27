@@ -1,0 +1,190 @@
+{
+ "title": "சன்னதியில் நின்றதும் கேட்க வந்தது மறந்துபோச்சா?",
+ "description_ta": "பட்டியலோடு கோவிலுக்குப் போய், தீபம் பார்த்ததும் எல்லாம் மறந்த ஒரு நொடி; இது கற்பனைக் காட்சி. அந்த நொடிக்கு ஏற்ற வேண்டுதல், பரிபாடல் ஐந்தாம் பாடலின் முடிவில் இருக்கிறது.",
+ "description_en": "A woman forgets her whole list before the lamp, and an old prayer from Paripadal 5 says what to ask of Murugan.",
+ "hook": "மறந்துபோச்சு!",
+ "tag": "பரிபாடல்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of about fifty, low, warm, close to the ear, never hurried",
+   "look": ""
+  },
+  {
+   "id": "woman",
+   "name": "Selvi",
+   "voice": "Aoede",
+   "who": "a lively Madurai housewife of thirty-five, whispering to Murugan as to an old friend",
+   "look": "Full-length portrait of a Tamil housewife of about thirty-five: round friendly brown face, black hair in a low bun with a string of white jasmine, a small red pottu, a parrot-green cotton sari with a maroon border and a maroon blouse, thin glass bangles, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "woman",
+   "text": "முருகா, இன்னைக்கு ஒரு பெரிய பட்டியலே வெச்சிருக்கேன்!",
+   "tone": "eager whisper, pleased with herself",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "woman",
+   "text": "வீடு கட்டணும். பொண்ணுக்கு நகை சேர்க்கணும். அவருக்குச் சம்பளம் கூடணும்.",
+   "tone": "counting quickly on her fingers",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "woman",
+   "text": "வரிசை நகருது. இன்னும் ரெண்டே பேர். மறந்துடாதே, மறந்துடாதே.",
+   "tone": "hurried, repeating to herself like a schoolgirl",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "woman",
+   "text": "திரை விலகுச்சு. தீபம் தெரிஞ்சுது.",
+   "tone": "suddenly slow, her breath caught",
+   "gap": 1.5,
+   "facts": []
+  },
+  {
+   "who": "woman",
+   "text": "ஐயோ... எதுவுமே ஞாபகம் வரலையே.",
+   "tone": "a tiny helpless whisper, half a laugh, half tears",
+   "gap": 1.5,
+   "facts": []
+  },
+  {
+   "who": "woman",
+   "text": "கும்பிட்டுட்டு, அப்படியே நின்னுட்டேன்.",
+   "tone": "soft, at peace, almost to herself",
+   "gap": 1.4,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "பட்டியல் மறந்துபோன அந்த நொடியில், என்ன கேட்பது?",
+   "tone": "gentle, a real question",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "பரிபாடலில், முருகனிடம் கடுவன் இளவெயினனார் வேண்டுகிறார்.",
+   "tone": "warm and plain",
+   "gap": 0.8,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "யாஅம் இரப்பவை பொருளும் பொன்னும் போகமும் அல்ல; நின்பால் அருளும், அன்பும், அறனும், மூன்றும்",
+   "tone": "a slow prayer; the first half lets go of each thing, the second half receives each of the three",
+   "gap": 2.6,
+   "facts": [
+    1,
+    5
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "woman"
+   ],
+   "prompt": "Evening, inside the long pillared stone corridor of a South Indian temple: {woman} stands in a queue, seen from the waist up, smiling eagerly to herself, holding one small cane basket with a coconut and flowers. Warm lamplight on carved granite pillars. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "woman"
+   ],
+   "prompt": "Close picture in a South Indian temple corridor: {woman} looks up, counting in her mind, one hand held up at her chest with the fingers a little bent, eyes bright, lips moving. Blurred granite pillars behind. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening, a long pillared granite corridor of a South Indian temple seen from the queue: rows of brass oil lamps on the left and right lead the eye to a far doorway covered by a red silk curtain. Polished stone floor shining. No people."
+  },
+  {
+   "line": 2,
+   "word": 5,
+   "cast": [
+    "woman"
+   ],
+   "prompt": "Close picture: {woman} with her eyes squeezed shut and lips pressed together, trying hard to remember, one hand flat on her chest. Warm temple lamplight. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Inside a dark South Indian temple hall: a red silk curtain is drawn to one side, and in the dark doorway behind it glows one tall brass lamp with many small flames, a tall golden vel garlanded with white jasmine standing beside it. Smoke of incense, deep golden light. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "woman"
+   ],
+   "prompt": "Close picture: the face of {woman} lit by golden lamp flames in the dark of a temple, eyes wide and wet, lips a little open, everything forgotten. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "woman"
+   ],
+   "prompt": "Inside a South Indian temple hall, seen from the side: {woman} stands quite still with both palms pressed together in front of her chest and her eyes closed, a peaceful small smile, golden lamplight on her face, dark granite pillars behind. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "The stone floor before a temple doorway: a small cane basket with a coconut, a few betel leaves and white jasmine stands alone on the worn granite, golden lamplight falling across it. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night, open sky over a dark green hill in the Tamil country, one small lamp burning far up on its top beside a tiny stone shrine, stars above, kadambu branches with round pale golden flowers in front. No people."
+  },
+  {
+   "line": 8,
+   "word": 4,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Soft golden light in the dark: {god} sits cross-legged on a smooth rock, a garland of round pale golden kadambu flowers on his chest, smiling tenderly at the viewer, one hand raised in blessing, the other resting on his knee. His golden vel stands behind him. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 3
+  }
+ ],
+ "ambience": "hall",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "பரிபாடல் முருகன்",
+  "முருகன் வேண்டுதல்",
+  "முருகனிடம் என்ன வேண்டுவது",
+  "paripadal murugan song",
+  "sangam prayer to murugan",
+  "அருளும் அன்பும் அறனும்",
+  "murugan prayer tamil"
+ ]
+}

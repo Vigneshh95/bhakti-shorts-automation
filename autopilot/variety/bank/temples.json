@@ -1,0 +1,3034 @@
+[
+ {
+  "id": "tiruchendur-sweet-well",
+  "kind": "temple",
+  "subject_ta": "திருச்செந்தூர் நாழிக்கிணறு",
+  "subject_en": "Nazhi Kinaru, the sweet well at Tiruchendur",
+  "hook": "How can a tiny well of sweet water sit inside a bigger well of salt water, only steps from the sea?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Tiruchendur temple stands on the shore of the Gulf of Mannar, and just south of it is a sacred well called Nazhi Kinaru.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "It is really two wells in one: a large square well with steps leading down, and a very small square well set inside it.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The water of the large well is saltish, but the water of the small inner well is fresh and clear.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Legend says Murugan's soldiers were thirsty after the war with Surapadman, so he drove his Vel into the ground and water rose.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Pilgrims first bathe in the sea and then bathe in the water of this well before going in to see Murugan.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "The sea is only a short walk from the well, yet the inner water tastes sweet.",
+    "type": "history",
+    "sources": [
+     1,
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://tiruchendur.org/nazhikkinaru.htm",
+    "title": "Nazhik-kinaru: The Miraculous Spring – Tiruchendur Śrī Subrahmanya Swāmi Devasthānam",
+    "evidence": "a foot square and about 7 feet deep and inset within"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Subramaniya_Swamy_Temple,_Tiruchendur",
+    "title": "Subramaniya Swamy Temple, Tiruchendur - Wikipedia",
+    "evidence": "a sacred well fed by a freshwater spring"
+   },
+   {
+    "n": 3,
+    "url": "https://himalayanacademy.com/media/books/6-muruga-temple-pilgrimage_ei/web/ch02.html",
+    "title": "Journey to Murugan (Hinduism Today), chapter 2",
+    "evidence": "the fresh-water well only meters from the shore"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Tiruchendur": "திருச்செந்தூர்",
+   "Nazhi Kinaru": "நாழிக்கிணறு",
+   "Gulf of Mannar": "மன்னார் வளைகுடா",
+   "Surapadman": "சூரபத்மன்",
+   "Vel": "வேல்"
+  },
+  "careful": [
+   "Do not say the water cures illness.",
+   "The Vel story is legend. Another telling says Murugan washed his Vel here.",
+   "Do not say science cannot explain it; a freshwater spring near the sea is possible."
+  ],
+  "show": "A square stone-lined well with steps going down, a much smaller square opening in its floor, sand and sea close by, the tall temple gopuram behind.",
+  "confidence": "high"
+ },
+ {
+  "id": "tiruchendur-idols-and-the-sea",
+  "kind": "temple",
+  "subject_ta": "கடலில் தேடிய திருச்செந்தூர் முருகன்",
+  "subject_en": "The Tiruchendur images carried off by the Dutch",
+  "hook": "What did a floating lime and a circling kite have to do with a stolen Murugan?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "In the 1640s, during their war with the Portuguese, the Dutch East India Company occupied the seashore temple of Tiruchendur.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "When they left they carried away the temple images and demanded a huge ransom.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Tirumalai Nayak of Madurai and his officer Vadamalaiyappa Pillai pressed the Dutch to give the images back.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Temple tradition says a storm rose at sea and the frightened sailors dropped the image into the water.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "In a dream it was told that a lime would float, and a kite would circle, above the exact spot.",
+    "type": "legend",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Tradition says divers went down there and brought Murugan up again.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 7,
+    "text": "An inscription connected with Vadamalaiyappa Pillai remembers the images being installed again at Tiruchendur.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://en.wikipedia.org/wiki/Dutch_occupation_of_Tiruchendur",
+    "title": "Dutch occupation of Tiruchendur - Wikipedia",
+    "evidence": "the location where the idol was immersed would be shown by a"
+   },
+   {
+    "n": 2,
+    "url": "https://tiruchendur.org/history.htm",
+    "title": "Historical Incidents of 1639-1651 – Tiruchendur Śrī Subrahmanya Swāmi Devasthānam",
+    "evidence": "popular tradition goes that the Dutch as marauding pirates plundered the country"
+   },
+   {
+    "n": 3,
+    "url": "https://himalayanacademy.com/media/books/6-muruga-temple-pilgrimage_ei/web/ch02.html",
+    "title": "Journey to Murugan (Hinduism Today), chapter 2",
+    "evidence": "a lime floating in the water and a kite bird flying directly"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Tiruchendur": "திருச்செந்தூர்",
+   "Dutch": "டச்சுக்காரர்கள்",
+   "Portuguese": "போர்த்துகீசியர்",
+   "Tirumalai Nayak": "திருமலை நாயக்கர்",
+   "Madurai": "மதுரை",
+   "Vadamalaiyappa Pillai": "வடமலையப்ப பிள்ளை"
+  },
+  "careful": [
+   "The recovery from the sea is temple tradition, not proven history. Historian K. A. Nilakanta Sastri wrote that the images came back through negotiation.",
+   "Do not give the year of return: sources say 1651 and 1653.",
+   "Say \"taken away by the Dutch company\", and do not speak against any people or religion."
+  ],
+  "show": "A 17th-century sailing ship in a stormy sea; a green lime floating on calm water with a brahminy kite circling above; fishermen-divers with a bronze Murugan; paintings of this story hang in the temple.",
+  "confidence": "high"
+ },
+ {
+  "id": "tiruchendur-flower-not-spear",
+  "kind": "temple",
+  "subject_ta": "கையில் மலர் ஏந்திய செந்திலாண்டவர்",
+  "subject_en": "The victor of Tiruchendur who holds a flower",
+  "hook": "He has just won the greatest war of his life, so why is Murugan at Tiruchendur holding a flower?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Tiruchendur is the shore where Murugan defeated Surapadman.",
+    "type": "legend",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 2,
+    "text": "After the victory he did not celebrate himself; he worshipped his father Shiva in thanks.",
+    "type": "legend",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The main stone image shows that very moment: Murugan stands with a flower in his right hand.",
+    "type": "history",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 4,
+    "text": "In another hand he holds a string of rudraksha beads, like a young ascetic absorbed in worship.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "A Shiva lingam stands in the sanctum behind him, on his left side.",
+    "type": "reported",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "The lamp is first shown to that lingam and only then to Murugan.",
+    "type": "custom",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://tiruchendurmurugan.hrce.tn.gov.in/",
+    "title": "Arulmigu Subramania Swamy Temple, Tiruchendur - 628215, Thoothukudi District [TM038271].,Senthilambathy, Thirucheeralaivai,Senthilandavar, K",
+    "evidence": "Here Murugan graces with a lotus flower on his right hand"
+   },
+   {
+    "n": 2,
+    "url": "https://himalayanacademy.com/media/books/6-muruga-temple-pilgrimage_ei/web/ch02.html",
+    "title": "Journey to Murugan (Hinduism Today), chapter 2",
+    "evidence": "holding flowers in one hand and a mala of rudraksha beads"
+   },
+   {
+    "n": 3,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=967",
+    "title": "Subrahmanya Swami Temple Details | Subrahmanya Swami- Tiruchendur - Dinamalar Temples",
+    "evidence": "appears with a lotus flower on his right hand"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Tiruchendur": "திருச்செந்தூர்",
+   "Surapadman": "சூரபத்மன்",
+   "Shiva": "சிவபெருமான்",
+   "Lord Senthilandavar": "செந்திலாண்டவர்"
+  },
+  "careful": [
+   "This is about the main stone image. The procession images and the daily decoration do show the Vel.",
+   "The war and the thanksgiving worship are sacred legend."
+  ],
+  "show": "A calm standing young Murugan in granite, a flower in the right hand and prayer beads, a small lingam in the shadow behind, oil lamps. Seashore temple with a nine-tier gopuram outside.",
+  "confidence": "high"
+ },
+ {
+  "id": "tiruchendur-ash-in-a-leaf",
+  "kind": "temple",
+  "subject_ta": "பன்னீர் இலை விபூதி",
+  "subject_en": "Sacred ash in a leaf at Tiruchendur",
+  "hook": "Why does the sacred ash at Tiruchendur come folded inside a green leaf?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "At Tiruchendur the vibhuti prasadam is given to devotees wrapped in a leaf.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The leaf comes from the panneer tree, and this way of giving ash is a special mark of this temple.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The panneer tree has small, white, fragrant flowers.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Its flowers open at night and their scent fills the surroundings.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The flowers are also used for garlands and worship.",
+    "type": "custom",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "All this happens at a temple so near the sea that waves reach its eastern wall.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://tn.gov.in/dtp/dtpphoto1/tiruchendur.htm",
+    "title": "Murugan  Temple - Tiruchendur",
+    "evidence": "wrapped in a leaf called 'panneer ilai' in Tamil"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/research/balambal-trees.htm",
+    "title": "Sacred Trees in Murukan Temples",
+    "evidence": "given to the devotees by the temple priests only in the panneer"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Tiruchendur": "திருச்செந்தூர்",
+   "panneer leaf": "பன்னீர் இலை",
+   "vibhuti": "விபூதி"
+  },
+  "careful": [
+   "Do not claim cures from the ash or the leaf.",
+   "Do not say it is the only temple that does this.",
+   "Panneer here is the tree (Guettarda speciosa), not rose water."
+  ],
+  "show": "A broad green leaf folded around white ash in an open palm; a small tree with white star-like flowers at night; sea waves near a temple wall.",
+  "confidence": "high"
+ },
+ {
+  "id": "swamimalai-sixty-steps",
+  "kind": "temple",
+  "subject_ta": "அறுபது ஆண்டுகள், அறுபது படிகள்",
+  "subject_en": "The sixty steps of Swamimalai",
+  "hook": "What if every step you climbed to see Murugan had the name of a year?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Swamimalai is in the flat Thanjavur country near Kumbakonam, where there are no natural hills.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The temple stands on a hillock built by human hands, about sixty feet high.",
+    "type": "history",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Exactly sixty steps lead up to Murugan.",
+    "type": "history",
+    "sources": [
+     1,
+     2,
+     4
+    ]
+   },
+   {
+    "n": 4,
+    "text": "They stand for the sixty years of the Tamil calendar, a circle that then begins again.",
+    "type": "custom",
+    "sources": [
+     1,
+     2,
+     4
+    ]
+   },
+   {
+    "n": 5,
+    "text": "On New Year days the steps themselves are worshipped, with coconuts, fruits and hymns.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "So whoever climbs to Murugan here walks through one whole circle of Tamil years.",
+    "type": "custom",
+    "sources": [
+     1,
+     4
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=720",
+    "title": "Swaminathaswami Temple Details | Swaminathaswami- Swamimalai - Dinamalar Temples",
+    "evidence": "There are 60 steps to reach the hill temple representing the 60"
+   },
+   {
+    "n": 2,
+    "url": "https://himalayanacademy.com/media/books/6-muruga-temple-pilgrimage_ei/web/ch04.html",
+    "title": "Journey to Murugan (Hinduism Today), chapter 4",
+    "evidence": "on an artificial hillock constructed from granite stones"
+   },
+   {
+    "n": 3,
+    "url": "https://murugan.org/temples/swamimalai.htm",
+    "title": "Arulmigu Swaminatha Swami Temple, Swamimalai",
+    "evidence": "The temple is built on an artificial hillock of about sixty feet"
+   },
+   {
+    "n": 4,
+    "url": "https://en.wikipedia.org/wiki/Swaminatha_Swamy_Temple",
+    "title": "Swaminatha Swamy Temple - Wikipedia",
+    "evidence": "which represent the sixty years of the Tamil calendar"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Swamimalai": "சுவாமிமலை",
+   "Thanjavur": "தஞ்சாவூர்",
+   "Kumbakonam": "கும்பகோணம்",
+   "Tamil": "தமிழ்"
+  },
+  "careful": [
+   "Do not promise blessings or longer life for climbing.",
+   "Do not say who built the hillock or when."
+  ],
+  "show": "A small steep temple hillock of granite rising from green paddy country, a stone stairway, a coconut and a lamp on a step. No tall mountain.",
+  "confidence": "high"
+ },
+ {
+  "id": "swamimalai-father-below-son-above",
+  "kind": "temple",
+  "subject_ta": "தந்தை கீழே, மகன் மேலே",
+  "subject_en": "Shiva below and his son above at Swamimalai",
+  "hook": "In this temple the father's shrine is below and the son's is above. Why?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "At Swamimalai the shrines of Shiva as Sundareswarar and Meenakshi are at the foot of the hillock, and Murugan is at the top.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Legend says the boy Murugan asked Brahma the meaning of Om, and Brahma could not answer.",
+    "type": "legend",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Murugan shut Brahma away, and Shiva himself came to ask for his release.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Shiva then asked his son for the meaning, and listened to him as a pupil listens to a teacher.",
+    "type": "legend",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "So here Murugan is called Swaminathan, the teacher of the Lord.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "His image stands tall with a staff in the right hand, like a teacher.",
+    "type": "history",
+    "sources": [
+     1,
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://en.wikipedia.org/wiki/Swaminatha_Swamy_Temple",
+    "title": "Swaminatha Swamy Temple - Wikipedia",
+    "evidence": "the shrine of Murugan is atop the hillock, while Shiva's shrine is"
+   },
+   {
+    "n": 2,
+    "url": "https://himalayanacademy.com/media/books/6-muruga-temple-pilgrimage_ei/web/ch04.html",
+    "title": "Journey to Murugan (Hinduism Today), chapter 4",
+    "evidence": "as it is here that Murugan is the guru, known as Swaminathan"
+   },
+   {
+    "n": 3,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=720",
+    "title": "Swaminathaswami Temple Details | Swaminathaswami- Swamimalai - Dinamalar Temples",
+    "evidence": "This is where He taught His Father Himself-Lord Shiva"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Swamimalai": "சுவாமிமலை",
+   "Shiva": "சிவபெருமான்",
+   "Sundareswarar": "சுந்தரேசுவரர்",
+   "Meenakshi": "மீனாட்சி",
+   "Brahma": "பிரம்மா",
+   "Swaminathan": "சுவாமிநாதன்",
+   "Om": "ஓம்"
+  },
+  "careful": [
+   "Never suggest the son is greater than the father; the point is that wisdom is honoured at any age. Dinamalar itself says Shiva and Murugan are one here.",
+   "The Om story is legend."
+  ],
+  "show": "A hillock temple in two levels, a shrine below and a shrine above; a young Murugan standing with a staff; Shiva bending to listen to a child.",
+  "confidence": "high"
+ },
+ {
+  "id": "tiruttani-elephant-looks-away",
+  "kind": "temple",
+  "subject_ta": "கிழக்கு நோக்கித் திரும்பிய யானை: திருத்தணி",
+  "subject_en": "The elephant that faces away at Tiruttani",
+  "hook": "Every temple mount looks at its god. Why does the elephant at Tiruttani look the other way?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "In front of Murugan at Tiruttani there is an elephant where one expects the peacock.",
+    "type": "history",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 2,
+    "text": "A mount normally faces the deity, but this elephant faces east, away from the shrine.",
+    "type": "history",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Legend says Indra gave his white elephant Airavata to Murugan, whose bride Deivanai was Indra's daughter.",
+    "type": "legend",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 4,
+    "text": "When the elephant left, the prosperity of Indra's heaven began to fade.",
+    "type": "legend",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Indra asked for help, and Murugan let the elephant turn its face towards its old home.",
+    "type": "legend",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Another explanation is that the elephant stands ready, so that the Lord can set out at once to help his devotees.",
+    "type": "legend",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=765",
+    "title": "Subramaniaswami Temple Details | Subramaniaswami- Tiruthani - Dinamalar Temples",
+    "evidence": "the elephant vahan is facing the opposite side in this temple"
+   },
+   {
+    "n": 2,
+    "url": "https://himalayanacademy.com/media/books/6-muruga-temple-pilgrimage_ei/web/ch05.html",
+    "title": "Journey to Murugan (Hinduism Today), chapter 5",
+    "evidence": "the elephant faces east, away from the shrine"
+   },
+   {
+    "n": 3,
+    "url": "https://en.wikipedia.org/wiki/Subramaniya_Swamy_Temple,_Tiruttani",
+    "title": "Subramaniya Swamy Temple, Tiruttani - Wikipedia",
+    "evidence": "the elephant turned towards east, facing the devaloka and restoring its prosperity"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Tiruttani": "திருத்தணி",
+   "Indra": "இந்திரன்",
+   "Airavata": "ஐராவதம்",
+   "Deivanai": "தெய்வானை"
+  },
+  "careful": [
+   "Both reasons are traditional explanations; say \"it is said\".",
+   "Swamimalai also has an elephant in place of the peacock, so do not say \"only here\" about the elephant itself."
+  ],
+  "show": "A stone elephant mount in front of the sanctum with its back to the shrine, looking east through the doorway to an open sky; hill temple with many steps.",
+  "confidence": "high"
+ },
+ {
+  "id": "tiruttani-flowers-instead-of-war",
+  "kind": "temple",
+  "subject_ta": "சூரசம்ஹாரம் இல்லாத திருத்தணி",
+  "subject_en": "No war festival at Tiruttani",
+  "hook": "On the day other Murugan temples stage a war, this one showers flowers. Why?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "On Kanda Sashti, Murugan temples act out the Surasamharam, the defeat of Surapadman.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Tiruttani, one of the six abodes, does not hold that battle festival.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Legend says Murugan came to this hill after the war was over, to let his anger cool and to rest.",
+    "type": "legend",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The old name of the hill, Tanigai, is explained as the hill of peace.",
+    "type": "reported",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "So on the battle day the Murugan of Tiruttani is showered with flowers instead.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "It is also here that legend places his wedding with Valli.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=765",
+    "title": "Subramaniaswami Temple Details | Subramaniaswami- Tiruthani - Dinamalar Temples",
+    "evidence": "Surasamharam festival (destroying the demon Sura) is not celebrated in this temple"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Subramaniya_Swamy_Temple,_Tiruttani",
+    "title": "Subramaniya Swamy Temple, Tiruttani - Wikipedia",
+    "evidence": "On the Surasamharam day, Murugan is showered with flowers"
+   },
+   {
+    "n": 3,
+    "url": "https://himalayanacademy.com/media/books/6-muruga-temple-pilgrimage_ei/web/ch05.html",
+    "title": "Journey to Murugan (Hinduism Today), chapter 5",
+    "evidence": "The hill at Tiruttani is known as Tanigaimalai, meaning"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Tiruttani": "திருத்தணி",
+   "Kanda Sashti": "கந்த சஷ்டி",
+   "Surasamharam": "சூரசம்ஹாரம்",
+   "Surapadman": "சூரபத்மன்",
+   "Tanigai": "தணிகை",
+   "Valli": "வள்ளி"
+  },
+  "careful": [
+   "Do not give the weight of the flowers.",
+   "Do not promise that worship here removes anger; say it reminds us to let anger cool.",
+   "Say Tiruttani \"does not hold\" it, not that it is the only temple that does not."
+  ],
+  "show": "A calm standing Murugan under falling flowers of many colours, a quiet hill at sunrise; no weapons, no battle.",
+  "confidence": "high"
+ },
+ {
+  "id": "tiruttani-365-steps",
+  "kind": "temple",
+  "subject_ta": "ஆண்டின் நாட்களைப் போல 365 படிகள்",
+  "subject_en": "The 365 steps of Tiruttani",
+  "hook": "Which Murugan hill has one step for every day of your year?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The hill temple of Tiruttani is reached by 365 steps.",
+    "type": "history",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 2,
+    "text": "They are said to stand for the 365 days of a year.",
+    "type": "custom",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 3,
+    "text": "On New Year's eve the steps are washed and turmeric is applied to them.",
+    "type": "custom",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 4,
+    "text": "At midnight, as the new year begins, a special worship is done for the steps themselves.",
+    "type": "custom",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "At the top is the Murugan who, legend says, came here for peace after his great war.",
+    "type": "legend",
+    "sources": [
+     2,
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=765",
+    "title": "Subramaniaswami Temple Details | Subramaniaswami- Tiruthani - Dinamalar Temples",
+    "evidence": "The hill temple has 365 steps representing the days of a year"
+   },
+   {
+    "n": 2,
+    "url": "https://himalayanacademy.com/media/books/6-muruga-temple-pilgrimage_ei/web/ch05.html",
+    "title": "Journey to Murugan (Hinduism Today), chapter 5",
+    "evidence": "365 steps, representing the days of the year"
+   },
+   {
+    "n": 3,
+    "url": "https://en.wikipedia.org/wiki/Subramaniya_Swamy_Temple,_Tiruttani",
+    "title": "Subramaniya Swamy Temple, Tiruttani - Wikipedia",
+    "evidence": "The steps leading to the temple are washed, and turmeric is applied"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Tiruttani": "திருத்தணி"
+  },
+  "careful": [
+   "Do not promise a good year or any benefit for climbing.",
+   "Do not confuse with Swamimalai, whose 60 steps stand for 60 Tamil years."
+  ],
+  "show": "A long stone stairway up a green rocky hill, steps smeared with turmeric and dotted with kumkum, small lamps on each step at midnight, temple gopuram above.",
+  "confidence": "high"
+ },
+ {
+  "id": "solaimalai-only-a-vel",
+  "kind": "temple",
+  "subject_ta": "சிலை இல்லை, வேல் மட்டும்: பழமுதிர்சோலை",
+  "subject_en": "When Pazhamudircholai had only a Vel",
+  "hook": "One of the six great homes of Murugan once had no image of him at all. What did people worship?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Pazhamudircholai, also called Solaimalai, stands in the forested Alagar hills near Madurai.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Temple accounts say that in early days there was no figure of Murugan here, only his Vel.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The standing image of Murugan with Valli and Deivanai was set up later.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The old stone Vel was not put away; it has its own shrine just to the right of the main sanctum.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The priests still honour it as the original deity of the place.",
+    "type": "custom",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "At the foot of the same hill is the Alagar temple of Vishnu.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=461",
+    "title": "Solaimalai Murugan Temple Details | Solaimalai Murugan- Solaimalai (Pazhamuthir cholai) - Dinamalar Temples",
+    "evidence": "During the early days, there was a Vel only in the temple"
+   },
+   {
+    "n": 2,
+    "url": "https://himalayanacademy.com/media/books/6-muruga-temple-pilgrimage_ei/web/ch06.html",
+    "title": "Journey to Murugan (Hinduism Today), chapter 6",
+    "evidence": "In ancient times, the vel was worshiped as the main Deity"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Pazhamudircholai": "பழமுதிர்சோலை",
+   "Solaimalai": "சோலைமலை",
+   "Alagar hills": "அழகர்மலை",
+   "Madurai": "மதுரை",
+   "Vel": "வேல்",
+   "Valli": "வள்ளி",
+   "Deivanai": "தெய்வானை",
+   "Alagar": "கள்ளழகர்",
+   "Vishnu": "திருமால்"
+  },
+  "careful": [
+   "Do not give a date for the Vel or the image.",
+   "The words come from temple tradition as told by the priests."
+  ],
+  "show": "A tall leaf-shaped stone Vel standing upright in a small dark shrine, garlanded, ash and kumkum on it; thick green forest hills around a small temple.",
+  "confidence": "high"
+ },
+ {
+  "id": "thiruparankundram-bath-for-the-vel",
+  "kind": "temple",
+  "subject_ta": "அபிஷேகம் வேலுக்கு மட்டும்: திருப்பரங்குன்றம்",
+  "subject_en": "The bath that only the Vel receives",
+  "hook": "At Thiruparankundram the milk is not poured on Murugan. Then who receives it?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The main image of Murugan at Thiruparankundram is carved out of the rock of the hill itself.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Because of that, abhishekam is not poured over the image.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "It is done to the Vel in his place, with milk and sacred ash.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Only a scented paste called punugu is applied to the image.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Once a year, in the month of Purattasi, the Vel is carried up to the shrine of Kasi Viswanatha on the hill.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Tradition adds that the Vel is honoured because it won the war before the wedding held here.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=1072",
+    "title": "Subramania Swamy Temple Details | Subramania Swamy- Tiruparankundram - Dinamalar Temples",
+    "evidence": "Abishek is performed only to the Vel weapon of Lord Muruga"
+   },
+   {
+    "n": 2,
+    "url": "https://himalayanacademy.com/media/books/6-muruga-temple-pilgrimage_ei/web/ch01.html",
+    "title": "Journey to Murugan (Hinduism Today), chapter 1",
+    "evidence": "takes hold of Murugan's vel and performs a brief but powerful abhishekam"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Thiruparankundram": "திருப்பரங்குன்றம்",
+   "Vel": "வேல்",
+   "abhishekam": "அபிஷேகம்",
+   "punugu": "புனுகு",
+   "Purattasi": "புரட்டாசி",
+   "Kasi Viswanatha": "காசி விசுவநாதர்"
+  },
+  "careful": [
+   "Do not mention any dispute about the hill.",
+   "Do not say it is the only temple in the world with this custom."
+  ],
+  "show": "A silver or metal Vel held over a basin while milk flows down it, a dark rock-cut sanctum behind with a seated Murugan in relief.",
+  "confidence": "high"
+ },
+ {
+  "id": "thiruparankundram-wedding-in-the-rock",
+  "kind": "temple",
+  "subject_ta": "பாறையில் நடந்த திருமணம்",
+  "subject_en": "The wedding carved in the rock of Thiruparankundram",
+  "hook": "Where can you walk into a hill and find yourself at Murugan's wedding?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The shrine of Thiruparankundram is a cave cut into a granite hill, and its images are carved from the same rock.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Legend says that after the victory at Tiruchendur, Indra gave his daughter Deivanai to Murugan in marriage here.",
+    "type": "legend",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 3,
+    "text": "In most of the six abodes Murugan stands, but here he is seated, with Deivanai beside him.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The sage Narada, who conducted the wedding, is carved with them.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The Sun and the Moon look on from above, as if they too were guests.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "The same cave also holds shrines of Shiva, Vishnu, Ganesha and Durga.",
+    "type": "history",
+    "sources": [
+     1,
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=1072",
+    "title": "Subramania Swamy Temple Details | Subramania Swamy- Tiruparankundram - Dinamalar Temples",
+    "evidence": "He graces in a sitting, wedding form with His consort Deivanai"
+   },
+   {
+    "n": 2,
+    "url": "https://himalayanacademy.com/media/books/6-muruga-temple-pilgrimage_ei/web/ch01.html",
+    "title": "Journey to Murugan (Hinduism Today), chapter 1",
+    "evidence": "is carved right out of the side of the granite hill"
+   },
+   {
+    "n": 3,
+    "url": "https://en.wikipedia.org/wiki/Subramaniya_Swamy_Temple,_Thiruparankundram",
+    "title": "Subramaniya Swamy Temple, Thiruparankundram - Wikipedia",
+    "evidence": "Indra married his daughter Deivanai to Murugan at Thiruparamkundram"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Thiruparankundram": "திருப்பரங்குன்றம்",
+   "Tiruchendur": "திருச்செந்தூர்",
+   "Indra": "இந்திரன்",
+   "Deivanai": "தெய்வானை",
+   "Narada": "நாரதர்",
+   "Sun": "சூரியன்",
+   "Moon": "சந்திரன்",
+   "Shiva": "சிவபெருமான்",
+   "Vishnu": "திருமால்",
+   "Ganesha": "விநாயகர்",
+   "Durga": "துர்க்கை"
+  },
+  "careful": [
+   "Do not mention any dispute about the hill, or past changes between faiths.",
+   "The wedding is legend; the carving is what can be seen."
+  ],
+  "show": "A lamp-lit granite cave shrine, seated Murugan and Deivanai in relief, sage Narada, sun and moon discs above; outside, a huge bare rock hill with a tall gopuram at its foot.",
+  "confidence": "high"
+ },
+ {
+  "id": "palani-image-not-carved-from-rock",
+  "kind": "temple",
+  "subject_ta": "நவபாஷாண முருகன்: பழனி",
+  "subject_en": "The Palani image that is not carved from stone",
+  "hook": "If the Murugan of Palani was not carved from stone, what is he made of?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Tradition says the image on Palani hill was made by a Siddhar named Bogar.",
+    "type": "legend",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 2,
+    "text": "It is said he did not carve ordinary rock, but blended nine substances into one, called navapashanam.",
+    "type": "legend",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Temple legend says he had to work fast to finish the features.",
+    "type": "legend",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The Murugan he is said to have made stands alone, a young renouncer with only a staff.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Bogar has his own shrine in the south-west corridor of the same temple.",
+    "type": "history",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Legend says that from there a tunnel leads into the heart of the hill, where he is still in meditation.",
+    "type": "legend",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=18",
+    "title": "Dandayuthapani (Kuzhandai Valayuthar) Temple Details | Dandayuthapani (Kuzhandai Valayuthar)- Palani - Dinamalar Temples",
+    "evidence": "made of nine precious herbals known as Navapashana"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Dhandayuthapani_Swamy_Temple",
+    "title": "Dhandayuthapani Swamy Temple - Wikipedia",
+    "evidence": "made of an amalgam of nine rocks or herbs known as navapashanam"
+   },
+   {
+    "n": 3,
+    "url": "https://himalayanacademy.com/media/books/6-muruga-temple-pilgrimage_ei/web/ch03.html",
+    "title": "Journey to Murugan (Hinduism Today), chapter 3",
+    "evidence": "He formed the image centuries ago from an amalgam of nine herbs"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Palani": "பழனி",
+   "Bogar": "போகர்",
+   "navapashanam": "நவபாஷாணம்",
+   "Siddhar": "சித்தர்"
+  },
+  "careful": [
+   "Always say \"tradition says\": no source gives a laboratory proof of the material.",
+   "Sources differ on the nine substances (herbs, minerals, rocks), so do not name them.",
+   "No claim that anything touched by the image cures illness. No date for Bogar."
+  ],
+  "show": "A small dark standing image of a young Murugan in a loincloth holding a staff; an old Siddhar at work with a mortar and herbs in lamplight; Palani hill with steps.",
+  "confidence": "high"
+ },
+ {
+  "id": "palani-the-older-temple-below",
+  "kind": "temple",
+  "subject_ta": "பழனி மலையடியில் உள்ள திருஆவினன்குடி",
+  "subject_en": "The abode at the foot of Palani hill",
+  "hook": "Pilgrims rush up Palani hill. Did they just walk past the abode the old poem names?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The old Tamil poem Tirumurugatruppadai praises the homes of Murugan, and the third it names is Avinankudi.",
+    "type": "history",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Tiruavinankudi is the temple at the foot of Palani hill, not the one on top.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Murugan is worshipped in that temple as a child, Kulandai Velappar.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "It stands beside a sacred tank called Saravana Poigai.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The custom is to visit this temple first and only then climb the hill.",
+    "type": "custom",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Many devotees say that this one near the base is the true third abode.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://himalayanacademy.com/media/books/6-muruga-temple-pilgrimage_ei/web/ch03.html",
+    "title": "Journey to Murugan (Hinduism Today), chapter 3",
+    "evidence": "temple near the base of the hill is the true abode of"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Dhandayuthapani_Swamy_Temple",
+    "title": "Dhandayuthapani Swamy Temple - Wikipedia",
+    "evidence": "The temple at the foothills known as Thiruavinankudi Kulandhai Velappar Temple"
+   },
+   {
+    "n": 3,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=18",
+    "title": "Dandayuthapani (Kuzhandai Valayuthar) Temple Details | Dandayuthapani (Kuzhandai Valayuthar)- Palani - Dinamalar Temples",
+    "evidence": "Palani has also scriptural names as Tiru Aavinan Kudi"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Palani": "பழனி",
+   "Tirumurugatruppadai": "திருமுருகாற்றுப்படை",
+   "Avinankudi": "ஆவினன்குடி",
+   "Tiruavinankudi": "திருஆவினன்குடி",
+   "Kulandai Velappar": "குழந்தை வேலப்பர்",
+   "Saravana Poigai": "சரவணப் பொய்கை",
+   "Nakkeerar": "நக்கீரர்"
+  },
+  "careful": [
+   "Never say the hill temple is not an abode; both are honoured together as Palani.",
+   "Do not give a date for the poem."
+  ],
+  "show": "A temple with a gopuram at the foot of a hill, a square tank beside it, and the famous hill temple with its long stairway rising behind.",
+  "confidence": "high"
+ },
+ {
+  "id": "palani-panchamirtham",
+  "kind": "temple",
+  "subject_ta": "ஐந்து பொருள், ஒரு அமுதம்",
+  "subject_en": "The five-fold sweet of Palani",
+  "hook": "No preservative goes into it. So what five things make Palani's famous panchamirtham?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Palani panchamirtham is an abhishekam prasadam: it is an offering in the sacred bath of Murugan.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Five natural things go into it: banana, jaggery, cow's ghee, honey and cardamom.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "It is made without any added preservative or artificial ingredient.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "A special hill banana grown in the Palani hills, called Virupakshi, is used; it holds less water than other bananas.",
+    "type": "reported",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "In 2019 it received the Geographical Indication tag, which ties a product to its own place.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "The Government of India said it was the first temple prasadam from Tamil Nadu to receive that tag.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1582173",
+    "title": "Press Release Page | Press Information Bureau",
+    "evidence": "without addition of any preservatives or artificial ingredients"
+   },
+   {
+    "n": 2,
+    "url": "https://www.thenewsminute.com/tamil-nadu/tamil-nadu-s-palani-panchamirtham-prasadam-given-gi-tag-107226",
+    "title": "Tamil Nadu’s Palani Panchamirtham prasadam given GI tag",
+    "evidence": "five natural substances"
+   },
+   {
+    "n": 3,
+    "url": "https://en.wikipedia.org/wiki/Palani_Panchamirtham",
+    "title": "Palani Panchamirtham - Wikipedia",
+    "evidence": "The hill banana breed contains less moisture content"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Palani": "பழனி",
+   "panchamirtham": "பஞ்சாமிர்தம்",
+   "Virupakshi": "விருப்பாட்சி",
+   "Tamil Nadu": "தமிழ்நாடு",
+   "Geographical Indication tag": "புவிசார் குறியீடு",
+   "Government of India": "இந்திய அரசு"
+  },
+  "careful": [
+   "No health claims.",
+   "Do not say how long it keeps.",
+   "Dates and sugar candy are sometimes added for taste, so do not say \"nothing else is ever added\".",
+   "Do not name shops or brands."
+  ],
+  "show": "Small ripe hill bananas, a block of jaggery, ghee, honey and cardamom beside a brass vessel; dark golden panchamirtham poured over a small Murugan image; Palani hill.",
+  "confidence": "high"
+ },
+ {
+  "id": "viralimalai-hunter-and-peacocks",
+  "kind": "temple",
+  "subject_ta": "வேடனாக வந்து வழி காட்டிய முருகன்",
+  "subject_en": "The hunter who showed the way to Viralimalai",
+  "hook": "A poet searching for a hill full of peacocks met a hunter on the road. Who was the hunter?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "At Vayalur the poet Arunagirinathar was told by Murugan to come to Viralimalai.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "He set out but could not find the way.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Tradition says Murugan himself came, disguised as a hunter, and led him there.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Viralimalai is a rocky hill where many peacocks live.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The steps to the top are cut into the rock itself.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "On top, a six-faced, twelve-armed Murugan sits on a peacock.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 7,
+    "text": "The songs Arunagirinathar sang here are part of the Tiruppugazh.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=658",
+    "title": "Shanmughanathar Temple Details | Shanmughanathar- Viralimalai - Dinamalar Temples",
+    "evidence": "The hill has a huge population of peacocks"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/temples/viralima.htm",
+    "title": "Viralimalai Murugan temple",
+    "evidence": "Arunagirinathar is directed to Viralimalai by Lord Murugan disguised as a"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Viralimalai": "விராலிமலை",
+   "Vayalur": "வயலூர்",
+   "Arunagirinathar": "அருணகிரிநாதர்",
+   "Tiruppugazh": "திருப்புகழ்"
+  },
+  "careful": [
+   "The hunter story is legend.",
+   "Do not give the number of peacocks."
+  ],
+  "show": "A bare rocky hill with steps cut in stone, wild peacocks on the boulders, a hunter with a bow walking ahead of a poet in simple white cloth; small temple on top.",
+  "confidence": "high"
+ },
+ {
+  "id": "vayalur-behind-his-father",
+  "kind": "temple",
+  "subject_ta": "தந்தைக்குப் பின்னால் நிற்கும் மகன்: வயலூர்",
+  "subject_en": "The son who stands behind his father at Vayalur",
+  "hook": "Everyone comes to Vayalur for Murugan. So why must you pass someone else to reach him?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Kumara Vayalur, among green paddy fields near Tiruchirappalli, is famous as a Murugan temple.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "But the main shrine is his father Shiva's, and Murugan's shrine stands just behind it.",
+    "type": "history",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Temple tradition says Murugan came here to worship his own father and mother.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The temple tank is said to have been made by his Vel.",
+    "type": "legend",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "It is also here that he is said to have blessed Arunagirinathar to sing the Tiruppugazh.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "The place is held up as a lesson: mother and father come first.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=723",
+    "title": "Subramanyaswami Temple Details | Subramanyaswami- Kumaravayalur - Dinamalar Temples",
+    "evidence": "one should know that the first Gods are the Mother and Father"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/temples/vayalur.htm",
+    "title": "Sri Subramanya Swami Devasthanam, Kumara Vayalur",
+    "evidence": "Just behind the Iswar sannidhi we find the Shrine of Lord"
+   },
+   {
+    "n": 3,
+    "url": "https://en.wikipedia.org/wiki/Vayalur_Murugan_Temple",
+    "title": "Vayalur Murugan Temple - Wikipedia",
+    "evidence": "Lord Muruga himself created this tank with his Velayudham"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Vayalur": "வயலூர்",
+   "Kumara Vayalur": "குமார வயலூர்",
+   "Tiruchirappalli": "திருச்சிராப்பள்ளி",
+   "Shiva": "சிவபெருமான்",
+   "Vel": "வேல்",
+   "Arunagirinathar": "அருணகிரிநாதர்",
+   "Tiruppugazh": "திருப்புகழ்"
+  },
+  "careful": [
+   "Do not say worship here speeds up marriage.",
+   "Tiruvannamalai is also linked to the beginning of the Tiruppugazh; say \"blessed to sing\", not \"the first song was born only here\"."
+  ],
+  "show": "A village temple with a five-tier gopuram among bright green paddy fields, a tank, a lingam shrine in front and a Murugan shrine behind it.",
+  "confidence": "high"
+ },
+ {
+  "id": "marudhamalai-snake-cave",
+  "kind": "temple",
+  "subject_ta": "பாம்பாட்டிச் சித்தர் குகை: மருதமலை",
+  "subject_en": "The snake-charmer saint's cave at Marudhamalai",
+  "hook": "Why is a figure in the shape of a snake worshipped as Murugan at Marudhamalai?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "On the Marudhamalai hill near Coimbatore is the cave shrine of a Siddhar called Pambatti, the snake charmer.",
+    "type": "history",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Tradition says he went about these hills in search of snakes.",
+    "type": "legend",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 3,
+    "text": "A sage told him to look instead for the serpent within himself, and he turned to meditation.",
+    "type": "legend",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 4,
+    "text": "It is said that Murugan then appeared before him in the form of a snake.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "In the cave there is a snake form in the rock, and devotees worship it as Murugan himself.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "After the worship of Murugan on the hill, worship is offered to Pambatti Siddhar too.",
+    "type": "custom",
+    "sources": [
+     1,
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=1074",
+    "title": "Dandayuthapani Temple Details | Dandayuthapani- Marudamalai - Dinamalar Temples",
+    "evidence": "There is a snake form in the rock in the Pambatti Siddhar"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Maruthamalai_Marudhachalamurthy_Temple",
+    "title": "Maruthamalai Marudhachalamurthy Temple - Wikipedia",
+    "evidence": "Murugan appeared as a snake to him"
+   },
+   {
+    "n": 3,
+    "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/coimbatore/marudhamalai-temple",
+    "title": "Marudhamalai Temple- Sacred Haven | Incredible India",
+    "evidence": "find the serpent within"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Marudhamalai": "மருதமலை",
+   "Coimbatore": "கோயம்புத்தூர்",
+   "Pambatti Siddhar": "பாம்பாட்டிச் சித்தர்",
+   "Siddhar": "சித்தர்"
+  },
+  "careful": [
+   "Do not claim that milk left in the cave is drunk each night.",
+   "Do not encourage anyone to handle snakes; no cures or medicines.",
+   "All of the Siddhar story is legend."
+  ],
+  "show": "A cave shrine among boulders on a green hill, a natural rock shape like a snake with turmeric and flowers, a bearded Siddhar holding a snake-charmer's pipe (magudi).",
+  "confidence": "high"
+ },
+ {
+  "id": "kundrathur-one-at-a-time",
+  "kind": "temple",
+  "subject_ta": "ஒரு நேரத்தில் ஒருவர்: குன்றத்தூர்",
+  "subject_en": "The three who can never be seen together at Kundrathur",
+  "hook": "Three stand in this shrine, but from no spot can you see all three. How?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "In the hill temple of Kundrathur near Chennai, Murugan stands with both Valli and Deivanai.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Stand straight in front, and you see Murugan alone.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Move to one side, and he appears with Valli.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Move to the other side, and he appears with Deivanai.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "It is the way the sanctum was designed that makes this happen.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Kundrathur is also the birthplace of Sekkizhar, who wrote the Periya Puranam, and his temple is at the foot of the hill.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=96",
+    "title": "Subramanyaswami Temple Details | Subramanyaswami- Kundrathur - Dinamalar Temples",
+    "evidence": "The devotee can see Lord alone if he/she is just in"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Kundrathur_Murugan_Temple",
+    "title": "Kundrathur Murugan Temple - Wikipedia",
+    "evidence": "can be seen only with one Goddess at a time"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Kundrathur": "குன்றத்தூர்",
+   "Chennai": "சென்னை",
+   "Valli": "வள்ளி",
+   "Deivanai": "தெய்வானை",
+   "Sekkizhar": "சேக்கிழார்",
+   "Periya Puranam": "பெரியபுராணம்"
+  },
+  "careful": [
+   "It is clever design, not a miracle.",
+   "Do not say \"the only temple\" for its direction or design.",
+   "Do not say which side shows which goddess."
+  ],
+  "show": "A narrow stone doorway seen from three angles, with Murugan at the centre and one goddess visible at a time; small hill temple with steps.",
+  "confidence": "high"
+ },
+ {
+  "id": "kandakottam-from-an-anthill",
+  "kind": "temple",
+  "subject_ta": "புற்றிலிருந்து சென்னைக்கு வந்த கந்தன்",
+  "subject_en": "The Kandaswami who came from an anthill to Madras",
+  "hook": "How did a Murugan from a village anthill come to live in a crowded quarter of old Madras?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "In the 17th century two devotees, Mari Chetty and Kandappa, used to go every month to Thiruporur to see Murugan.",
+    "type": "legend",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "One day, resting under a tree by a tank, they dreamt that an image of Murugan lay inside an anthill nearby.",
+    "type": "legend",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "They found it and brought it home to Madras.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "In the 1670s a temple was raised for it; today it is Kandakottam in George Town.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "It is told that Mari Chetty's wife gave her gold ornaments to build it.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Later the boy who became Vallalar, Ramalinga Swamigal, sang his Deivamani Malai here.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 7,
+    "text": "The image that drew all this love is only about two feet tall.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://en.wikipedia.org/wiki/Kandaswami_Temple,_Georgetown",
+    "title": "Kandaswami Temple, Georgetown - Wikipedia",
+    "evidence": "was discovered and brought from a tank bund near"
+   },
+   {
+    "n": 2,
+    "url": "https://kandhan.org/?p=2734",
+    "title": "Kandhaswamy Kandhakottam Murugan Temple Park Town, Chennai",
+    "evidence": "would find a beautiful idol of Murugan inside an anthill near"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Mari Chetty": "மாரி செட்டியார்",
+   "Kandappa": "கந்தப்பர்",
+   "Thiruporur": "திருப்போரூர்",
+   "Madras": "மதராஸ்",
+   "Chennai": "சென்னை",
+   "Kandakottam": "கந்தகோட்டம்",
+   "George Town": "ஜார்ஜ் டவுன்",
+   "Vallalar": "வள்ளலார்",
+   "Ramalinga Swamigal": "இராமலிங்க சுவாமிகள்",
+   "Deivamani Malai": "தெய்வமணிமாலை",
+   "Kandaswami": "கந்தசுவாமி"
+  },
+  "careful": [
+   "The dream and the anthill are tradition; the first source says only that inscriptions record the image as brought from a tank bund near Thiruporur.",
+   "The second man's name differs even inside one source.",
+   "Do not name castes; \"Chetty\" is only part of the man's name."
+  ],
+  "show": "An anthill beside a village tank under a neem tree, two travellers asleep, later a small stone Murugan carried on a shoulder into an old Madras street; a temple tank among crowded market houses.",
+  "confidence": "high"
+ },
+ {
+  "id": "kunnakudi-peacock-hill",
+  "kind": "temple",
+  "subject_ta": "மயிலே மலையான குன்றக்குடி",
+  "subject_en": "The hill that was a peacock at Kunnakudi",
+  "hook": "What if the hill you are climbing is the peacock itself?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The hill of Kunnakudi near Karaikudi is said to look like a peacock, and an old name for it is Mayil Malai, peacock hill.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Legend says Murugan's peacock was tricked into anger against Garuda and the swan, and swallowed them.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Murugan made the peacock give them back, and cursed it to become a hill.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The peacock understood its mistake, did penance here, and was forgiven.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "In the temple on top, Murugan, Valli and Deivanai each sit on a peacock of their own.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "To this day, many who look at the hill say they see a peacock.",
+    "type": "custom",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=761",
+    "title": "Shanmughanathar Temple Details | Shanmughanathar- Kundrakudi - Dinamalar Temples",
+    "evidence": "The hill is in the shape of a peacock"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Shanmughanathar_Temple,_Kunnakudi",
+    "title": "Shanmughanathar Temple, Kunnakudi - Wikipedia",
+    "evidence": "each of whom are seen sitting on a peacock"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Valli": "வள்ளி",
+   "Deivanai": "தெய்வானை",
+   "Kunnakudi": "குன்றக்குடி",
+   "Karaikudi": "காரைக்குடி",
+   "Mayil Malai": "மயில்மலை",
+   "Garuda": "கருடன்"
+  },
+  "careful": [
+   "The peacock's curse is legend; the shape of the hill is how people see it.",
+   "Do not say the only temple with three peacocks."
+  ],
+  "show": "A long low rocky hill whose outline suggests a resting peacock, a temple with a five-tier gopuram on it; three stone peacocks each carrying a figure.",
+  "confidence": "high"
+ },
+ {
+  "id": "panpoli-ants-showed-the-way",
+  "kind": "temple",
+  "subject_ta": "எறும்புகள் காட்டிய முருகன்: பண்பொழி",
+  "subject_en": "The ants that led a priest to Murugan",
+  "hook": "A priest was told in a dream: follow the ants. Where did they take him?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Near Panpoli in Tenkasi district lived a priest named Poovan Pattar, who served the goddess Kali on the hill.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Murugan came in his dream and said he was lying among bamboo bushes at a place called Kottai Thirattu.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "\"Ants will show you the way,\" the dream said.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The king of Pandalam was told of it too, and king and priest went together.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "They followed the line of ants, found the image, and set it up in the temple on the hill.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "It is said the digging tool touched its nose, so people lovingly also call this Murugan Mookkan, from the word for nose.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=189",
+    "title": "Tirumalai Kumaraswami Temple Details | Tirumalai Kumaraswami- Panmozhi - Dinamalar Temples",
+    "evidence": "He was among the bamboo bushes at a place called Kottai"
+   },
+   {
+    "n": 2,
+    "url": "https://tirunelveli.nic.in/?p=31873",
+    "title": "Arulmigu Thirumalaikumarasamy Temple Panpoli | Tirunelveli District, Government of Tamil Nadu | India",
+    "evidence": "ants would show the way to locate the idol"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Thirumalai Kovil": "திருமலைக்கோயில்",
+   "Panpoli": "பண்பொழி",
+   "Tenkasi": "தென்காசி",
+   "Poovan Pattar": "பூவன் பட்டர்",
+   "Kali": "காளி",
+   "Kottai Thirattu": "கோட்டைத் திரட்டு",
+   "Pandalam": "பந்தளம்",
+   "Mookkan": "மூக்கன்"
+  },
+  "careful": [
+   "The whole finding story is tradition; do not give a year.",
+   "The nose detail is from one source only; say \"it is said\" and tell it with affection, not as a defect."
+  ],
+  "show": "A line of ants on a forest floor leading into a bamboo thicket, a priest and a king following with a lamp, a stone Murugan half in the earth; a temple on a steep green hill near the Western Ghats.",
+  "confidence": "high"
+ },
+ {
+  "id": "sikkal-the-lingam-that-would-not-move",
+  "kind": "temple",
+  "subject_ta": "வெண்ணெயில் சிக்கிய சிக்கல்",
+  "subject_en": "The butter that got stuck at Sikkal",
+  "hook": "A town whose name means \"stuck\". What got stuck there?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Legend says a pond at this place once filled with milk from the divine cow Kamadhenu, and butter gathered in it.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The sage Vasishta shaped that butter into a Shiva lingam and worshipped it.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "When he tried to move it afterwards, it was stuck fast and would not come away.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "So the place came to be called Sikkal, the Tamil word for a tangle or something stuck.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "In the same temple Murugan, called Singaravelan, is said to have received his Vel from his mother.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "With that Vel he went to Tiruchendur to face Surapadman.",
+    "type": "legend",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=218",
+    "title": "Navaneetheswarar Temple Details | Navaneetheswarar- Sikkal - Dinamalar Temples",
+    "evidence": "created a Lingam from the butter and worshipped"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Sikkal_Singaravelan_Temple",
+    "title": "Sikkal Singaravelan Temple - Wikipedia",
+    "evidence": "got his Vel (weapon) from his divine mother at Sikkal"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Sikkal": "சிக்கல்",
+   "Kamadhenu": "காமதேனு",
+   "Vasishta": "வசிஷ்டர்",
+   "Shiva": "சிவபெருமான்",
+   "Singaravelan": "சிங்காரவேலன்",
+   "Vel": "வேல்",
+   "Tiruchendur": "திருச்செந்தூர்",
+   "Surapadman": "சூரபத்மன்"
+  },
+  "careful": [
+   "All legend. Other temples also say the Vel was given there, so say \"is said\".",
+   "Do not claim that the image sweats.",
+   "Leave out why Kamadhenu was cursed."
+  ],
+  "show": "A pond white with milk, a sage shaping a butter lingam with his hands; Parvati handing a shining Vel to young Murugan; a delta temple with a gopuram.",
+  "confidence": "high"
+ },
+ {
+  "id": "chennimalai-bulls-carry-the-water",
+  "kind": "temple",
+  "subject_ta": "முருகனுக்குத் தண்ணீர் சுமக்கும் காளைகள்",
+  "subject_en": "The bulls of Chennimalai",
+  "hook": "Who climbs a hill of more than a thousand steps every day, just to bring Murugan his bath water?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Chennimalai is a hill temple of Murugan in the Erode region.",
+    "type": "history",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The water for his abhishekam is brought up from the foot of the hill by the temple's own bulls.",
+    "type": "custom",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 3,
+    "text": "They do this every day, and the temple looks after them.",
+    "type": "custom",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The way up has 1,320 steps.",
+    "type": "history",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Tradition says the Kanda Sashti Kavacham, sung daily by Murugan's devotees, was first offered in this temple by Devaraya Swamigal.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://murugan.org/temples/chennimalai.htm",
+    "title": "Chennimalai Murugan Temple",
+    "evidence": "The holy water for Abishekam is being brought everyday by the temple"
+   },
+   {
+    "n": 2,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=756",
+    "title": "Sri Subramaniaswami temple Temple Details | Sri Subramaniaswami temple- Chennimalai - Dinamalar Temples",
+    "evidence": "Water for Tirumanjanam is taken to the temple on bullocks"
+   },
+   {
+    "n": 3,
+    "url": "https://en.wikipedia.org/wiki/Chennimalai",
+    "title": "Chennimalai - Wikipedia",
+    "evidence": "brought every day by the temple bulls from the well located at"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Chennimalai": "சென்னிமலை",
+   "Erode": "ஈரோடு",
+   "abhishekam": "அபிஷேகம்",
+   "Kanda Sashti Kavacham": "கந்த சஷ்டி கவசம்",
+   "Devaraya Swamigal": "தேவராய சுவாமிகள்"
+  },
+  "careful": [
+   "Do not say it is the only temple with this custom.",
+   "Leave out the 1984 bullock-cart event: it is told as a modern miracle.",
+   "Where the Kavacham was first sung is tradition."
+  ],
+  "show": "A pair of decorated white bulls with water pots or skins on their backs climbing wide stone steps at dawn, a priest walking beside; hill temple above.",
+  "confidence": "high"
+ },
+ {
+  "id": "chettikulam-sugarcane",
+  "kind": "temple",
+  "subject_ta": "கையில் கரும்பு ஏந்திய செட்டிகுளம் முருகன்",
+  "subject_en": "The Murugan who holds a sugarcane",
+  "hook": "At Chettikulam Murugan carries no spear in this form. Why does he hold a sugarcane?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "On a small hill at Chettikulam in Perambalur district, Dandayuthapani holds a sugarcane with eleven joints.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Legend says that when Murugan came home after defeating the demon, his mother was so pleased that she gave him the sugarcane from her own hand.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "In the Shiva temple below, the goddess Kamakshi, usually shown with a sugarcane, stands without one.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "People say it is because she gave hers to her son.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The hill shrine also faces the temple of his father Shiva.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "And unlike the shaven Murugan of Palani, this one has hair on his head.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://perambalur.nic.in/?p=28862",
+    "title": "Arulmigu Ekampareshwarar and Thandayudhapani Temple | Perambalur District, Government of Tamil Nadu | India",
+    "evidence": "has in his hand a sugarcane with eleven knots"
+   },
+   {
+    "n": 2,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=778",
+    "title": "Dhandayuthapani Temple Details | Dhandayuthapani- Chettikulam - Dinamalar Temples",
+    "evidence": "She gave the sugarcane held by Her"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Chettikulam": "செட்டிகுளம்",
+   "Perambalur": "பெரம்பலூர்",
+   "Dandayuthapani": "தண்டாயுதபாணி",
+   "Shiva": "சிவபெருமான்",
+   "Kamakshi": "காமாட்சி",
+   "Palani": "பழனி"
+  },
+  "careful": [
+   "Do not say it is the only such image.",
+   "Do not promise a child or marriage from worship here.",
+   "Leave out the dates and kings; the sources disagree."
+  ],
+  "show": "A standing young Murugan with hair tied up, holding a tall reddish sugarcane; a goddess with an empty hand; low hill with steps facing a Shiva temple.",
+  "confidence": "high"
+ },
+ {
+  "id": "vadapalani-hut-and-a-picture",
+  "kind": "temple",
+  "subject_ta": "ஓலைக் குடிசையில் ஒரு படம்: வடபழனி",
+  "subject_en": "The hut that became Vadapalani temple",
+  "hook": "One of Chennai's busiest Murugan temples began with a thatched hut and what else?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "In the 19th century a devotee named Annasami lived where Vadapalani is now.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "He had little money, so he built a small thatched hut and kept a painted picture of Murugan in it.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "There was no stone image and no tower; he simply prayed to the picture every day.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Before his end he asked his friend Ratnasami to continue the worship.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "A temple slowly rose on the same spot around the hut.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Today thousands of couples are married there every year.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://en.wikipedia.org/wiki/Vadapalani_Andavar_Temple",
+    "title": "Vadapalani Andavar Temple - Wikipedia",
+    "evidence": "The temple was built on the same site as the thatched hut"
+   },
+   {
+    "n": 2,
+    "url": "https://murugan.org/temples/vadapalani.htm",
+    "title": "Vadapalani Dandayudhapani Temple, Chennai",
+    "evidence": "has emerged from a thatched shed"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Chennai": "சென்னை",
+   "Vadapalani": "வடபழனி",
+   "Annasami": "அண்ணாசாமி",
+   "Ratnasami": "இரத்தினசாமி"
+  },
+  "careful": [
+   "Leave out the offering of his tongue, his illness and the fortune-telling.",
+   "Do not give an exact founding year.",
+   "Do not use the surname, which differs between the sources and can be read as a caste name."
+  ],
+  "show": "A palm-thatched hut among fields, a framed painted picture of Murugan with one lamp and flowers, a simple man in white sitting before it; today's colourful gopuram rising behind.",
+  "confidence": "high"
+ },
+ {
+  "id": "nallur-the-vel-is-the-lord",
+  "kind": "temple",
+  "subject_ta": "வேலே மூலவர்: நல்லூர்",
+  "subject_en": "Nallur, where the Vel is the Lord",
+  "hook": "You walk through the great towers of Nallur to see Murugan. Whose face waits in the sanctum?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Nallur Kandaswamy temple is in Jaffna, in the north of Sri Lanka.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "In its sanctum there is no human figure; the presiding deity is a Vel.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Figures of Murugan, with Valli and Deivanai and also alone, are in other shrines of the temple.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The present temple was built in the 18th century, and at first it was simple, with a roof of palm leaves.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Every month on Karthigai day the Vel is honoured in a special festival with Valli and Deivanai.",
+    "type": "custom",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "The Vel alone is honoured there as the mulamurti, the root form of the deity.",
+    "type": "custom",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://en.wikipedia.org/wiki/Nallur_Kandaswamy_temple",
+    "title": "Nallur Kandaswamy temple - Wikipedia",
+    "evidence": "in the form of the divine spear vel in the sanctum"
+   },
+   {
+    "n": 2,
+    "url": "https://www.kataragama.org/centers/nallur.htm",
+    "title": "Nallur Kandaswami Temple, Jaffna",
+    "evidence": "vel alone is the"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Valli": "வள்ளி",
+   "Deivanai": "தெய்வானை",
+   "Nallur": "நல்லூர்",
+   "Nallur Kandaswamy": "நல்லூர் கந்தசுவாமி",
+   "Jaffna": "யாழ்ப்பாணம்",
+   "Sri Lanka": "இலங்கை",
+   "Vel": "வேல்",
+   "Karthigai": "கார்த்திகை",
+   "mulamurti": "மூலமூர்த்தி"
+  },
+  "careful": [
+   "Do not tell how earlier temples were lost, and no politics or war.",
+   "Sources differ on the year (1734 or 1749), so say only \"18th century\"."
+  ],
+  "show": "A golden-yellow South Indian style gopuram under a wide sky in Jaffna; inside, a tall garlanded Vel on a pedestal lit by lamps.",
+  "confidence": "high"
+ },
+ {
+  "id": "batu-caves-mouth-like-a-vel",
+  "kind": "temple",
+  "subject_ta": "வேல் வடிவ குகை வாசல்: பத்துமலை",
+  "subject_en": "The cave mouth shaped like a Vel",
+  "hook": "A trader in Malaysia looked up at a dark cave and saw something in its shape. What was it?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Batu Caves is a limestone hill with great caves near Kuala Lumpur in Malaysia.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "In the late 19th century a Tamil trader, K. Thamboosamy Pillai, noticed that the mouth of the main cave looked like a Vel.",
+    "type": "history",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 3,
+    "text": "That shape moved him to make a shrine for Murugan inside the cave.",
+    "type": "history",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "n": 4,
+    "text": "At first people climbed the hill on foot; wooden steps came around 1920.",
+    "type": "history",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Concrete steps, 272 of them, were built in 1940, and in 2018 they were painted in many colours.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Since 2006 a tall golden Murugan has stood beside the steps.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 7,
+    "text": "Every year at Thaipusam huge crowds climb up to that cave.",
+    "type": "custom",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://en.wikipedia.org/wiki/Batu_Caves",
+    "title": "Batu Caves - Wikipedia",
+    "evidence": "The similarity of the cave entrance to a vel"
+   },
+   {
+    "n": 2,
+    "url": "https://www.therakyatpost.com/living/2020/02/07/how-one-mans-dream-made-batu-caves-the-heart-of-malaysias-thaipusam-celebrations/",
+    "title": "How One Man's Dream Made Batu Caves The Heart Of Malaysia's Thaipusam Celebrations | TRP",
+    "evidence": "noticed that the main cave's entrance was shaped like the spear (vel)"
+   },
+   {
+    "n": 3,
+    "url": "https://thesmartlocal.com/malaysia/batu-caves-facts/",
+    "title": "Batu Caves: 6 Lesser-Known Facts About The Iconic Heritage Site",
+    "evidence": "when he saw the mouth of the cave resembling a vel"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Batu Caves": "பத்துமலை",
+   "Kuala Lumpur": "கோலாலம்பூர்",
+   "Malaysia": "மலேசியா",
+   "Thamboosamy Pillai": "தம்புசாமி பிள்ளை",
+   "Vel": "வேல்",
+   "Thaipusam": "தைப்பூசம்",
+   "Tamil": "தமிழ்"
+  },
+  "careful": [
+   "Do not give the year of the first shrine: sources say 1888, 1890 and 1891.",
+   "Do not call the statue the tallest in the world.",
+   "No piercing; leave out the old court case."
+  ],
+  "show": "A huge pale limestone cliff with a pointed cave opening like a spearhead, rainbow-coloured steps, a very tall golden standing Murugan with a Vel at the left foot of the stairs; for the past scene, only jungle and rock.",
+  "confidence": "high"
+ },
+ {
+  "id": "kukke-shelter-for-a-snake",
+  "kind": "temple",
+  "subject_ta": "பாம்புக்குப் புகலிடம்: குக்கே சுப்ரமண்யா",
+  "subject_en": "The snake king who asked Murugan for shelter",
+  "hook": "Even the king of snakes was once afraid. Where did he hide?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Legend says Garuda, the great eagle, was hunting the serpents, and Vasuki, their king, had to flee.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "He hid in a cave near the Kumaradhara river in Karnataka and prayed.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Shiva told the serpents to go to his son Murugan.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Murugan, called Subramanya here, gave Vasuki his protection.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "In thanks Vasuki spread his hoods over the Lord like an umbrella.",
+    "type": "legend",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 6,
+    "text": "So at Kukke Subramanya people worship Murugan as the guardian of serpents.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://temple.dinamalar.com/en/new_en.php?id=99",
+    "title": "Kukhi Subramanya Temple Details | Kukhi Subramanya- Kukhi Subramanya - Dinamalar Temples",
+    "evidence": "the place where Lord Muruga gave asylum to Vasuki the head of"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Kukke_Subramanya_Temple",
+    "title": "Kukke Subramanya Temple - Wikipedia",
+    "evidence": "the serpent king Vasuki took refuge in the Biladwara caves at Kukke"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Garuda": "கருடன்",
+   "Vasuki": "வாசுகி",
+   "Kumaradhara": "குமாரதாரா",
+   "Karnataka": "கர்நாடகம்",
+   "Shiva": "சிவபெருமான்",
+   "Subramanya": "சுப்ரமண்யர்",
+   "Kukke Subramanya": "குக்கே சுப்ரமண்யா"
+  },
+  "careful": [
+   "No dosha, planet or cure claims.",
+   "Garuda is also holy; do not make him a villain, he only followed his nature.",
+   "All legend."
+  ],
+  "show": "A dark cave mouth in rainforest hills beside a river, a great many-hooded cobra sheltering behind a calm Murugan, an eagle's shadow far above. A Karnataka temple with a tiled roof.",
+  "confidence": "high"
+ },
+ {
+  "id": "ghati-mirror-behind-the-lord",
+  "kind": "temple",
+  "subject_ta": "கண்ணாடியில் தெரியும் நரசிம்மர்: காட்டி சுப்ரமண்யா",
+  "subject_en": "The mirror behind the Lord at Ghati",
+  "hook": "Why is there a big mirror behind Murugan in this temple?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Ghati Subramanya is a temple near Doddaballapur, not far from Bengaluru.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Its image joins two: Subramanya with a seven-headed cobra faces east, and Narasimha is at the back, facing west.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Anyone standing in front would see only Subramanya.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "So a large mirror was placed behind, and in it Narasimha can be seen.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Devotees see both at the same time, Murugan before them and Narasimha in the glass.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Tradition says the image was not carved but came out of the earth.",
+    "type": "legend",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://karnatakatourism.org/en/attractions/ghati-subramanya-temple",
+    "title": "Ghati Subramanya Temple - Karnataka Tourism",
+    "evidence": "due to a large mirror placed behind the idol"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Ghati_Subramanya",
+    "title": "Ghati Subramanya - Wikipedia",
+    "evidence": "a huge mirror was placed in the rear in the sanctum"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Ghati Subramanya": "காட்டி சுப்ரமண்யா",
+   "Subramanya": "சுப்ரமண்யர்",
+   "Doddaballapur": "தொட்டபள்ளாபுரம்",
+   "Bengaluru": "பெங்களூரு",
+   "Narasimha": "நரசிம்மர்"
+  },
+  "careful": [
+   "No planet, dosha or child-gift claims.",
+   "The self-born image is belief."
+  ],
+  "show": "A small sanctum with a dark stone cobra-hooded Subramanya in front and a large framed mirror behind it showing the lion-faced Narasimha; oil lamps doubled in the glass.",
+  "confidence": "high"
+ },
+ {
+  "id": "haripad-under-the-whirlpool",
+  "kind": "temple",
+  "subject_ta": "நீர்ச்சுழலுக்கு அடியில் முருகன்: ஹரிப்பாடு",
+  "subject_en": "The Murugan under a whirlpool",
+  "hook": "A dream told a village to row straight to a whirlpool. What was turning beneath the water?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "At Haripad in Kerala the people were building a temple when a dream came.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "It said that an image of Subrahmanya lay under a whirlpool in the Kayamkulam lake.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "They rowed out, found the whirlpool, and found the image.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "It was brought home by boat, with many boats rowing beside it.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The image was then installed in the Haripad temple.",
+    "type": "legend",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 6,
+    "text": "In memory of that journey the Payippad boat race is still rowed for three days every year around Onam.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.keralatourism.org/champions-boat-league/boat-races/payippad-boat-race",
+    "title": "Payippad Boat Race | A 3-Day Kerala Water Festival",
+    "evidence": "there is an idol of Lord Subrahmanyan beneath a whirlpool on Kayamkulam"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Payippadu_Vallam_Kali",
+    "title": "Payippadu Vallam Kali - Wikipedia",
+    "evidence": "which they would find in the Kayamkulam River under a whirlpool"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Haripad": "ஹரிப்பாடு",
+   "Kerala": "கேரளம்",
+   "Subrahmanya": "சுப்ரமணியர்",
+   "Kayamkulam": "காயங்குளம்",
+   "Payippad": "பாயிப்பாடு",
+   "Onam": "ஓணம்"
+  },
+  "careful": [
+   "The finding is legend; the boat race is real.",
+   "Sources differ on who had the dream, a priest or village elders, so say \"a dream came\".",
+   "Do not give the age of the temple."
+  ],
+  "show": "Long curved Kerala snake boats with rows of oarsmen on a wide backwater, a swirling whirlpool, a stone four-armed Murugan in the leading boat; a Kerala temple with sloping tiled roof and tall flagstaff.",
+  "confidence": "high"
+ },
+ {
+  "id": "singapore-silver-chariot",
+  "kind": "temple",
+  "subject_ta": "வெள்ளித் தேரில் அண்ணனைப் பார்க்கப் போகும் முருகன்",
+  "subject_en": "Murugan's silver chariot visit in Singapore",
+  "hook": "Once a year in Singapore, Murugan rides through a modern city in a silver chariot. Whom is he going to see?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Sri Thendayuthapani temple on Tank Road in Singapore was set up in 1859 by Chettiar traders from Tamil Nadu.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "In 1925 they built a second temple in Chinatown for Vinayagar, Murugan's elder brother.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "On the eve of Thaipusam, Murugan is placed in a silver chariot and taken through the city to his brother's temple.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Later he is taken back to his own home on Tank Road.",
+    "type": "custom",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Before there was any building, the traders are said to have worshipped only a Vel, kept under a pipal tree beside a pond.",
+    "type": "reported",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Today the temple they built is a national monument of Singapore.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.roots.gov.sg/places/places-landing/places/national-monuments/sri-thendayuthapani-temple",
+    "title": "Sri Thendayuthapani Temple",
+    "evidence": "the statue of Murugan, placed in a silver chariot, is taken on"
+   },
+   {
+    "n": 2,
+    "url": "https://en.wikipedia.org/wiki/Sri_Layan_Sithi_Vinayagar_Temple",
+    "title": "Sri Layan Sithi Vinayagar Temple - Wikipedia",
+    "evidence": "on Tank Road on a silver chariot"
+   },
+   {
+    "n": 3,
+    "url": "https://sttemple.com/about-stt",
+    "title": "About STT – ST Temple",
+    "evidence": "The Vel was kept under a Pipal tree"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Singapore": "சிங்கப்பூர்",
+   "Sri Thendayuthapani": "ஸ்ரீ தெண்டாயுதபாணி",
+   "Tank Road": "டேங்க் ரோடு",
+   "Tamil Nadu": "தமிழ்நாடு",
+   "Chettiar traders": "செட்டியார் வணிகர்கள்",
+   "Chinatown": "சைனாடவுன்",
+   "Vinayagar": "விநாயகர்",
+   "Thaipusam": "தைப்பூசம்",
+   "Vel": "வேல்"
+  },
+  "careful": [
+   "Speak of the Chettiars only as the traders who built the temple; no caste talk.",
+   "Sources differ on whether he returns the same evening or the next night, so say \"later\".",
+   "\"Elder brother\" is the Tamil tradition."
+  ],
+  "show": "A silver chariot with a small decorated Murugan moving along a Singapore street with shophouses and glass towers at dusk; for the past scene, a Vel under a pipal tree beside a pond.",
+  "confidence": "high"
+ }
+]

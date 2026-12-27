@@ -1,0 +1,198 @@
+{
+ "title": "அக்காவுக்குக் கோபத்தில் எழுதின மெசேஜை அனுப்பலாமா?",
+ "description_ta": "அக்கா திருப்பிக் கொடுத்த பட்டுப்புடவையில் ஒரு கறை. கோபத்தில் எழுதிய வார்த்தைகளைச் சத்தமாகப் படித்தபோது என்ன நடந்தது என்று பாருங்கள்.",
+ "description_en": "A silk sari comes back with a stain, and an angry message to a sister waits under one thumb (Tamil short film with baby Murugan).",
+ "hook": "அனுப்பிடவா?",
+ "tag": "",
+ "cast": [
+  {
+   "id": "woman",
+   "name": "Younger sister",
+   "voice": "Autonoe",
+   "who": "a woman of thirty, fiery, quick, sharp tongue and soft heart",
+   "look": "Full-length portrait of a Tamil woman of thirty: sharp lively brown face, black hair in one long plait, small red dot on her forehead, plain violet cotton sari, pink blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "akka",
+   "name": "Elder sister",
+   "voice": "Sulafat",
+   "who": "her sister of about forty, on the phone, gentle, teasing first, then ashamed",
+   "look": "Full-length portrait of a Tamil woman of forty: soft round brown face, black hair in a low bun, small red dot on her forehead, plain blue cotton sari, white blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "woman",
+   "text": "அனுப்பிடவா முருகா? ஒரே ஒரு தட்டு தட்டினா முடிஞ்சது!",
+   "tone": "breathless with anger, thumb ready",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "இரு, இரு! யாருக்கு?",
+   "tone": "alarmed, quick",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "woman",
+   "text": "எங்க அக்காவுக்கு! என் பட்டுப்புடவையைக் கறையோட திருப்பிக் குடுத்திருக்கா. ஒரு வார்த்தை கூட சொல்லல!",
+   "tone": "fast, furious, wounded",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "என்ன எழுதியிருக்க? எனக்குச் சத்தமாப் படியேன்.",
+   "tone": "eager, as if asking for a story",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "woman",
+   "text": "இனிமே... உன் முகத்துலயே முழிக்க மாட்டேன்.",
+   "tone": "reads it out; begins fierce, the words come out weaker than she wrote them",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்போ அக்கா வந்தா, கண்ணை மூடிக்குவியா?",
+   "tone": "sincere, picturing it",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "woman",
+   "text": "ச்சே... அவ முன்னாடி நின்னா, இது என் வாயிலயே வராது. அழிச்சுட்டேன்.",
+   "tone": "an unwilling laugh, a sigh, then quiet",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "akka",
+   "text": "ஏண்டி, அரை மணி நேரமா என்னவோ எழுதுற. ஒண்ணுமே வரலையே?",
+   "tone": "on the phone, teasing, a little nervous",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "woman",
+   "text": "அது... காபி போடுறேன், வாயேன்னுதான்!",
+   "tone": "caught, invents it on the spot, too cheerful",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "akka",
+   "text": "வரேன். புடவையில கறை ஆயிடுச்சுடி. எப்படிச் சொல்றதுன்னு எனக்குத் தூக்கமே இல்ல.",
+   "tone": "relief and shame together, close to tears",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "woman"
+   ],
+   "prompt": "In a small neat city flat with plain pale yellow walls, daylight: {woman} stands with blazing angry eyes, holding one small plain black mobile phone in her left hand, its dark back towards the viewer, her right hand raised with one finger ready above it. This phone is asked for. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 2,
+   "cast": [],
+   "prompt": "Close picture of a folded deep red silk sari with a broad gold border lying on a wooden cot in daylight; one large dull yellow-brown stain clearly seen on the red silk. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a small neat city flat with plain pale yellow walls, daylight: {god} sits cross-legged on a wooden chair, chin in both hands, waiting eagerly as if for a story. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "woman"
+   ],
+   "prompt": "In a small neat city flat with plain pale yellow walls, daylight: {woman} sits on the edge of a wooden cot and looks down at one small plain black mobile phone held in both hands, its dark back towards the viewer; her angry face is turning unsure. This phone is asked for. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture in a small neat city flat with plain pale yellow walls: {god} covers both his eyes with his two small hands, with a mischievous smile. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "woman"
+   ],
+   "prompt": "In a small neat city flat with plain pale yellow walls, daylight: {woman} sits on the edge of a wooden cot with an unwilling soft smile, eyes lowered, one hand on her chest, the other hand resting on the cot beside her. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "akka"
+   ],
+   "prompt": "In another simple home with a plain pale green wall and a window: {akka} holds one small plain black mobile phone to her ear with her right hand, her left hand resting on the window sill, a teasing nervous smile. This phone is asked for. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture of two steel tumblers of frothy South Indian filter coffee, each in its small steel bowl, standing side by side on a wooden table in warm daylight, steam rising. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "akka"
+   ],
+   "prompt": "In another simple home with a plain pale green wall and a window: {akka} sits on a wooden chair, one small plain black mobile phone held to her ear with her right hand, her left hand on her lap, eyes wet, ashamed and relieved. This phone is asked for. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 4,
+   "cast": [
+    "woman",
+    "akka"
+   ],
+   "prompt": "At a small wooden table in a small neat city flat with plain pale yellow walls, warm daylight, two steel tumblers of coffee on the table: {woman} on the left and {akka} on the right sit side by side and smile at each other with wet eyes, {woman}'s hands resting on the table, {akka}'s hands in her lap. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hero_motif_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "அக்கா தங்கை பாசம்",
+  "அக்கா தங்கை சண்டை",
+  "கோபத்தில் பேசும் வார்த்தை",
+  "பட்டுப்புடவை",
+  "akka thangachi tamil",
+  "sisters tamil short film",
+  "angry message tamil",
+  "baby murugan"
+ ]
+}

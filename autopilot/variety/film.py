@@ -51,7 +51,7 @@ def render(kit: Path, out: Path, work: Path) -> Path:
     cfg = _look(load_config())
     W, H, dur = cfg["video"]["width"], cfg["video"]["height"], info["dur"]
     words = [TimedWord(**w) for w in info["words"]]
-    if not words or not info["shots"] or not 15 <= dur <= 60:
+    if not words or not info["shots"] or not 29 <= dur <= 60:
         raise RuntimeError(f"kit {kit.name} is not complete ({len(words)} words, {len(info['shots'])} pictures, {dur:.0f} s)")
     work.mkdir(parents=True, exist_ok=True)
     out.parent.mkdir(parents=True, exist_ok=True)

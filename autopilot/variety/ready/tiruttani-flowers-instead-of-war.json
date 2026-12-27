@@ -1,0 +1,212 @@
+{
+ "title": "கோபம் தணிய முருகன் வந்த திருத்தணி மலை",
+ "description_ta": "கந்த சஷ்டியில் பல முருகன் கோவில்களில் சூரசம்ஹாரம் நடக்கும்; திருத்தணியில் அந்தப் போர் விழா நடப்பதில்லை. கோபம் தணிய முருகன் இங்கே வந்தார் என்பது ஐதீகம்.",
+ "description_en": "Why Tiruttani does not hold the battle festival of Kanda Sashti, as legend tells it.",
+ "hook": "கோபம் தணிய",
+ "tag": "திருத்தணி, கந்த சஷ்டி",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Revathi",
+   "voice": "Sulafat",
+   "who": "a woman of fifty with a cool, soothing voice; begins with heat in it and grows quieter line by line until it is like evening air",
+   "look": ""
+  },
+  {
+   "id": "drummer",
+   "name": "Drummer",
+   "voice": "Orus",
+   "who": "not heard",
+   "look": "Full-length portrait of a Tamil temple drummer of about thirty-five: strong arms, black moustache, short black hair, white ash on the forehead, bare chest, a white cotton veshti with a red border, a red cloth tied around the waist, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "போரில் வென்றுவிட்டார். ஆனால் கோபம் தணியவில்லை!",
+   "tone": "heat still in the voice",
+   "gap": 0.6,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சூரபத்மனோடு நடந்த போர் முடிந்ததும், முருகன் ஒரு மலைக்கு வந்தாராம்.",
+   "tone": "coming down, slower",
+   "gap": 0.4,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கோபம் ஆறட்டும் என்று. கொஞ்சம் ஓய்வெடுக்கலாம் என்று.",
+   "tone": "cool, motherly",
+   "gap": 0.7,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அந்த மலைதான் திருத்தணி. தணிகை என்றால், அமைதியின் மலை என்பார்கள்.",
+   "tone": "calm, each name given room",
+   "gap": 0.6,
+   "facts": [
+    3,
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அதனால்தான், கந்த சஷ்டி வரும்போது ஒரு வித்தியாசம்.",
+   "tone": "a hint, eyebrows up",
+   "gap": 0.4,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகன் கோவில்களில் சூரசம்ஹாரம் நடக்கும். சூரனை முருகன் வெல்லும் காட்சி!",
+   "tone": "rising, loud and quick like the crowd",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அதே நாளில், திருத்தணியில் அந்தப் போர் விழா கிடையாது.",
+   "tone": "sudden quiet",
+   "gap": 0.8,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஓய்வெடுக்க வந்தவர் முன்னால், மறுபடியும் ஒரு போரா?",
+   "tone": "gentle, almost smiling",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அன்று இந்த மலையில், முருகன் மேல் பொழிவது...",
+   "tone": "slow, looking up, trailing off",
+   "gap": 1.0,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பூக்கள்.",
+   "tone": "one soft breath, like a petal landing",
+   "gap": 2.7,
+   "facts": [
+    5
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Mythical time, red evening sky with dark storm clouds: {god} stands on a rock with feet apart, brows drawn together, lips pressed, eyes blazing, one hand holding his tall golden vel upright, the other hand a small fist at his side. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Mythical time, last red light: a lonely green rocky hill rises from a wide plain, a narrow stone path winding up to its empty top, the storm clouds behind it breaking open to clear sky. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Mythical time, blue quiet evening on a green hilltop: {god} sits cross-legged on a smooth rock with closed eyes, his face growing calm, both hands resting on his knees; his tall golden vel leans against a tree behind him, one blue peacock sleeps on the grass. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Peaceful sunrise: the green hill of Tiruttani in Tamil Nadu with a long stone stairway climbing to a South Indian temple with a stepped gopuram tower, soft mist in the valley. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture, evening: one brass oil lamp with six small flames burns on a granite temple step, the rain-washed stone shining around it, dark blue sky behind. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "drummer"
+   ],
+   "prompt": "Festival evening at a temple in Tamil Nadu: {drummer} stands and plays a large barrel drum that hangs from his neck on a red strap, both hands on the drum skins, face shining with energy, orange torch light and blurred lights behind him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Quiet evening in the empty granite courtyard of a South Indian hill temple: swept stone floor, a tall lamp pillar, one blue peacock walking slowly, the first star in a pale violet sky. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture on a green hilltop in soft evening light: {god} rests, leaning back against a smooth rock, eyes half closed, a small peaceful smile, both hands lying in his lap. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Looking up inside a granite temple hall with carved pillars: a beam of warm golden light falls from an opening high in the stone roof into the empty air, tiny specks shining in it. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Golden light: {god} stands calm and smiling with his face lifted and eyes closed, both arms hanging relaxed at his sides, while hundreds of flower petals, pink, white, yellow and red, rain down softly around him and lie thick at his feet. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "hero_motif_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 2
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "திருத்தணி முருகன் கோவில்",
+  "கந்த சஷ்டி சூரசம்ஹாரம்",
+  "திருத்தணி கோவில் வரலாறு",
+  "தணிகை மலை",
+  "Tiruttani Murugan temple",
+  "Kanda Sashti Soorasamharam",
+  "Tiruttani temple story Tamil"
+ ]
+}

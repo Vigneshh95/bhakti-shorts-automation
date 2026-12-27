@@ -1,0 +1,3521 @@
+[
+ {
+  "id": "alankaram-38-naal-en-seyyum",
+  "kind": "old_line",
+  "line": "நாள் என் செயும்? வினைதான் என் செயும்? எனை நாடி வந்த கோள் என் செயும்? கொடும் கூற்று என் செயும்?",
+  "work_ta": "கந்தர் அலங்காரம்",
+  "work_en": "Kandar Alankaram",
+  "author_ta": "அருணகிரிநாதர்",
+  "ref": "verse 38",
+  "meaning": "What can the day do to me? What can past deeds do? What can the planet that came seeking me do? What can cruel Death do?",
+  "meaning_ta": "நாளும் வினையும் கோளும் எமனும் என்னை என்ன செய்ய முடியும்?",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The four questions are only half the verse. The other half gives the condition: if Murugan's two feet, anklets, six faces, twelve shoulders and kadambu garland appear before me.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The poet lists the four things people fear most: a bad day, old karma, a planet that has come looking for him, and Death.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "கோள் here means a planet, and கூற்று means Yama, the god of death.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Kandar Alankaram is a work of Arunagirinathar in praise of Murugan.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "hook": "A man checks the calendar and is afraid to step out because the day looks bad.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.kaumaram.com/alangkaram/alangkaram_ss038_u.html",
+    "title": "Kaumaram: alangkaram_ss038_u",
+    "evidence": "நாள் என் செயும்? வினைதான் என் செயும்? எனை நாடி வந்த கோள் என் செயும்?"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0023.html",
+    "title": "Project Madurai: Kandar Anubhuti, Kandar Alankaram, Viruttams",
+    "evidence": "நாளென் செயும்வினை தானென் செயுமெனை நாடிவந்த"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%95%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%B0%E0%AF%8D_%E0%AE%85%E0%AE%B2%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%B0%E0%AE%AE%E0%AF%8D",
+    "title": "Tamil Wikisource: கந்தர் அலங்காரம்",
+    "evidence": "கோளென் செயுங்கொடுங் கூற்றென் செயுங்"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Arunagirinathar": "அருணகிரிநாதர்",
+   "Yama": "எமன்",
+   "kadambu": "கடம்பு"
+  },
+  "careful": [
+   "The edition quoted is the word-separated (சொற்பிரிவு) text; the metrical print joins the same words, e.g. nasal endings change before the next letter.",
+   "Project Madurai prints கூற்றன் where Wikisource and Kaumaram print கூற்றென் (கூற்று என்); கூற்று என் is the standard reading.",
+   "Do not present it as a promise that harm never comes; the verse rests on Murugan appearing before the devotee.",
+   "Do not state a birth year for Arunagirinathar; reference works differ on the century."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "alankaram-70-vizhikku-thunai",
+  "kind": "old_line",
+  "line": "விழிக்குத் துணை திரு மென்மலர்ப் பாதங்கள், மெய்ம்மை குன்றா மொழிக்குத் துணை முருகா எனும் நாமங்கள்",
+  "work_ta": "கந்தர் அலங்காரம்",
+  "work_en": "Kandar Alankaram",
+  "author_ta": "அருணகிரிநாதர்",
+  "ref": "verse 70",
+  "meaning": "For the eyes, the companion is his sacred, flower-soft feet; for speech that never falls short of truth, the companion is the name 'Muruga'.",
+  "meaning_ta": "கண்ணுக்குத் துணை முருகனின் மலர்ப் பாதம்; உண்மை தவறாத சொல்லுக்குத் துணை முருகா என்ற பெயர்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The verse names four companions. The next two are his twelve shoulders, against blame earned in the past, and his Vel and peacock, for the fearful lonely road.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Each line repeats the word துணை, meaning a companion or support.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The Murugan of this verse is the Lord of Chengode, that is Tiruchengode.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "Someone has to walk home alone in the dark and wonders who is with them.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.kaumaram.com/alangkaram/alangkaram_ss070_u.html",
+    "title": "Kaumaram: alangkaram_ss070_u",
+    "evidence": "விழிக்குத் துணை திரு மென்மலர்ப் பாதங்கள், மெய்ம்மை குன்றா மொழிக்குத் துணை முருகா எனும் நாமங்கள்"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%95%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%B0%E0%AF%8D_%E0%AE%85%E0%AE%B2%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%B0%E0%AE%AE%E0%AF%8D",
+    "title": "Tamil Wikisource: கந்தர் அலங்காரம்",
+    "evidence": "விழிக்குத் துணைதிரு மென்மலர்ப் பாதங்கள்"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0023.html",
+    "title": "Project Madurai: Kandar Anubhuti, Kandar Alankaram, Viruttams",
+    "evidence": "மொழிக்குத் துணைமுரு காவெனு நாமங்கள்"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Arunagirinathar": "அருணகிரிநாதர்",
+   "Tiruchengode": "திருச்செங்கோடு"
+  },
+  "careful": [
+   "The edition quoted is the word-separated (சொற்பிரிவு) text; the metrical print joins the same words, e.g. nasal endings change before the next letter.",
+   "The road line of the verse (பயந்த தனி வழிக்குத் துணை வடிவேலும் செங்கோடன் மயூரமுமே) is not in the quoted part.",
+   "Do not state a birth year for Arunagirinathar; reference works differ on the century."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "alankaram-90-naalaayiram-kan",
+  "kind": "old_line",
+  "line": "நாலாயிரம் கண் படைத்திலனே அந்த நான்முகனே!",
+  "work_ta": "கந்தர் அலங்காரம்",
+  "work_en": "Kandar Alankaram",
+  "author_ta": "அருணகிரிநாதர்",
+  "ref": "verse 90, last line",
+  "meaning": "Alas, that four-faced Brahma did not create four thousand eyes for me!",
+  "meaning_ta": "அந்த நான்முகன் எனக்கு நாலாயிரம் கண்களைப் படைக்கவில்லையே!",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The poet wants the eyes in order to go to Tiruchengode, see Murugan and worship him.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "நான்முகன், the one with four faces, is Brahma, who creates bodies. So the complaint is aimed at the maker of his two eyes.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Earlier lines of the verse call Murugan the nephew of Vishnu, the son of the dancing Shiva and the god above the gods.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The verse describes Tiruchengode as set among groves and fields full of carp.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "You stand before something so beautiful that two eyes are not enough.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.kaumaram.com/alangkaram/alangkaram_ss090_u.html",
+    "title": "Kaumaram: alangkaram_ss090_u",
+    "evidence": "நாலாயிரம் கண் படைத்திலனே அந்த நான்முகனே"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0023.html",
+    "title": "Project Madurai: Kandar Anubhuti, Kandar Alankaram, Viruttams",
+    "evidence": "நாலா யிரங்கண் படைத்தில னேயந்த நான்முகனே"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%95%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%B0%E0%AF%8D_%E0%AE%85%E0%AE%B2%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%B0%E0%AE%AE%E0%AF%8D",
+    "title": "Tamil Wikisource: கந்தர் அலங்காரம்",
+    "evidence": "நாலா யிரங்கண் படைத்தில னேயந்த நான்முகனே"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Shiva": "சிவன்",
+   "Vishnu": "திருமால்",
+   "Brahma": "பிரமன்",
+   "Arunagirinathar": "அருணகிரிநாதர்",
+   "Tiruchengode": "திருச்செங்கோடு"
+  },
+  "careful": [
+   "The edition quoted is the word-separated (சொற்பிரிவு) text; the metrical print joins the same words, e.g. nasal endings change before the next letter.",
+   "The poet asks for four thousand eyes, not a thousand. Say only that he wishes for them.",
+   "Do not state a birth year for Arunagirinathar; reference works differ on the century."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "alankaram-18-noyyin-pilavu",
+  "kind": "old_line",
+  "line": "வையின் கதிர் வடிவேலோனை வாழ்த்தி வறிஞர்க்கு என்றும் நொய்யின் பிளவு அளவேனும் பகிர்மின்கள்",
+  "work_ta": "கந்தர் அலங்காரம்",
+  "work_en": "Kandar Alankaram",
+  "author_ta": "அருணகிரிநாதர்",
+  "ref": "verse 18, first two lines",
+  "meaning": "Praise the Lord of the sharp, shining Vel, and always share with the poor, even if it is only as much as half a grain of broken rice.",
+  "meaning_ta": "வேலனை வாழ்த்துங்கள்; ஏழைகளுக்கு நொய்யில் பாதி அளவாவது எப்போதும் பகிர்ந்து கொடுங்கள்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "நொய் is broken rice. The poet asks for only half of one broken grain, so that nobody can say they have too little to give.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The rest of the verse gives the reason: your own shadow cannot shelter you from the sun, and in the same way the wealth in your hand cannot help on the last journey.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Praising Murugan and feeding the poor are placed side by side in a single sentence.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "Someone at the door asks for food and there is hardly anything left in the pot.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.kaumaram.com/alangkaram/alangkaram_ss018_u.html",
+    "title": "Kaumaram: alangkaram_ss018_u",
+    "evidence": "வையின் கதிர் வடிவேலோனை வாழ்த்தி வறிஞர்க்கு என்றும் நொய்யின் பிளவு அளவேனும் பகிர்மின்கள்"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%95%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%B0%E0%AF%8D_%E0%AE%85%E0%AE%B2%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%B0%E0%AE%AE%E0%AF%8D",
+    "title": "Tamil Wikisource: கந்தர் அலங்காரம்",
+    "evidence": "நொய்யிற் பிளவள வேனும் பகிர்மின்க"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0023.html",
+    "title": "Project Madurai: Kandar Anubhuti, Kandar Alankaram, Viruttams",
+    "evidence": "வையிற் கதிர்வடி வேலோனை வாழ்த்தி வறிஞர்க்கென்றும்"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Arunagirinathar": "அருணகிரிநாதர்"
+  },
+  "careful": [
+   "The edition quoted is the word-separated (சொற்பிரிவு) text; the metrical print joins the same words, e.g. nasal endings change before the next letter.",
+   "Project Madurai has the misprint பிளவன வேனும; Kaumaram and Wikisource agree on பிளவு அளவேனும்.",
+   "Do not state a birth year for Arunagirinathar; reference works differ on the century."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "alankaram-40-ayan-kaiyezhuththu",
+  "kind": "old_line",
+  "line": "அவன் கால் பட்டு அழிந்தது இங்கு என் தலைமேல் அயன் கையெழுத்தே",
+  "work_ta": "கந்தர் அலங்காரம்",
+  "work_en": "Kandar Alankaram",
+  "author_ta": "அருணகிரிநாதர்",
+  "ref": "verse 40, end",
+  "meaning": "At the touch of his foot, the handwriting that Brahma had written on my head was wiped out here.",
+  "meaning_ta": "அவன் திருவடி பட்டதும் என் தலையில் பிரமன் எழுதிய தலையெழுத்து அழிந்தது.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "அயன் is Brahma. His handwriting on the head is what people call தலையெழுத்து, one's fate.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The verse is built on one phrase, பட்டு அழிந்தது, 'was touched and was ruined'. Leaping fish ruin the fields of Tiruchendur, and Murugan's Vel ruins the sea, Suran and the mountain.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "After those great ruins, the last thing destroyed is small and personal: the poet's own written fate.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "In print the metre fuses the words, which run அவன் கால் பட்டு அழிந்தது இங்கு என் தலைமேல்.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "hook": "Someone sighs that this is simply what is written on their head.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.kaumaram.com/alangkaram/alangkaram_ss040_u.html",
+    "title": "Kaumaram: alangkaram_ss040_u",
+    "evidence": "அவன் கால் பட்டு அழிந்தது இங்கு என் தலைமேல் அயன் கையெழுத்தே"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%95%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%B0%E0%AF%8D_%E0%AE%85%E0%AE%B2%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%B0%E0%AE%AE%E0%AF%8D",
+    "title": "Tamil Wikisource: கந்தர் அலங்காரம்",
+    "evidence": "கால்பட் டழிந்ததிங் கென்றலை மேலயன் கையெழுத்தே"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0023.html",
+    "title": "Project Madurai: Kandar Anubhuti, Kandar Alankaram, Viruttams",
+    "evidence": "கால்பட் டழிந்ததிங் கென்றலை மேலயன் கையெழுத்தே"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Brahma": "பிரமன்",
+   "Arunagirinathar": "அருணகிரிநாதர்",
+   "Tiruchendur": "திருச்செந்தூர்"
+  },
+  "careful": [
+   "The edition quoted is the word-separated (சொற்பிரிவு) text; the metrical print joins the same words, e.g. nasal endings change before the next letter.",
+   "The person speaking is the poet, about himself. Do not turn it into a guarantee that anyone's fate is erased.",
+   "Do not state a birth year for Arunagirinathar; reference works differ on the century."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "anubhuti-51-uruvaay-aruvaay",
+  "kind": "old_line",
+  "line": "கருவாய் உயிராய்க் கதியாய் விதியாய்க் குருவாய் வருவாய் அருள்வாய் குகனே!",
+  "work_ta": "கந்தர் அநுபூதி",
+  "work_en": "Kandar Anubhuti",
+  "author_ta": "அருணகிரிநாதர்",
+  "ref": "verse 51, last two lines",
+  "meaning": "As the womb-seed and the life in it, as the goal and the law that leads there, come as my guru, Guha, and give me your grace.",
+  "meaning_ta": "கருவாகவும் உயிராகவும் கதியாகவும் விதியாகவும் இருப்பவனே, குருவாக வந்து அருள் செய், குகனே!",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The first half of the verse calls him with form and without form, seen and unseen, fragrance and flower, gem and light.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "குகன் is a name of Murugan. After a long list of what he is, the poet asks for just one thing: come as a teacher.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "This is the last verse, number 51, in the usual collection of 51 verses.",
+    "type": "text",
+    "sources": [
+     1,
+     3
+    ]
+   }
+  ],
+  "hook": "A student has read everything and still wishes someone would just sit down and explain.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.kaumaram.com/anuboothi/anuboothi_ss051_u.html",
+    "title": "Kaumaram: anuboothi_ss051_u",
+    "evidence": "கருவாய் உயிராய்க் கதியாய் விதியாய்க் குருவாய் வருவாய் அருள்வாய் குகனே"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0023.html",
+    "title": "Project Madurai: Kandar Anubhuti, Kandar Alankaram, Viruttams",
+    "evidence": "குருவாய் வருவா யருள்வாய் குகனே"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%95%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%B0%E0%AF%8D_%E0%AE%85%E0%AE%A9%E0%AF%81%E0%AE%AA%E0%AF%82%E0%AE%A4%E0%AE%BF",
+    "title": "Tamil Wikisource: கந்தர் அனுபூதி",
+    "evidence": "குருவாய் வருவா யருள்வாய் குகனே"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Arunagirinathar": "அருணகிரிநாதர்"
+  },
+  "careful": [
+   "Older prints join the words as வருவா யருள்வாய்; the letters are the same.",
+   "Another set of verses numbered 52 to 101 also circulates; the standard work is 51 verses plus the opening invocation.",
+   "Do not state a birth year for Arunagirinathar; reference works differ on the century."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "anubhuti-12-summa-iru",
+  "kind": "old_line",
+  "line": "'சும்மா இரு சொல்லற' என்றலுமே அம்மா பொருள் ஒன்றும் அறிந்திலனே!",
+  "work_ta": "கந்தர் அநுபூதி",
+  "work_en": "Kandar Anubhuti",
+  "author_ta": "அருணகிரிநாதர்",
+  "ref": "verse 12, last two lines",
+  "meaning": "The moment he said 'Be still, without words', oh wonder, I knew nothing of the things of this world!",
+  "meaning_ta": "'பேசாமல் சும்மா இரு' என்று சொன்னவுடனே, வியப்பு! உலகப் பொருள் ஒன்றுமே எனக்குத் தெரியவில்லை.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The one who gives the order is Murugan. The first half of the verse calls him the thief who stole Valli, the one with no birth and no death.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "சும்மா இரு is still everyday Tamil. Here it is the teaching itself: stay silent and still.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "சொல் அற means 'with words gone', so the silence meant here is a deep one.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "A house full of talk and phones, and one person wishes everything would go quiet for a minute.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.kaumaram.com/anuboothi/anuboothi_ss012_u.html",
+    "title": "Kaumaram: anuboothi_ss012_u",
+    "evidence": "சும்மா இருசொல் லற'என் றலுமே அம்மா பொருள் ஒன்றும் அறிந்திலனே"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0023.html",
+    "title": "Project Madurai: Kandar Anubhuti, Kandar Alankaram, Viruttams",
+    "evidence": "சும்மா இருசொல் லறவென் றலுமே"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%95%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%B0%E0%AF%8D_%E0%AE%85%E0%AE%A9%E0%AF%81%E0%AE%AA%E0%AF%82%E0%AE%A4%E0%AE%BF",
+    "title": "Tamil Wikisource: கந்தர் அனுபூதி",
+    "evidence": "அம்மா பொரு ளொன்று மறிந்திலனே"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Valli": "வள்ளி",
+   "Arunagirinathar": "அருணகிரிநாதர்"
+  },
+  "careful": [
+   "In the metrical print: சும்மா இருசொல் லறவென் றலுமே. The word joins are the only difference.",
+   "சும்மா இரு here is a spiritual teaching, not advice to be lazy or do no work.",
+   "Do not state a birth year for Arunagirinathar; reference works differ on the century."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "thiruppugazh-muththai-tharu",
+  "kind": "old_line",
+  "line": "முத்தைத்தரு பத்தித் திருநகை அத்திக்கிறை சத்திச் சரவண",
+  "work_ta": "திருப்புகழ்",
+  "work_en": "Thiruppugazh",
+  "author_ta": "அருணகிரிநாதர்",
+  "ref": "song 6 (Kaumaram numbering), Tiruvannamalai, opening",
+  "meaning": "Lord of Teyvanai whose lovely smile shows a row of teeth like pearls, Saravana who holds the Sakti Vel!",
+  "meaning_ta": "முத்துப் போன்ற பல்வரிசையும் அழகிய சிரிப்பும் கொண்ட தெய்வயானையின் தலைவனே, சக்திவேல் ஏந்திய சரவணனே!",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Tradition says Arunagirinathar, in despair, jumped from the temple tower at Tiruvannamalai, and Murugan caught him and gave him this first line to sing.",
+    "type": "legend",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 2,
+    "text": "அத்தி here points to Teyvanai, Murugan's consort, and சத்தி to his Vel.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The song goes on to say that Murugan taught Shiva the sacred syllable that stands before the Vedas.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Its middle part praises Vishnu, who drove the chariot for his friend and turned day into night with his discus, and says that he too admires Murugan.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The second half paints the battlefield with drum-beat syllables, which is why the song races.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "A man who thinks his life is over is handed the first words of a song.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.kaumaram.com/thiru/nnt0006_u.html",
+    "title": "Kaumaram: nnt0006_u",
+    "evidence": "முத்தைத்தரு பத்தித் திருநகை அத்திக்கிறை சத்திச் சரவண"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0180.html",
+    "title": "Project Madurai: Thiruppugazh part 1",
+    "evidence": "முத்தைத்தரு பத்தித் திருநகை அத்திக்கிறை சத்திச் சரவண"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikipedia.org/wiki/%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%A3%E0%AE%95%E0%AE%BF%E0%AE%B0%E0%AE%BF%E0%AE%A8%E0%AE%BE%E0%AE%A4%E0%AE%B0%E0%AF%8D",
+    "title": "Tamil Wikipedia: அருணகிரிநாதர்",
+    "evidence": "முத்தைத் தரு பத்தித் திருநகை"
+   }
+  ],
+  "names_ta": {
+   "Thiruppugazh": "திருப்புகழ்",
+   "Murugan": "முருகன்",
+   "Shiva": "சிவன்",
+   "Vishnu": "திருமால்",
+   "Arunagirinathar": "அருணகிரிநாதர்",
+   "Tiruvannamalai": "திருவண்ணாமலை",
+   "Teyvanai": "தெய்வயானை"
+  },
+  "careful": [
+   "The story of the jump and the gift of the first line is a legend; always say 'it is told'.",
+   "The words describe Teyvanai's smile and not Murugan's own.",
+   "Do not state a birth year for Arunagirinathar; reference works differ on the century."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "thiruppugazh-naadha-vindhu",
+  "kind": "old_line",
+  "line": "நாத விந்து கலாதீ நமோநம வேத மந்த்ர சொரூபா நமோநம",
+  "work_ta": "திருப்புகழ்",
+  "work_en": "Thiruppugazh",
+  "author_ta": "அருணகிரிநாதர்",
+  "ref": "song 170 (Kaumaram numbering), Palani, opening",
+  "meaning": "Praise to you, source of nadam, vindu and kala; praise to you whose very form is the Vedas and mantras.",
+  "meaning_ta": "நாதம், விந்து முதலிய தத்துவங்களின் மூலமே, போற்றி! வேத மந்திரங்களின் வடிவமே, போற்றி!",
+  "facts": [
+   {
+    "n": 1,
+    "text": "நமோநம means 'praise, praise'. The first half of the song repeats it again and again with names of Murugan.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "One of the names is ஞான பண்டித ஸாமீ, the Lord who is the master of wisdom.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Later the song turns to daily conduct: giving, worship, reading good books, kindness and service to the teacher.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "It also praises the Chola land made fertile by the Kaveri river.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The song is addressed to Murugan of Avinankudi, at the foot of the Palani hill.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "A tune everybody hums, though few know what its first words mean.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.kaumaram.com/thiru/nnt0170_u.html",
+    "title": "Kaumaram: nnt0170_u",
+    "evidence": "நாத விந்துக லாதீ நமோநம வேத மந்த்ரசொ ரூபா நமோநம"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0180.html",
+    "title": "Project Madurai: Thiruppugazh part 1",
+    "evidence": "நாத விந்துக லாதீ நமோநம வேத மந்த்ரசொ ரூபா நமோநம"
+   }
+  ],
+  "names_ta": {
+   "Thiruppugazh": "திருப்புகழ்",
+   "Chola": "சோழர்",
+   "Kaveri": "காவிரி",
+   "Murugan": "முருகன்",
+   "Shiva": "சிவன்",
+   "Arunagirinathar": "அருணகிரிநாதர்",
+   "Palani": "பழநி"
+  },
+  "careful": [
+   "The printed song breaks words by metre; here the same letters are spaced by word, following the word gloss on the Kaumaram page.",
+   "நாத, விந்து and கலா are technical Saiva terms. Kaumaram explains the first two through Shiva and Sakti; do not invent a modern scientific meaning.",
+   "Do not state a birth year for Arunagirinathar; reference works differ on the century."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "thiruppugazh-kaalan-ennai",
+  "kind": "old_line",
+  "line": "காலன் எனை அணுகாமல் உனதிரு காலில் வழிபட அருள்வாயே",
+  "work_ta": "திருப்புகழ்",
+  "work_en": "Thiruppugazh",
+  "author_ta": "அருணகிரிநாதர்",
+  "ref": "song 228 (Kaumaram numbering), Swamimalai, 'பாதி மதிநதி'",
+  "meaning": "Grant me the grace to worship at your two feet, so that Yama does not come near me.",
+  "meaning_ta": "எமன் என்னை நெருங்காதபடி, உன் இரு திருவடிகளில் வழிபட அருள் செய்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The song opens with பாதி மதிநதி, the half moon and the river worn in the hair of Shiva, Murugan's father.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "There is a play on sounds: காலன் is Yama, and காலில் is 'at the feet'.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The same song calls Murugan the bridegroom who gently presses the feet of Valli.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "It is a song on Swamimalai, described here as a hill among mango groves.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "Someone sits awake beside a sick bed at night, afraid of one visitor.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.kaumaram.com/thiru/nnt0228_u.html",
+    "title": "Kaumaram: nnt0228_u",
+    "evidence": "கால னெனையணு காம லுனதிரு காலில் வழிபட"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0180.html",
+    "title": "Project Madurai: Thiruppugazh part 1",
+    "evidence": "கால னெனையணு காம லுனதிரு காலில் வழிபட"
+   }
+  ],
+  "names_ta": {
+   "Thiruppugazh": "திருப்புகழ்",
+   "Murugan": "முருகன்",
+   "Shiva": "சிவன்",
+   "Valli": "வள்ளி",
+   "Arunagirinathar": "அருணகிரிநாதர்",
+   "Yama": "எமன்",
+   "Swamimalai": "சுவாமிமலை"
+  },
+  "careful": [
+   "In print the metre fuses the words as கால னெனையணு காம லுனதிரு; the quoted line is the same text separated by word.",
+   "Many people know the song by its opening பாதி மதிநதி; this line comes from its first half.",
+   "It is a prayer, not a promise of long life.",
+   "Do not state a birth year for Arunagirinathar; reference works differ on the century."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "thiruppugazh-agaramumaagi-odi-varavenum",
+  "kind": "old_line",
+  "line": "இருநில மீதில் எளியனும் வாழ எனதுமுன் ஓடி வரவேணும்",
+  "work_ta": "திருப்புகழ்",
+  "work_en": "Thiruppugazh",
+  "author_ta": "அருணகிரிநாதர்",
+  "ref": "song 1307 (Kaumaram numbering), Pazhamudircholai, 'அகரமுமாகி'",
+  "meaning": "So that even a humble one like me may live on this wide earth, you must come running to me.",
+  "meaning_ta": "இந்தப் பெரிய பூமியில் எளியவனான நானும் வாழ, நீ என் முன் ஓடி வர வேண்டும்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The song begins by calling Murugan first among all things, as the letter அ is first among letters.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "It says he is Brahma, Vishnu and Shiva, and stands above those three; and then it asks this great one to come running.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "எளியன் means a humble or simple person. The poet means himself.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The song is addressed to Murugan of Pazhamudircholai and also names Kathirkamam.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "A child who has fallen does not make a speech; it just calls for someone to come running.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.kaumaram.com/thiru/nnt1307_u.html",
+    "title": "Kaumaram: nnt1307_u",
+    "evidence": "இருநில மீதி லெளியனும் வாழ எனதுமு னோடி"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0191.html",
+    "title": "Project Madurai: Thiruppugazh part 4",
+    "evidence": "இருநில மீதி லெளியனும் வாழ எனதுமு னோடி"
+   }
+  ],
+  "names_ta": {
+   "Thiruppugazh": "திருப்புகழ்",
+   "Murugan": "முருகன்",
+   "Shiva": "சிவன்",
+   "Vishnu": "திருமால்",
+   "Brahma": "பிரமன்",
+   "Arunagirinathar": "அருணகிரிநாதர்",
+   "Pazhamudircholai": "பழமுதிர்ச்சோலை",
+   "Kathirkamam": "கதிர்காமம்"
+  },
+  "careful": [
+   "In print the metre fuses the words as மீதி லெளியனும் and எனதுமு னோடி.",
+   "Do not say this is the opening of the song; the opening is அகரமுமாகி.",
+   "Do not state a birth year for Arunagirinathar; reference works differ on the century."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "thiruppugazh-sarana-kamalaalayam",
+  "kind": "old_line",
+  "line": "சரண கமலாலயத்தை அரை நிமிஷ நேர மட்டில் தவமுறை தியானம் வைக்க அறியாத",
+  "work_ta": "திருப்புகழ்",
+  "work_en": "Thiruppugazh",
+  "author_ta": "அருணகிரிநாதர்",
+  "ref": "song 216 (Kaumaram numbering), Swamimalai, opening",
+  "meaning": "I who do not know how to fix my mind in meditation on your lotus feet, even for half a minute...",
+  "meaning_ta": "உன் தாமரைத் திருவடிகளை அரை நிமிட நேரமாவது தியானிக்கத் தெரியாத நான்...",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The sentence runs on: the poet calls himself a dull, foolish man, and asks whether he must faint from poverty.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "அரை நிமிஷம், half a minute, is in the original song itself.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "He then puts a bold question to Murugan: what is the reason that you show me no compassion? Tell me now.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Later he asks for lasting well-being, wealth, a good name, wisdom and liberation.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "You close your eyes to pray, and in half a minute you are thinking about your phone.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.kaumaram.com/thiru/nnt0216_u.html",
+    "title": "Kaumaram: nnt0216_u",
+    "evidence": "சரணகம லால யத்தை அரைநிமிஷ நேர மட்டில் தவமுறைதி யானம் வைக்க ...... அறியாத"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0180.html",
+    "title": "Project Madurai: Thiruppugazh part 1",
+    "evidence": "சரணகம லால யத்தை அரைநிமிஷ நேர மட்டில் தவமுறைதி யானம் வைக்க ...... அறியாத"
+   }
+  ],
+  "names_ta": {
+   "Thiruppugazh": "திருப்புகழ்",
+   "Murugan": "முருகன்",
+   "Arunagirinathar": "அருணகிரிநாதர்"
+  },
+  "careful": [
+   "The printed song breaks words by metre; here the same letters are spaced by word, following the word gloss on the Kaumaram page.",
+   "The quoted words are only the first part of a longer sentence; the script must finish the thought in plain Tamil.",
+   "The poet is speaking about himself in humility; it is not a scolding of the listener.",
+   "Do not state a birth year for Arunagirinathar; reference works differ on the century."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "tirumurugu-ulagam-uvappa",
+  "kind": "old_line",
+  "line": "உலகம் உவப்ப வலன் ஏர்பு திரிதரு பலர் புகழ் ஞாயிறு கடல் கண்டாஅங்கு",
+  "work_ta": "திருமுருகாற்றுப்படை",
+  "work_en": "Tirumurugatruppadai",
+  "author_ta": "நக்கீரர்",
+  "ref": "lines 1-2 (opening)",
+  "meaning": "Like seeing the sun, praised by many, rise over the sea and travel on its way to the joy of the world...",
+  "meaning_ta": "உலகம் மகிழ எழுந்து வலமாகச் செல்லும், பலரும் புகழும் சூரியனைக் கடலில் கண்டது போல...",
+  "facts": [
+   {
+    "n": 1,
+    "text": "This is how Nakkirar begins his long poem on Murugan: the god's radiance is like the sun seen rising over the sea.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The poem is an ஆற்றுப்படை, a poem that guides the listener to a giver. Here the listener is guided to Murugan.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "It is one of the Ten Idylls, the Pathuppattu, and was also included in the Eleventh Thirumurai.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "கண்டாஅங்கு means 'as if one had seen'. The extra அ is a lengthening of the vowel in old verse.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "ஞாயிறு is the old Tamil word for the sun, and we still use it for Sunday.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "Someone standing on a dark beach sees the first edge of the sun.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://sangamtranslationsbyvaidehi.com/pathuppattu-thirumurukatruppadai/",
+    "title": "Sangam Translations by Vaidehi: Thirumurukatruppadai",
+    "evidence": "உலகம் உவப்ப வலன் ஏர்பு திரிதரு பலர் புகழ் ஞாயிறு கடல் கண்டாஅங்கு"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0493.html",
+    "title": "Project Madurai: Tirumurugatruppadai with Nachinarkiniyar commentary (U. V. Saminatha Iyer ed.)",
+    "evidence": "உலக முவப்ப வலனேர்பு திரிதரு"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0493.html",
+    "title": "Project Madurai: Tirumurugatruppadai with Nachinarkiniyar commentary (U. V. Saminatha Iyer ed.)",
+    "evidence": "பலர்புகழ் ஞாயிறு கடற்கண் டாஅங்"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Nakkirar": "நக்கீரர்"
+  },
+  "careful": [
+   "The அஅ in கண்டாஅங்கு is a vowel lengthening: say கண்டாங்கு with a long ஆ.",
+   "The sun is the comparison; the one praised is Murugan.",
+   "U. V. Saminatha Iyer's print joins the words: உலக முவப்ப வலனேர்பு திரிதரு / பலர்புகழ் ஞாயிறு கடற்கண் டாஅங்.",
+   "Some commentators read வலன் ஏர்பு as rising with strength and others as moving to the right."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "paripadal-5-yaam-irappavai",
+  "kind": "old_line",
+  "line": "யாஅம் இரப்பவை பொருளும் பொன்னும் போகமும் அல்ல; நின்பால் அருளும், அன்பும், அறனும், மூன்றும்",
+  "work_ta": "பரிபாடல்",
+  "work_en": "Paripadal",
+  "author_ta": "கடுவன் இளவெயினனார்",
+  "ref": "poem 5, lines 78-80",
+  "meaning": "What we beg of you is not wealth, nor gold, nor pleasure, but these three: grace, love and virtue.",
+  "meaning_ta": "நாங்கள் உன்னிடம் கேட்பது பொருளோ பொன்னோ இன்பமோ அல்ல; அருள், அன்பு, அறம் என்ற மூன்றுமே.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "This is a prayer to Murugan at the close of the fifth poem of Paripadal, one of the Eight Anthologies.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The poet addresses him as the one who wears a thick garland of kadambu flowers, which he compares to wheels.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Paripadal poems were sung. The heading of this one names the poet, the composer of the music and the melody.",
+    "type": "reported",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Just before this the poet lists those who can never reach Murugan's shade, among them people whose hearts are full of hate.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 5,
+    "text": "யாஅம் is simply யாம், 'we', lengthened for the song.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "Everyone in the temple queue has a list of things to ask for.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://sangamtranslationsbyvaidehi.com/ettuthokai-paripadal/",
+    "title": "Sangam Translations by Vaidehi: Paripadal",
+    "evidence": "யாஅம் இரப்பவை பொருளும் பொன்னும் போகமும் அல்ல; நின்பால் அருளும், அன்பும், அறனும், மூன்றும்"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%AA%E0%AE%B0%E0%AE%BF%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%B2%E0%AF%8D_01_%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D_10_%E0%AE%AE%E0%AF%81%E0%AE%9F%E0%AE%BF%E0%AE%AF",
+    "title": "Tamil Wikisource: பரிபாடல் 01 முதல் 10 முடிய",
+    "evidence": "யாஅம் இரப்பவை பொருளும் பொன்னும் போகமும் அல்ல; நின்பால் அருளும், அன்பும், அறனும், மூன்றும்"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0087.html",
+    "title": "Project Madurai: Paripadal",
+    "evidence": "யாஅம் இரப்பவை பொருளும் பொன்னும் போகமும் அல்ல; நின்பால் அருளும், அன்பும், அறனும், மூன்றும்"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "kadambu": "கடம்பு",
+   "Kaduvan Ilaveyinanar": "கடுவன் இளவெயினனார்"
+  },
+  "careful": [
+   "Line numbers differ slightly between editions; cite it as Paripadal poem 5.",
+   "யாம் here is 'we'; do not change it to நான்.",
+   "யாஅம் is said as a slightly long யாம், and அறனும் is the old form of அறமும்."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "natrinai-34-madavai-manra-muruge",
+  "kind": "old_line",
+  "line": "கடவுள் ஆயினும் ஆக மடவை மன்ற, வாழிய முருகே!",
+  "work_ta": "நற்றிணை",
+  "work_en": "Natrinai",
+  "author_ta": "பிரமசாரி",
+  "ref": "poem 34, last two lines",
+  "meaning": "You may well be a god; still, you surely know nothing. Long life to you, Muruga!",
+  "meaning_ta": "நீ கடவுளாகவே இருக்கலாம்; ஆனாலும் நீ அறியாதவன்தான். வாழ்க, முருகா!",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The speaker is the heroine's friend. The heroine is pining for her lover, but her family thinks Murugan has afflicted her.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "So a Velan, the priest of Murugan, is brought to dance the veriyattam ritual, and Murugan is invited into the house.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The friend teases the god: you know this sickness is not your doing, and still you came with your head held high, wearing kadambu flowers.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "மடவை means 'you are naive', and மன்ற means 'surely'.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "Her words are really meant for others to hear. In one reading the lover is listening nearby and should marry her soon.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "hook": "A girl is lovesick, and the family has called in a priest to cure her.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://sangamtranslationsbyvaidehi.com/ettuthokai-natrinai-1-200/",
+    "title": "Sangam Translations by Vaidehi: Natrinai 1-200",
+    "evidence": "கடவுள் ஆயினும் ஆக 10 மடவை மன்ற, வாழிய முருகே"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A8%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AE%BF%E0%AE%A3%E0%AF%88_1/034",
+    "title": "Tamil Wikisource: நற்றிணை 1/034",
+    "evidence": "கடவுள் ஆயினும் ஆக; 10 மடவை மன்ற வாழிய முருகே"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "kadambu": "கடம்பு",
+   "Velan": "வேலன்",
+   "Piramasari": "பிரமசாரி"
+  },
+  "careful": [
+   "It is affectionate teasing inside a love poem, not an insult to Murugan; say so in the script.",
+   "The poet is known only by the name பிரமசாரி.",
+   "Do not say the girl was actually possessed."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "tolkappiyam-seyon-maivarai",
+  "kind": "old_line",
+  "line": "சேயோன் மேய மை வரை உலகமும்",
+  "work_ta": "தொல்காப்பியம்",
+  "work_en": "Tolkappiyam",
+  "author_ta": "தொல்காப்பியர்",
+  "ref": "Porulatikaram, Akattinaiyiyal, sutra 5",
+  "meaning": "And the world of dark, cloud-topped mountains, where Seyon dwells.",
+  "meaning_ta": "சேயோன் விரும்பி வாழும், மேகம் சூழ்ந்த மலை உலகமும்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Tolkappiyam is an ancient Tamil work on grammar and poetry. This line comes from its section on love poetry, the Akattinaiyiyal.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The sutra divides the land into four: forest, hills, watered fields and seashore, and names one god for each.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Mayon has the forest, Seyon the hills, Vendan the fields and Varunan the great sands.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The hill country is called Kurinji. Seyon, 'the red one', is understood as Murugan.",
+    "type": "text",
+    "sources": [
+     2,
+     3
+    ]
+   }
+  ],
+  "hook": "Why does Murugan so often live on top of a hill?",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0100.html",
+    "title": "Project Madurai: Tolkappiyam",
+    "evidence": "சேயோன் மேய மை வரை உலகமும்"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AF%8A%E0%AE%B2%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D/%E0%AE%AA%E0%AF%8A%E0%AE%B0%E0%AF%81%E0%AE%B3%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AE%BE%E0%AE%B0%E0%AE%AE%E0%AF%8D/%E0%AE%85%E0%AE%95%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A3%E0%AF%88%E0%AE%AF%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D",
+    "title": "Tamil Wikisource: தொல்காப்பியம்/பொருளதிகாரம்/அகத்திணையியல்",
+    "evidence": "சேயோன் மேய மை வரை உலகமும்"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0493.html",
+    "title": "Project Madurai: Tirumurugatruppadai with Nachinarkiniyar commentary (U. V. Saminatha Iyer ed.)",
+    "evidence": "சேயோன் மேய மைவரை யுலகமும்"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Tolkappiyar": "தொல்காப்பியர்",
+   "Seyon": "சேயோன்",
+   "Kurinji": "குறிஞ்சி"
+  },
+  "careful": [
+   "The sutra says Seyon; the name Murugan does not appear in it. The commentators identify them.",
+   "Do not state a fixed date for Tolkappiyam; scholars disagree widely.",
+   "The line is part of a longer sentence listing four lands."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "puram-56-murugu-oththiye",
+  "kind": "old_line",
+  "line": "முருகு ஒத்தீயே முன்னியது முடித்தலின்",
+  "work_ta": "புறநானூறு",
+  "work_en": "Purananuru",
+  "author_ta": "மதுரைக் கணக்காயனார் மகனார் நக்கீரனார்",
+  "ref": "poem 56, line 14",
+  "meaning": "You are like Murugan, because you finish what you set your mind to.",
+  "meaning_ta": "நினைத்ததை முடிப்பதால் நீ முருகனைப் போன்றவன்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Nakkirar sang this to a Pandiyan king, Nanmaran, who is remembered by the place where he died, Ilavanthikaippalli.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The poem compares the king to four: Death in anger, Balarama in strength, Vishnu in fame, and Murugan in finishing what he begins.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "முன்னியது means 'what one has thought of or intended'. முருகு is an old form of the name Murugan.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Earlier the poem pictures Murugan with a peacock on his flag and unfailing victory.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "hook": "There is a half-finished job in every house, waiting for someone to complete it.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://sangamtranslationsbyvaidehi.com/ettuthokai-purananuru-1-200/",
+    "title": "Sangam Translations by Vaidehi: Purananuru 1-200",
+    "evidence": "முருகு ஒத்தீயே முன்னியது முடித்தலின்"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0494_01.html",
+    "title": "Project Madurai: Purananuru with Avvai Duraisamy Pillai commentary",
+    "evidence": "முருகொத் தீயே முன்னியது முடித்தலின்"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Vishnu": "திருமால்",
+   "Nakkirar": "நக்கீரர்",
+   "Balarama": "பலராமன்",
+   "Nanmaran": "நன்மாறன்",
+   "Pandiyan": "பாண்டியன்"
+  },
+  "careful": [
+   "The praise is addressed to a king, not to the listener or to a god.",
+   "Whether this Nakkirar is also the poet of Tirumurugatruppadai is the traditional view and is debated."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kandapuranam-oru-thiru-murugan",
+  "kind": "old_line",
+  "line": "ஒரு திருமுருகன் வந்தாங்குதித்தனன் உலகமுய்ய",
+  "work_ta": "கந்தபுராணம்",
+  "work_en": "Kandapuranam",
+  "author_ta": "கச்சியப்ப சிவாச்சாரியார்",
+  "ref": "Urpatti Kandam, Tiruvavatarap Padalam, verse 92, last line",
+  "meaning": "There the one holy Murugan came and rose into being, so that the world might be saved.",
+  "meaning_ta": "உலகம் உய்ய, ஒப்பற்ற திருமுருகன் அங்கே வந்து தோன்றினான்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "This is the birth verse of Murugan in the Tamil Kandapuranam. The place is the Saravana lake.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The verse first says that the one who is with form and without form, many and one, took a body of light, with six faces full of mercy and twelve arms.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "In the next verse drums sound in the sky, and Brahma, Vishnu and the sages scatter flowers.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Kachiyappa Sivachariyar, a priest at Kanchipuram, composed the work; tradition says Murugan himself gave its first line.",
+    "type": "legend",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "hook": "A whole family waits outside a door for one small cry.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.kaumaram.com/k_puranam/kp_1_011.html",
+    "title": "Kaumaram: kp_1_011",
+    "evidence": "ஒருதிரு முருகன் வந்தாங் குதித்தனன் உலக முய்ய"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0241.html",
+    "title": "Project Madurai: Kandapuranam part 2",
+    "evidence": "ஒருதிரு முருகன் வந்தாங் குதித்தனன் உலக முய்ய"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%B0%E0%AF%8D",
+    "title": "Tamil Wikipedia: கச்சியப்பர்",
+    "evidence": "கந்த புராணத்தின் முதல் வரியைக்"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Vishnu": "திருமால்",
+   "Brahma": "பிரமன்",
+   "Kachiyappa Sivachariyar": "கச்சியப்ப சிவாச்சாரியார்",
+   "Kanchipuram": "காஞ்சிபுரம்",
+   "Saravana lake": "சரவணப் பொய்கை"
+  },
+  "careful": [
+   "Print joins the words by metre; the quoted line keeps the same letters with word spacing.",
+   "Word by word it is ஒரு திரு முருகன் வந்து ஆங்கு உதித்தனன் உலகம் உய்ய.",
+   "Do not give a date for Kachiyappa Sivachariyar; the proposed dates differ by centuries.",
+   "Do not call it a human birth; the verse says he rose into being (உதித்தனன்)."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kandapuranam-paalan-enrirunthen",
+  "kind": "old_line",
+  "line": "கோலமா மஞ்ஞை தன்னிற் குலவிய குமரன் தன்னைப் பாலன் என்று இருந்தேன்",
+  "work_ta": "கந்தபுராணம்",
+  "work_en": "Kandapuranam",
+  "author_ta": "கச்சியப்ப சிவாச்சாரியார்",
+  "ref": "Yuddha Kandam, Surapadman Vadhai Padalam, verse 433, opening",
+  "meaning": "Kumaran, who shone upon that beautiful great peacock: I had taken him for a mere child.",
+  "meaning_ta": "அழகிய மயில் மேல் விளங்கிய குமரனை நான் வெறும் பாலன் என்று நினைத்திருந்தேன்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The speaker is the enemy, Surapadman, in the middle of the war, after Murugan has shown him his vast form.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "He goes on: is he not the root cause of Vishnu, Brahma, the other gods and everyone?",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "In the next verse he admits that the envoy who came earlier had told him the truth, and that he did not accept it.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "மஞ்ஞை is an old word for peacock, and பாலன் means a small boy.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "A grown man laughs at the small new boy, and finds out later who he really is.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.kaumaram.com/k_puranam/kp_4_013.html",
+    "title": "Kaumaram: kp_4_013",
+    "evidence": "கோலமா மஞ்ஞை தன்னிற் குலவிய குமரன் தன்னைப் பாலனென் றிருந்தேன்"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0293_03.html",
+    "title": "Project Madurai: Kandapuranam Yuddha Kandam",
+    "evidence": "கோலமா மஞ்ஞை தன்னிற் குலவிய குமரன் தன்னைப் பாலனென் றிருந்தேன்"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Vishnu": "திருமால்",
+   "Brahma": "பிரமன்",
+   "Surapadman": "சூரபன்மன்",
+   "Kachiyappa Sivachariyar": "கச்சியப்ப சிவாச்சாரியார்"
+  },
+  "careful": [
+   "Print joins the words by metre; the quoted line keeps the same letters with word spacing.",
+   "The verse continues, அந்நாட் பரிசிவை யுணர்ந்தி லேன்யான், 'in those days I did not understand his nature'.",
+   "This is a moment of insight in the story. The war is not yet over at this point."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kandapuranam-theeyavai-purinthaarenum",
+  "kind": "old_line",
+  "line": "தீயவை புரிந்தாரேனுங் குமரவேள் திருமுன் உற்றால் தூயவராகி மேலைத் தொல்கதி யடைவர்",
+  "work_ta": "கந்தபுராணம்",
+  "work_en": "Kandapuranam",
+  "author_ta": "கச்சியப்ப சிவாச்சாரியார்",
+  "ref": "Yuddha Kandam, Surapadman Vadhai Padalam, verse 496, opening",
+  "meaning": "Even those who have done evil, if they come before Kumaravel, become pure and reach the ancient, higher state.",
+  "meaning_ta": "தீமை செய்தவர்களும் குமரவேளின் திருமுன் வந்தால் தூயவராகி மேலான நிலையை அடைவார்கள்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The poet says this at the end of the war, about Surapadman.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "His proof is the enemy himself: did not the son of Maya, who fought that very day, receive boundless grace and be saved?",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "In the following verses the cock that came from Surapadman is told to become Murugan's banner, and it rises to the flag.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "திருமுன் means 'the holy presence', being in front of him.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "Someone who has done wrong stands outside the temple, not sure he may go in.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.kaumaram.com/k_puranam/kp_4_013.html",
+    "title": "Kaumaram: kp_4_013",
+    "evidence": "தீயவை புரிந்தா ரேனுங் குமரவேள் திருமுன் உற்றால் தூயவ ராகி மேலைத் தொல்கதி யடைவர்"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0293_03.html",
+    "title": "Project Madurai: Kandapuranam Yuddha Kandam",
+    "evidence": "தீயவை புரிந்தா ரேனுங் குமரவேள் திருமுன் உற்றால்"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Surapadman": "சூரபன்மன்",
+   "Kachiyappa Sivachariyar": "கச்சியப்ப சிவாச்சாரியார்"
+  },
+  "careful": [
+   "Print joins the words by metre; the quoted line keeps the same letters with word spacing.",
+   "Project Madurai has a typing slip in the second line (யடையவர்); யடைவர் is the reading on Kaumaram and the one the metre needs.",
+   "Do not use it to say that wrongdoing has no consequences."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kalivenba-valli-manandhone",
+  "kind": "old_line",
+  "line": "தெள்ளித் தினைமாவும் தேனும் பரிந்து அளித்த வள்ளிக் கொடியை மணந்தோனே",
+  "work_ta": "கந்தர் கலிவெண்பா",
+  "work_en": "Kandar Kalivenba",
+  "author_ta": "குமரகுருபரர்",
+  "ref": "couplet 54 (Kaumaram numbering)",
+  "meaning": "You who married Valli, slender as a vine, who lovingly gave you honey and well-sifted millet flour!",
+  "meaning_ta": "தேனும் தினைமாவும் அன்போடு கொடுத்த வள்ளியை மணந்தவனே!",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The poem tells Valli's story in a few lines: she grew up among the hill people and guarded the millet field.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Her gift was the plain food of the hills: honey and flour made of millet.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The poem is addressed to Murugan of Tiruchendur and was composed by Kumaraguruparar, who lived in the seventeenth century.",
+    "type": "history",
+    "sources": [
+     1,
+     4
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Tradition says he could not speak until he was five; his parents took him to Tiruchendur, his speech came, and he sang this poem.",
+    "type": "legend",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "hook": "What do you offer someone you love, when all you have is what grows in your own field?",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.kaumaram.com/texts/k_kalivenpa_u.html",
+    "title": "Kaumaram: k_kalivenpa_u",
+    "evidence": "தெள்ளித் தினைமாவும் தேனும் பரிந்தளித்த வள்ளிக் கொடியை மணந்தோனே"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0144.html",
+    "title": "Project Madurai: Kandar Kalivenba",
+    "evidence": "தினைமாவும் தேனும் பரிந்தளித்த"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AF%86%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AE%B2%E0%AE%BF%E0%AE%B5%E0%AF%86%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE",
+    "title": "Tamil Wikisource: திருச்செந்தூர் கந்தர் கலிவெண்பா",
+    "evidence": "தினைமாவும் தேனும் பரிந்தளித்த"
+   },
+   {
+    "n": 4,
+    "url": "https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AE%B0%E0%AE%95%E0%AF%81%E0%AE%B0%E0%AF%81%E0%AE%AA%E0%AE%B0%E0%AE%B0%E0%AF%8D",
+    "title": "Tamil Wikipedia: குமரகுருபரர்",
+    "evidence": "கந்தர் கலி வெண்பா என்னும் பாடலைத்"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Valli": "வள்ளி",
+   "Tiruchendur": "திருச்செந்தூர்",
+   "Kumaraguruparar": "குமரகுருபரர்"
+  },
+  "careful": [
+   "The story of the mute child is a tradition; say 'it is told'.",
+   "Couplet numbering differs between editions."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kavasam-poruppathu-un-kadan",
+  "kind": "old_line",
+  "line": "பெற்றவன் நீ குரு பொறுப்பது உன் கடன்",
+  "work_ta": "கந்த சஷ்டி கவசம்",
+  "work_en": "Kanda Sashti Kavasam",
+  "author_ta": "தேவராய சுவாமிகள்",
+  "ref": "about line 195",
+  "meaning": "You are my father and my teacher; to bear with me is your duty.",
+  "meaning_ta": "என்னைப் பெற்றவனும் குருவும் நீயே; என் பிழைகளைப் பொறுப்பது உன் கடமை.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Just before this the singer says: however many my faults, however many my mistakes.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Right after it he calls Valli his mother, and asks to be loved as a child.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "பொறுப்பது here means to forgive or put up with. கடன் means duty.",
+    "type": "text",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Near the end the poem names its author as பாலன் தேவராயன், that is Devaraya Swamigal.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "hook": "A child has broken something and stands behind the door, waiting to be called.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%95%E0%AE%A8%E0%AF%8D%E0%AE%A4_%E0%AE%9A%E0%AE%B7%E0%AF%8D%E0%AE%9F%E0%AE%BF_%E0%AE%95%E0%AE%B5%E0%AE%9A%E0%AE%AE%E0%AF%8D",
+    "title": "Tamil Wikisource: கந்த சஷ்டி கவசம்",
+    "evidence": "பெற்றவன் நீகுரு பொறுப்பது உன்கடன்"
+   },
+   {
+    "n": 2,
+    "url": "https://www.kaumaram.com/texts/kskavasam_u.html",
+    "title": "Kaumaram: kskavasam_u",
+    "evidence": "பெற்றவன் நீ குரு பொறுப்பது உன் கடன்"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0034_02.html",
+    "title": "Project Madurai: Kanda Sashti Kavasam",
+    "evidence": "பெற்றவன் நீகுரு பொறுப்ப துன்கடன்"
+   },
+   {
+    "n": 4,
+    "url": "https://www.kaumaram.com/texts/ksk_em1.html",
+    "title": "Kaumaram: ksk_em1",
+    "evidence": "And it is your duty to pardon"
+   }
+  ],
+  "names_ta": {
+   "Devaraya": "தேவராயன்",
+   "Valli": "வள்ளி",
+   "Devaraya Swamigal": "தேவராய சுவாமிகள்"
+  },
+  "careful": [
+   "The line before it varies: எத்தனை செயினும் in some prints, எத்தனை செய்தால் in others. Quote only this line.",
+   "Do not state the author's century as certain: Tamil Wikipedia gives his birth as 1857, while a Wikisource header says seventeenth century.",
+   "Use the text only; recordings and tunes of the Kavasam are under copyright."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "bharathi-varuvaai-mayil-meedhinile",
+  "kind": "old_line",
+  "line": "வருவாய் மயில் மீதினிலே வடிவேலுடனே வருவாய்!",
+  "work_ta": "பாரதியாரின் தெய்வப் பாடல்கள் - முருகா! முருகா!",
+  "work_en": "Bharathi's devotional songs: 'Muruga! Muruga!'",
+  "author_ta": "சுப்பிரமணிய பாரதியார்",
+  "ref": "song 'முருகா! முருகா!', stanza 1",
+  "meaning": "Come, riding on the peacock; come with your shining Vel!",
+  "meaning_ta": "மயில் மேல் வா; அழகிய வேலுடன் வா!",
+  "facts": [
+   {
+    "n": 1,
+    "text": "In the same stanza Bharathi asks for well-being, worth, fame, penance, skill, wealth and dignity.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "In a later stanza he calls Murugan's Vel the one that clears the sea of worry for those who keep on worrying.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The song also pictures Murugan growing up in the temple of knowledge, on the lap of a mother who is grace.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Bharathi lived from 1882 to 1921.",
+    "type": "reported",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "hook": "A worried mind finds only one word to say, and says it like a call: come.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0012_02.html",
+    "title": "Project Madurai: Bharathi devotional songs",
+    "evidence": "வருவாய் மயில் மீதினிலே வடிவே லுடனே வருவாய்"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%AA%E0%AE%BE%E0%AE%B0%E0%AE%A4%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%A4%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%B5%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%B2%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D/2._%E0%AE%AE%E0%AF%81%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AE%BE%21_%E0%AE%AE%E0%AF%81%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AE%BE%21",
+    "title": "Tamil Wikisource: பாரதியாரின் தெய்வப்பாடல்கள்/2. முருகா! முருகா!",
+    "evidence": "வருவாய் மயில்மீ தினிலே"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%AE%E0%AE%A3%E0%AE%BF%E0%AE%AF%20%E0%AE%AA%E0%AE%BE%E0%AE%B0%E0%AE%A4%E0%AE%BF",
+    "title": "Tamil Wikipedia: சுப்பிரமணிய பாரதி",
+    "evidence": "திசம்பர்"
+   }
+  ],
+  "names_ta": {
+   "Murugan": "முருகன்",
+   "Bharathi": "பாரதியார்"
+  },
+  "careful": [
+   "Printed by metre as வருவாய் மயில்மீ தினிலே / வடிவே லுடனே வருவாய்.",
+   "Bharathi's works are in the public domain; film or album tunes for the song are not."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "konrai-01-annaiyum-pithaavum",
+  "kind": "old_line",
+  "line": "அன்னையும் பிதாவும் முன்னறி தெய்வம்",
+  "work_ta": "கொன்றை வேந்தன்",
+  "work_en": "Konrai Vendhan",
+  "author_ta": "ஔவையார்",
+  "ref": "saying 1",
+  "meaning": "Mother and father are the first gods we come to know.",
+  "meaning_ta": "தாயும் தந்தையும் நாம் முதலில் அறியும் தெய்வங்கள்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "Konrai Vendhan is a set of one-line sayings arranged in alphabetical order of their first letters, so children could memorise them.",
+    "type": "text",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 2,
+    "text": "This is the very first saying. The second one, about going to the temple to worship, comes after it.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "முன்னறி தெய்வம் means the gods who are known or seen first.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "There were several poets named Avvaiyar in different ages. This work belongs to the Avvaiyar of the ethical books.",
+    "type": "reported",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "hook": "Before a child learns any prayer, whose face does it already know?",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0002.html",
+    "title": "Project Madurai: Avvaiyar texts",
+    "evidence": "அன்னையும் பிதாவும் முன்னறி தெய்வம்"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0743.html",
+    "title": "Project Madurai: Avvaiyar songs with Arumuga Navalar commentary",
+    "evidence": "அன்னையும் பிதாவும் முன்னறி தெய்வம்"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A8%E0%AF%80%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B3%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D/%E0%AE%95%E0%AF%8A%E0%AE%A9%E0%AF%8D%E0%AE%B1%E0%AF%88_%E0%AE%B5%E0%AF%87%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%A9%E0%AF%8D",
+    "title": "Tamil Wikisource: நீதிக் களஞ்சியம்/கொன்றை வேந்தன்",
+    "evidence": "அன்னையும் பிதாவும் முன் அறி தெய்வம்"
+   },
+   {
+    "n": 4,
+    "url": "https://ta.wikipedia.org/wiki/%E0%AE%94%E0%AE%B5%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D",
+    "title": "Tamil Wikipedia: ஔவையார்",
+    "evidence": "ஔவையார் என்னும் பெயர் கொண்ட புலவர்கள் பலர் இருந்தனர்"
+   }
+  ],
+  "names_ta": {
+   "Avvaiyar": "ஔவையார்"
+  },
+  "careful": [
+   "Several poets were called Avvaiyar in different ages. This is the later Avvaiyar of the ethical works, not the Sangam poet who was a friend of Athiyaman; never mix the two."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "konrai-73-meegaaman",
+  "kind": "old_line",
+  "line": "மீகாமன் இல்லா மரக்கலம் ஓடாது",
+  "work_ta": "கொன்றை வேந்தன்",
+  "work_en": "Konrai Vendhan",
+  "author_ta": "ஔவையார்",
+  "ref": "saying 73",
+  "meaning": "A ship without a captain will not sail.",
+  "meaning_ta": "மாலுமி இல்லாத கப்பல் ஓடாது.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "மீகாமன் is an old word for the captain or helmsman, and மரக்கலம் is a wooden ship.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Arumuga Navalar's commentary explains the picture: a family without a head and a country without a ruler do not run well.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Konrai Vendhan is a set of one-line sayings arranged in alphabetical order of their first letters, so children could memorise them.",
+    "type": "text",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "n": 4,
+    "text": "There were several poets named Avvaiyar in different ages. This work belongs to the Avvaiyar of the ethical books.",
+    "type": "reported",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "hook": "Everyone in the group is talking, and nobody is deciding.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0002.html",
+    "title": "Project Madurai: Avvaiyar texts",
+    "evidence": "மீகாமன் இல்லா மரக்கலம் ஓடாது"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0743.html",
+    "title": "Project Madurai: Avvaiyar songs with Arumuga Navalar commentary",
+    "evidence": "மீகாமனில்லா மரக்கல மோடாது"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A8%E0%AF%80%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B3%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D/%E0%AE%95%E0%AF%8A%E0%AE%A9%E0%AF%8D%E0%AE%B1%E0%AF%88_%E0%AE%B5%E0%AF%87%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%A9%E0%AF%8D",
+    "title": "Tamil Wikisource: நீதிக் களஞ்சியம்/கொன்றை வேந்தன்",
+    "evidence": "மீகாமன் இல்லா மரக்கலம் ஓடாது"
+   },
+   {
+    "n": 4,
+    "url": "https://ta.wikipedia.org/wiki/%E0%AE%94%E0%AE%B5%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D",
+    "title": "Tamil Wikipedia: ஔவையார்",
+    "evidence": "ஔவையார் என்னும் பெயர் கொண்ட புலவர்கள் பலர் இருந்தனர்"
+   }
+  ],
+  "names_ta": {
+   "Avvaiyar": "ஔவையார்",
+   "Arumuga Navalar": "ஆறுமுக நாவலர்"
+  },
+  "careful": [
+   "Several poets were called Avvaiyar in different ages. This is the later Avvaiyar of the ethical works, not the Sangam poet who was a friend of Athiyaman; never mix the two.",
+   "Do not say that the head of a family must be a man; the line does not say so."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "konrai-74-murpagal",
+  "kind": "old_line",
+  "line": "முற்பகல் செய்யின் பிற்பகல் விளையும்",
+  "work_ta": "கொன்றை வேந்தன்",
+  "work_en": "Konrai Vendhan",
+  "author_ta": "ஔவையார்",
+  "ref": "saying 74",
+  "meaning": "What you do in the forenoon bears its fruit in the afternoon.",
+  "meaning_ta": "காலையில் செய்தது மாலையில் விளையும்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "முற்பகல் is the first half of the day and பிற்பகல் is the second half.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Arumuga Navalar explains it first of harm: harm done to another comes back to the doer the same day.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "He adds that the day is a way of saying 'quickly', and that the saying covers both good and bad deeds.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "There were several poets named Avvaiyar in different ages. This work belongs to the Avvaiyar of the ethical books.",
+    "type": "reported",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "hook": "Someone snaps at a stranger in the morning and meets the same person across a desk that evening.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0002.html",
+    "title": "Project Madurai: Avvaiyar texts",
+    "evidence": "முற்பகல் செய்யின் பிற்பகல் விளையும்"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0743.html",
+    "title": "Project Madurai: Avvaiyar songs with Arumuga Navalar commentary",
+    "evidence": "முற்பகல் செய்யின் பிற்பகல் விளையும்"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A8%E0%AF%80%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B3%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D/%E0%AE%95%E0%AF%8A%E0%AE%A9%E0%AF%8D%E0%AE%B1%E0%AF%88_%E0%AE%B5%E0%AF%87%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%A9%E0%AF%8D",
+    "title": "Tamil Wikisource: நீதிக் களஞ்சியம்/கொன்றை வேந்தன்",
+    "evidence": "முற்பகல் செய்யின், பிற்பகல் விளையும்"
+   },
+   {
+    "n": 4,
+    "url": "https://ta.wikipedia.org/wiki/%E0%AE%94%E0%AE%B5%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D",
+    "title": "Tamil Wikipedia: ஔவையார்",
+    "evidence": "ஔவையார் என்னும் பெயர் கொண்ட புலவர்கள் பலர் இருந்தனர்"
+   }
+  ],
+  "names_ta": {
+   "Tirukkural": "திருக்குறள்",
+   "Avvaiyar": "ஔவையார்",
+   "Arumuga Navalar": "ஆறுமுக நாவலர்"
+  },
+  "careful": [
+   "Several poets were called Avvaiyar in different ages. This is the later Avvaiyar of the ethical works, not the Sangam poet who was a friend of Athiyaman; never mix the two.",
+   "Tirukkural 319 says nearly the same with the same two words, முற்பகல் and பிற்பகல்; do not call this line a Kural."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "moodhurai-01-thengu",
+  "kind": "old_line",
+  "line": "நின்று தளரா வளர்தெங்கு தாள் உண்ட நீரைத் தலையாலே தான் தருதலால்",
+  "work_ta": "மூதுரை",
+  "work_en": "Moodhurai",
+  "author_ta": "ஔவையார்",
+  "ref": "verse 1, second half",
+  "meaning": "Because the coconut palm, growing tall without tiring, gives back from its head the water it drank at its foot.",
+  "meaning_ta": "தென்னை மரம் அடியில் குடித்த நீரைத் தன் தலையால் இளநீராகத் திருப்பித் தருகிறது.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "This is the reason given for the first half: when you help a good person, do not wonder when the help will come back.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "தெங்கு is the coconut palm and தாள் is its foot. The plain water poured at the root returns as sweet tender-coconut water.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The commentary limits it to a person of good character. Verse 2 says that help given to a heartless person is like writing on water.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "There were several poets named Avvaiyar in different ages. This work belongs to the Avvaiyar of the ethical books.",
+    "type": "reported",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "hook": "You helped someone years ago and quietly wonder whether they even remember.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0002.html",
+    "title": "Project Madurai: Avvaiyar texts",
+    "evidence": "தளரா வளர்தெங்கு தாளுண்ட நீரைத் தலையாலே"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0743.html",
+    "title": "Project Madurai: Avvaiyar songs with Arumuga Navalar commentary",
+    "evidence": "தளரா வளர்தெங்கு தாளுண்ட நீரைத் தலையாலே"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%AE%E0%AF%82%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AF%88",
+    "title": "Tamil Wikisource: மூதுரை",
+    "evidence": "தளரா வளர்தெங்கு தாளுண்ட நீரைத் தலையாலே"
+   },
+   {
+    "n": 4,
+    "url": "https://ta.wikipedia.org/wiki/%E0%AE%94%E0%AE%B5%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D",
+    "title": "Tamil Wikipedia: ஔவையார்",
+    "evidence": "ஔவையார் என்னும் பெயர் கொண்ட புலவர்கள் பலர் இருந்தனர்"
+   }
+  ],
+  "names_ta": {
+   "Avvaiyar": "ஔவையார்"
+  },
+  "careful": [
+   "Print joins the words as தாளுண்ட நீரைத் தலையாலே தான்தருத லால்.",
+   "The work is also called வாக்குண்டாம். Some prints number the verses one higher because they count the invocation.",
+   "Several poets were called Avvaiyar in different ages. This is the later Avvaiyar of the ethical works, not the Sangam poet who was a friend of Athiyaman; never mix the two."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "moodhurai-10-nallaar-oruvar",
+  "kind": "old_line",
+  "line": "நல்லார் ஒருவர் உளரேல் அவர்பொருட்டு எல்லார்க்கும் பெய்யும் மழை",
+  "work_ta": "மூதுரை",
+  "work_en": "Moodhurai",
+  "author_ta": "ஔவையார்",
+  "ref": "verse 10, second half",
+  "meaning": "If there is even one good person, for their sake the rain falls for everyone.",
+  "meaning_ta": "நல்லவர் ஒருவர் இருந்தால், அவருக்காக எல்லோருக்கும் மழை பெய்யும்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The first half gives the picture: water drawn for the paddy runs along the channel and feeds the grass there too.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "So the good person is the paddy, and all the rest of us are the grass that gets water because of it.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "உளரேல் means 'if there is'. பொருட்டு means 'for the sake of'.",
+    "type": "text",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 4,
+    "text": "There were several poets named Avvaiyar in different ages. This work belongs to the Avvaiyar of the ethical books.",
+    "type": "reported",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "hook": "One neighbour cleans the common tap every day and never mentions it.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0002.html",
+    "title": "Project Madurai: Avvaiyar texts",
+    "evidence": "நல்லார் ஒருவர் உளரேல் அவர்பொருட்டு எல்லார்க்கும் பெய்யும் மழை"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0743.html",
+    "title": "Project Madurai: Avvaiyar songs with Arumuga Navalar commentary",
+    "evidence": "ரொருவ ருளரே யவர்பொருட் டெல்லார்க்கும் பெய்யு மழை"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%AE%E0%AF%82%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AF%88",
+    "title": "Tamil Wikisource: மூதுரை",
+    "evidence": "நல்லார் ஒருவர் உளரேல் அவர்பொருட்டு எல்லார்க்கும் பெய்யும் மழை"
+   },
+   {
+    "n": 4,
+    "url": "https://ta.wikipedia.org/wiki/%E0%AE%94%E0%AE%B5%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D",
+    "title": "Tamil Wikipedia: ஔவையார்",
+    "evidence": "ஔவையார் என்னும் பெயர் கொண்ட புலவர்கள் பலர் இருந்தனர்"
+   }
+  ],
+  "names_ta": {
+   "Avvaiyar": "ஔவையார்"
+  },
+  "careful": [
+   "It is a poetic image; do not claim that rain literally depends on virtue.",
+   "Some prints number the verse 11.",
+   "Several poets were called Avvaiyar in different ages. This is the later Avvaiyar of the ethical works, not the Sangam poet who was a friend of Athiyaman; never mix the two."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "moodhurai-17-kottiyum-aambalum",
+  "kind": "old_line",
+  "line": "கொட்டியும் ஆம்பலும் நெய்தலும் போலவே ஒட்டி உறுவார் உறவு",
+  "work_ta": "மூதுரை",
+  "work_en": "Moodhurai",
+  "author_ta": "ஔவையார்",
+  "ref": "verse 17, second half",
+  "meaning": "Those who stay and hold on, like the kotti, the ambal and the neythal in the pond, are the true relations.",
+  "meaning_ta": "குளத்தில் ஒட்டி நிற்கும் கொட்டி, ஆம்பல், நெய்தல் போலக் கூடவே இருப்பவர்தான் உறவு.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The first half shows the opposite: when the pond dries up, the water birds fly away. People who leave in hard times like that are no relations.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Kotti, ambal and neythal are water plants. They cannot fly off; they stay in the same pond and suffer with it.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "உற்றுழி in the first half means 'when trouble has come'.",
+    "type": "text",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 4,
+    "text": "There were several poets named Avvaiyar in different ages. This work belongs to the Avvaiyar of the ethical books.",
+    "type": "reported",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "hook": "The money is gone, and the phone that used to ring all day is silent, except for one caller.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0002.html",
+    "title": "Project Madurai: Avvaiyar texts",
+    "evidence": "கொட்டியும் ஆம்பலும் நெய்தலும் போலவே ஒட்டி உறுவார் உறவு"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0743.html",
+    "title": "Project Madurai: Avvaiyar songs with Arumuga Navalar commentary",
+    "evidence": "கொட்டியு மாம்பலு நெய்தலும் போலவே யொட்டி யுறுவா ருறவு"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%AE%E0%AF%82%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AF%88",
+    "title": "Tamil Wikisource: மூதுரை",
+    "evidence": "கொட்டியும் ஆம்பலும் நெய்தலும் போலவே ஒட்டி உறுவார் உறவு"
+   },
+   {
+    "n": 4,
+    "url": "https://ta.wikipedia.org/wiki/%E0%AE%94%E0%AE%B5%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D",
+    "title": "Tamil Wikipedia: ஔவையார்",
+    "evidence": "ஔவையார் என்னும் பெயர் கொண்ட புலவர்கள் பலர் இருந்தனர்"
+   }
+  ],
+  "names_ta": {
+   "Avvaiyar": "ஔவையார்"
+  },
+  "careful": [
+   "Some prints number the verse 18.",
+   "Several poets were called Avvaiyar in different ages. This is the later Avvaiyar of the ethical works, not the Sangam poet who was a friend of Athiyaman; never mix the two."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "nalvazhi-11-vayire",
+  "kind": "old_line",
+  "line": "ஒருநாள் உணவை ஒழியென்றால் ஒழியாய் இருநாளுக்கு ஏலென்றால் ஏலாய்",
+  "work_ta": "நல்வழி",
+  "work_en": "Nalvazhi",
+  "author_ta": "ஔவையார்",
+  "ref": "verse 11, first half",
+  "meaning": "If I say 'skip food for one day', you will not; if I say 'take enough for two days', you will not.",
+  "meaning_ta": "ஒரு நாள் சாப்பாட்டை விடு என்றால் விடமாட்டாய்; இரண்டு நாளுக்குச் சேர்த்து வாங்கிக்கொள் என்றால் வாங்கமாட்டாய்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "She is talking to her own stomach. The verse ends by calling it 'my stomach, full of troubles' and saying it is hard to live with.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "She also complains that it never once understands her pain.",
+    "type": "text",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "n": 3,
+    "text": "ஏல் means 'accept' or 'take in'.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "There were several poets named Avvaiyar in different ages. This work belongs to the Avvaiyar of the ethical books.",
+    "type": "reported",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "hook": "It is only two hours since lunch, and someone inside you is already asking.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0002.html",
+    "title": "Project Madurai: Avvaiyar texts",
+    "evidence": "ஒருநாள் உணவை ஒழியென்றால் ஒழியாய் இருநாளுக்கு ஏலென்றால் ஏலாய்"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0743.html",
+    "title": "Project Madurai: Avvaiyar songs with Arumuga Navalar commentary",
+    "evidence": "ஒருநா ளுணவையொழி யென்றா லொழியாய் இருநாளுக் கேலென்றா லேலாய்"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A8%E0%AF%80%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B3%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D/%E0%AE%A8%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%B4%E0%AE%BF",
+    "title": "Tamil Wikisource: நீதிக் களஞ்சியம்/நல்வழி",
+    "evidence": "ஒரு நாள் உணவை ஒழி' என்றால், ஒழியாய்"
+   },
+   {
+    "n": 4,
+    "url": "https://ta.wikipedia.org/wiki/%E0%AE%94%E0%AE%B5%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D",
+    "title": "Tamil Wikipedia: ஔவையார்",
+    "evidence": "ஔவையார் என்னும் பெயர் கொண்ட புலவர்கள் பலர் இருந்தனர்"
+   }
+  ],
+  "names_ta": {
+   "Avvaiyar": "ஔவையார்"
+  },
+  "careful": [
+   "Keep it light, but remember it is also about hunger and poverty. Never use it as diet or fasting advice.",
+   "Several poets were called Avvaiyar in different ages. This is the later Avvaiyar of the ethical works, not the Sangam poet who was a friend of Athiyaman; never mix the two."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "nalvazhi-29-vauvaal",
+  "kind": "old_line",
+  "line": "மரம்பழுத்தால் வௌவாலை வாவென்று கூவி இரந்து அழைப்பார் யாவரும் அங்கு இல்லை",
+  "work_ta": "நல்வழி",
+  "work_en": "Nalvazhi",
+  "author_ta": "ஔவையார்",
+  "ref": "verse 29, first half",
+  "meaning": "When a tree is full of ripe fruit, nobody has to stand there and beg the bats to come.",
+  "meaning_ta": "மரம் பழுத்தால், வௌவாலை வா வா என்று யாரும் கெஞ்சி அழைப்பதில்லை.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The second half gives the point: if you give without hiding, as a cow gives milk to her calf, the world itself becomes your family.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "வௌவால் is the bat that comes for fruit at night.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Arumuga Navalar sums it up: everyone comes to a generous person as a relation, without being called.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "There were several poets named Avvaiyar in different ages. This work belongs to the Avvaiyar of the ethical books.",
+    "type": "reported",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "hook": "Two shops on one street: one shouts all day, the other never needs to.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0002.html",
+    "title": "Project Madurai: Avvaiyar texts",
+    "evidence": "மரம்பழுத்தால் வௌவாலை வாவென்று கூவி இரந்தழைப்பார் யாவருமங் கில்லை"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0743.html",
+    "title": "Project Madurai: Avvaiyar songs with Arumuga Navalar commentary",
+    "evidence": "மரம்பழுத்தால் வௌவாலை வாவென்று கூவி இரந்தழைப்பார் யாவருமங் கில்லை"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A8%E0%AF%80%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B3%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D/%E0%AE%A8%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%B4%E0%AE%BF",
+    "title": "Tamil Wikisource: நீதிக் களஞ்சியம்/நல்வழி",
+    "evidence": "மரம் பழுத்தால் வௌவாலை,'வா' என்று கூவி, இரந்து அழைப்பார்"
+   },
+   {
+    "n": 4,
+    "url": "https://ta.wikipedia.org/wiki/%E0%AE%94%E0%AE%B5%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D",
+    "title": "Tamil Wikipedia: ஔவையார்",
+    "evidence": "ஔவையார் என்னும் பெயர் கொண்ட புலவர்கள் பலர் இருந்தனர்"
+   }
+  ],
+  "names_ta": {
+   "Avvaiyar": "ஔவையார்",
+   "Arumuga Navalar": "ஆறுமுக நாவலர்"
+  },
+  "careful": [
+   "One edition reads யாரும் அங்கு இல்லை for யாவரும் அங்கு இல்லை; the meaning is the same.",
+   "The verse praises generosity; it is not a sneer at people who come for help.",
+   "Several poets were called Avvaiyar in different ages. This is the later Avvaiyar of the ethical works, not the Sangam poet who was a friend of Athiyaman; never mix the two."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "akam-59-parankundram",
+  "kind": "old_line",
+  "line": "சூர் மருங்கு அறுத்த சுடர் இலை நெடுவேல் சினம்மிகு முருகன் தண் பரங்குன்றத்து",
+  "work_ta": "அகநானூறு",
+  "work_en": "Akananuru",
+  "author_ta": "மதுரை மருதன் இளநாகனார்",
+  "ref": "poem 59, lines 10-11",
+  "meaning": "The cool Parankundram of fierce Murugan, whose long spear with its bright blade destroyed Sur and all his clan...",
+  "meaning_ta": "சூரனையும் அவன் கூட்டத்தையும் அழித்த ஒளிவீசும் நெடுவேலை உடைய முருகனின் குளிர்ந்த பரங்குன்றம்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "This is a love poem. The heroine's husband has gone to a far country to earn money, and her friend is consoling her.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The friend says he has forgotten even the day he praised her hair, dressed with red waterlilies from the sweet springs of Parankundram.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The poem adds that a poet named Andhuvan had already sung of this hill.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "இலை here means the leaf-shaped blade of the spear, and தண் means cool.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "A husband works far away, and at home every small thing brings back a day they had together.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://sangamtranslationsbyvaidehi.com/ettuthokai-akananuru-1-100/",
+    "title": "Sangam Translations by Vaidehi: Akananuru 1-100",
+    "evidence": "சூர் மருங்கு அறுத்த சுடர் இலை நெடுவேல், 10 சினம்மிகு முருகன் தண் பரங்குன்றத்து"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%85%E0%AE%95%E0%AE%A8%E0%AE%BE%E0%AE%A9%E0%AF%82%E0%AE%B1%E0%AF%81/51_%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D_60_%E0%AE%AE%E0%AF%81%E0%AE%9F%E0%AE%BF%E0%AE%AF",
+    "title": "Tamil Wikisource: அகநானூறு/51 முதல் 60 முடிய",
+    "evidence": "சூர்மருங்கு அறுத்த சுடர்இலை நெடுவேல், 10 சினம்மிகு முருகன் தண்பரங் குன்றத்து"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0229.html",
+    "title": "Project Madurai: Akananuru",
+    "evidence": "சூர்மருங்கு அறுத்த சுடர்இலை நெடுவேல், 10 சினம்மிகு முருகன் தண்பரங் குன்றத்து"
+   }
+  ],
+  "names_ta": {
+   "Sur": "சூர்",
+   "Andhuvan": "அந்துவன்",
+   "Murugan": "முருகன்",
+   "Tirupparankundram": "திருப்பரங்குன்றம்"
+  },
+  "careful": [
+   "The words set the place; the poem itself is about parting, not about the war.",
+   "The poem names Sur (சூர்); do not import later Kandapuranam details into it.",
+   "Parankundram is today's Tirupparankundram near Madurai."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kural-100-iniya-ulavaaga",
+  "kind": "old_line",
+  "line": "இனிய உளவாக இன்னாத கூறல் கனி இருப்பக் காய் கவர்ந்தற்று",
+  "work_ta": "திருக்குறள்",
+  "work_en": "Tirukkural",
+  "author_ta": "திருவள்ளுவர்",
+  "ref": "Kural 100",
+  "meaning": "To speak harsh words when sweet ones are there is like picking the unripe fruit when the ripe one is at hand.",
+  "meaning_ta": "இனிய சொல் இருக்கும்போது கடுஞ்சொல் பேசுவது, பழம் இருக்கக் காயைப் பறிப்பது போல.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "It is the last couplet of the chapter on sweet speech.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The commentator Parimelazhagar stresses that both the ripe and the raw fruit belong to the speaker. He is free to choose.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "கவர்ந்தற்று means 'is like taking'.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "hook": "Tired after work, you are about to answer your mother, and two replies come to your tongue.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0001.html",
+    "title": "Project Madurai: Tirukkural",
+    "evidence": "இனிய உளவாக இன்னாத கூறல் கனிஇருப்பக் காய்கவர்ந் தற்று"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%B3%E0%AF%8D_%E0%AE%AA%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%87%E0%AE%B2%E0%AE%B4%E0%AE%95%E0%AE%B0%E0%AF%8D_%E0%AE%89%E0%AE%B0%E0%AF%88/%E0%AE%85%E0%AE%B1%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%B2%E0%AF%8D/10.%E0%AE%87%E0%AE%A9%E0%AE%BF%E0%AE%AF%E0%AE%B5%E0%AF%88%E0%AE%95%E0%AF%82%E0%AE%B1%E0%AE%B2%E0%AF%8D",
+    "title": "Tamil Wikisource: திருக்குறள் பரிமேலழகர் உரை/அறத்துப்பால்/10.இனியவைகூறல்",
+    "evidence": "கனி இருப்பக் காய் கவர்ந்தற்று"
+   }
+  ],
+  "names_ta": {
+   "Tirukkural": "திருக்குறள்",
+   "Tiruvalluvar": "திருவள்ளுவர்",
+   "Parimelazhagar": "பரிமேலழகர்"
+  },
+  "careful": [
+   "Meaning follows Parimelazhagar's commentary.",
+   "Nothing certain is known of Tiruvalluvar's life; do not add biographical stories."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kural-129-theeyinaal-sutta",
+  "kind": "old_line",
+  "line": "தீயினாற் சுட்ட புண் உள்ளாறும் ஆறாதே நாவினாற் சுட்ட வடு",
+  "work_ta": "திருக்குறள்",
+  "work_en": "Tirukkural",
+  "author_ta": "திருவள்ளுவர்",
+  "ref": "Kural 129",
+  "meaning": "A burn made by fire heals within; the scar burned by the tongue never heals.",
+  "meaning_ta": "நெருப்பு சுட்ட புண் உள்ளே ஆறிவிடும்; நாக்கு சுட்ட வடு ஆறவே ஆறாது.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The couplet is in the chapter on self-control, not in the one on speech.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Valluvar calls the fire's work புண், a wound, but the tongue's work வடு, a scar.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Parimelazhagar explains உள்ளாறும்: even while the mark stays on the body, the mind has already healed.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "hook": "A sentence said in anger ten years ago is still remembered word for word.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0001.html",
+    "title": "Project Madurai: Tirukkural",
+    "evidence": "தீயினாற் சுட்டபுண் உள்ளாறும் ஆறாதே நாவினாற் சுட்ட வடு"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%B3%E0%AF%8D_%E0%AE%AA%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%87%E0%AE%B2%E0%AE%B4%E0%AE%95%E0%AE%B0%E0%AF%8D_%E0%AE%89%E0%AE%B0%E0%AF%88/%E0%AE%85%E0%AE%B1%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%B2%E0%AF%8D/13.%E0%AE%85%E0%AE%9F%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%81%E0%AE%9F%E0%AF%88%E0%AE%AE%E0%AF%88",
+    "title": "Tamil Wikisource: திருக்குறள் பரிமேலழகர் உரை/அறத்துப்பால்/13.அடக்கமுடைமை",
+    "evidence": "நாவினால் சுட்ட வடு"
+   }
+  ],
+  "names_ta": {
+   "Tirukkural": "திருக்குறள்",
+   "Tiruvalluvar": "திருவள்ளுவர்",
+   "Parimelazhagar": "பரிமேலழகர்"
+  },
+  "careful": [
+   "Meaning follows Parimelazhagar's commentary.",
+   "Nothing certain is known of Tiruvalluvar's life; do not add biographical stories."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kural-619-dheivaththaan",
+  "kind": "old_line",
+  "line": "தெய்வத்தான் ஆகாது எனினும் முயற்சி தன் மெய்வருத்தக் கூலி தரும்",
+  "work_ta": "திருக்குறள்",
+  "work_en": "Tirukkural",
+  "author_ta": "திருவள்ளுவர்",
+  "ref": "Kural 619",
+  "meaning": "Even if fate does not let it succeed, effort will pay the wages of the body's toil.",
+  "meaning_ta": "விதியால் கைகூடாவிட்டாலும், முயற்சி உடல் உழைப்புக்கு ஏற்ற கூலியைத் தரும்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The couplet is in the chapter on not giving up effort.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "தெய்வம் here is explained by Parimelazhagar as fate, the result of past deeds.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "கூலி is still our everyday word for wages. Effort is pictured as an employer who always pays.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "hook": "The result came, the name was not on the list, and months of study seem wasted.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0001.html",
+    "title": "Project Madurai: Tirukkural",
+    "evidence": "தெய்வத்தான் ஆகா தெனினும் முயற்சிதன் மெய்வருத்தக் கூலி தரும்"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%B3%E0%AF%8D_%E0%AE%AA%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%87%E0%AE%B2%E0%AE%B4%E0%AE%95%E0%AE%B0%E0%AF%8D_%E0%AE%89%E0%AE%B0%E0%AF%88/%E0%AE%AA%E0%AF%8A%E0%AE%B0%E0%AF%81%E0%AE%9F%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%B2%E0%AF%8D/62.%E0%AE%86%E0%AE%B3%E0%AF%8D%E0%AE%B5%E0%AE%BF%E0%AE%A9%E0%AF%88%E0%AE%AF%E0%AF%81%E0%AE%9F%E0%AF%88%E0%AE%AE%E0%AF%88",
+    "title": "Tamil Wikisource: திருக்குறள் பரிமேலழகர் உரை/பொருட்பால்/62.ஆள்வினையுடைமை",
+    "evidence": "தெய்வத்தான் ஆகாது எனினும் முயற்சி தன் 'மெய்வருத்தக் கூலி தரும்"
+   }
+  ],
+  "names_ta": {
+   "Tirukkural": "திருக்குறள்",
+   "Tiruvalluvar": "திருவள்ளுவர்",
+   "Parimelazhagar": "பரிமேலழகர்"
+  },
+  "careful": [
+   "Meaning follows Parimelazhagar's commentary.",
+   "Do not twist it into 'God cannot do it but effort can'; the commentary reads தெய்வம் as fate.",
+   "Do not promise full success; it promises a return equal to the toil.",
+   "Nothing certain is known of Tiruvalluvar's life; do not add biographical stories."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kural-621-idukkan",
+  "kind": "old_line",
+  "line": "இடுக்கண் வருங்கால் நகுக அதனை அடுத்தூர்வது அஃதொப்பது இல்",
+  "work_ta": "திருக்குறள்",
+  "work_en": "Tirukkural",
+  "author_ta": "திருவள்ளுவர்",
+  "ref": "Kural 621",
+  "meaning": "When trouble comes, laugh; nothing else is like that for closing in on trouble and overcoming it.",
+  "meaning_ta": "துன்பம் வரும்போது மனத்துள் சிரி; அதை வெல்ல அதைப் போல வேறில்லை.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "It opens the chapter on not being crushed by trouble.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Parimelazhagar explains 'laugh' as being glad within, not as laughing out loud.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "இடுக்கண் means trouble. அடுத்து ஊர்தல் means to press close and ride over it.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "hook": "The bus has gone, the rain has started, and the umbrella will not open.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0001.html",
+    "title": "Project Madurai: Tirukkural",
+    "evidence": "இடுக்கண் வருங்கால் நகுக அதனை அடுத்தூர்வது அஃதொப்ப தில்"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%B3%E0%AF%8D_%E0%AE%AA%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%87%E0%AE%B2%E0%AE%B4%E0%AE%95%E0%AE%B0%E0%AF%8D_%E0%AE%89%E0%AE%B0%E0%AF%88/%E0%AE%AA%E0%AF%8A%E0%AE%B0%E0%AF%81%E0%AE%9F%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%B2%E0%AF%8D/63.%E0%AE%87%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%A3%E0%AE%B4%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%AE%E0%AF%88",
+    "title": "Tamil Wikisource: திருக்குறள் பரிமேலழகர் உரை/பொருட்பால்/63.இடுக்கணழியாமை",
+    "evidence": "இடுக்கண் வருங்கால் நகுக அதனை"
+   }
+  ],
+  "names_ta": {
+   "Tirukkural": "திருக்குறள்",
+   "Tiruvalluvar": "திருவள்ளுவர்",
+   "Parimelazhagar": "பரிமேலழகர்"
+  },
+  "careful": [
+   "Meaning follows Parimelazhagar's commentary.",
+   "It is about one's own trouble. Never use it for laughing at another person's pain, or for grief at a death.",
+   "Nothing certain is known of Tiruvalluvar's life; do not add biographical stories."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kural-314-innaa-seythaarai",
+  "kind": "old_line",
+  "line": "இன்னா செய்தாரை ஒறுத்தல் அவர் நாண நன்னயஞ் செய்து விடல்",
+  "work_ta": "திருக்குறள்",
+  "work_en": "Tirukkural",
+  "author_ta": "திருவள்ளுவர்",
+  "ref": "Kural 314",
+  "meaning": "The way to punish those who hurt you is to do them a kindness that shames them, and let it go.",
+  "meaning_ta": "தீமை செய்தவரைத் தண்டிக்கும் வழி, அவரே வெட்கப்படும்படி நன்மை செய்து விட்டுவிடுவது.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The couplet is in the chapter on not doing harm.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "ஒறுத்தல் means punishing. The surprise is that the punishment turns out to be a good turn.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Parimelazhagar reads விடல் as letting both things go from memory: the harm they did and the good you did.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "hook": "The neighbour who quarrelled with you is standing at your gate in need of help.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0001.html",
+    "title": "Project Madurai: Tirukkural",
+    "evidence": "இன்னாசெய் தாரை ஒறுத்தல் அவர்நாண நன்னயஞ் செய்து விடல்"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%B3%E0%AF%8D_%E0%AE%AA%E0%AE%B0%E0%AE%BF%E0%AE%AE%E0%AF%87%E0%AE%B2%E0%AE%B4%E0%AE%95%E0%AE%B0%E0%AF%8D_%E0%AE%89%E0%AE%B0%E0%AF%88/%E0%AE%85%E0%AE%B1%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%B2%E0%AF%8D/32.%E0%AE%87%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AE%BE%E0%AE%9A%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%AF%E0%AE%BE%E0%AE%AE%E0%AF%88",
+    "title": "Tamil Wikisource: திருக்குறள் பரிமேலழகர் உரை/அறத்துப்பால்/32.இன்னாசெய்யாமை",
+    "evidence": "இன்னா செய்தாரை ஒறுத்தல் அவர் நாண"
+   }
+  ],
+  "names_ta": {
+   "Tirukkural": "திருக்குறள்",
+   "Tiruvalluvar": "திருவள்ளுவர்",
+   "Parimelazhagar": "பரிமேலழகர்"
+  },
+  "careful": [
+   "Meaning follows Parimelazhagar's commentary.",
+   "Print has நன்னயஞ் செய்து; நன்னயம் செய்து is the same words.",
+   "Do not use it to tell victims of abuse or crime to stay silent.",
+   "Nothing certain is known of Tiruvalluvar's life; do not add biographical stories."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "puram-192-yaadhum-oore",
+  "kind": "old_line",
+  "line": "யாதும் ஊரே; யாவரும் கேளிர்",
+  "work_ta": "புறநானூறு",
+  "work_en": "Purananuru",
+  "author_ta": "கணியன் பூங்குன்றனார்",
+  "ref": "poem 192, line 1",
+  "meaning": "Every town is our town; everyone is our kin.",
+  "meaning_ta": "எல்லா ஊரும் நம் ஊரே; எல்லோரும் நம் உறவினரே.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "கேளிர் means relations. It is an old word that a modern listener may mistake for 'listen'.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The next line says that good and evil do not come to us from others.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Later the poem compares life to a raft carried along by a mighty river in flood.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "It ends by saying: we do not marvel at the great, and still less do we look down on the small.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 5,
+    "text": "The poet is Kaniyan Poongundranar, named after the town of Poongundram.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "First evening in a new city, with one bag and not a single familiar face.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://sangamtranslationsbyvaidehi.com/ettuthokai-purananuru-1-200/",
+    "title": "Sangam Translations by Vaidehi: Purananuru 1-200",
+    "evidence": "யாதும் ஊரே, யாவரும் கேளிர்"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0057.html",
+    "title": "Project Madurai: Purananuru",
+    "evidence": "யாதும் ஊரே ; யாவரும் கேளிர்"
+   }
+  ],
+  "names_ta": {
+   "Kaniyan Poongundranar": "கணியன் பூங்குன்றனார்"
+  },
+  "careful": [
+   "The usual quotation stops after four words; the poem is really about equanimity, so do not reduce it to a travel slogan.",
+   "யாதும் means 'every place', not 'nothing'."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "puram-195-nalladhu-seydhal",
+  "kind": "old_line",
+  "line": "நல்லது செய்தல் ஆற்றீர் ஆயினும், அல்லது செய்தல் ஓம்புமின்",
+  "work_ta": "புறநானூறு",
+  "work_en": "Purananuru",
+  "author_ta": "நரிவெரூஉத் தலையார்",
+  "ref": "poem 195, lines 6-7",
+  "meaning": "Even if you cannot do good, at least keep from doing what is not good.",
+  "meaning_ta": "நல்லது செய்ய முடியாவிட்டாலும், கெட்டது செய்யாமல் இருங்கள்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The poet is speaking to a group of old men with grey hair and wrinkled cheeks, whose long years have been of no use to anyone.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "He warns them that they will be sorry on the day Yama comes with his sharp axe to bind them.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "He adds that this much pleases everybody, and also puts a person on the good path.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "ஓம்புமின் means 'take care to avoid', said to many people.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "You have no time or money to help, but you do have an unkind message half typed.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://sangamtranslationsbyvaidehi.com/ettuthokai-purananuru-1-200/",
+    "title": "Sangam Translations by Vaidehi: Purananuru 1-200",
+    "evidence": "நல்லது செய்தல் ஆற்றீர் ஆயினும், அல்லது செய்தல் ஓம்புமின்"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0057.html",
+    "title": "Project Madurai: Purananuru",
+    "evidence": "நல்லது செய்தல் ஆற்றீர் ஆயினும், அல்லது செய்தல் ஓம்புமின்"
+   }
+  ],
+  "names_ta": {
+   "Nariveruuth Thalaiyar": "நரிவெரூஉத் தலையார்",
+   "Yama": "எமன்"
+  },
+  "careful": [
+   "He addresses them as சான்றீரே, 'worthy men'; the commentary takes this as irony.",
+   "ஓம்புமின் here is 'guard against', not 'cherish'."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "puram-312-eenru-purandharudhal",
+  "kind": "old_line",
+  "line": "ஈன்று புறந்தருதல் என் தலைக் கடனே; சான்றோன் ஆக்குதல் தந்தைக்குக் கடனே",
+  "work_ta": "புறநானூறு",
+  "work_en": "Purananuru",
+  "author_ta": "பொன்முடியார்",
+  "ref": "poem 312, lines 1-2",
+  "meaning": "To bear him and bring him up is my first duty; to make him a worthy man is his father's duty.",
+  "meaning_ta": "பெற்று வளர்ப்பது என் கடமை; சான்றோன் ஆக்குவது தந்தையின் கடமை.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "A mother in an age of wars is speaking, and she divides up the work of raising a son.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The list goes on: the blacksmith must forge him a spear, and the king must teach him good conduct.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "The young man's own duty comes last: to fight, bring down the war elephant, and return.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The poem is by Ponmudiyar, who has two more poems in Purananuru.",
+    "type": "reported",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "A parents' meeting at school, and everyone is asking whose job it is to teach the child to be good.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://sangamtranslationsbyvaidehi.com/ettuthokai-purananuru-201-400/",
+    "title": "Sangam Translations by Vaidehi: Purananuru 201-400",
+    "evidence": "ஈன்று புறந்தருதல் என் தலைக் கடனே; சான்றோன் ஆக்குதல் தந்தைக்குக் கடனே"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0057.html",
+    "title": "Project Madurai: Purananuru",
+    "evidence": "ஈன்று புறந்தருதல் என்தலைக் கடனே; சான்றோன் ஆக்குதல் தந்தைக்குக் கடனே"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%AA%E0%AF%81%E0%AE%B1%E0%AE%A8%E0%AE%BE%E0%AE%A9%E0%AF%82%E0%AE%B1%E0%AF%81/%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AE%B2%E0%AF%8D_311-320",
+    "title": "Tamil Wikisource: புறநானூறு/பாடல் 311-320",
+    "evidence": "ஈன்று புறந்தருதல் என்தலைக் கடனே; சான்றோன் ஆக்குதல் தந்தைக்குக் கடனே"
+   }
+  ],
+  "names_ta": {
+   "Ponmudiyar": "பொன்முடியார்"
+  },
+  "careful": [
+   "In war poetry சான்றோன் can also carry the sense of a warrior; commentators and translators give 'noble' or 'wise man'.",
+   "Present the father and mother roles as the poem's own age, not as a rule for families now."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "puram-18-undi-koduththor",
+  "kind": "old_line",
+  "line": "உண்டி கொடுத்தோர் உயிர் கொடுத்தோரே",
+  "work_ta": "புறநானூறு",
+  "work_en": "Purananuru",
+  "author_ta": "குடபுலவியனார்",
+  "ref": "poem 18, line 19",
+  "meaning": "Those who give food are those who give life.",
+  "meaning_ta": "உணவு கொடுத்தவர்களே உயிர் கொடுத்தவர்கள்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The poet is speaking to the Pandiyan king Nedunchezhiyan, victor of Talaiyalanganam.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Nobody is at a temple feast here. It is advice to a ruler, and the point is water.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "He reasons step by step: the body cannot last without water, the body is made of food, and food is land joined with water.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "So he tells the king to build storage for water wherever the land dips. Those who do so will leave a lasting name.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "hook": "Someone serves you a plate of rice when you had not eaten since the previous day.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://sangamtranslationsbyvaidehi.com/ettuthokai-purananuru-1-200/",
+    "title": "Sangam Translations by Vaidehi: Purananuru 1-200",
+    "evidence": "உண்டி கொடுத்தோர் உயிர் கொடுத்தோரே"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0494_01.html",
+    "title": "Project Madurai: Purananuru with Avvai Duraisamy Pillai commentary",
+    "evidence": "உண்டி கொடுத்தோர் உயிர் கொடுத்தோர்"
+   },
+   {
+    "n": 3,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0057.html",
+    "title": "Project Madurai: Purananuru",
+    "evidence": "உண்டி கொடுத்தோர் உயிர்கொடுத் தோரே"
+   }
+  ],
+  "names_ta": {
+   "Avvaiyar": "ஔவையார்",
+   "Tiruvalluvar": "திருவள்ளுவர்",
+   "Kudapulaviyanar": "குடபுலவியனார்",
+   "Nedunchezhiyan": "நெடுஞ்செழியன்",
+   "Pandiyan": "பாண்டியன்"
+  },
+  "careful": [
+   "Cite only Purananuru 18 for this line.",
+   "Name the poet as குடபுலவியனார்; it is not by Avvaiyar or Tiruvalluvar."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kurunthogai-40-sembulap-peyal-neer",
+  "kind": "old_line",
+  "line": "செம்புலப் பெயல் நீர் போல, அன்புடை நெஞ்சம் தாம் கலந்தனவே",
+  "work_ta": "குறுந்தொகை",
+  "work_en": "Kuruntokai",
+  "author_ta": "செம்புலப் பெயனீரார்",
+  "ref": "poem 40, lines 4-5",
+  "meaning": "Like rain that has fallen on red earth, our loving hearts have mingled.",
+  "meaning_ta": "செம்மண்ணில் பெய்த மழைநீர் போல, அன்புள்ள நம் நெஞ்சங்கள் கலந்துவிட்டன.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "A young man says this to the girl he loves, because she fears that he may leave her.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Before this he asks: what is my mother to yours? How are my father and yours related? How did you and I ever know each other?",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "செம்புலம் is red earth and பெயல் நீர் is rainwater. Once they mix, nobody can separate the colour from the water.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The poet's real name is not known. He is remembered as Sembulappeyaneerar, after his own image of rain on red earth.",
+    "type": "history",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "hook": "Two people who were strangers last year cannot now imagine a day apart.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://sangamtranslationsbyvaidehi.com/ettuthokai-kurunthokai-1-200/",
+    "title": "Sangam Translations by Vaidehi: Kurunthokai 1-200",
+    "evidence": "செம்புலப் பெயல் நீர் போல, அன்புடை நெஞ்சம் தாம் கலந்தனவே"
+   },
+   {
+    "n": 2,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0110.html",
+    "title": "Project Madurai: Kuruntokai",
+    "evidence": "செம்புலப் பெயனீர் போல அன்புடை நெஞ்சம் தாங்கலந் தனவே"
+   }
+  ],
+  "names_ta": {
+   "Sembulappeyaneerar": "செம்புலப் பெயனீரார்"
+  },
+  "careful": [
+   "Many editions print பெயனீர், the joined form of பெயல் நீர்.",
+   "It is spoken by the hero to the heroine; it is not a wedding verse in the original."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "vetriverkai-karkai-nanre",
+  "kind": "old_line",
+  "line": "கற்கை நன்றே கற்கை நன்றே பிச்சை புகினும் கற்கை நன்றே",
+  "work_ta": "வெற்றி வேற்கை",
+  "work_en": "Vetri Verkai",
+  "author_ta": "அதிவீரராம பாண்டியர்",
+  "ref": "line 35 (Wikisource numbering)",
+  "meaning": "Learning is good, learning is good; even if you must beg for it, learning is good.",
+  "meaning_ta": "படிப்பது நல்லது, படிப்பது நல்லது; பிச்சை எடுத்தாலும் படிப்பது நல்லது.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The writer was himself a king: Ativirarama Pandiyan, who ruled in the sixteenth century.",
+    "type": "reported",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "n": 2,
+    "text": "Right after this he says that an unlearned man boasting of his family is like the empty husk among grains of rice.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "He also says that whatever family people are born in, the learned are invited to come up.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "கற்கை is an old form of 'learning', the act of studying.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "A grown man sits in evening class among children and wonders if it is too late.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0139.html",
+    "title": "Project Madurai: Vetri Verkai",
+    "evidence": "கற்கை நன்றே கற்கை நன்றே பிச்சை புகினும் கற்கை நன்றே"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A8%E0%AF%80%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B3%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D/%E0%AE%B5%E0%AF%86%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AE%BF%E0%AE%B5%E0%AF%87%E0%AE%B1%E0%AF%8D%E0%AE%95%E0%AF%88",
+    "title": "Tamil Wikisource: நீதிக் களஞ்சியம்/வெற்றிவேற்கை",
+    "evidence": "கற்கை நன்றே: கற்கை நன்றே: பிச்சை புகினும், கற்கை நன்றே"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikipedia.org/wiki/%E0%AE%85%E0%AE%A4%E0%AE%BF%E0%AE%B5%E0%AF%80%E0%AE%B0%E0%AE%B0%E0%AE%BE%E0%AE%AE%20%E0%AE%AA%E0%AE%BE%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AE%BF%E0%AE%AF%E0%AE%B0%E0%AF%8D",
+    "title": "Tamil Wikipedia: அதிவீரராம பாண்டியர்",
+    "evidence": "வெற்றி வேற்கை என்னும் நூலையும்"
+   }
+  ],
+  "names_ta": {
+   "Avvaiyar": "ஔவையார்",
+   "Ativirarama Pandiyan": "அதிவீரராம பாண்டியர்",
+   "Pandiyan": "பாண்டியன்"
+  },
+  "careful": [
+   "Often wrongly credited to Avvaiyar. The author is Ativirarama Pandiyan.",
+   "The work is also called நறுந்தொகை.",
+   "A line near it speaks of caste ranks; do not quote on from here."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "naladiyar-135-kalvi-karaiyila",
+  "kind": "old_line",
+  "line": "கல்வி கரையில கற்பவர் நாள் சில",
+  "work_ta": "நாலடியார்",
+  "work_en": "Naladiyar",
+  "author_ta": "சமண முனிவர்கள்",
+  "ref": "verse 135, line 1",
+  "meaning": "Learning has no shore; the learner's days are few.",
+  "meaning_ta": "கல்விக்குக் கரை இல்லை; கற்பவரின் வாழ்நாளோ குறைவு.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The verse goes on: and if you think about it calmly, those few days hold many illnesses too.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "So it advises choosing what to read, like the bird that drinks the milk and leaves the water behind.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "கரையில means 'have no shore'. Learning is pictured as a sea.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "n": 4,
+    "text": "The verse is in the chapter on learning.",
+    "type": "text",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "hook": "A hundred saved videos and forty unread books, and it is already eleven at night.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0016.html",
+    "title": "Project Madurai: Naladiyar",
+    "evidence": "கல்வி கரையில கற்பவர் நாள்சில"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A8%E0%AE%BE%E0%AE%B2%E0%AE%9F%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D_14-%E0%AE%86%E0%AE%AE%E0%AF%8D_%E0%AE%85%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AE%BE%E0%AE%B0%E0%AE%AE%E0%AF%8D-%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%BF",
+    "title": "Tamil Wikisource: நாலடியார் 14-ஆம் அதிகாரம்-கல்வி",
+    "evidence": "கல்வி கரையில கற்பவர் நாள்சில"
+   }
+  ],
+  "names_ta": {
+   "Naladiyar": "நாலடியார்"
+  },
+  "careful": [
+   "The bird is called குருகு in the verse; the commentary explains it as the அன்னம். Its power to separate milk from water is a poetic belief, not a fact.",
+   "Naladiyar is a collection traditionally ascribed to Jain monks; do not name a single author."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "thirumanthiram-85-yaan-petra",
+  "kind": "old_line",
+  "line": "யான் பெற்ற இன்பம் பெறுக இவ்வையகம்",
+  "work_ta": "திருமந்திரம்",
+  "work_en": "Thirumanthiram",
+  "author_ta": "திருமூலர்",
+  "ref": "verse 85, line 1",
+  "meaning": "May this world receive the joy that I have received.",
+  "meaning_ta": "நான் பெற்ற இன்பத்தை இந்த உலகமும் பெறட்டும்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The verse stands in the opening section, where Tirumular speaks of his own work.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The joy he means is spiritual. The next words speak of the secret meaning held by the Vedas, and of the mantra joined to the body's awareness.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Thirumanthiram is counted as the tenth of the twelve Saiva Thirumurai.",
+    "type": "reported",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "hook": "You find a tiny shop with wonderful food, and at once you want to tell everyone.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0004.html",
+    "title": "Project Madurai: Thirumanthiram tantras 1-2",
+    "evidence": "யான்பெற்ற இன்பம் பெறுக இவ் வையகம்"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AE%AE%E0%AF%8D/%E0%AE%AA%E0%AE%BE%E0%AE%AF%E0%AE%BF%E0%AE%B0%E0%AE%AE%E0%AF%8D",
+    "title": "Tamil Wikisource: திருமந்திரம்/பாயிரம்",
+    "evidence": "யான்பெற்ற இன்பம் பெறுக இவ் வையகம்"
+   },
+   {
+    "n": 3,
+    "url": "https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%82%E0%AE%B2%E0%AE%B0%E0%AF%8D",
+    "title": "Tamil Wikipedia: திருமூலர்",
+    "evidence": "பன்னிரண்டினுள் பத்தாவது திருமுறையாய்த்"
+   }
+  ],
+  "names_ta": {
+   "Tirumular": "திருமூலர்"
+  },
+  "careful": [
+   "The line begins யான், not நான்; it is very often misquoted.",
+   "It is not about food or shopping in the original; if the script uses such a scene, it must then say what joy Tirumular meant.",
+   "Do not state a date for Tirumular."
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "thirumanthiram-270-anbu-sivam",
+  "kind": "old_line",
+  "line": "அன்பு சிவம் இரண்டு என்பர் அறிவிலார்",
+  "work_ta": "திருமந்திரம்",
+  "work_en": "Thirumanthiram",
+  "author_ta": "திருமூலர்",
+  "ref": "verse 270, line 1",
+  "meaning": "Those without understanding say that love and Shiva are two.",
+  "meaning_ta": "அன்பும் சிவமும் வேறு வேறு என்று அறியாதவர்கள் சொல்வார்கள்.",
+  "facts": [
+   {
+    "n": 1,
+    "text": "The next line says: that love itself is Shiva, nobody realises.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The verse ends with those who do realise it: they come to rest as love, as Shiva.",
+    "type": "text",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "n": 3,
+    "text": "It is the first verse in the section called அன்புடைமை, on having love.",
+    "type": "text",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "hook": "One person spends an hour in worship; another spends it feeding a sick neighbour.",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0004.html",
+    "title": "Project Madurai: Thirumanthiram tantras 1-2",
+    "evidence": "அன்பு சிவம் இரண்டு என்பர் அறிவிலார்"
+   },
+   {
+    "n": 2,
+    "url": "https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AE%AE%E0%AF%8D/%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AE%BE%E0%AE%AE%E0%AF%8D_%E0%AE%A4%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AE%AE%E0%AF%8D",
+    "title": "Tamil Wikisource: திருமந்திரம்/முதலாம் தந்திரம்",
+    "evidence": "அன்பு சிவம் இரண்டு என்பர் அறிவிலார்"
+   }
+  ],
+  "names_ta": {
+   "Shiva": "சிவன்",
+   "Tirumular": "திருமூலர்"
+  },
+  "careful": [
+   "The popular phrase அன்பே சிவம் comes from this verse, but the line itself runs as quoted here.",
+   "Do not state a date for Tirumular."
+  ],
+  "confidence": "high"
+ }
+]

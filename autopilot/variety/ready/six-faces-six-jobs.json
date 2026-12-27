@@ -1,0 +1,216 @@
+{
+ "title": "அம்மாவுக்கு ஒரு முகம், ஆறு வேலை. முருகனுக்கு ஆறு முகம்!",
+ "description_ta": "முருகனின் ஒவ்வொரு முகமும் என்ன செய்கிறது என்று திருமுருகாற்றுப்படை சொல்கிறது. வீட்டு வேலையில் மூழ்கிய ஒரு அம்மா கேட்கும் கேள்விக்கு, அந்தப் பழைய பாட்டிலிருந்து பதில்.",
+ "description_en": "A busy mother asks what Murugan does with six faces, and the very old Tamil poem Tirumurugatruppadai answers, face by face.",
+ "hook": "ஆறு வேலை!",
+ "tag": "திருமுருகாற்றுப்படை",
+ "cast": [
+  {
+   "id": "mother",
+   "name": "Selvi",
+   "voice": "Aoede",
+   "who": "woman of thirty-four, busy, funny, tired but warm; speaks home Tamil",
+   "look": "Full-length portrait of a Tamil woman of thirty-four: round kind face, black hair in a loose bun, small red pottu, a mustard yellow cotton sari with a thin maroon border and a maroon blouse, thin glass bangles, bare feet. Plain pale background."
+  },
+  {
+   "id": "teller",
+   "name": "Storyteller",
+   "voice": "Iapetus",
+   "who": "man, warm storyteller, unhurried, a smile in his voice",
+   "look": ""
+  },
+  {
+   "id": "valli",
+   "name": "Valli",
+   "voice": "Autonoe",
+   "who": "painted only, not heard",
+   "look": "Full-length portrait of Valli, a graceful young woman of the hill people: warm brown skin, bright eyes, long black hair with white wild flowers, a simple leaf-green cotton sari with a red border and a red blouse, strings of small red beads, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "mother",
+   "text": "எனக்கு இருக்கிறது ஒரே முகம். வேலை மட்டும் ஆறு!",
+   "tone": "bursts out, comic and tired, in the middle of her morning",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "mother",
+   "text": "முருகா, உனக்குத்தான் ஆறு முகம் இருக்கே. முகத்துக்கு ஒரு வேலையா?",
+   "tone": "teasing, fond, to the Lord as to a child of the house",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "ஆமாம் என்கிறது திருமுருகாற்றுப்படை, மிகப் பழைய தமிழ்ப் பாட்டு.",
+   "tone": "amused, warm, taking up her question",
+   "gap": 0.3,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஒரு முகம், இருண்ட உலகத்துக்கு வெளிச்சம் தருகிறது.",
+   "tone": "soft wonder",
+   "gap": 0.3,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஒரு முகம், அன்போடு புகழ்கிறவர்களுக்குக் கேட்டதை மகிழ்ந்து கொடுக்கிறது.",
+   "tone": "tender, giving",
+   "gap": 0.3,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஒன்று, முறையாகச் செய்யும் வழிபாட்டைக் காக்கிறது. ஒன்று, தேடியும் எட்டாத பொருளை விளக்குகிறது.",
+   "tone": "counting, calm and clear",
+   "gap": 0.3,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஒன்று, தீமை செய்கிறவர்களை எதிர்த்து நிற்கிறது.",
+   "tone": "firm, brave",
+   "gap": 0.3,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "mother",
+   "text": "அப்பாடா, அஞ்சு ஆச்சு! ஆறாவது முகத்துக்கு என்ன வேலை?",
+   "tone": "out of breath from counting, expecting the hardest job of all",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "அது வள்ளியோடு சேர்ந்து சிரிக்கிறது. அவ்வளவுதான்.",
+   "tone": "very gentle, smiling, the last word light as a feather",
+   "gap": 1.2,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "mother",
+   "text": "அப்போ நானும் ஒரு நிமிஷம் உட்கார்ந்து சிரிக்கலாம்!",
+   "tone": "a surprised soft laugh, sitting down at last",
+   "gap": 2.4,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "mother"
+   ],
+   "prompt": "Early morning in the kitchen of a simple old Tamil village house, clay stove with a small fire, brass pots on the floor: {mother} stands looking at the viewer with a comic tired face, one hand on her hip, the other hand holding one wooden ladle. Warm window light. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "mother"
+   ],
+   "prompt": "Prayer corner of a simple old Tamil house: a tall golden vel stands upright in a brass stand with a jasmine garland around it, one lit brass oil lamp beside it; {mother} stands before it seen from the side, one hand on her hip, head tilted, a teasing smile. Warm morning light. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: an old bundle of brown palm-leaf manuscript tied with a cotton string lies closed on a low wooden stand, one brass oil lamp burning beside it, dark quiet room. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture: the face of {god} in deep blue darkness, golden light shining out from his calm face like a sunrise, the edges of dark clouds behind him turning gold. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture: {god} leans forward with a loving, generous smile, one open palm stretched out towards the viewer with one lotus flower on it. Soft golden light, dark green forest behind. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Ancient Tamil land, dawn: a small brick fire altar with a clean steady flame, a brass pot and red flowers beside it, on the ground of a quiet forest clearing; soft golden light falls on it from above. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "{god} stands firm on a high rock with a serious brave face, one hand holding his tall golden vel upright beside him, storm clouds behind, wind in his clothes. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "mother"
+   ],
+   "prompt": "Kitchen of a simple old Tamil village house, morning light: {mother} leans back against the wall beside the clay stove, eyebrows raised, mouth a little open, wiping her forehead with the end of her yellow sari in one hand, the other arm hanging down. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "valli"
+   ],
+   "prompt": "A green Tamil hillside with a golden millet field at sunset: {valli} sits on a flat rock, laughing happily, hands resting in her lap; beside her a tall golden vel stands upright in the ground and one blue peacock looks at her. Golden light. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "mother"
+   ],
+   "prompt": "The doorstep of a simple old Tamil village house in warm morning light: {mother} sits on the step at rest, both hands lying in her lap, eyes half closed, a big easy smile. Behind her through the open door one brass lamp glows. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 8
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "ஆறுமுகம் பொருள்",
+  "முருகனின் ஆறு முகங்கள்",
+  "திருமுருகாற்றுப்படை",
+  "வள்ளி முருகன்",
+  "ஆறுமுகன் கதை",
+  "six faces of Murugan meaning",
+  "Arumugam meaning in Tamil",
+  "Tirumurugatruppadai"
+ ]
+}

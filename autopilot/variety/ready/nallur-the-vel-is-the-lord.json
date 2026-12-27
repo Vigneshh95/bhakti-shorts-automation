@@ -1,0 +1,202 @@
+{
+ "title": "நல்லூர் கருவறையில் முருகன் முகத்தைத் தேடினால்...",
+ "description_ta": "யாழ்ப்பாணம் நல்லூர் கந்தசுவாமி கோவிலின் கருவறையில் இருப்பது வேல். மாதந்தோறும் கார்த்திகை நாளில் வள்ளி, தெய்வானையோடு அந்த வேலுக்குச் சிறப்பு விழா நடக்கிறது.",
+ "description_en": "In the sanctum of the Nallur Kandaswamy temple in Jaffna, the presiding deity is a Vel.",
+ "hook": "கை எங்கே?",
+ "tag": "நல்லூர், யாழ்ப்பாணம்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Arul",
+   "voice": "Iapetus",
+   "who": "a quiet storyteller at night, many silences, each sentence laid down like a lamp",
+   "look": ""
+  },
+  {
+   "id": "devotee",
+   "name": "Devotee",
+   "voice": "Orus",
+   "who": "not heard",
+   "look": "Full-length portrait of a Jaffna Tamil devotee of about sixty: thin gentle face, short white hair, three white ash lines on the forehead, bare chest, a clean white cotton veshti with a thin green border, a folded white cloth around the waist, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "வேல் இருக்கிறது. அதைப் பிடித்த கை எங்கே?",
+   "tone": "a night whisper, puzzled",
+   "gap": 0.8,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இலங்கையின் வடக்கே, யாழ்ப்பாணம். நல்லூர் கந்தசுவாமி கோவில்.",
+   "tone": "naming the place with respect",
+   "gap": 0.5,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முதலில் ஓலைக் கூரை போட்ட எளிய கோவிலாக இருந்ததாம். இன்று, உயர்ந்த கோபுரங்கள்.",
+   "tone": "humble, then opening upwards",
+   "gap": 0.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கோபுரம் தாண்டி, உள்ளே போகிறோம். விளக்கு ஒளியில், கருவறை.",
+   "tone": "walking inward, softer with each step",
+   "gap": 0.6,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகனின் முகத்தைத் தேடுகிறோம். காணவில்லை.",
+   "tone": "searching, then a small drop",
+   "gap": 0.8,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வள்ளி, தெய்வானையோடு அவர் நிற்கும் உருவம், வேறு சன்னதியில் இருக்கிறதாம்.",
+   "tone": "explaining quietly",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆனால் இங்கே, கருவறையில், ஒரு வேல்.",
+   "tone": "close, almost no voice",
+   "gap": 0.8,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அதை வைத்துவிட்டு, முருகன் எங்கே போனார்?",
+   "tone": "childlike worry in a grown man",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "எங்கும் போகவில்லை.",
+   "tone": "a slow smile, certain",
+   "gap": 1.2,
+   "facts": [
+    2,
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இங்கே, அந்த வேல்தான் முருகன்.",
+   "tone": "reverent, simple, final",
+   "gap": 2.6,
+   "facts": [
+    2,
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture in deep darkness: only the lower part of a slim golden spear shaft standing upright by itself, touched by the light of one small oil lamp, darkness all around, nobody holding it. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Wide evening sky over Jaffna in northern Sri Lanka: a tall golden-yellow South Indian style stepped gopuram tower of a Hindu temple, palmyra palms far behind, warm last light. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "The eighteenth century, early morning: a small simple shrine with plain white walls and a low sloping roof of dry palm leaves on a sandy yard, one oil lamp burning at its open door, palmyra palms around it. No people."
+  },
+  {
+   "line": 2,
+   "word": 7,
+   "cast": [],
+   "prompt": "Looking straight up from the ground at a tall golden-yellow South Indian style stepped temple gopuram against a bright blue sky, sunlight on its many small tiers. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Inside a South Indian style temple at night: a long pillared corridor with many brass lamps, painted ceiling, polished floor reflecting the lights, leading to a small dark doorway far away. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "devotee"
+   ],
+   "prompt": "In a dim temple hall: {devotee} stands seen from the side, palms pressed together at his chest, leaning forward a little, looking searchingly into a dark doorway from which faint lamp light falls on his face. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "In a side shrine with warm lamp light: a small bronze sculpture of a standing young god with a tall crown and a spear between two smaller bronze sculptures of goddesses, marigold and jasmine garlands at their feet. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Very close picture: marigold and red hibiscus garlands wound around a slim golden spear shaft, tiny lamp flames reflected in the metal; the upper end is out of the picture. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "An empty moonlit temple courtyard with white sand and a tall golden-yellow gopuram behind; one blue peacock stands alone and looks back towards the lit temple doorway. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "In a golden glowing sanctum seen from the front: one tall shining vel, a spear with a broad leaf-shaped golden blade pointing up, stands upright on a stone pedestal, rich flower garlands around it, rows of small oil lamps on both sides, soft light around the blade like a halo. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_2",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 8
+  }
+ ],
+ "ambience": "night",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "நல்லூர் கந்தசுவாமி கோவில்",
+  "நல்லூர் முருகன் கோவில்",
+  "யாழ்ப்பாணம் நல்லூர்",
+  "நல்லூர் வேல்",
+  "Nallur Kandaswamy temple Jaffna",
+  "Nallur Murugan Vel",
+  "Jaffna Tamil temple"
+ ]
+}

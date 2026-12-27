@@ -1,0 +1,198 @@
+{
+ "title": "முதல் சம்பளம், ஒரு புது ஷூ, ஒரு பழைய செருப்பு",
+ "description_ta": "முதல் சம்பளத்தில் தனக்கென்று ஒரு புது ஷூ வாங்கினான். உள்ளே கல் இல்லை, ஆனாலும் என்னவோ குத்தியது.",
+ "description_en": "A young man's new shoes, bought with his first salary, keep pricking him, though there is nothing inside (Tamil short film with baby Murugan).",
+ "hook": "முதல் சம்பளம்!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "son",
+   "name": "Son",
+   "voice": "Iapetus",
+   "who": "a man of twenty-two, bubbling with pride, then uneasy, at the end hardly able to speak",
+   "look": "Full-length portrait of a Tamil man of twenty-two: open cheerful brown face, neat black hair parted on the side, thin moustache, plain light green cotton shirt with half sleeves, plain dark brown trousers, bare feet. Plain pale background."
+  },
+  {
+   "id": "amma",
+   "name": "Mother",
+   "voice": "Gacrux",
+   "who": "his mother, about sixty, worn and gentle, always brushing her own needs aside with a laugh",
+   "look": "Full-length portrait of a Tamil woman of sixty: thin wrinkled brown face, grey hair in a small bun, small red dot on her forehead, faded brown cotton sari, plain cream blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "son",
+   "text": "முதல் சம்பளம்! எனக்கே எனக்குன்னு புது ஷூ வாங்கிட்டேன், முருகா!",
+   "tone": "bubbling, showing off",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஐ, பளபளன்னு இருக்கு! ஆனா உன் முகம் ஏன் சுருங்குது?",
+   "tone": "admiring, then puzzled",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "தெரியல. போட்டு நடந்தா, உள்ள என்னவோ குத்துற மாதிரியே இருக்கு.",
+   "tone": "uneasy, trying to laugh it off",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "கல்லா? தட்டிப் பாரு!",
+   "tone": "eager to help",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "ஒண்ணும் இல்லையே...",
+   "tone": "baffled",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஐயோ, இந்தச் செருப்பைப் பாரு! ஊக்கு குத்தியிருக்கு. இது யாரோடது?",
+   "tone": "from the doorstep, has found something",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "அம்மாவோடது. வார் அறுந்து மாசக்கணக்காச்சு. கேட்டா, இதுவே நல்லாத்தானே இருக்குன்னு சொல்வாங்க...",
+   "tone": "begins casually, slows down, stops",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "அம்மா, கொஞ்சம் காலை நீட்டும்மா.",
+   "tone": "evening, soft and shy",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "புதுச் செருப்பா! எனக்கு எதுக்குடா? அந்த ஊக்கு என்னைக் குத்தவே இல்லையே!",
+   "tone": "flustered, laughing it away, moved",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "என்னைக் குத்துதும்மா.",
+   "tone": "very low, almost breaking",
+   "gap": 2.8,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Bright morning in the front room of a small old Tamil town house with plain lime-washed walls: {son} stands and beams with pride, holding up one new pair of plain shining brown leather shoes in both hands. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Bright morning in the front room of a small old Tamil town house with plain lime-washed walls: {god} squats on the floor, admiring one pair of plain shining brown leather shoes that stand before him, both hands on his knees, bright eyes looking up; his tall golden vel leans against the wall behind him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "In the front room of a small old Tamil town house with plain lime-washed walls, daylight: {son} stands with an uneasy puzzled face, looking down, one hand on the wall, the other hand scratching his head; he wears plain shining brown leather shoes. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture on a clean empty red-oxide floor in daylight: one new shining brown leather shoe stands upright, the other lies tipped on its side, its dark inside empty. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture on a worn stone doorstep in daylight: one pair of very old, thin, faded brown rubber slippers with worn heels; the broken strap of one slipper is held together by one small silver safety pin. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "At the open front door of a small old Tamil town house with plain lime-washed walls, daylight: {son} stands still and looks down at the doorstep, his smile gone, eyes filling, both arms hanging at his sides. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 4,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Harsh noon light on a dusty small-town road: {amma} walks alone, seen from the front, one cloth bag of vegetables hanging from her right hand, her left arm at her side, a tired patient smile. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "son",
+    "amma"
+   ],
+   "prompt": "Evening, warm oil-lamp light, the red-oxide verandah of a small old Tamil town house with plain lime-washed walls: {son} kneels on the floor on the left and holds one new pair of plain dark red leather slippers in both hands; {amma} sits on a wooden chair on the right and looks at him in surprise, both hands in her lap. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Close picture, evening, warm oil-lamp light: {amma} laughs shyly with shining wet eyes, one hand on her cheek, the other hand in her lap. A plain lime-washed wall behind. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Close picture, evening, warm oil-lamp light, a plain lime-washed wall behind: {son} looks up with full wet eyes and a trembling small smile, both hands resting on his knees. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  9
+ ],
+ "search_words": [
+  "முதல் சம்பளம்",
+  "அம்மா பாசம்",
+  "அம்மா செருப்பு",
+  "அம்மா மகன் கதை",
+  "first salary tamil",
+  "amma sentiment short film tamil",
+  "mother love tamil",
+  "baby murugan"
+ ]
+}

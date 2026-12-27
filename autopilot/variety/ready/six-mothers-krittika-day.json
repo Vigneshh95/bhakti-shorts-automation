@@ -1,0 +1,201 @@
+{
+ "title": "வளர்த்த ஆறு அம்மாக்களுக்கு, மாதம் ஒரு நாள்",
+ "description_ta": "சரவணப் பொய்கையில் முருகனுக்குப் பால் கொடுத்த கார்த்திகைப் பெண்களைச் சிவபெருமான் மறக்கவில்லை என்கிறது கந்தபுராணம். அவர்களே வானத்தில் ஆறு நட்சத்திரங்களாகத் தெரிகிறார்கள் என்பது ஐதீகம்.",
+ "description_en": "Kandapuranam tells how the six Krittika women who nursed Murugan were given a day of their own, and a place in his very name.",
+ "hook": "ஆறு அம்மா!",
+ "tag": "கார்த்திகைப் பெண்கள்",
+ "cast": [
+  {
+   "id": "child",
+   "name": "Yazhini",
+   "voice": "Zephyr",
+   "who": "girl of six, sleepy, curious, tender-hearted",
+   "look": "Full-length portrait of a Tamil girl of six: round face, big eyes, two short black plaits with red ribbons, a yellow cotton pavadai skirt and a red blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "grandma",
+   "name": "Paatti",
+   "voice": "Gacrux",
+   "who": "old woman, slow, loving, telling a story under the night sky; home Tamil",
+   "look": "Full-length portrait of a Tamil grandmother of seventy: soft wrinkled face, white hair in a small bun, three lines of white ash on her forehead, a dark green cotton sari with a red border and a red blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "child",
+   "text": "பாட்டி, அந்த ஆறு நட்சத்திரம் ஏன் ஒட்டிக்கிட்டே இருக்கு?",
+   "tone": "sleepy wonder, looking up",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "grandma",
+   "text": "அவங்க முருகனோட அம்மாக்கள்னு சொல்வாங்க, கண்ணு.",
+   "tone": "soft, a secret at bedtime",
+   "gap": 0.4,
+   "facts": [
+    5,
+    1
+   ]
+  },
+  {
+   "who": "child",
+   "text": "ஆறு அம்மாவா? உமாதேவிதானே அவன் அம்மா?",
+   "tone": "puzzled, sitting up",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "grandma",
+   "text": "ஆமா. ஆனா சரவணப் பொய்கையில ஆறு குழந்தையா இருந்தானே, அப்போ பால் குடுத்தது இந்தக் கார்த்திகைப் பெண்கள்தான்.",
+   "tone": "simple, tender",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "child",
+   "text": "அப்புறம் சிவபெருமான் வந்து கூட்டிட்டுப் போயிட்டாரா? அவங்க பாவம்ல!",
+   "tone": "suddenly sad for them",
+   "gap": 0.7,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "grandma",
+   "text": "அவர் அவங்களை மறக்கலையே! கந்தபுராணத்துல சொல்றாரு. உங்க கார்த்திகை நாள்ல முருகனைக் கும்பிட்டா, அவன் அருள் உண்டுன்னு.",
+   "tone": "comforting, quietly proud",
+   "gap": 0.4,
+   "facts": [
+    2,
+    4
+   ]
+  },
+  {
+   "who": "grandma",
+   "text": "இப்பவும் மாசாமாசம் அந்த நாளைக் கொண்டாடுறோம்.",
+   "tone": "warm, matter of fact",
+   "gap": 0.4,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "grandma",
+   "text": "இன்னொண்ணும் சொன்னாரு. இவன் உங்க பிள்ளைன்னே பேர் வாங்குவான். கார்த்திகேயன்!",
+   "tone": "slowing down, the best part, the name glowing",
+   "gap": 1.1,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "child",
+   "text": "அப்போ, அவன் பேருலயே அவங்க இருக்காங்களா!",
+   "tone": "a hushed, happy discovery, looking at the stars again",
+   "gap": 2.6,
+   "facts": [
+    3
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "child"
+   ],
+   "prompt": "Night on the flat open terrace of a simple old Tamil house: {child} lies on a palm-leaf mat on her back, looking up with wide eyes, one arm stretched up towards a tight little cluster of six bright stars in a deep blue sky. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "grandma"
+   ],
+   "prompt": "Night on the open terrace of an old Tamil house, soft moonlight: {grandma} sits cross-legged on a palm-leaf mat, looking up at the sky with a gentle smile, hands resting in her lap. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "child",
+    "grandma"
+   ],
+   "prompt": "Night on the open terrace: {child} sits up on the mat on the left, head tilted, puzzled; {grandma} sits on the right, smiling at her, hands in her lap. Moonlight. Only these two people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "A quiet lotus pond ringed with tall green reeds at dawn, mist on the water, six large pink lotus flowers open in the middle, each one glowing with soft golden light from inside. No people."
+  },
+  {
+   "line": 3,
+   "word": 4,
+   "cast": [],
+   "prompt": "Close picture at the edge of a lotus pond at dawn: one graceful young woman in a simple bright orange sari sits among pink lotuses, holding one sleeping baby boy wrapped in white cloth in her lap, looking down at him with love. Only one woman and one baby."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "child"
+   ],
+   "prompt": "Close picture, night terrace: {child} with sad shining eyes and lower lip pushed out, both hands resting on her knees. Moonlight. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dawn at the lotus pond ringed with reeds: the god Shiva, calm kind face, matted hair with a crescent moon, white ash on his skin, a tiger skin cloth, stands on the bank, one open hand raised in blessing, soft golden light around him. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 8,
+   "cast": [],
+   "prompt": "Close picture: six small clay oil lamps burn in a row on the stone step of a South Indian temple at dusk, jasmine flowers beside them, a tall golden vel standing upright behind. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "{god} sits in one large pink lotus in the middle of the pond, laughing with joy, one hand resting on the petal, the other hand holding his small golden vel upright; golden morning light. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 1,
+   "cast": [],
+   "prompt": "Deep blue night sky full of stars over the dark roof of an old Tamil house; in the middle a tight little cluster of six bright stars shines close together, warm and golden. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_2",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 7
+  }
+ ],
+ "ambience": "night",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "கார்த்திகைப் பெண்கள்",
+  "கார்த்திகேயன் பெயர் காரணம்",
+  "மாத கார்த்திகை",
+  "முருகன் பிறப்பு கதை",
+  "சரவணப் பொய்கை",
+  "Krittika stars Murugan",
+  "six mothers of Murugan",
+  "Karthikeyan name meaning"
+ ]
+}

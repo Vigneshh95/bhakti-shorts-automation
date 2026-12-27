@@ -1,0 +1,208 @@
+{
+ "title": "கந்தன் என்ற பெயருக்குள் ஒரு அம்மாவின் அணைப்பு",
+ "description_ta": "சரவணப் பொய்கையில் ஆறு குழந்தைகளையும் உமாதேவி சேர்த்து அணைத்ததும், ஆறும் ஒன்றானது என்கிறது கந்தபுராணம். கந்தன் என்ற பெயருக்கு அந்த நூல் தரும் விளக்கம் இது.",
+ "description_en": "Kandapuranam explains the name Kandhan through one embrace, in which six little boys became a single child.",
+ "hook": "ஆறு பிள்ளை!",
+ "tag": "கந்தபுராணம்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Storyteller",
+   "voice": "Aoede",
+   "who": "woman in her thirties, a mother herself, playful at first, then very tender",
+   "look": ""
+  },
+  {
+   "id": "uma",
+   "name": "Uma",
+   "voice": "Sulafat",
+   "who": "painted only, not heard",
+   "look": "Full-length portrait of the goddess Uma (Parvati): a graceful motherly young woman, loving large eyes, long black hair with jasmine, a small gold crown, red pottu, a green silk sari with a gold border and a red blouse, simple gold ornaments, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "ஆறு குழந்தைகள். அம்மாவுக்கு இரண்டே கைகள்!",
+   "tone": "amused, a mother who knows this trouble",
+   "gap": 0.6,
+   "facts": [
+    1,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சரவணப் பொய்கையில், ஆறு பிள்ளைகளாக முருகன் விளையாடிக்கொண்டிருந்தார்.",
+   "tone": "light, sparkling",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சிவபெருமானோடு வந்த உமாதேவி, அவர்களைப் பார்த்தார். உள்ளமெல்லாம் அன்பு. ஓடி வந்தார்.",
+   "tone": "quickening, breath by breath",
+   "gap": 0.5,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "எந்தப் பிள்ளையை முதலில் தூக்குவது?",
+   "tone": "teasing, a true mother's question",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "ஆறு பேரையும் ஒன்றாக, ஒரே அணைப்பில் சேர்த்துக்கொண்டார்!",
+   "tone": "joy, a rush of warmth",
+   "gap": 1.0,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அந்த அணைப்புக்குள், ஆறு பிள்ளைகள் ஒரே பிள்ளை ஆனார்கள்.",
+   "tone": "hushed wonder",
+   "gap": 0.6,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆறு முகம். பன்னிரண்டு கைகள்.",
+   "tone": "slow, seeing him",
+   "gap": 0.7,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பலர் சேர்ந்து ஒருவர் ஆனதால், அவர் பெயர் கந்தன் என்கிறது கந்தபுராணம்.",
+   "tone": "clear and gentle",
+   "gap": 0.9,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கந்தா என்று கூப்பிடும்போது, அந்த அணைப்பையும் சேர்த்தே கூப்பிடுகிறோம்.",
+   "tone": "almost a whisper, full of love",
+   "gap": 2.6,
+   "facts": [
+    3,
+    5
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dawn, a lotus pond ringed with tall green reeds, six large pink lotus flowers open on the still water, and in the wet sand at the edge many tiny footprints of small children. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Bright morning at a lotus pond ringed with tall reeds: {god} sits in one large pink lotus, laughing, splashing the water with one hand, drops shining in the sun. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 3,
+   "cast": [],
+   "prompt": "Bright morning, the lotus pond from a little far away: six round rings of ripples spread on the water, one beside each of six pink lotus flowers, water drops sparkling in the sun, reeds all around. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "uma"
+   ],
+   "prompt": "At the edge of the reeds by a lotus pond in morning light: {uma} stands still, one hand resting on her heart, eyes full of love, looking at something in the water that is out of the picture. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 6,
+   "cast": [
+    "uma"
+   ],
+   "prompt": "{uma} hurries down the grassy bank to the lotus pond, both arms stretched wide open in front of her, green sari flowing behind her, laughing with joy; golden morning light. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "uma"
+   ],
+   "prompt": "Close picture at the lotus pond: {uma} kneels at the water's edge, eyes closed in happiness, both arms curved around a big soft ball of golden light that she holds close against her heart. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "uma",
+    "god"
+   ],
+   "prompt": "{uma} sits among pink lotuses at the edge of the pond in golden light, and {god} sits in her lap, leaning back against her, both smiling; her hands rest on his shoulders. Only these two people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "An old South Indian granite temple wall: a stone sculpture of the seated six-faced, twelve-armed Murugan with his peacock, plain grey weathered stone, warm evening side light. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture: {god} looks at the viewer with a sweet calm smile, his small golden vel standing upright beside him, pink lotuses and golden light behind. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 2,
+   "cast": [
+    "uma",
+    "god"
+   ],
+   "prompt": "Evening, the lotus pond ringed with reeds: {uma} seen from behind sits on the bank with {god} beside her, leaning against her arm, both looking at the golden water. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 4
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  3
+ ],
+ "search_words": [
+  "கந்தன் பெயர் காரணம்",
+  "கந்தன் பொருள்",
+  "சரவணப் பொய்கை கதை",
+  "முருகன் பிறப்பு",
+  "ஆறுமுகன்",
+  "கந்தபுராணம்",
+  "Kandhan name meaning",
+  "how six babies became Murugan"
+ ]
+}

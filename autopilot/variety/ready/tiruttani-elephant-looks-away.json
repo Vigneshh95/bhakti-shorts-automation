@@ -1,0 +1,202 @@
+{
+ "title": "திருத்தணி யானை எதைப் பார்த்து நிற்கிறது?",
+ "description_ta": "திருத்தணியில் முருகன் சன்னதி முன் நிற்கும் யானை கிழக்கே பார்க்கிறது. அதற்குச் சொல்லப்படும் இரண்டு காரணங்களும் ஐதீகம்.",
+ "description_en": "Two traditional explanations of why the elephant before Murugan at Tiruttani faces east.",
+ "hook": "யானை ஏன் இங்கே?",
+ "tag": "திருத்தணி",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Thatha",
+   "voice": "Algenib",
+   "who": "an amused old man of seventy, a twinkle in every line, speaking home Tamil on the temple steps",
+   "look": ""
+  },
+  {
+   "id": "indra",
+   "name": "Indra",
+   "voice": "Orus",
+   "who": "not heard",
+   "look": "Full-length portrait of Indra, king of the heavens in South Indian temple painting style: a noble man of about forty, light golden skin, thin black moustache, tall golden crown, gold earrings and necklaces, a red silk veshti with a gold border, a green silk sash, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "மயிலைக் காணோமே! இங்க யானைல்ல நிக்குது?",
+   "tone": "amused surprise, looking around",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "திருத்தணி முருகன் சன்னதி. மயில் இருக்க வேண்டிய இடத்துல, ஒரு யானை.",
+   "tone": "settling in to tell it",
+   "gap": 0.3,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வாகனம்னா சாமியைப் பார்த்துதானே நிக்கும்? இது கிழக்கே பார்த்து நிக்குது!",
+   "tone": "building the puzzle, enjoying it",
+   "gap": 0.5,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கோவமா? அட, அதெல்லாம் இல்ல!",
+   "tone": "a chuckle",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "இது இந்திரனோட ஐராவதமாம். தன் பொண்ணு தெய்வானையைக் கட்டிக்கிட்ட முருகனுக்கு, அவர் குடுத்ததாம்.",
+   "tone": "family gossip about the gods, fond",
+   "gap": 0.3,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "யானை இங்க வந்ததும், தேவலோகத்துல செழிப்பு குறைஞ்சுதாம்.",
+   "tone": "lower, a small worry",
+   "gap": 0.3,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சரி, உன் பழைய வீட்டுப் பக்கமே பார்த்துக்கோன்னு முருகன் விட்டுட்டாராம்.",
+   "tone": "gentle, indulgent",
+   "gap": 0.7,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இன்னொரு காரணமும் சொல்வாங்க. எனக்குப் பிடிச்சது அதுதான்.",
+   "tone": "leaning in, confidential",
+   "gap": 0.5,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பக்தருக்கு ஒரு கஷ்டம்னா, சாமி கிளம்பணும்ல?",
+   "tone": "simple, matter-of-fact, warm",
+   "gap": 0.7,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அதான் யானை, வாசலைப் பார்த்துத் தயாரா நிக்குதாம்!",
+   "tone": "a proud soft laugh, then still",
+   "gap": 2.5,
+   "facts": [
+    2,
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture inside a South Indian granite temple hall lit by oil lamps: the large calm face of a grey stone sculpture of an elephant, a small string of marigold flowers lying around its neck, looking at the viewer. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning, a green rocky hill in Tamil Nadu with a long stone stairway climbing to a South Indian temple with a stepped gopuram tower on the top. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Inside a pillared granite temple hall, seen from the side: on the left the dim doorway of the inner shrine glowing with lamp light; in the middle on a low stone base a grey stone sculpture of a standing elephant, its tail towards the shrine doorway and its face towards the bright open entrance on the right. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: the smiling gentle mouth and one kind eye of a grey stone sculpture of an elephant, soft lamp light, one marigold petal on its trunk. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "indra"
+   ],
+   "prompt": "In the golden cloud world of the gods: {indra} stands beside a magnificent white elephant with a golden forehead ornament, one hand resting on its trunk, a proud giving smile; soft morning light. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "The heavenly garden of the gods among clouds, now dull: a golden palace in grey light, a tree with fading flowers, dry petals on the marble ground, an empty golden elephant stall with an open gate. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "On a green hilltop beside a South Indian temple at dawn: a magnificent white elephant with a golden forehead ornament stands seen from the side, lifts its head and looks far away to glowing golden clouds in the eastern sky. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening on the stone steps of a hill temple in Tamil Nadu: a row of small clay oil lamps burns along the steps, warm light, the dark blue sky and first stars above. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Inside a pillared granite temple hall in warm morning light: {god} stands beside a grey stone sculpture of a standing elephant as tall as himself, one hand resting on its side, the other hand holding his tall golden vel upright, looking out eagerly towards the light, ready to go. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Seen from behind a grey stone sculpture of a standing elephant in a dark pillared granite temple hall: it looks out through a wide open stone doorway at a brilliant golden sunrise over far hills, light pouring in along the floor. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 7
+  }
+ ],
+ "ambience": "hall",
+ "quiet": [
+  3
+ ],
+ "search_words": [
+  "திருத்தணி முருகன் கோவில்",
+  "திருத்தணி யானை வாகனம்",
+  "ஐராவதம் முருகன்",
+  "திருத்தணி கோவில் வரலாறு",
+  "Tiruttani Murugan temple elephant",
+  "Airavata Tiruttani story Tamil"
+ ]
+}
