@@ -565,7 +565,7 @@ def test_pillars_stay_straight_and_open_country_keeps_its_depth():
 
 
 def _verdict(n, score, **no):
-    return {"number": n, "first_second": "x", "click": True, "clear": True, "adds": True, "true": True, "fits": True, "faults": [], "score": score, **no}
+    return {"number": n, "first_second": "x", "click": True, "clear": True, "who": True, "adds": True, "true": True, "fits": True, "faults": [], "score": score, **no}
 
 
 def test_the_title_and_thumbnail_a_strict_viewer_would_tap_are_kept(tmp_path, monkeypatch):
@@ -743,3 +743,40 @@ def test_three_good_offers_of_five_are_enough():
     data = {"offers": [good, {**good, "title": "x"}, good, {**good, "picture": 9}, good], "scenes": [{}], "thumb_pictures": [{}]}
     X._tidy(data, "")
     assert data["offers"] == [good] * 3
+
+
+def test_the_first_films_slow_parts_would_be_sent_back():
+    """Its viewers left at 3:15 on average: the promised meeting came after 70%, and scene 12 asked whether the story was over."""
+    line = lambda text, who="narrator": {"speaker": who, "text": text}
+    scenes = [{"lines": [line("அ" * 40)] * 3} for _ in range(27)]
+    scenes[13] = {"lines": [line("அ" * 80), line("நீங்கள் மன்னிப்பீர்களா?")]}
+    good = {"scenes": scenes, "first_blow_scene": 8, "promise_scene": 16, "ask_scene": 14}
+    assert X.pace_errors(good) == []
+    assert "70%" not in " ".join(X.pace_errors(good)) and "promises" in " ".join(X.pace_errors({**good, "promise_scene": 21}))
+    assert "first great blow" in " ".join(X.pace_errors({**good, "first_blow_scene": 11}))
+    assert "hook does not count" in " ".join(X.pace_errors({**good, "first_blow_scene": 1}))
+    assert "ask_scene" in " ".join(X.pace_errors({**good, "ask_scene": 10}))
+    ending = [*scenes[:11], {"lines": [line("கழுமரத்தில் முனிவர். அவர் கதை... இங்கே முடிந்ததா?")]}, *scenes[12:]]
+    assert "end of the film" in " ".join(X.pace_errors({**good, "scenes": ending}))
+    assert {"first_blow_scene", "promise_scene", "ask_scene"} <= set(X.SCHEMA["required"]) and X.TITLE_MAX <= 52
+
+
+def test_a_long_rest_is_shortened_and_the_words_keep_their_places(tmp_path):
+    import numpy as np
+    import soundfile as sf
+    from shorts.config import load_config
+    from stories import make as M
+
+    sr = 24000
+    tone = lambda s: (np.sin(np.arange(int(s * sr)) * .06) * .3).astype("float32")
+    sf.write(tmp_path / "a.wav", np.concatenate([tone(1), np.zeros(2 * sr, "float32"), tone(1), np.zeros(sr * 3 // 10, "float32"), tone(1)]), sr)
+    line = M.LineAudio("அ ஆ இ", tmp_path / "a.wav", sr, 5.3, [M.Word("அ", 0, 1), M.Word("ஆ", 3, 4), M.Word("இ", 4.3, 5.3)])
+    got = M._quicker(line, load_config()["paths"]["ffmpeg"], M.Cache(tmp_path / "cache"))
+    rest = M.REST_S + (2 - M.REST_S) * M.REST_KEEP
+    assert abs(got.duration - (3.3 + rest) / M.EPIC_PACE) < .06                          # the short rest stays whole
+    assert abs(got.words[1].start - (1 + rest) / M.EPIC_PACE) < .03 and got.words[2].end <= got.duration
+    wav, _ = sf.read(got.wav_path)
+    a = int(got.words[1].start * sr)
+    assert abs(wav[a + 1200:a + 4800]).max() > .2 and abs(wav[a - 6000:a - 1500]).max() < .01      # the voice begins where the word does
+    assert M._quicker(line, "no ffmpeg", M.Cache(tmp_path / "cache")).words == got.words            # kept, not made twice
+

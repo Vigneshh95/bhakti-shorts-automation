@@ -60,12 +60,15 @@ VIDEO = {
 
 EPIC_VIDEO = {
     "audio": {"true_peak_db": -2.0},      # room for what AAC adds
-    "voice": {"line_gap_ms": 420, "lead_in_ms": 1800, "tail_ms": 4500},
+    "voice": {"line_gap_ms": 300, "lead_in_ms": 1200, "tail_ms": 4500},
     # 84 px at 0.83: readable on a phone and clear of YouTube's own bar (Netflix, BBC and Google guidance, Dec 2026)
     "captions": {"hold_s": 0.9, "size": 84, "outline": 6, "position_y": 0.83, "max_chars": 56},
     "effects": {"kenburns": {"headroom": cinema.HEADROOM}, "watermark": {"size": 35}, "particles": {"enabled": False}, "hook": {"enabled": False},
                 "outro": {"enabled": False}, "transition": {"duration_s": 0.9}, "fade": {"in_s": 1.2, "out_s": 1.8}}}
-BREATH_S = 3.4      # the music alone after a scene the writer marked ("breath")
+BREATH_S = 2.6      # the music alone after a scene the writer marked ("breath")
+# The owner, 27 Dec 2026: the telling is slightly slow, 8 minutes should be 7 to 7.3. Of the first film's 435 s of voice 116 s were
+# silence (up to 2.2 s between two sentences), so the long rests are shortened first and the voice itself hardly quickened.
+EPIC_PACE, REST_S, REST_KEEP = 1.06, 0.45, 0.4      # speed; a rest up to REST_S stays, of what is longer REST_KEEP stays
 TITLE_AFTER, TITLE_S = 2, 2.8      # the epics' title stands after the two opening scenes
 
 # The one Short of each epic (stories/teaser.py) is a small upright film of its own, made by the same steps.
@@ -586,6 +589,68 @@ def _shape(line: LineAudio, style: dict, ffmpeg: Path, cache: Cache) -> LineAudi
     return LineAudio(line.text, out, line.sample_rate, duration, words)
 
 
+def _quicker(line: LineAudio, ffmpeg: Path, cache: Cache) -> LineAudio:
+    """The spoken piece told a little faster (EPIC_PACE), its long rests shortened but never gone; the words' times follow.
+    Done to the finished clip, so a change of pace never asks for a new voice."""
+    out, hit = cache.lookup("story_pace", cache.key("story_pace", line.wav_path, line.duration, EPIC_PACE, REST_S, REST_KEEP), ".wav")
+    times = out.with_suffix(".json")
+    if not (hit and times.exists()):
+        wav, sr = sf.read(line.wav_path, dtype="float32", always_2d=True)
+        wav, n = wav.mean(axis=1), sr // 100
+        level = np.sqrt((wav[:len(wav) // n * n].reshape(-1, n) ** 2).mean(axis=1))
+        quiet = level < max(10 ** (-45 / 20), float(np.percentile(level, 95)) * .02) if len(level) else np.zeros(0, bool)
+        edges = np.flatnonzero(np.diff(np.concatenate([[0], quiet.astype(np.int8), [0]])))
+        parts, old, new, at, length = [], [0.0], [0.0], 0, 0
+        for a, b in zip(edges[::2] * n, edges[1::2] * n):
+            cut = int(((b - a) / sr - REST_S) * (1 - REST_KEEP) * sr)
+            if cut <= 0:
+                continue
+            start = (a + b - cut) // 2            # out of the middle: the end of one word and the breath before the next stay whole
+            parts.append(wav[at:start])
+            length += start - at
+            at = start + cut
+            old += [start / sr, at / sr]
+            new += [length / sr / EPIC_PACE] * 2
+        parts.append(wav[at:])
+        length += len(wav) - at
+        old.append(len(wav) / sr)
+        new.append(length / sr / EPIC_PACE)
+        raw, tmp = out.with_suffix(".raw.wav"), out.with_suffix(".tmp.wav")
+        sf.write(raw, np.concatenate(parts), sr, subtype="PCM_16")
+        subprocess.run([str(ffmpeg), "-y", "-loglevel", "error", "-i", str(raw), "-af", f"atempo={EPIC_PACE}", "-ar", str(sr), str(tmp)], check=True)
+        raw.unlink()
+        times.write_text(json.dumps([old, new]), encoding="utf-8")
+        tmp.replace(out)
+    old, new = json.loads(times.read_text(encoding="utf-8"))
+    info = sf.info(out)
+    words = [Word(w.text, *(min(float(np.interp(t, old, new)), info.duration) for t in (w.start, w.end))) for w in line.words]
+    return LineAudio(line.text, out, info.samplerate, info.duration, words)
+
+
+def _paused(spoken: list, scene_of: list[int], speakers: list[str], home: set, script: dict, cache: Cache) -> list:
+    """Pauses that follow the sense, on top of the even gap between lines: a beat after a question, a breath when someone else
+    answers, a longer rest when the picture changes. People at home answer each other quickly; the narrator, Murugan and the
+    tale take their time."""
+    film = script.get("series") == "epics" and not script.get("vertical")
+    spoken = list(spoken)
+    for k in range(len(spoken) - 1):
+        chat = speakers[k] in home and speakers[k + 1] in home and scene_of[k + 1] == scene_of[k]
+        extra = 0.0 if chat else 0.20
+        if spoken[k].text.rstrip().endswith("?"):
+            extra += 0.15 if chat else 0.35
+        if spoken[k].text.rstrip().endswith(("...", "…")):
+            extra += 0.30
+        if speakers[k + 1] != speakers[k]:
+            extra += 0.05 if chat else 0.15
+        if scene_of[k + 1] != scene_of[k]:
+            extra += 0.12 if script.get("vertical") else 0.55
+            if film:
+                extra += 0.25 + (TITLE_S if scene_of[k + 1] == TITLE_AFTER else BREATH_S if _breathes(script["scenes"], scene_of[k]) else 0)
+        if extra:
+            spoken[k] = _pad(spoken[k], extra, cache)
+    return spoken
+
+
 def voice_gender(speaker: str, script: dict) -> str | None:
     """"man" or "woman" for a grown-up speaker (whose voice must sound like one), None for children,
     Murugan and clips with several speakers."""
@@ -1010,24 +1075,9 @@ def make(folder: Path, settings: dict) -> Path:
         script["seen"] = see(script, pictures, settings)
         (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
     spoken, scene_of, speakers, home = speak(script, folder, settings, cfg, cache)
-    # Pauses that follow the sense, on top of the even gap between lines: a beat after a question,
-    # a breath when someone else answers, a longer rest when the picture changes.
-    # People at home answer each other quickly; the narrator, Murugan and the tale take their time.
-    for k in range(len(spoken) - 1):
-        chat = speakers[k] in home and speakers[k + 1] in home and scene_of[k + 1] == scene_of[k]
-        extra = 0.0 if chat else 0.20
-        if spoken[k].text.rstrip().endswith("?"):
-            extra += 0.15 if chat else 0.35
-        if spoken[k].text.rstrip().endswith(("...", "…")):
-            extra += 0.30
-        if speakers[k + 1] != speakers[k]:
-            extra += 0.05 if chat else 0.15
-        if scene_of[k + 1] != scene_of[k]:
-            extra += 0.12 if upright else 0.55
-            if epic and not upright:
-                extra += 0.6 + (TITLE_S if scene_of[k + 1] == TITLE_AFTER else BREATH_S if _breathes(script["scenes"], scene_of[k]) else 0)
-        if extra:
-            spoken[k] = _pad(spoken[k], extra, cache)
+    if epic:
+        spoken = [_quicker(line, ff, cache) for line in spoken]
+    spoken = _paused(spoken, scene_of, speakers, home, script, cache)
     aud = audio.make_audio(spoken, cfg, work)
     log.info("  %.0f s of story, %d lines, %d scenes", aud.duration, len(spoken), len(pictures))
 

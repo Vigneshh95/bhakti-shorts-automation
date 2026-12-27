@@ -16,7 +16,7 @@ Read this page first. Open the page of the step you are working on; open code on
 | [history.md](history.md) | what went wrong before and technical details (Kaggle, Cloudflare, voices, tests) |
 
 ## What the series is
-One Tamil illustrated film of 8-10 minutes every Friday 19:00 IST, Mahabharata and Ramayana in turn, then ONE Short
+One Tamil illustrated film of 7 to 7.5 minutes (owner, 27 Dec 2026: the telling was slightly slow) every Friday 19:00 IST, Mahabharata and Ramayana in turn, then ONE Short
 (Saturday 07:00) made for it. Famous stories and little-known ones in turn (owner, 26 Dec 2026: `FAMOUS` and `LITTLE_KNOWN` in `stories/epics.py`), each complete in itself. Viewers: Tamil families, 15 to 80.
 First film: `epics-2026-12-22`, Ani-Mandavya (approved 26 Dec 2026).
 

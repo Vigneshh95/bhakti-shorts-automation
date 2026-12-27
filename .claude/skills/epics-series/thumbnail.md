@@ -9,6 +9,8 @@ The test: a person scrolls past it on a phone for one second. "Do I HAVE to know
 4. Paint at least six, look at each one large, choose. Nothing good: change the prompt, not the standard.
 5. Refuse: ordinary modern faces, buns and haircuts, stitched clothes, foreign crowns, strange animals, extra fingers, dead eyes, electric light.
 
+6. Each person is known at first sight for who he is (Yama is not just a king with a crown). No red drops or streaks on a face: the first film's thumbnail has them.
+
 ## The layout (approved, never changes)
 Band across the top: the epic's name in the theme's colour, "உண்மைக் கதை" in white. The picture below it, crowns whole. Two to four words across the foot, white and
 coloured, thick black outline. NOTHING dark over the picture. Standard: `assets/epic_thumbnail_standard.jpg` (counts as 7 of 10).
@@ -31,7 +33,7 @@ coloured, thick black outline. NOTHING dark over the picture. Standard: `assets/
   - Worst: a bare topic, festival news, "dark side of" a god, insults. We never use the last two.
   - They end with English search words: "Mahabharatham ... story in Tamil". Ours: " | Mahabharatham Story in Tamil" / " | Ramayanam Story in Tamil".
   - YouTube's own advice: the title must match the video; judge it by the click rate on Home and Suggested in the first 24 hours. Repeat the study with `.cache/titles/`.
-- Title: at most 68 letters before the bar, the strongest words first, one clear thought, true to the video. Unknown sage = "ஒரு முனிவர்".
+- Title: at most 52 letters before the bar (68 were cut off on phones), the strongest words among the first three, one clear thought, true to the video. Unknown sage = "ஒரு முனிவர்".
 - Five different pairs are written, a strict judge compares them with the standard, then look yourself.
 - No false promise, no empty "அதிர்ச்சி" or "மர்மம்". After upload: YouTube's own A/B test of titles and thumbnails.
 

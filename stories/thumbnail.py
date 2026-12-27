@@ -130,12 +130,15 @@ For every draft, looking at the picture first and then the title, answer honestl
 - first_second: what you understand and feel in the first second, in a few words;
 - click: would you really stop and tap this instead of the next video? Usually no.
 - clear: at phone size, are the faces, their feeling and every word understood at once?
+- who: is each person known in the first second for who he is (a god of death is not just a king with a crown)? A sage nobody knows
+  is enough as "a sage".
 - adds: does the title tell something NEW beside the words in the picture (not the same thought twice), so that together
   they open one question?
 - true: is everything the picture, words and title promise really told in the STORY below? A promise the story does not keep = false.
 - fits: do the background, light and colours belong to this story and to these people, dressed as they are?
 - faults: every visible fault in a few words: a deformed face or hand (count the fingers), uneven eyes, a face, crown or
-  pointing hand cut off or covered, words hard to read, broken Tamil, anything modern, dull or empty, faces too small.
+  pointing hand cut off or covered, words hard to read, broken Tamil, anything modern, dull or empty, faces too small,
+  drops or red streaks on a face that nothing explains (the STANDARD has them: they are a fault there too).
 - score 1 to 10 measured against the STANDARD: 7 = just as strong, 5 = ordinary, 3 = I scroll past. Two drafts never get
   the same score. Give 8 or more only if you would choose it over the STANDARD.
 best: the number of the draft you would tap first."""
@@ -144,9 +147,9 @@ COMPARE_SCHEMA = {
     "properties": {"drafts": {"type": "array", "items": {
         "type": "object",
         "properties": {"number": {"type": "integer"}, "first_second": {"type": "string"},
-                       **{k: {"type": "boolean"} for k in ("click", "clear", "adds", "true", "fits")},
+                       **{k: {"type": "boolean"} for k in ("click", "clear", "who", "adds", "true", "fits")},
                        "faults": {"type": "array", "items": {"type": "string"}}, "score": {"type": "number"}},
-        "required": ["number", "first_second", "click", "clear", "adds", "true", "fits", "faults", "score"], "additionalProperties": False}},
+        "required": ["number", "first_second", "click", "clear", "who", "adds", "true", "fits", "faults", "score"], "additionalProperties": False}},
         "best": {"type": "integer"}},
     "required": ["drafts", "best"], "additionalProperties": False,
 }
@@ -265,7 +268,7 @@ def points(v: dict) -> float:
     """A draft's worth from the viewer's answers. The answers count, not only the number: a judge that says
     "I would not tap it" and gives 9 is not believed (Dec 2026: a plain picture got 9 of 10)."""
     score = max(1.0, min(10.0, float(v["score"])))
-    for key, most in (("true", 2), ("clear", 5), ("click", 6), ("adds", 6), ("fits", 6)):
+    for key, most in (("true", 2), ("clear", 5), ("click", 6), ("who", 6), ("adds", 6), ("fits", 6)):
         if not v[key]:
             score = min(score, most)
     return score - min(3, len(v["faults"]))

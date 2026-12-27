@@ -201,3 +201,18 @@ mongoose spoke to the king in a palace (in the book it speaks to the Brahmanas o
 - The trial of Rishyasringa: five drafts, none passed. Two fell for one word in Malayalam letters (now turned into Tamil: `tamil_letters`), one because the reviewer refused the wanted last line about the next film (now told), one for weak offers among good ones (three good of five are enough), one gave the answer away in scene 5 (rightly refused).
 - A refused draft is kept (`refused_draft.json`) and mended by the next run. Form faults no longer use up the five drafts.
 - Gemini's two best models were used up after about ten minutes of such trials, the others an hour later: never try them on the day before a film day.
+
+## The first film's first day (YouTube Studio, 26 Dec 2026), and what was changed
+| 142 views, 65 of them engaged | watched 3:15 of 8:14 (39.5%) | thumbnail shown 2,239 times, clicked 2.59% | 2 likes |
+|---|---|---|---|
+| Suggested: 54 views, 3:31 each | Home: 78 views, 1:47 | search: 6 views, clicked 16.7% of 18 shown | the channel's other recent long videos 5-44 views each |
+
+Small numbers of one day: compare them with the retention graph the owner sends about 30 Dec 2026, and with the second film.
+- Clicks are the weakest number: titles of 52 letters, people known at first sight, clean faces (`epics.py`, `thumbnail.py`: "who").
+- The verdict fell at 2:43, the promised meeting with Yama at 5:49, and at 3:15 the narrator asked "is his story over here?". The writer now names
+  `first_blow_scene` and `promise_scene`, and `pace_errors` measures them (30% and 60% of the film at most); a line that sounds like the end is refused.
+- One question to the viewer in the middle (`ask_scene`), because few pressed like and nobody was asked before 7:44.
+- Slow telling: 116 of the 435 seconds of voice were silence inside the clips. `make._quicker` shortens rests over 0.45 s, then speeds the voice by 6%; the
+  first film's own voices come to 7:08 so. Finished voices are reused. Trial: `.cache/pace.py`.
+- Under 8 minutes YouTube allows no advertisement in the middle of a video: only matters once the channel earns.
+

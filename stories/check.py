@@ -110,8 +110,8 @@ def read_sound(text: str) -> dict:
 
 def _film(sound: dict) -> str:
     out = []
-    if not 7 * 60 <= sound["seconds"] <= 12 * 60:
-        out.append(f"{sound['seconds'] / 60:.1f} minutes long (wanted: 8 to 10)")
+    if not 6 * 60 <= sound["seconds"] <= 9.5 * 60:
+        out.append(f"{sound['seconds'] / 60:.1f} minutes long (wanted: 7 to 8)")
     if sound["size"] != (1920, 1080):
         out.append(f"picture size {sound['size']}, wanted 1920x1080")
     return "; ".join(out)

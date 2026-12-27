@@ -32,7 +32,7 @@ SERIES_NAMES = {"secret": "இதிகாச ரகசியங்கள்", "
 EPIC_TA = {"mahabharata": "வியாசர் மகாபாரதம்", "ramayana": "வால்மீகி ராமாயணம்"}
 AUTHOR_TA = {"mahabharata": "வியாசர் எழுதிய மகாபாரதக் கதை", "ramayana": "வால்மீகி எழுதிய ராமாயணக் கதை"}      # on screen from second 0
 EPIC_EN = {"mahabharata": "Mahabharatham Story in Tamil", "ramayana": "Ramayanam Story in Tamil"}
-TITLE_MAX = 68          # with the search words behind the bar it stays under YouTube's 100
+TITLE_MAX = 52          # a phone cuts longer ones off (the first film had 68 and was clicked by 2.6% on its first day)
 MAX_SOURCE_CHARS = 90_000
 
 # (id, epic, book, first chapter, last chapter, what it is, a word that must be in those chapters).
@@ -358,6 +358,7 @@ SCHEMA = {
             "additionalProperties": False}},
         "events": {"type": "array", "items": {"type": "string"}},
         "question_ta": {"type": "string"},
+        **{k: {"type": "integer"} for k in ("first_blow_scene", "promise_scene", "ask_scene")},
         "title_english": {"type": "string"}, "description_english": {"type": "string"},
         "chapters": {"type": "array", "items": {"type": "object", "properties": {"scene": {"type": "integer"}, "name_ta": {"type": "string"}},
                                                 "required": ["scene", "name_ta"], "additionalProperties": False}},
@@ -365,7 +366,7 @@ SCHEMA = {
         "hashtags": {"type": "array", "items": {"type": "string"}}, "tags": {"type": "array", "items": {"type": "string"}},
     },
     "required": ["series_name", "title_ta", "title_en", "lesson_ta", "cast", "hero", "places", "thumb_theme", "thumb_pictures", "offers", "scenes", "events",
-                 "question_ta", "title_english", "description_english", "chapters", "youtube_description", "hashtags", "tags"],
+                 "first_blow_scene", "promise_scene", "ask_scene", "question_ta", "title_english", "description_english", "chapters", "youtube_description", "hashtags", "tags"],
     "additionalProperties": False,
 }
 
@@ -430,7 +431,7 @@ a palace in the next picture):
 - What matters later is planted early. The answer, the name or the curse gets its own short line after
   a pause, and its own picture.
 
-HOW IT IS TOLD, {smin}-{smax} scenes (about 8-10 minutes). The shape of this episode, as far as the
+HOW IT IS TOLD, {smin}-{smax} scenes (about 7 to 7.5 minutes, {lmin} to {lmax} Tamil letters spoken in all). The shape of this episode, as far as the
 chapters allow it: {shape}
 The parts below are its bones; let the shape decide their length and what is held back:
 1. The hook (scenes 1 and 2, at most three SHORT lines each, about 20 seconds together): open on the most striking moment or question of the story (a curse
@@ -439,14 +440,23 @@ The parts below are its bones; let the shape decide their length and what is hel
    words ("வியாசர் எழுதிய மகாபாரதத்தில் உள்ள கதை இது." / "வால்மீகி எழுதிய ராமாயணத்தில்..."): the viewer must know it within 15 seconds; no greeting, no invitation, no introduction. Raise the question, never answer it: if the secret is
    WHY someone was cursed, the hook shows the curse and asks why. When the hottest moment is something a person SAYS, that person's
    line comes first. A person of the story speaks in scene 1 or 2. (The title appears after scene 2.)
-2. The world and the people (4-6 scenes): who they are and what they want, in a few vivid strokes.
+PACE (the first film's average viewer left at 3:15 of 8:14: its quiet beginning took 2.5 minutes, the meeting its title promised came at 5:49):
+- first_blow_scene: the first great blow of the story (the verdict, the loss, the curse, the impossible demand) falls before a quarter of the
+  film is over (about 1:45). What only leads up to it is told in a few lines: who comes, what is found, who is accused is ONE scene each, not three.
+- promise_scene: the meeting or deed that the title and thumbnail promise BEGINS soon after the middle (before 55% of the
+  film) and then gets room; if the chapters bring it later, let the title promise something that comes earlier. Never pad the way there; never change the order of the chapters for it.
+- Never sound like an ending before the end: no "is his story over?", no wise closing line, no long calm in the middle. A scene
+  that closes one thing opens the next in its last line.
+2. The world and the people (2-4 scenes): who they are and what they want, in a few vivid strokes.
    The first time a person is named, say in a few words who they are to people the viewer knows
    ("பாண்டவர்களின் சித்தப்பா விதுரர்"), using only what the epic says.
 3. The rising trouble (8-10 scenes): every scene adds a new fact, choice or danger; scenes end on a
    small question, answered within two or three scenes as the next one opens. Make a point such as
    "he stayed silent", an innocence or a piece of evidence at most twice in the WHOLE film, then move on; what the viewer has just seen
    is not told again to another character. About a third of the way in, one strong reversal.
-4. The turn (4-6 scenes): the surprise, the test, the reveal, told slowly, with silence and short lines.
+   ask_scene: at the hottest choice of the middle, never in the first three or last four scenes, the narrator asks the VIEWER one short easy question that
+   takes a side ("நீங்கள் அவர் இடத்தில் இருந்தால்... மன்னிப்பீர்களா?") and the story goes straight on. No word about likes or comments there.
+4. The turn (4-6 scenes): the surprise, the test, the reveal: short lines, one silence at the strongest place.
    It changes what the question of the hook means.
 5. The end (3-4 scenes): how it ended in the book; then the narrator says the meaning of
    lesson_ta aloud in ONE short, memorable line that directly answers the question of the hook (praise of a
@@ -455,7 +465,7 @@ The parts below are its bones; let the shape decide their length and what is hel
    "{citation_spoken}"; and last, one line that makes them want the NEXT story,
    as an unanswered question (name no day, no thanks, no "subscribe"). The next story: {next_about}
 The narrator is a deep, warm old storyteller telling the epic at night: chaste, beautiful Tamil
-with rhythm, simple enough for a teenager; short sentences; pauses (a comma, three dots). He makes the
+with rhythm, simple enough for a teenager; short sentences; a pause (three dots) only where it is felt, at most one in a scene. He moves on briskly, and makes the
 listener see and wait ("ஒரு நாள் அல்ல, இரண்டு நாள் அல்ல... பல ஆண்டுகள்!"), never reports like a newsreader,
 and never says what the picture or a character already says. A rare word is explained at once. Write for the ear:
 avoid a word that can be heard with another meaning (விதி: rule or fate), choose the plain one (சட்டம்). People
@@ -535,7 +545,9 @@ thumb_pictures: three different ideas for the thumbnail. book_moment: FIRST copy
 for word. The picture shows that moment as the text has it: the same people meet, in the same place, doing what they do there (a king with
 joined palms has joined palms; an animal that speaks to priests is not shown with the king), with their look from book_look. Photographed like a film still: ONE or TWO very large
 human faces (two: face to face, left and right, one attacking, one stunned) with a true strong feeling, crowns and hair
-whole, ONE detail that seems impossible (light bursting from a pointing fingertip, a god who is stunned). Behind them the
+whole, and each person known at first sight for WHO he is, without a word, by what the chapters or his fixed look give him: Yama is no ordinary king
+(very dark, huge, red silk, red eyes, his dark hall behind him), a sage has matted locks and beads, a queen her jewels. Clean dry
+faces: no drops, streaks or marks, unless the moment itself is tears. ONE detail that seems impossible (light bursting from a pointing fingertip, a god who is stunned). Behind them the
 place where this moment happens, in the light of thumb_theme, so that the background belongs to these people: a king in his
 hall, a hermit in his forest, never a palace behind a hermit. Name that background in each picture. Only lamps, torches, sun and moon
 give light. No face, hand or detail in the lowest fifth (the words stand there). True to the episode, no blood, no writing.
@@ -545,14 +557,14 @@ series_name: "secret" if the story reveals a hidden cause, curse or secret (இ�
 "great" for a story every family knows (இதிகாசக் கதைகள்), else "untold" (சொல்லப்படாத இதிகாசம்).
 offers: FIVE different ways to offer this video, each a title and the words on the thumbnail, the strongest first. A viewer
 sees them together for one second and asks "do I have to know this?". So:
-- title: Tamil, at most {title_max} letters, the most surprising words first (a phone cuts the end off). Plain spoken words,
+- title: Tamil, at most {title_max} letters, the most surprising words among the first three (a phone cuts the end off): "எமனிடமே நியாயம் கேட்ட முனிவர்", never a long general question before them. Plain spoken words,
   one clear thought, a person and what is at stake. The strongest kind: something that touches the VIEWER'S OWN life (sin, fate,
   death, parents, children, justice) and that this story truly answers ("பெற்றோர் செய்யும் பாவம் யாரை சேரும்?"), then who dares or suffers. A question
   mark alone wins nothing: a strong statement is as good. At least two offers are of this kind. The others: a contradiction, what it cost, a deed nobody would dare, a small cause with a huge effect. Names only if every Tamil child knows them (Yama, Rama);
   an unknown sage is "ஒரு முனிவர்". Never "dark side", insults to a god, or a bare topic ("... கதை"): these did worst.
 - line1, line2: the words on the thumbnail, two to four words in all, each line at most {n} letters: the shock or the
   feeling, readable in a blink. The title must NOT say the same thing again: the words are the blow, the title says who, where or why.
-  E.g. words "யமனுக்கே" / "சாபம்!" with the title "யமலோகத்துக்கே சென்று நீதி கேட்ட முனிவர்! அங்கே நடந்தது என்ன?".
+  E.g. words "யமனுக்கே" / "சாபம்!" with the title "எமனிடமே நியாயம் கேட்ட முனிவர்! நடந்தது என்ன?".
 - picture: which of thumb_pictures (1 to 3) it stands on; use each picture at least once.
 - answered_in_scene: the scene that keeps the promise. A promise no scene keeps is forbidden; so is giving the answer away,
   "அதிர்ச்சி", "மர்மம்" as empty words, and more than one "!" or "?" in a row.
@@ -598,7 +610,11 @@ ANY of these hold:
   that the look leaves out; book_look = "" although the chapters describe the person;
 - a thumbnail picture that is not the moment of its book_moment: other people, another place, another gesture;
 - an offer (title, thumbnail words) that promises something the script does not tell, or gives the answer away;
-- a dull opening: the first two scenes must hook a viewer at once.
+- a dull opening: the first two scenes must hook a viewer at once;
+- a slow stretch: two neighbouring scenes that bring no new fact, choice or danger (quote them and say what to cut), or a line in the
+  middle that sounds like the end of the story;
+- first_blow_scene or promise_scene names a scene in which that does not happen. (The narrator's one short question to the viewer in
+  ask_scene is wanted: it is no invention.)
 Minor stylistic preferences are not issues."""
 
 
@@ -673,7 +689,7 @@ def _words() -> str:
     return "; ".join(f"{k} ({v[0]})" for k, v in CANON.items())
 
 
-LETTERS = (3700, 5400)      # spoken in one film: about 7.5 to 11 minutes
+LETTERS = (3600, 4400)      # spoken in one film: about 6.5 to 8 minutes at make.EPIC_PACE
 
 
 def offer_errors(offers: list[dict], scenes: int, pictures: int) -> list[str]:
@@ -723,7 +739,7 @@ def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
     if scenes and sum(len(sc.get("lines", [])) for sc in scenes) < 2.8 * len(scenes):
         errors.append("too short: give every scene 3-5 lines")
     letters = sum(len(l.get("text", "")) for sc in scenes for l in sc.get("lines", []))
-    if scenes and not LETTERS[0] <= letters <= LETTERS[1]:      # the report card wants 7 to 12 minutes; the first film: 4,010 letters, 8.2 minutes
+    if scenes and not LETTERS[0] <= letters <= LETTERS[1]:      # the first film: 4,010 letters, 8.2 minutes, 7.2 at the pace since then
         errors.append(f"{letters} letters are spoken in all; {LETTERS[0]} to {LETTERS[1]} are wanted: "
                       + ("add real turns of the story from the chapters, no padding" if letters < LETTERS[0] else "cut what is said twice"))
     ids = {t.get("id") for t in data.get("cast", [])}
@@ -795,6 +811,33 @@ def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
     if data.get("thumb_theme") not in THEMES:
         errors.append(f"thumb_theme must be one of {', '.join(THEMES)}")
     errors += offer_errors(data.get("offers", []), len(scenes), len(data.get("thumb_pictures", [])))
+    errors += pace_errors(data)
+    return errors
+
+
+FIRST_BLOW, PROMISE = 0.30, 0.60      # of the film; a little more than the writer is told, so that a good script does not fall for one line
+_FALSE_END = re.compile(r"கதை.{0,20}முடி(ந்த|வு)")
+
+
+def pace_errors(data: dict) -> list[str]:
+    """Where the film would lose its viewers: the numbers of the first film's first day (27 Dec 2026)."""
+    errors, scenes = [], data.get("scenes", [])
+    size = [sum(len(l.get("text", "")) for l in sc.get("lines", [])) for sc in scenes]
+    if not sum(size):
+        return ["no lines"]
+    for key, most, what in (("first_blow_scene", FIRST_BLOW, "the first great blow"), ("promise_scene", PROMISE, "what the title promises")):
+        n = data.get(key, 0)
+        if not 1 <= n <= len(scenes):
+            errors.append(f"{key} must be the number of a scene")
+        elif n <= 2:
+            errors.append(f"{key}: the hook does not count; name the scene where the story itself reaches it")
+        elif (at := sum(size[:n - 1]) / sum(size)) > most:
+            errors.append(f"{what} begins in scene {n}, after {at:.0%} of the film; {most - .05:.0%} is wanted: shorten the scenes before it")
+    n = data.get("ask_scene", 0)
+    if not 4 <= n <= len(scenes) - 4 or not any(l.get("speaker") == "narrator" and l.get("text", "").strip().endswith("?") for l in scenes[n - 1].get("lines", [])):
+        errors.append("ask_scene must be a scene of the middle where the narrator asks the viewer one short question that ends with ?")
+    for i, sc in enumerate(scenes[:-3], 1):
+        errors += [f"scene {i}: this sounds like the end of the film, cut it: {l['text']}" for l in sc.get("lines", []) if _FALSE_END.search(l.get("text", ""))]
     return errors
 
 
@@ -879,7 +922,7 @@ def write(settings: dict, told: list[str], keep: Path | None = None) -> dict:
              "next_about": next_story([*told, entry[0]])[5],
              "translation": written.split("(")[-1].rstrip(")"), "citation_spoken": spoken}
     system = SYSTEM.format(about=entry[5], smin=smin, smax=smax, maxc=settings["content"]["max_line_chars"],
-                           canon=_words(), n=EPIC_CHARS, title_max=TITLE_MAX,
+                           canon=_words(), n=EPIC_CHARS, title_max=TITLE_MAX, lmin=LETTERS[0], lmax=LETTERS[1],
                            themes="; ".join(f"{k}: {t['for']}" for k, t in THEMES.items()), **names)
     text = source_text(entry)
     if entry[6].lower() not in text.lower():
