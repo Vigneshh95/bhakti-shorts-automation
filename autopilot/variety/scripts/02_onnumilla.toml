@@ -1,0 +1,136 @@
+# Real problem: banter between two, ends in the step being done (no moral spoken).
+kind = "problem"
+title = 'பையன் எதைக் கேட்டாலும் "ஒண்ணுமில்ல"ன்னு சொல்றானா?'
+description = """பள்ளிக்கூடத்திலிருந்து வரும் பிள்ளை "ஒண்ணுமில்ல" என்று மட்டும் சொல்கிறானா? அப்பாவுக்கு முருகன் காட்டும் ஒரு சின்ன வழி. இன்று இரவு கேள்வி கேட்காமல், உங்கள் கதை ஒன்றைச் சொல்லிப் பாருங்கள்.
+A father, a silent son and one small idea from baby Murugan (Tamil)."""
+note = "இது கற்பனைக் கதை; படங்களும் குரல்களும் AI உதவியுடன் உருவாக்கப்பட்டவை."
+hashtags = ["#முருகன்", "#Murugan", "#குடும்பம்", "#Parenting"]
+tags = ["முருகன்", "Murugan", "baby murugan", "குட்டி முருகன்", "அப்பா மகன்", "father and son tamil", "குழந்தை வளர்ப்பு", "tamil parenting", "tamil short story", "முருகன் கதை", "BrahmaNadagam"]
+hook = "\"ஒண்ணுமில்ல\""
+music = [["childhood_1", 0]]
+quiet = [6]                       # the music stops for this line
+
+[cast.father]
+name = "Father"
+voice = "Orus"
+who = "a Tamil father around thirty-five, a little dramatic, talking fast in everyday spoken Tamil at home"
+look = "Full-length portrait of a Tamil father of thirty-five: kind tired brown face, short black hair, thin black moustache, plain light-blue cotton shirt with half sleeves, plain cream cotton veshti, bare feet. Plain pale background."
+[cast.murugan]
+name = "Murugan"
+voice = "Leda"
+pitch = 2.2
+who = "baby Lord Murugan: a bright, mischievous five-year-old boy with a smile in his voice"
+[cast.son]
+name = "Son"
+voice = "Zephyr"
+pitch = 1.0
+who = "a Tamil boy of eight, laughing, suddenly bursting to talk"
+look = "Full-length portrait of a Tamil boy of eight: round brown face, short neat black hair combed to the side, bright eyes, plain yellow cotton shirt, plain brown knee-length shorts, bare feet. Plain pale background."
+
+[[lines]]
+who = "father"
+text = "என் பையன் என்கிட்ட பேசவே மாட்டேங்கிறான், முருகா!"
+tone = "bursts in with a loud, comic complaint, already in the middle of his worry"
+[[lines]]
+who = "murugan"
+text = "அப்படியா? நீ என்ன கேட்ட?"
+tone = "too innocent, curious, a smile hiding"
+[[lines]]
+who = "father"
+text = "பள்ளிக்கூடத்துல என்ன நடந்துச்சுன்னு தினமும் கேக்குறேன்."
+tone = "proud of himself, as if this proves he is a good father"
+[[lines]]
+who = "murugan"
+text = "அவன் என்ன சொல்றான்?"
+tone = "quick, interested"
+[[lines]]
+who = "father"
+text = "ஒண்ணுமில்ல. அவ்வளவுதான்!"
+tone = "first word mimics a bored child, flat; then throws up his hands"
+[[lines]]
+who = "murugan"
+text = "சரி, இன்னைக்கு உன் வேலையில என்ன நடந்துச்சு?"
+tone = "casual and sweet; this is the trap"
+[[lines]]
+who = "father"
+text = "ஒண்ணுமில்ல."
+tone = "flat, automatic, bored, exactly like the child he mimicked"
+gap = 1.1
+[[lines]]
+who = "murugan"
+text = "அப்பனை அப்படியே உரிச்சு வெச்சிருக்கான்!"
+tone = "bursts out giggling, delighted"
+chunk = 1
+[[lines]]
+who = "father"
+text = "ஐயோ! இப்ப நான் என்ன பண்றது?"
+tone = "caught, laughing at himself"
+chunk = 1
+[[lines]]
+who = "murugan"
+text = "இன்னைக்கு ராத்திரி எதுவும் கேக்காத. நீ அசடு வழிஞ்ச கதை ஒண்ணு சொல்லு."
+tone = "a secret between friends, warm and low, then cheeky"
+chunk = 1
+gap = 0.7
+[[lines]]
+who = "father"
+text = "டேய், இன்னைக்கு நான் வேற யாரோட செருப்பையோ போட்டுட்டு வந்துட்டேன்டா!"
+tone = "at night at home, telling a funny confession to his son, trying not to laugh"
+chunk = 2
+[[lines]]
+who = "son"
+text = "ஐயோ அப்பா! எனக்கும் இன்னைக்கு ஒண்ணு நடந்துச்சு!"
+tone = "bursts out laughing, then eager to tell his own story"
+chunk = 2
+gap = 0.9
+
+[[shots]]
+pic = "a"
+at = 0
+cast = ["father"]
+prompt = "Evening, the front doorway of a simple old Tamil house with a tiled roof: {father} stands just inside the door, shoulders dropped, both palms turned up in a comic helpless gesture, a plain cloth lunch bag hanging from one elbow, looking at the viewer. He wears one brown leather sandal and one black leather sandal. Only the father."
+[[shots]]
+pic = "b"
+at = 1
+cast = ["god"]
+prompt = "{god} sits on the red-oxide raised verandah (thinnai) of a simple old Tamil house, one hand under his chin, listening with a mischievous smile, looking at the viewer; his tall golden vel leans upright against the wooden pillar beside him; one blue peacock sits behind him. Warm evening light. Only one person."
+[[shots]]
+pic = "c"
+at = 2
+cast = ["father"]
+prompt = "{father} sits on the steps of the verandah of a simple old Tamil house, one hand proudly on his chest, chin up, speaking. Warm evening light. Only the father."
+[[shots]]
+pic = "d"
+at = 3
+cast = ["god"]
+prompt = "Close picture: {god} on the verandah leans forward with wide curious eyes and a small smile, his two hands resting on his knees. A wooden pillar and warm evening light behind. Only one person."
+[[shots]]
+pic = "e"
+at = 6
+cast = ["father"]
+prompt = "Close picture: {father} hangs a plain cloth lunch bag on a wooden wall peg inside the house, looking away with a bored, blank face. Quiet evening light. Only the father."
+[[shots]]
+pic = "f"
+at = 7
+cast = ["god"]
+prompt = "{god} on the verandah laughs with all his heart, eyes closed with laughter, both hands holding his belly; one blue peacock behind him looks on. Warm evening light. Only one person."
+[[shots]]
+pic = "g"
+at = 8
+cast = ["father"]
+prompt = "{father} on the verandah steps scratches the back of his head with one hand, laughing at himself, embarrassed and happy. Warm evening light. Only the father."
+[[shots]]
+pic = "h"
+at = 9
+cast = ["god"]
+prompt = "Close picture: {god} holds one finger near his smiling lips as if sharing a secret, eyes shining, looking at the viewer. Warm evening light, verandah behind. Only one person."
+[[shots]]
+pic = "i"
+at = 10
+cast = ["father", "son"]
+prompt = "Night, inside a simple old Tamil house, warm oil-lamp light: {father} and {son} sit cross-legged on the floor facing each other with two steel plates of food between them; the father, laughing, holds up one black leather sandal and one brown leather sandal that do not match. Only these two people."
+[[shots]]
+pic = "j"
+at = 11
+cast = ["father", "son"]
+prompt = "Night, inside a simple old Tamil house, warm oil-lamp light: {son} on his knees tells a story with excited wide-open arms and a big laugh, while {father} sits cross-legged on the floor in front of him, listening with shining happy eyes. Two steel plates on the floor. Only these two people."

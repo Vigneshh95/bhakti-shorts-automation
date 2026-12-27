@@ -1,0 +1,112 @@
+# Old line: nearly wordless; the line is read once at the end, not explained.
+# The line is Aathichoodi 1, exactly as in stories/sources/aathichoodi.json. The scene adapts the
+# folk tale of two brothers who secretly carry grain to each other.
+kind = "old_line"
+title = "பானையில் அரிசி குறையவே இல்லை! ஏன்?"
+description = """இரண்டு சகோதரிகள், இரண்டு பானைகள், ஒரு ரகசியம். ஔவையாரின் ஒரு வரி, கதையாக.
+Two sisters, two rice pots and one secret: a line of Avvaiyar as a tiny story (Tamil)."""
+note = "ஔவையார், ஆத்திசூடி 1. கதை: பழைய நாட்டுப்புறக் கதை ஒன்றின் தழுவல். படங்களும் குரல்களும் AI உதவியுடன் உருவாக்கப்பட்டவை."
+hashtags = ["#முருகன்", "#Murugan", "#ஔவையார்", "#ஆத்திசூடி"]
+tags = ["ஔவையார்", "Avvaiyar", "ஆத்திசூடி", "Aathichoodi", "அறம் செய விரும்பு", "முருகன்", "Murugan", "tamil moral story", "தமிழ் கதை", "அக்கா தங்கை", "sisters story tamil"]
+hook = "குறையவே இல்லை!"
+music = [["hiding_2", 0], ["forgiveness_1", 4]]
+ambience = "night"
+lead = 1.6
+
+[cast.elder]
+name = "Elder sister"
+voice = "Aoede"
+who = "a Tamil village woman of thirty-five, whispering at night, caught by surprise"
+look = "Full-length portrait of a Tamil village woman of thirty-five: gentle brown face, black hair in a low bun, small red dot on her forehead, plain dark-green cotton sari with a thin yellow border, glass bangles, bare feet. Plain pale background."
+[cast.younger]
+name = "Younger sister"
+voice = "Autonoe"
+who = "a Tamil village woman of twenty-five, whispering at night, caught by surprise, about to laugh"
+look = "Full-length portrait of a slim Tamil village woman of twenty-five: bright brown face, long black plait, small red dot on her forehead, plain rust-orange cotton sari with a thin white border, glass bangles, bare feet. Plain pale background."
+[cast.murugan]
+name = "Murugan"
+voice = "Leda"
+pitch = 2.2
+who = "baby Lord Murugan: a five-year-old boy, whispering with a giggle, delighted by a secret"
+[cast.narrator]
+name = "Narrator"
+voice = "Sulafat"
+who = "a warm woman storyteller, very quiet"
+
+[[lines]]
+who = "elder"
+text = "பானை நிறைய அரிசியா? நேத்து ராத்திரி பாதிதானே இருந்துச்சு?"
+tone = "whispering to herself, baffled, looking into the pot"
+gap = 1.2
+[[lines]]
+who = "younger"
+text = "எனக்கும் அதேதான்! குறையவே இல்லையே!"
+tone = "whispering to herself in another house, equally baffled"
+gap = 3.4
+[[lines]]
+who = "elder"
+text = "நீயா?"
+tone = "a startled whisper in the dark"
+gap = 0.35
+chunk = 1
+[[lines]]
+who = "younger"
+text = "நீயா, அக்கா?"
+tone = "a startled whisper that turns into a laugh"
+gap = 0.8
+chunk = 1
+[[lines]]
+who = "murugan"
+text = "எனக்கு மட்டும் முன்னாடியே தெரியும்!"
+tone = "a giggling whisper, very pleased with himself"
+gap = 1.0
+chunk = 2
+[[lines]]
+who = "narrator"
+text = "அறம் செய விரும்பு."
+tone = "slow, clear and warm, a line that has lived for centuries"
+gap = 2.6
+chunk = 2
+
+[[shots]]
+pic = "a"
+at = -1
+cast = []
+prompt = "Night in an old Tamil village: two small thatched mud houses stand side by side under a full moon, a narrow path between them with a small stone lamp niche where one oil lamp burns beside a small golden vel. Quiet, blue moonlight. No people."
+[[shots]]
+pic = "b"
+at = 0
+cast = ["elder"]
+prompt = "Dim dawn light inside a mud house kitchen: {elder} bends over a big round clay pot full to the brim with white rice, one hand at her cheek, astonished. Only one person."
+[[shots]]
+pic = "c"
+at = 1
+cast = ["younger"]
+prompt = "Dim dawn light inside another mud house kitchen with a blue-washed wall: {younger} kneels beside a big round clay pot full to the brim with white rice, both hands open in surprise. Only one person."
+[[shots]]
+pic = "d"
+at = [1, 99]
+after = 0.9
+cast = ["elder"]
+prompt = "Night, full moon: {elder} tiptoes out of the low door of her mud house, hugging a small cloth bundle of rice, looking around so that nobody sees her. Only one person."
+[[shots]]
+pic = "e"
+at = [1, 99]
+after = 2.3
+cast = ["younger"]
+prompt = "The same night, full moon: {younger} tiptoes along the wall of the other mud house, carrying a small bamboo winnowing basket of white rice, one finger at her lips. Only one person."
+[[shots]]
+pic = "f"
+at = 2
+cast = ["elder", "younger"]
+prompt = "Night, full moon, on the narrow path between two mud houses, beside a stone lamp niche with one oil lamp: {elder}, holding a small cloth bundle, and {younger}, holding a small bamboo basket of white rice, have just met face to face, both frozen with wide eyes and half-open smiling mouths. Only these two people."
+[[shots]]
+pic = "g"
+at = 4
+cast = ["god"]
+prompt = "Night: {god} peeps out from behind a thick tree trunk, one hand over his smiling mouth, eyes shining with mischief, soft golden light around him, his tall golden vel leaning against the tree; one blue peacock beside him. Only one person."
+[[shots]]
+pic = "h"
+at = 5
+cast = ["elder", "younger"]
+prompt = "Night, full moon, on the path between two mud houses: {elder} and {younger} hug each other, laughing with happy tears, white rice spilled at their feet; the oil lamp glows in the stone niche beside them. Only these two people."

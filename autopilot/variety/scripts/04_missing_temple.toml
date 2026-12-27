@@ -1,0 +1,105 @@
+# Temple: one storyteller, no child, no quiz; ends on the object, nothing after it.
+# Sources (checked 27 Dec 2026): The Hindu, July 2005 (mirror bhartiyahistory.blogspot.com),
+# en.wikipedia.org/wiki/Murugan_Temple,_Saluvankuppam
+kind = "temple"
+title = "காணாமல் போன முருகன் கோவில்!"
+description = """மாமல்லபுரம் அருகே, மணலுக்குள் ஒரு முருகன் கோவில் இருந்தது. ஒரு பாறையின் கல்வெட்டிலிருந்து தொடங்கிய தேடல்: சாளுவன்குப்பம் முருகன் கோவில்.
+The Murugan temple found under the sand at Saluvankuppam near Mamallapuram (Tamil)."""
+note = "பல்லவர் காலக் கோவிலுக்குக் கீழே கிடைத்த செங்கல் கோவிலின் காலம் பற்றி ஆய்வாளர்களிடையே கருத்து வேறுபாடு உண்டு. படங்கள் ஓவியங்கள் (AI உதவியுடன்), உண்மைப் புகைப்படங்கள் அல்ல. ஆதாரம்: The Hindu (2005), Wikipedia: Murugan Temple, Saluvankuppam."
+hashtags = ["#முருகன்", "#Murugan", "#மாமல்லபுரம்", "#TempleHistory"]
+tags = ["முருகன் கோவில்", "Murugan temple", "சாளுவன்குப்பம்", "Saluvankuppam", "மாமல்லபுரம்", "Mahabalipuram", "பழமையான முருகன் கோவில்", "oldest murugan temple", "சங்க காலம்", "பல்லவர்", "tamil history", "முருகன்"]
+hook = "கோவில் எங்கே?"
+tag = "ஓவியம்: கற்பனைச் சித்திரிப்பு"
+tag_line = 1
+music = [["hiding_1", 0], ["wise_ending_1", 7]]
+ambience = "sea"
+
+[cast.teller]
+name = "Teller"
+voice = "Iapetus"
+who = "a Tamil storyteller, a man in his forties with a low, close, gripping voice, as if telling a true mystery at night"
+
+[[lines]]
+who = "teller"
+text = "ஒரு முருகன் கோவிலையே காணோம்!"
+tone = "low, amazed, straight in"
+gap = 0.5
+[[lines]]
+who = "teller"
+text = "மாமல்லபுரம் அருகே, ஒரு பாறையில் பழைய கல்வெட்டு இருந்தது. முருகன் கோவிலுக்கு நிலம் கொடுத்த விவரம் அதில் இருந்தது."
+tone = "flowing, laying out the clue"
+[[lines]]
+who = "teller"
+text = "ஆனால், சுற்றிலும் மணல். கோவில் எங்கே?"
+tone = "puzzled; a real question at the end"
+gap = 0.5
+[[lines]]
+who = "teller"
+text = "பக்கத்தில் ஒரு மண்மேடு. தோண்டினார்கள்."
+tone = "short, tense"
+gap = 0.5
+[[lines]]
+who = "teller"
+text = "கருங்கல் தெரிந்தது. பல்லவர் காலக் கோவில்!"
+tone = "discovery, voice opening up"
+[[lines]]
+who = "teller"
+text = "நிறுத்தவில்லை. அதற்கும் கீழே, செங்கல். இன்னும் பழைய கோவில். சங்க காலக் கோவில் என்று ஆய்வாளர்கள் சிலர் கருதுகிறார்கள்."
+tone = "going deeper, quieter with each step"
+gap = 0.4
+[[lines]]
+who = "teller"
+text = "பாறை சொன்ன கோவில் இதுதானா?"
+tone = "almost a whisper, a real question"
+gap = 0.5
+[[lines]]
+who = "teller"
+text = "அதன் வாசலில், அவர்கள் கண்டது..."
+tone = "holding his breath, trailing off"
+gap = 1.0
+[[lines]]
+who = "teller"
+text = "கல்லில் ஒரு வேல்."
+tone = "very quiet, reverent, final"
+gap = 2.6
+
+[[shots]]
+pic = "a"
+at = 0
+cast = []
+prompt = "Early morning, a wide empty sandy shore near the sea in Tamil Nadu with palmyra palms and a low sand mound; long shadows, mysterious stillness; faint footprints lead to nothing. No buildings, no people."
+[[shots]]
+pic = "b"
+at = 1
+cast = []
+prompt = "Close picture of a large weathered brown granite boulder near a sandy shore; its smooth face is covered with rows of very worn ancient chiselled marks, too worn to read; slanting morning light brings out the grooves. No people."
+[[shots]]
+pic = "c"
+at = 2
+cast = []
+prompt = "Wide view: endless pale sand dunes with a few palmyra palms and the blue sea beyond, the large brown granite boulder standing alone on one side. No buildings, no people."
+[[shots]]
+pic = "d"
+at = 3
+cast = []
+prompt = "A square digging pit in a sandy mound near the sea, marked with thin rope and wooden pegs: four Tamil workers, two men and two women in simple cotton clothes, dig carefully with short spades and carry sand away in cane baskets. Morning light. Each person has two arms and two legs."
+[[shots]]
+pic = "e"
+at = 4
+cast = []
+prompt = "Inside a square digging pit in sand: the top of an old granite temple base comes out of the sand, large grey carved granite blocks in a neat row with simple mouldings; one hand with a soft brush cleans the stone. Warm light."
+[[shots]]
+pic = "f"
+at = [5, 1]
+cast = []
+prompt = "Cutaway view into a deep sandy pit: above, a course of large grey granite temple blocks; below it, deeper and older, neat rows of large flat red-brown bricks forming the square floor plan of a much older small shrine. Shafts of light. No people."
+[[shots]]
+pic = "g"
+at = 6
+cast = []
+prompt = "Dusk, looking down from the edge of the pit at the small uncovered square brick shrine facing north, its low entrance in deep shadow, the sea and the first star beyond. No people."
+[[shots]]
+pic = "h"
+at = 8
+cast = []
+prompt = "Close picture: at the low entrance of the ancient brick shrine stands one tall slender ancient spear (vel) carved from a single grey granite stone, a plain leaf-shaped stone blade on a stone shaft, rough and weathered, set upright in the sand; one ray of golden dawn light falls on it. Only stone, sand and light. No people."

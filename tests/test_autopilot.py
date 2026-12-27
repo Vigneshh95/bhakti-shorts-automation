@@ -32,7 +32,7 @@ PICS = [("a.png", "Bala Murugan with peacock"), ("b.png", "Murugan on a hill at 
 def settings(tmp_path):
     s = load_settings()
     s["paths"].update(episodes=tmp_path / "ep", output=tmp_path / "out", image_folder=tmp_path / "pics",
-                      state=tmp_path / "ep" / "history.json", bank=tmp_path / "bank")
+                      state=tmp_path / "ep" / "history.json", bank=tmp_path / "bank", kits=tmp_path / "kits")
     return s
 
 

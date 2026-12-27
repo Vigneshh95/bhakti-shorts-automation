@@ -1,0 +1,110 @@
+# Question: the one who carried it tells it; what he carried stays hidden until line 7.
+# Sources (checked 27 Dec 2026): temple.dinamalar.com/en/new_en.php?id=494 (Palani), murugan.org/kavadi.htm
+kind = "question"
+title = "முதல் காவடியைச் சுமந்தவன் நான்"
+description = """பழனிக்கு முதன்முதலில் காவடி சுமந்து வந்தவர் யார்? அதில் இருந்தது என்ன? இடும்பனே சொல்லும் பழனித் தல வரலாறு.
+The legend of Idumban, the first kavadi bearer of Palani (Tamil)."""
+note = "பழனித் தல வரலாற்றைத் தழுவியது; உரையாடல் கற்பனை. இடும்பன் முருகனுடன் போரிட்டு, வீழ்ந்து, மீண்டும் உயிர் பெற்ற பகுதி இங்கே சொல்லப்படவில்லை. படங்களும் குரல்களும் AI உதவியுடன் உருவாக்கப்பட்டவை."
+hashtags = ["#முருகன்", "#Murugan", "#பழனி", "#காவடி"]
+tags = ["முருகன்", "Murugan", "இடும்பன்", "Idumban", "பழனி முருகன்", "Palani Murugan", "காவடி", "kavadi", "காவடி வரலாறு", "பழனி தல வரலாறு", "முருகன் கதை", "tamil devotional"]
+hook = "முதல் காவடி"
+tag = "பழனித் தல வரலாறு"
+tag_line = 1
+music = [["painful_journey_1", 0], ["miracle_1", 4]]
+
+[cast.idumban]
+name = "Idumban"
+voice = "Charon"
+pitch = -1.0
+who = "Idumban, a gentle giant of old Tamil legend: a deep, weathered, fond old man's voice, remembering the greatest day of his life"
+look = "Full-length portrait of Idumban, a gentle giant from Tamil legend: very big strong dark-brown body, broad kind face, thick black curled moustache, long black hair tied in a knot, white sacred ash lines on his forehead, brown rudraksha beads, plain dark-red cotton veshti tied to the knee, bare chest, bare feet. Plain pale background."
+[cast.murugan]
+name = "Murugan"
+voice = "Leda"
+pitch = 2.2
+who = "baby Lord Murugan: a five-year-old boy, playful, calm and completely sure of himself"
+[cast.narrator]
+name = "Narrator"
+voice = "Sulafat"
+who = "a warm woman storyteller, close and quiet"
+
+[[lines]]
+who = "idumban"
+text = "முதல் காவடியைச் சுமந்தவன் நான். ஆனால் அதில் பால் இல்லை!"
+tone = "proud and quiet, then a teasing secret"
+[[lines]]
+who = "idumban"
+text = "என் பெயர் இடும்பன். அகத்தியர் சொன்னார், தூக்கிக்கொண்டு நடந்தேன்."
+tone = "simple and strong, a man of few words"
+[[lines]]
+who = "idumban"
+text = "பழனியில் கொஞ்சம் இறக்கி வைத்தேன். மறுபடி தூக்கினேன். அசையவே இல்லை!"
+tone = "breath of relief, then effort, then astonishment"
+[[lines]]
+who = "idumban"
+text = "நிமிர்ந்து பார்த்தேன். என் சுமையின் மேலே, ஒரு சின்னப் பையன்! இறங்கு தம்பி, என்றேன்."
+tone = "puzzled, amused, then gruff and fatherly on the last words"
+[[lines]]
+who = "murugan"
+text = "நான் இங்கேயேதான் இருப்பேன்."
+tone = "sweet, smiling, not moving an inch"
+gap = 0.5
+[[lines]]
+who = "idumban"
+text = "அவன் யார் என்று அப்புறம்தான் புரிந்தது. என் முருகன்!"
+tone = "hushed; his voice melts with love on the last two words"
+chunk = 1
+gap = 0.5
+[[lines]]
+who = "idumban"
+text = "நான் சுமந்தது என்ன தெரியுமா? ஒரு பக்கம், ஒரு மலை. மறுபக்கம், இன்னொரு மலை!"
+tone = "slowly, enjoying the secret, a deep warm laugh hiding in the last words"
+chunk = 1
+gap = 0.5
+[[lines]]
+who = "narrator"
+text = "பழனியில் நாம் படி ஏறும் மலை, இடும்பன் இறக்கி வைத்த அந்த மலைதான் என்பார்கள்."
+tone = "soft wonder, an ending that stays in the air"
+chunk = 1
+gap = 0.6
+
+[[shots]]
+pic = "a"
+at = 0
+cast = ["idumban"]
+prompt = "Dawn, close picture from the chest up: {idumban} carries a thick long wooden pole across his broad shoulders, both hands gripping it, looking at the viewer with a proud secret smile. The two ends of the pole go out of the picture, so what hangs from them is not seen. Only one person."
+[[shots]]
+pic = "b"
+at = 1
+cast = ["idumban"]
+prompt = "Seen from behind and a little above: {idumban} walks away down a long dusty forest path at sunrise with a long wooden pole across his shoulders; thick ropes go down from the pole ends into deep golden mist, and what hangs there is hidden by the mist. Only one person."
+[[shots]]
+pic = "c"
+at = 2
+cast = ["idumban"]
+prompt = "{idumban} squats and strains with all his strength to lift a thick wooden pole from his shoulders, teeth clenched, muscles tight, sweat on his forehead; thick dust clouds behind him hide what the pole is tied to. Only one person."
+[[shots]]
+pic = "d"
+at = [3, 2]
+cast = ["kid"]
+prompt = "Seen from far below, looking up: {boy} stands on top of a high rocky edge against the bright morning sky, hands on his hips, smiling down. Only one small boy in the picture."
+[[shots]]
+pic = "e"
+at = 4
+cast = ["kid"]
+prompt = "Close picture: {boy} sits cross-legged on a rock against the bright sky, arms folded, a calm sweet stubborn smile, looking down at the viewer. Only one person."
+[[shots]]
+pic = "f"
+at = 5
+cast = ["idumban", "god"]
+prompt = "{idumban} kneels on the ground with folded palms and tears of joy, looking up at {god}, who stands on a rock before him smiling, one hand raised in blessing, the other hand holding his tall golden vel; golden light around the child god. Only these two people."
+[[shots]]
+pic = "g"
+at = 6
+cast = ["idumban"]
+prompt = "Wide mythical picture: {idumban}, as tall as the sky, walks across a green plain carrying a long wooden pole across his shoulders; from each end of the pole, tied with thick ropes, hangs one whole rocky green hill, one hill on the left and one hill on the right. Tiny trees far below. Only one person."
+[[shots]]
+pic = "h"
+at = 7
+cast = []
+prompt = "Sunrise over the Palani hill in Tamil Nadu: one broad rocky green hill with a long stone stairway climbing up to a South Indian temple with one stepped gopuram tower on its top; a second smaller rocky hill stands beside it in the mist. Tiny pilgrims in saffron and green clothes climb the steps."

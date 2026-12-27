@@ -20,6 +20,11 @@ image_folder = "daily_images"       # PUT YOUR PICTURES HERE. New ones are descr
 state = "episodes/auto/history.json"
 bank = "episodes/auto/spare_scripts"      # reviewed spare scripts for days when every writer is down
 
+kits = "murugan_kits"                # Shorts made in advance (autopilot/variety), one folder each
+
+[variety]                           # five kinds of small films in turn (story, question, problem, temple, old line)
+enabled = true                      # false = every day the usual Short (one picture, Murugan's message)
+
 [content]
 channel_name = "BrahmaNadagam"
 lines_min = 6
