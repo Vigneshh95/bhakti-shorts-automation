@@ -778,5 +778,8 @@ def test_a_long_rest_is_shortened_and_the_words_keep_their_places(tmp_path):
     wav, _ = sf.read(got.wav_path)
     a = int(got.words[1].start * sr)
     assert abs(wav[a + 1200:a + 4800]).max() > .2 and abs(wav[a - 6000:a - 1500]).max() < .01      # the voice begins where the word does
+    asked = M.LineAudio("அ? ஆ இ", line.wav_path, sr, 5.3, [M.Word("அ?", 0, 1), *line.words[1:]])
+    slow = M._quicker(asked, load_config()["paths"]["ffmpeg"], M.Cache(tmp_path / "other"))
+    assert abs(slow.duration - got.duration - (M.FELT_S - M.REST_S) * (1 - M.REST_KEEP) / M.EPIC_PACE) < .03      # after a question he waits longer
     assert M._quicker(line, "no ffmpeg", M.Cache(tmp_path / "cache")).words == got.words            # kept, not made twice
 

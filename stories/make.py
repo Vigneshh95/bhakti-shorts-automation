@@ -68,7 +68,8 @@ EPIC_VIDEO = {
 BREATH_S = 2.6      # the music alone after a scene the writer marked ("breath")
 # The owner, 27 Dec 2026: the telling is slightly slow, 8 minutes should be 7 to 7.3. Of the first film's 435 s of voice 116 s were
 # silence (up to 2.2 s between two sentences), so the long rests are shortened first and the voice itself hardly quickened.
-EPIC_PACE, REST_S, REST_KEEP = 1.06, 0.45, 0.4      # speed; a rest up to REST_S stays, of what is longer REST_KEEP stays
+EPIC_PACE, REST_S, REST_KEEP = 1.06, 0.38, 0.35     # speed; a rest up to REST_S stays, of what is longer REST_KEEP stays
+FELT_S = 0.7        # ... and up to this after "..." or a question: there the listener waits, and the music rises
 TITLE_AFTER, TITLE_S = 2, 2.8      # the epics' title stands after the two opening scenes
 
 # The one Short of each epic (stories/teaser.py) is a small upright film of its own, made by the same steps.
@@ -592,7 +593,7 @@ def _shape(line: LineAudio, style: dict, ffmpeg: Path, cache: Cache) -> LineAudi
 def _quicker(line: LineAudio, ffmpeg: Path, cache: Cache) -> LineAudio:
     """The spoken piece told a little faster (EPIC_PACE), its long rests shortened but never gone; the words' times follow.
     Done to the finished clip, so a change of pace never asks for a new voice."""
-    out, hit = cache.lookup("story_pace", cache.key("story_pace", line.wav_path, line.duration, EPIC_PACE, REST_S, REST_KEEP), ".wav")
+    out, hit = cache.lookup("story_pace", cache.key("story_pace", line.wav_path, line.duration, EPIC_PACE, REST_S, REST_KEEP, FELT_S), ".wav")
     times = out.with_suffix(".json")
     if not (hit and times.exists()):
         wav, sr = sf.read(line.wav_path, dtype="float32", always_2d=True)
@@ -602,7 +603,9 @@ def _quicker(line: LineAudio, ffmpeg: Path, cache: Cache) -> LineAudio:
         edges = np.flatnonzero(np.diff(np.concatenate([[0], quiet.astype(np.int8), [0]])))
         parts, old, new, at, length = [], [0.0], [0.0], 0, 0
         for a, b in zip(edges[::2] * n, edges[1::2] * n):
-            cut = int(((b - a) / sr - REST_S) * (1 - REST_KEEP) * sr)
+            before = [w.text for w in line.words if w.start < (a + b) / 2 / sr]
+            felt = bool(before) and before[-1].rstrip("\"'”’").endswith(("...", "…", "?"))
+            cut = int(((b - a) / sr - (FELT_S if felt else REST_S)) * (1 - REST_KEEP) * sr)
             if cut <= 0:
                 continue
             start = (a + b - cut) // 2            # out of the middle: the end of one word and the breath before the next stay whole

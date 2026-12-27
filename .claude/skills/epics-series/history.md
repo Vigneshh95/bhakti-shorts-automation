@@ -212,7 +212,7 @@ Small numbers of one day: compare them with the retention graph the owner sends 
 - The verdict fell at 2:43, the promised meeting with Yama at 5:49, and at 3:15 the narrator asked "is his story over here?". The writer now names
   `first_blow_scene` and `promise_scene`, and `pace_errors` measures them (30% and 60% of the film at most); a line that sounds like the end is refused.
 - One question to the viewer in the middle (`ask_scene`), because few pressed like and nobody was asked before 7:44.
-- Slow telling: 116 of the 435 seconds of voice were silence inside the clips. `make._quicker` shortens rests over 0.45 s, then speeds the voice by 6%; the
+- Slow telling: 116 of the 435 seconds of voice were silence inside the clips. `make._quicker` shortens plain rests to about 0.4 s, those after "..." or a question only to about 0.7 s (the music rises there), then speeds the voice by 6%; the
   first film's own voices come to 7:08 so. Finished voices are reused. Trial: `.cache/pace.py`.
 - Under 8 minutes YouTube allows no advertisement in the middle of a video: only matters once the channel earns.
 
