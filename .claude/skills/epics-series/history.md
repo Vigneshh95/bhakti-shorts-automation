@@ -189,7 +189,7 @@ mongoose spoke to the king in a palace (in the book it speaks to the Brahmanas o
 - A weak title and thumbnail (under 6 of 10, the third time under 4, or untrue) stop the film. The best three are kept as `test_1..3.jpg` for YouTube's A/B test.
 - "lite" models never write or judge an epic (`good=True`): one let a script pass that told its answer in scene 2, had 28 pictures for 9 minutes and invented a talk.
   Scripts need 46 pictures or more, 3,700 to 5,400 letters, a person's voice in scene 1 or 2, and at most three scenes with the narrator alone.
-- Pictures of one person get their head from the portrait as another reference (`cloud_paint.head`). Not yet seen in a real painting: the day's allowance was used up.
+- Pictures of one person get their head from the portrait as another reference (`cloud_paint.head`). Painted 27 Dec with equal seeds: in close-ups the crown stays the portrait's (without it, it grew a fan); from the waist up or wider the painter stepped back and lost the raised hand. So close-ups only.
 - Camera: `cinema.vary` (40 of 56 views only pushed in). Mist lay the wrong way and burnt out bright skies.
 - Sound: peaks stop at -7 dB (`soundtrack.limit`), else loudnorm rides the level all through the film; check that it says "linear". Drums have overtones for phones.
   `breath`: the music alone for 3-4 seconds after three or four scenes.

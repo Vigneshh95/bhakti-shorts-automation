@@ -659,7 +659,7 @@ def test_pictures_are_painted_on_cloudflare_and_the_rest_on_kaggle(tmp_path, mon
     monkeypatch.setattr(make.kaggle_talk, "run_kernel", run)
     scene = {"characters": ["tale_1"], "lines": [{"text": "x"}]}
     script = {"tale_cast": [{"id": "tale_1", "look": "an old man"}], "style": "Oil.", "style_scenery": "Oil.",
-              "scenes": [{**scene, "picture": "the first"}, {**scene, "picture": "the second"}]}
+              "scenes": [{**scene, "picture": "Close-up: the first"}, {**scene, "picture": "the second"}]}
     for todo in ({"scene_01": 1, "scene_02": 2}, {"scene_02": 2}, {"scene_02": 2}):      # Cloudflare's allowance renews daily: Kaggle only after three days
         with pytest.raises(make.PicturesWait):
             make._paint_cast(script, todo, tmp_path, tmp_path, 1)
@@ -670,5 +670,17 @@ def test_pictures_are_painted_on_cloudflare_and_the_rest_on_kaggle(tmp_path, mon
     with pytest.raises(RuntimeError, match="stop here"):
         make._paint_cast(script, {"scene_02": 2}, tmp_path, tmp_path, 1)
     assert (tmp_path / "pictures" / "scene_01.png").exists() and (tmp_path / "cast" / "tale_1.png").exists()
-    assert sorted(calls) == [0, 2, 2, 2, 2, 2]              # the portrait once, then each scene with it and its head, closer
+    assert calls[0] == 0 and calls[1] == 2 and set(calls[-3:]) == {1}      # the portrait once; the close-up with it and its head, closer; the wide scene with it alone
     assert "the second" in kaggle[0] and "the first" not in kaggle[0]
+
+
+def test_the_larger_head_goes_only_with_close_ups_of_one_person():
+    from stories import make
+
+    script = {"tale_cast": [{"id": "a"}, {"id": "b"}, {"id": "g", "kind": "group"}]}
+    looks = {"a": "a king", "b": "a sage", "g": "three robbers"}
+    def head(picture, *who):
+        return make._with_head({"picture": picture, "characters": list(who)}, looks, script)
+    assert head("Close-up of the king's face", "a") and head("Very close portrait: only the king's face", "a")
+    assert not head("The king sits on his throne, seen from the waist up, one hand raised", "a")
+    assert not head("Close-up of the king and the sage", "a", "b") and not head("Close-up of the robbers", "g")

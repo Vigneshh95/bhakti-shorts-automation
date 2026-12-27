@@ -140,8 +140,11 @@ CAST_RUNNER = ROOT / "shorts" / "vendor" / "kaggle_cast_pictures.py"
 
 
 def _with_head(scene: dict, looks: dict[str, str], script: dict) -> bool:
-    """A picture of one person also gets their head from the portrait, larger: crowns and ash lines changed from picture to
-    picture (26 Dec 2026), because a head is only a few dots in the whole figure."""
+    """A close-up of one person also gets their head from the portrait, larger: crowns and ash lines changed from picture to
+    picture (26 Dec 2026), because a head is only a few dots in the whole figure. Close-ups only: painted from the waist up
+    or wider, the same head made the painter step back and lose the raised hand (compared with equal seeds, 27 Dec 2026)."""
+    if not re.search(r"\bclose[- ]?up|\bclose portrait", scene.get("picture", ""), re.I):
+        return False
     who = [c for c in scene.get("characters", []) if looks.get(c)]
     group = {t["id"] for t in script["tale_cast"] if t.get("kind") == "group"}
     return len(who) == 1 and who[0] not in group
