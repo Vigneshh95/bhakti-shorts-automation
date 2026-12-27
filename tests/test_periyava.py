@@ -124,7 +124,7 @@ def test_cloned_voice_goes_to_kaggle_once_then_uses_cache(tmp_path, monkeypatch)
     cfg["voice"].update(reference=str(ref), reference_denoise=False)
     calls = []
 
-    def fake_kernel(slug, script, work, timeout, doing=""):
+    def fake_kernel(slug, script, work, timeout, doing="", **_):
         inputs = json.JSONDecoder().raw_decode(script.split("INPUTS = ", 1)[1])[0]
         calls.append(inputs["lines"])
         out = work / "out"

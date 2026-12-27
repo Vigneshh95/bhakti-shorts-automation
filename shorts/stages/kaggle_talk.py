@@ -145,6 +145,100 @@ def _script_with_inputs(face_jpg: bytes, voice_ogg: bytes, code_zip: bytes) -> s
     return script
 
 
+# ---- a job an earlier try left on Kaggle -------------------------------------------------------
+# Kaggle's free queue can be slower than the time a try waits (26-27 Dec 2026: four tries in a row gave
+# up while their job was still queued, and each new try threw the old job away and queued again). So
+# before sending anything, look at what the notebook was last given: if it is this same work, wait for
+# that job, or take its finished result.
+
+IGNORED_INPUTS = {"seed", "hf_token"}      # another seed or key is still the same work
+
+
+def _split_inputs(script: str) -> tuple[dict, str]:
+    """(the embedded inputs, the program around them)."""
+    at = script.index("INPUTS = {") + len("INPUTS = ")
+    inputs, end = json.JSONDecoder().raw_decode(script[at:])
+    return inputs, "\n".join((script[:at] + script[at + end:]).split())
+
+
+def _same_input(name: str, a, b, ffmpeg: Path) -> bool:
+    """Equal, or for pictures and sound: equal to the eye and ear (another machine's encoder writes
+    slightly different files for the same picture and voice)."""
+    import base64
+    import io
+    import zipfile
+
+    import numpy as np
+
+    if a == b:
+        return True
+    kind = Path(name).suffix
+    if kind not in (".jpg", ".ogg", ".flac", ".zip") or not (isinstance(a, str) and isinstance(b, str)):
+        return False
+    a, b = base64.b64decode(a), base64.b64decode(b)
+    if kind == ".zip":
+        def files(data: bytes) -> dict:
+            with zipfile.ZipFile(io.BytesIO(data)) as z:
+                return {n: z.read(n).replace(b"\r\n", b"\n") for n in z.namelist()}
+
+        return files(a) == files(b)
+    if kind == ".jpg":
+        import cv2
+
+        x, y = (cv2.imdecode(np.frombuffer(d, np.uint8), cv2.IMREAD_COLOR) for d in (a, b))
+        return x is not None and y is not None and x.shape == y.shape and float(np.abs(x.astype(int) - y).mean()) < 1.0
+
+    def sound(data: bytes) -> "np.ndarray":
+        res = subprocess.run([str(ffmpeg), "-loglevel", "error", "-i", "pipe:0", "-ac", "1", "-ar", "16000",
+                              "-f", "f32le", "pipe:1"],
+                             input=data, capture_output=True, check=True)
+        return np.frombuffer(res.stdout, np.float32)
+
+    x, y = sound(a), sound(b)
+    if not len(x) or abs(len(x) - len(y)) > 160:      # 0.01 s: the lips must fit the words
+        return False
+    n = min(len(x), len(y))
+    # the same recording lines up with itself (measured on a real Short: 1.0); other words don't (0.0)
+    return float(np.corrcoef(x[:n], y[:n])[0, 1]) > 0.9
+
+
+def left_from_earlier(ref: str, script: str, work: Path, ffmpeg: Path) -> str:
+    """"complete", "running" or "queued" if the notebook's last job is this same work, else "".
+    Never raises: on any doubt the work is simply sent as usual."""
+    folder = work / "kaggle_last_job"
+    try:
+        shutil.rmtree(folder, ignore_errors=True)
+        folder.mkdir(parents=True)
+        state = _kaggle("kernels", "status", ref, timeout=120).lower()
+        state = next((w for w in ("complete", "running", "queued") if w in state.rpartition("status")[2]), "")
+        if not state:       # it failed, or was cancelled
+            return ""
+        _kaggle("kernels", "pull", ref, "-p", ".", cwd=folder, timeout=300)
+        theirs, their_program = _split_inputs(next(folder.glob("*.py")).read_text(encoding="utf-8"))
+        ours, our_program = _split_inputs(script)
+        if their_program != our_program or theirs.keys() - IGNORED_INPUTS != ours.keys() - IGNORED_INPUTS:
+            return ""
+        if not all(_same_input(k, theirs[k], ours[k], ffmpeg) for k in ours.keys() - IGNORED_INPUTS):
+            return ""
+        return state
+    except Exception as e:  # noqa: BLE001
+        log.debug("couldn't look at the notebook's last job: %s", type(e).__name__)
+        return ""
+    finally:
+        shutil.rmtree(folder, ignore_errors=True)      # it holds the inputs, a private key among them
+
+
+def _take_up(ref: str, script: str, work: Path, ffmpeg: Path, result: str, dest: Path) -> bool:
+    """True: an earlier try's job for this same work is there to wait for (or is finished and holds `result`)."""
+    state = left_from_earlier(ref, script, work, ffmpeg)
+    if state == "complete" and not (_fetch_output(ref, dest) / result).exists():
+        return False
+    if state:
+        log.info("  an earlier try already gave Kaggle this same work (%s): %s", state,
+                 "taking its result" if state == "complete" else "waiting for that job instead of queueing again")
+    return bool(state)
+
+
 def animate(picture_png: Path, voice_wav: Path, points, ffmpeg: Path, work: Path, out: Path,
             timeout_min: int = 40, slug: str = KERNEL_SLUG) -> Path:
     """Runs SadTalker on Kaggle for the face region and blends the animated face back into the
@@ -176,14 +270,17 @@ def animate(picture_png: Path, voice_wav: Path, points, ffmpeg: Path, work: Path
         "language": "python", "kernel_type": "script", "is_private": True, "enable_gpu": True,
         "enable_internet": True, "dataset_sources": [], "competition_sources": [], "kernel_sources": [], **ENVIRONMENT}),
         encoding="utf-8")
-    log.info("  sending the face and voice to your private Kaggle notebook and starting the free GPU…")
-    _kaggle("kernels", "push", "-p", ".", cwd=kernel, timeout=900)
-
     ref = f"{user}/{slug}"
+    taken_up = _take_up(ref, script, work, ffmpeg, "talking.mp4", work)
+    if not taken_up:
+        log.info("  sending the face and voice to your private Kaggle notebook and starting the free GPU…")
+        _kaggle("kernels", "push", "-p", ".", cwd=kernel, timeout=900)
+
     end = time.time() + timeout_min * 60
     last_note = 0.0
     failures: list[float] = []
-    time.sleep(30)
+    if not taken_up:
+        time.sleep(30)
     while True:
         state = status(ref, failures)
         if "complete" in state:
@@ -267,10 +364,12 @@ def _fetch_output(ref: str, work: Path) -> Path:
     return dest
 
 
-def run_kernel(slug: str, script: str, work: Path, timeout_min: int, doing: str = "working") -> Path:
+def run_kernel(slug: str, script: str, work: Path, timeout_min: int, doing: str = "working",
+               ffmpeg: Path | None = None, result: str = "") -> Path:
     """Pushes `script` as the private GPU notebook <you>/<slug>, waits for it, and returns the
     folder its /kaggle/working output was downloaded to. Raises KaggleUnavailable on failure,
-    with the notebook's own error message."""
+    with the notebook's own error message. With `ffmpeg` and `result` (the file a finished job must
+    have made), a job an earlier try left there for the same work is used instead of a new one."""
     if not KAGGLE.exists():
         raise KaggleUnavailable("the kaggle tool isn't installed (pip install kaggle)")
     user = username()
@@ -282,7 +381,9 @@ def run_kernel(slug: str, script: str, work: Path, timeout_min: int, doing: str 
         "id": f"{user}/{slug}", "title": slug, "code_file": "script.py", "language": "python",
         "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
         "dataset_sources": [], "competition_sources": [], "kernel_sources": [], **ENVIRONMENT}), encoding="utf-8")
-    for wait in (120, 240, 300, 300, 300, 300, 0):
+    ref = f"{user}/{slug}"
+    taken_up = bool(ffmpeg and result) and _take_up(ref, script, work, ffmpeg, result, work / f"kaggle_{slug}_out")
+    for wait in () if taken_up else (120, 240, 300, 300, 300, 300, 0):
         # Kaggle runs at most 2 GPU notebooks at once (a story painting and a Short can overlap):
         # a third waits its turn instead of failing. Other push errors (weekly quota) stop at once.
         try:
@@ -294,8 +395,9 @@ def run_kernel(slug: str, script: str, work: Path, timeout_min: int, doing: str 
             log.info("  two Kaggle GPU notebooks are already running; waiting %d min for one to finish…", wait // 60)
             time.sleep(wait)
     t0 = time.time()
-    ref, failures, last_note = f"{user}/{slug}", [], time.time()
-    time.sleep(30)
+    failures, last_note = [], time.time()
+    if not taken_up:
+        time.sleep(30)
     while True:
         state = status(ref, failures)
         if "complete" in state:

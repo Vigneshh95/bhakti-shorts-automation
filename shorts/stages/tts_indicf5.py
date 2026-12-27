@@ -118,7 +118,7 @@ def _speak_on_kaggle(lines: list[str], ref: Path, ref_text: str, cfg: dict, work
     try:
         dest = kaggle_talk.run_kernel(cfg["voice"].get("kaggle_kernel", KERNEL_SLUG), script, work,
                                       int(cfg["voice"].get("kaggle_timeout_min", 30)),
-                                      doing="speaking")
+                                      doing="speaking", ffmpeg=cfg["paths"]["ffmpeg"], result="voice.zip")
     except kaggle_talk.KaggleUnavailable as e:
         # No quiet fallback to a different voice: a series with a set voice stops with the reason.
         raise RuntimeError(f"The voice couldn't be made on Kaggle: {e}") from e

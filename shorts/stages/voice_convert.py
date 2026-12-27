@@ -76,7 +76,7 @@ def _convert_on_kaggle(lines: list[LineAudio], ref: Path, options: dict, cfg: di
         raise RuntimeError(f"too much audio for one Kaggle notebook ({len(script) // 1024} KB); use fewer/shorter lines")
     try:
         dest = kaggle_talk.run_kernel(KERNEL_SLUG, script, work, int(cfg["voice"].get("kaggle_timeout_min", 30)),
-                                      doing="re-voicing")
+                                      doing="re-voicing", ffmpeg=cfg["paths"]["ffmpeg"], result="converted.flac")
     except kaggle_talk.KaggleUnavailable as e:
         # No quiet fallback to a different-sounding voice: stop with the reason.
         raise RuntimeError(f"The voice couldn't be converted on Kaggle: {e}") from e
