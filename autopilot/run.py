@@ -219,6 +219,65 @@ def run(day: date | None = None, upload: bool = True, publish_now: bool = False,
             sync.push()
 
 
+def _ready_kit(settings: dict, day: date, history, timer: StageTimer) -> tuple[dict, Path] | None:
+    """The next Short made in advance (autopilot/variety), put together: (its kit.json, the film).
+    None: there is none for today, or it couldn't be put together -- then the day gets the usual Short."""
+    from autopilot.variety import film, shelf
+
+    try:
+        folder = shelf.next_kit(day, settings, history)
+        if folder is None:
+            return None
+        info = shelf.load(folder)
+        log.info("  today's Short is ready-made: %s (%s), %d left after it", folder.name, info["kind"], left := shelf.left(settings, history) - 1)
+        if left < 3:
+            log.warning("  only %d ready-made Shorts left; after them every day gets the usual one", left)
+        out = _free_output_path(settings["paths"]["output"] / f"{settings['series']['output_prefix']}_{day.isoformat()}.mp4")
+        with timer.stage("video"):
+            film.render(folder, out, settings["paths"]["episodes"] / day.isoformat() / "kit")
+        out.with_suffix(".fingerprint").unlink(missing_ok=True)    # this file is no longer the usual Short's
+        return info, out
+    except Exception as e:  # noqa: BLE001 -- never lose a day over it
+        log.warning("  the ready-made Short couldn't be used (%s); making the usual one", (str(e).splitlines() or [type(e).__name__])[0][:200])
+        return None
+
+
+def _post_kit(kit: tuple[dict, Path], settings: dict, day: date, history, upload: bool, signed_in: bool,
+              publish_now: bool, interactive: bool, timer: StageTimer) -> dict:
+    from autopilot.variety import shelf
+
+    info, out = kit
+    script = shelf.as_script(info)
+    log.info("  title: %s", script.youtube_title)
+    record = {"date": day.isoformat(), "theme": f"kit: {info['id']}", "title": script.youtube_title, "writer": "kit",
+              "kit": info["id"], "kind": info["kind"], "video": str(out),
+              "made_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+    return _finish(record, script, out, settings, history, upload, signed_in, publish_now, interactive, timer)
+
+
+def _finish(record: dict, script: Script, out: Path, settings: dict, history, upload: bool, signed_in: bool,
+            publish_now: bool, interactive: bool, timer: StageTimer) -> dict:
+    """Uploads the finished video (if asked and signed in) and writes the day into the history."""
+    if upload and signed_in:
+        with timer.stage("upload"):
+            when = None if publish_now else youtube.publish_time(datetime.now(timezone.utc), settings)
+            video_id = youtube.upload(out, script, settings, when, interactive)
+            record.update(video_id=video_id, publish_at=when.isoformat() if when else "now")
+            local = when.astimezone(youtube.IST).strftime("%d %b %H:%M IST") if when else "now"
+            log.info("✅ Uploaded https://youtu.be/%s -- goes public %s", video_id, local)
+            if not interactive:
+                notify(f"{settings['series']['title']} scheduled", f"{script.youtube_title} -- public {local}")
+    elif upload:
+        record["pending_upload"] = True
+        log.info("⏸ Video ready: %s. Double-click %s to approve YouTube and upload it.", out,
+                 settings["series"]["launcher"])
+    else:
+        log.info("✅ Made %s (upload skipped)", out)
+    history.add(record)
+    log.info("%s", timer.summary())
+    return record
+
+
 def _run(settings: dict, day: date, upload: bool, publish_now: bool, force: bool, interactive: bool) -> dict:
     history = planner.History(settings["paths"]["state"])
     ep_dir = settings["paths"]["episodes"] / day.isoformat()
@@ -242,6 +301,10 @@ def _run(settings: dict, day: date, upload: bool, publish_now: bool, force: bool
                            "Approve now? (Yes opens the Google page in your browser; the video uploads right after.)")
                     notify(f"{name}: approve YouTube", f"Click Yes on the popup, or double-click {bat}.")
                     ask(f"{name}: approve YouTube", msg, yes_command=str(ROOT / bat), workdir=str(ROOT))
+
+        kit = _ready_kit(settings, day, history, timer)
+        if kit:
+            return _post_kit(kit, settings, day, history, upload, signed_in, publish_now, interactive, timer)
 
         with timer.stage("plan"):
             plan = planner.plan_day(day, settings, history, judge=_judger(settings))
@@ -326,25 +389,9 @@ def _run(settings: dict, day: date, upload: bool, publish_now: bool, force: bool
                   "made_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
         if script.source:
             record["source_id"] = script.source["id"]  # this chapter isn't retold again
-        if upload and signed_in:
-            with timer.stage("upload"):
-                when = None if publish_now else youtube.publish_time(datetime.now(timezone.utc), settings)
-                video_id = youtube.upload(out, script, settings, when, interactive)
-                record.update(video_id=video_id, publish_at=when.isoformat() if when else "now")
-                local = when.astimezone(youtube.IST).strftime("%d %b %H:%M IST") if when else "now"
-                log.info("✅ Uploaded https://youtu.be/%s -- goes public %s", video_id, local)
-                if not interactive:
-                    notify(f"{settings['series']['title']} scheduled", f"{script.youtube_title} -- public {local}")
-        elif upload:
-            record["pending_upload"] = True
-            log.info("⏸ Video ready: %s. Double-click %s to approve YouTube and upload it.", out,
-                     settings["series"]["launcher"])
-        else:
-            log.info("✅ Made %s (upload skipped)", out)
-        history.add(record)
+        _finish(record, script, out, settings, history, upload, signed_in, publish_now, interactive, timer)
         if spare_candidates:  # the writer worked today: keep a spare for a day when it won't
             _top_up_bank(plan, settings, history, spare_candidates, day)
-        log.info("%s", timer.summary())
         return record
     except BaseException as e:  # also Ctrl+C / closing the window: say so in the day's log
         reason = "stopped from outside (window closed or Ctrl+C)" if isinstance(e, KeyboardInterrupt) else str(e)
