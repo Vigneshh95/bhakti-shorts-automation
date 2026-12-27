@@ -77,12 +77,12 @@ prompt = "Night in an old Tamil village: two small thatched mud houses stand sid
 pic = "b"
 at = 0
 cast = ["elder"]
-prompt = "Dim dawn light inside a mud house kitchen: {elder} bends over a big round clay pot full to the brim with white rice, one hand at her cheek, astonished. Only one person."
+prompt = "Dim dawn light inside a very old small mud house with a thatched palm-leaf roof, plain bare mud walls and a bare earthen floor, a few round clay pots along the wall: {elder} kneels behind a big round clay pot full to the brim with white rice and looks down into it, astonished, eyebrows raised, mouth a little open; her left hand and her right hand both rest on the rim of the pot. No stove, no fireplace, no chimney, no pipe. Only one person."
 [[shots]]
 pic = "c"
 at = 1
 cast = ["younger"]
-prompt = "Dim dawn light inside another mud house kitchen with a blue-washed wall: {younger} kneels beside a big round clay pot full to the brim with white rice, both hands open in surprise. Only one person."
+prompt = "Dim dawn light inside another very old small mud house with a thatched palm-leaf roof, plain blue-washed mud walls and a bare earthen floor, a rolled palm-leaf mat in the corner: {younger} kneels beside a big round clay pot full to the brim with white rice, looking down into it, both hands open in surprise. No stove, no fireplace, no chimney, no pipe. Only one person."
 [[shots]]
 pic = "d"
 at = [1, 99]
@@ -104,7 +104,7 @@ prompt = "Night, full moon, on the narrow path between two mud houses, beside a 
 pic = "g"
 at = 4
 cast = ["god"]
-prompt = "Night: {god} peeps out from behind a thick tree trunk, one hand over his smiling mouth, eyes shining with mischief, soft golden light around him, his tall golden vel leaning against the tree; one blue peacock beside him. Only one person."
+prompt = "Night: {god} peeps out from behind a thick tree trunk. His right hand covers his smiling mouth, his left hand rests on the tree trunk; these are his only two hands. His eyes shine with mischief, soft golden light around him. His tall golden vel stands by itself, leaning against the tree, nobody holds it; one blue peacock stands on the ground a little away from him. Only one person."
 [[shots]]
 pic = "h"
 at = 5

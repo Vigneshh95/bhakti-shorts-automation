@@ -38,8 +38,10 @@ KERNEL = "murugan-variety-pictures"
 LIVE_JOBS = ("murugan-talking", "periyava-talking", "periyava-voice")   # the daily Shorts' own Kaggle jobs go first
 
 STYLE = (" Rich detailed South Indian devotional painting, soft painterly finish, natural light, vivid colours, tall vertical picture, old Tamil "
-         "country. The main figure's face is in the upper half; the lower quarter of the picture is calm. Correct anatomy: every person has exactly "
-         "two arms, two legs and five fingers on each hand. No text, no letters, no symbols in the sky, no electric lights, no modern things.")
+         "country. {figures} The lower quarter of the picture is calm. No text, no letters, no symbols in the sky, no electric lights, no modern things.")
+FIGURES = ("The main figure's face is in the upper half. Correct anatomy: every person has exactly two arms, two hands, two legs and five "
+           "fingers on each hand.")
+NOBODY = "A landscape without any main figure: no portrait, no face, no head and no god anywhere in the picture or in the sky."
 GOD = ("the child god Murugan from image {n} (same face, same curly black hair, about five years old, orange and gold clothes, gold necklaces and "
        "armlets, three white sacred ash lines and a small red dot on his forehead, no crown)")
 BOY = ("the little boy from image {n} (same face, same curly black hair), about five years old, dressed as a poor cowherd: only a plain short "
@@ -193,7 +195,8 @@ def _prompt(s: dict, shot: dict) -> str:
         text += VEL if "god" in uses else ""
     if re.search(r"\{\w+\}", text):
         raise ValueError(f"{s['id']} shot {shot['pic']}: someone in the prompt is not in its cast")
-    return text + STYLE
+    # asked for a face, the painter puts one into the sky of an empty landscape
+    return text + STYLE.format(figures=FIGURES if shot.get("cast") else NOBODY)
 
 
 def _b64(im: Image.Image, side: int = 704) -> str:
@@ -218,7 +221,7 @@ def paint(specs: list[dict], only: dict[str, set[str]] | None = None, seed: int 
             if done.exists():                              # the same person as in the shots already painted
                 portraits[f"{s['id']}-{who}"] = _b64(Image.open(done).convert("RGB"))
             else:
-                sheets.append(dict(id=f"{s['id']}-{who}", prompt=s["cast"][who]["look"] + STYLE))
+                sheets.append(dict(id=f"{s['id']}-{who}", prompt=s["cast"][who]["look"] + STYLE.format(figures=FIGURES)))
         scenes += [dict(name=f"{s['id']}-{x['pic']}", prompt=_prompt(s, x), seed=seed,
                         cast=["kid" if c in ("god", "kid") else f"{s['id']}-{c}" for c in x.get("cast", [])],
                         people=bool(re.search(r"workers|pilgrims", x["prompt"]))) for x in shots]

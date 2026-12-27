@@ -72,7 +72,7 @@ prompt = "Early morning, a wide empty sandy shore near the sea in Tamil Nadu wit
 pic = "b"
 at = 1
 cast = []
-prompt = "Close picture of a large weathered brown granite boulder near a sandy shore; its smooth face is covered with rows of very worn ancient chiselled marks, too worn to read; slanting morning light brings out the grooves. No people."
+prompt = "Close picture of a large weathered brown granite boulder near a sandy shore; one side of it is worn smooth, with faint shallow rows of tiny chisel dots almost rubbed away by wind and rain, like old scratches; slanting morning light brings out the rough stone. No people."
 [[shots]]
 pic = "c"
 at = 2
@@ -82,17 +82,17 @@ prompt = "Wide view: endless pale sand dunes with a few palmyra palms and the bl
 pic = "d"
 at = 3
 cast = []
-prompt = "A square digging pit in a sandy mound near the sea, marked with thin rope and wooden pegs: four Tamil workers, two men and two women in simple cotton clothes, dig carefully with short spades and carry sand away in cane baskets. Morning light. Each person has two arms and two legs."
+prompt = "A square digging pit in a sandy mound by the sea, marked with thin rope and wooden pegs: four Tamil village workers seen from a little far away. Two bare-chested men in knee-length white cotton dhotis dig, each holding one short spade with both hands; two women in plain cotton saris each carry one cane basket of sand on the head. Morning light, open empty sky."
 [[shots]]
 pic = "e"
 at = 4
 cast = []
-prompt = "Inside a square digging pit in sand: the top of an old granite temple base comes out of the sand, large grey carved granite blocks in a neat row with simple mouldings; one hand with a soft brush cleans the stone. Warm light."
+prompt = "Close picture inside a square digging pit in pale beach sand, with the blue sea and a few palmyra palms far behind: the top of an old granite temple base comes out of the sand, large grey granite blocks in one long neat row with simple mouldings, sand still lying on them; a soft brush and a cane basket lie beside the stones. Warm light. No people."
 [[shots]]
 pic = "f"
 at = [5, 1]
 cast = []
-prompt = "Cutaway view into a deep sandy pit: above, a course of large grey granite temple blocks; below it, deeper and older, neat rows of large flat red-brown bricks forming the square floor plan of a much older small shrine. Shafts of light. No people."
+prompt = "Looking down into a deep square pit dug in pale beach sand, the blue sea far behind. The pit wall shows two layers: at the top, just under the sand, one row of large grey granite blocks of an old temple; far below, at the bottom of the pit, the much older low walls of a small square shrine made of large flat red-brown bricks, half covered with sand. Shafts of light. No people."
 [[shots]]
 pic = "g"
 at = 6
@@ -102,4 +102,4 @@ prompt = "Dusk, looking down from the edge of the pit at the small uncovered squ
 pic = "h"
 at = 8
 cast = []
-prompt = "Close picture: at the low entrance of the ancient brick shrine stands one tall slender ancient spear (vel) carved from a single grey granite stone, a plain leaf-shaped stone blade on a stone shaft, rough and weathered, set upright in the sand; one ray of golden dawn light falls on it. Only stone, sand and light. No people."
+prompt = "Close picture: at the low dark entrance of a small ancient ruined brick shrine stands one tall slender ancient spear (vel) carved from a single grey granite stone: a plain smooth leaf-shaped stone blade, pointed at the top, on a slim round stone shaft, rough and weathered, set upright in the sand; one ray of golden dawn light falls on it. Plain brick walls without any carving or statue. Only stone, sand and light. No people."

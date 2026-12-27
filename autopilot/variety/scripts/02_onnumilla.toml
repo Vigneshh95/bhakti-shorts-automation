@@ -88,7 +88,7 @@ gap = 0.9
 pic = "a"
 at = 0
 cast = ["father"]
-prompt = "Evening, the front doorway of a simple old Tamil house with a tiled roof: {father} stands just inside the door, shoulders dropped, both palms turned up in a comic helpless gesture, a plain cloth lunch bag hanging from one elbow, looking at the viewer. He wears one brown leather sandal and one black leather sandal. Only the father."
+prompt = "Evening, the front doorway of a simple old Tamil house with a tiled roof: {father} stands just inside the door, shoulders dropped, both palms turned up in a comic helpless gesture, a plain cloth lunch bag hanging from one elbow, looking at the viewer. His two open leather sandals do not match: the sandal on his left foot is black, the sandal on his right foot is light tan brown. Only the father."
 [[shots]]
 pic = "b"
 at = 1
@@ -113,12 +113,12 @@ prompt = "Close picture: {father} hangs a plain cloth lunch bag on a wooden wall
 pic = "f"
 at = 7
 cast = ["god"]
-prompt = "{god} on the verandah laughs with all his heart, eyes closed with laughter, both hands holding his belly; one blue peacock behind him looks on. Warm evening light. Only one person."
+prompt = "{god} on the verandah bursts out laughing: mouth wide open in a big happy laugh, eyes squeezed shut with laughter, head tilted back a little, both hands holding his belly; one blue peacock behind him looks on. Warm evening light. Only one person."
 [[shots]]
 pic = "g"
 at = 8
 cast = ["father"]
-prompt = "{father} on the verandah steps scratches the back of his head with one hand, laughing at himself, embarrassed and happy. Warm evening light. Only the father."
+prompt = "{father}, a man with a thick black moustache under his nose, stands on the verandah of a simple old Tamil house and laughs at himself: eyes squeezed, big embarrassed grin with teeth showing under his black moustache, one hand scratching the back of his head, the other arm hanging down. Warm evening light. Only the father."
 [[shots]]
 pic = "h"
 at = 9
@@ -128,9 +128,9 @@ prompt = "Close picture: {god} holds one finger near his smiling lips as if shar
 pic = "i"
 at = 10
 cast = ["father", "son"]
-prompt = "Night, inside a simple old Tamil house, warm oil-lamp light: {father} and {son} sit cross-legged on the floor facing each other with two steel plates of food between them; the father, laughing, holds up one black leather sandal and one brown leather sandal that do not match. Only these two people."
+prompt = "Night, inside a simple old Tamil house, warm oil-lamp light: {father}, with his thick black moustache, sits cross-legged on the floor on the left and laughs, holding up two open leather sandals that do not match, a black one in one hand and a light tan brown one in the other hand; {son}, a small boy, sits cross-legged on the right with empty hands on his knees and looks at the sandals in surprise. Two steel plates with rice on the floor between them. Only these two people."
 [[shots]]
 pic = "j"
 at = 11
 cast = ["father", "son"]
-prompt = "Night, inside a simple old Tamil house, warm oil-lamp light: {son} on his knees tells a story with excited wide-open arms and a big laugh, while {father} sits cross-legged on the floor in front of him, listening with shining happy eyes. Two steel plates on the floor. Only these two people."
+prompt = "Night, inside a simple old Tamil house, warm oil-lamp light: {son}, a small boy with a smooth child's face and no moustache, much smaller than his father, kneels on the left and tells a story with both arms wide open and a big laugh; {father}, a grown man with a thick black moustache, sits cross-legged on the right, listening with shining happy eyes. Two steel plates on the floor. Only these two people."

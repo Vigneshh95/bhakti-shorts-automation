@@ -72,12 +72,12 @@ gap = 0.6
 pic = "a"
 at = 0
 cast = ["idumban"]
-prompt = "Dawn, close picture from the chest up: {idumban} carries a thick long wooden pole across his broad shoulders, both hands gripping it, looking at the viewer with a proud secret smile. The two ends of the pole go out of the picture, so what hangs from them is not seen. Only one person."
+prompt = "Dawn, wide open empty sky filling the top third of the picture; below it {idumban}, seen from the waist up in the middle of the picture, carries a thick long wooden pole across his broad shoulders, both hands gripping it, looking at the viewer with a proud secret smile. The two ends of the pole go out of the picture on the left and on the right, so what hangs from them is not seen. Only one person."
 [[shots]]
 pic = "b"
 at = 1
 cast = ["idumban"]
-prompt = "Seen from behind and a little above: {idumban} walks away down a long dusty forest path at sunrise with a long wooden pole across his shoulders; thick ropes go down from the pole ends into deep golden mist, and what hangs there is hidden by the mist. Only one person."
+prompt = "Dawn at a forest hermitage with a small thatched hut: {idumban}, three plain horizontal white ash lines on his forehead, kneels on the ground on the left with his palms pressed together, looking up at the sage. On the right stands the sage Agastya, a very short, round-bellied old man, no taller than the kneeling giant, with a long white beard, white matted hair tied on top of his head, plain ochre cotton clothes and brown rudraksha beads; one arm is stretched out, pointing far away, the other hand holds one small brass water pot. Only these two people."
 [[shots]]
 pic = "c"
 at = 2
@@ -97,12 +97,12 @@ prompt = "Close picture: {boy} sits cross-legged on a rock against the bright sk
 pic = "f"
 at = 5
 cast = ["idumban", "god"]
-prompt = "{idumban} kneels on the ground with folded palms and tears of joy, looking up at {god}, who stands on a rock before him smiling, one hand raised in blessing, the other hand holding his tall golden vel; golden light around the child god. Only these two people."
+prompt = "{idumban} kneels on the ground with folded palms, wet eyes and one quiet tear on his cheek, looking up at {god}, who stands on a rock before him smiling, one hand raised in blessing, the other hand holding his tall golden vel; golden light around the child god. Only these two people."
 [[shots]]
 pic = "g"
 at = 6
 cast = ["idumban"]
-prompt = "Wide mythical picture: {idumban}, as tall as the sky, walks across a green plain carrying a long wooden pole across his shoulders; from each end of the pole, tied with thick ropes, hangs one whole rocky green hill, one hill on the left and one hill on the right. Tiny trees far below. Only one person."
+prompt = "Wide mythical picture: one single giant man, {idumban}, as tall as the sky, walks across a wide green plain. One long straight wooden pole rests across his shoulders behind his neck, held by both hands; his whole face with open proud eyes is clearly seen. Far out at each end of the pole, on long ropes, hangs one whole big mountain, wide at the bottom and pointed at the top, with grey rocks, waterfalls and green forests, standing on a flat wooden tray like the pan of a weighing scale. Tiny villages and tiny trees far below his knees. Only one person, drawn once."
 [[shots]]
 pic = "h"
 at = 7
