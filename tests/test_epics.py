@@ -684,3 +684,62 @@ def test_the_larger_head_goes_only_with_close_ups_of_one_person():
     assert head("Close-up of the king's face", "a") and head("Very close portrait: only the king's face", "a")
     assert not head("The king sits on his throne, seen from the waist up, one hand raised", "a")
     assert not head("Close-up of the king and the sage", "a", "b") and not head("Close-up of the robbers", "g")
+
+
+def test_a_third_leg_is_looked_for_in_the_enlarged_lower_half(tmp_path, monkeypatch):
+    from PIL import Image
+    from stories import make
+
+    (tmp_path / "pictures").mkdir()
+    scenes, paths = [], []
+    for i, (picture, who) in enumerate([("Three robbers run", ["r"]), ("Two men walk", ["r"]), ("Close-up of a robber", ["r"]), ("An empty path", [])], 1):
+        scenes.append({"picture": picture, "characters": who, "lines": []})
+        paths.append(tmp_path / "pictures" / f"scene_{i:02}.png")
+        Image.new("RGB", (64, 36)).save(paths[-1])
+    asked = []
+
+    def ask(settings, system, user, schema, images=None, good=False):
+        asked.append([n for n, _ in images])
+        assert good
+        if system is make.FEET_SYSTEM:
+            return {"images": [{"label": "scene_01", "feet": [], "fault": "an extra leg on the last man"}, {"label": "scene_02", "feet": [], "fault": "None."}]}
+        return {"images": [{"label": p.stem, "ok": True, "issue": "", "fix": ""} for p in paths]}
+    monkeypatch.setattr(writer, "ask", ask)
+    script = {"series": "epics", "tale_cast": [{"id": "r", "look": "a robber"}], "scenes": scenes, "style": "Oil.", "style_scenery": "Oil."}
+    got = make.check_pictures(script, paths, {}, only={p.stem for p in paths})
+    assert asked[1] == ["scene_01", "scene_02"]                 # only pictures that show people with their feet, in one request
+    assert list(got) == ["scene_01"] and "two legs" in got["scene_01"]["fix"]
+
+
+def test_a_refused_draft_is_mended_and_not_begun_again(tmp_path, monkeypatch):
+    assert X.tamil_letters("விடியலில் \u0d05\u0d35\u0d7b ஓடினான்.") == "விடியலில் அவன் ஓடினான்."
+
+    entry = X.next_story([])
+    data = {"cast": [], "scenes": [{"lines": [{"text": "\u0d05\u0d35\u0d7b"}]}], "offers": []}
+    asked, faults = [], iter([["too few pictures"], []])
+    monkeypatch.setattr(X, "validate", lambda *a: next(faults, []))
+    monkeypatch.setattr(X, "to_story", lambda d, e: d)
+
+    def ask(settings, system, user, schema, *a, **k):
+        asked.append((system, user))
+        if schema is X.S.REVIEW_SCHEMA:
+            return {"ok": len(asked) > 4, "issues": ["scene 5 tells the end"]}
+        if len(asked) == 4:
+            raise writer.GoodModelsUsedUp("tomorrow")
+        return json.loads(json.dumps(data))
+    monkeypatch.setattr(writer, "ask", ask)
+    keep, settings = tmp_path / "refused_draft.json", writer.load_settings()
+    with pytest.raises(writer.GoodModelsUsedUp):
+        X.write(settings, [], keep)
+    assert "too few pictures" in asked[1][1] and "about the NEXT film" in asked[2][0]        # the reviewer knows the last line is a teaser
+    assert json.loads(keep.read_text(encoding="utf-8"))["story_id"] == entry[0]
+    assert X.write(settings, [], keep)["scenes"][0]["lines"][0]["text"] == "அவன்"
+    assert "scene 5 tells the end" in asked[4][1]              # the next day goes on from there
+
+
+def test_three_good_offers_of_five_are_enough():
+    good = {"title": "ஒரு முனிவர் கால் வைத்ததும் என்ன நடந்தது?", "line1": "யமனுக்கே", "line2": "சாபம்!", "answered_in_scene": 1, "picture": 1}
+    assert not [e for e in X.offer_errors([good] * 3, 1, 1)]
+    data = {"offers": [good, {**good, "title": "x"}, good, {**good, "picture": 9}, good], "scenes": [{}], "thumb_pictures": [{}]}
+    X._tidy(data, "")
+    assert data["offers"] == [good] * 3

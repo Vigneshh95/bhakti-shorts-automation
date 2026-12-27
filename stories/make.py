@@ -385,6 +385,46 @@ def _photo_views(script: dict) -> list[dict]:
             for t in script.get("thumb_pictures") or [] if script.get("series") == "epics"]
 
 
+FEET_SYSTEM = """You count feet in enlarged lower parts of paintings that may contain mistakes such as an extra shin or foot. For
+every image (by its label): list every foot or shin end of a PERSON that you see from left to right, whose hip it leads to, and
+whether the leg really joins that hip. fault: a person with a third leg or foot, or a leg that joins nobody; else empty. Feet hidden
+by cloth, by dust, by a thing in front or by the picture's edge are not a fault."""
+FEET_SCHEMA = {"type": "object", "properties": {"images": {"type": "array", "items": {"type": "object", "properties": {
+    "label": {"type": "string"}, "feet": {"type": "array", "items": {"type": "object", "properties": {
+        "where": {"type": "string"}, "belongs_to": {"type": "string"}, "joined": {"type": "boolean"}},
+        "required": ["where", "belongs_to", "joined"], "additionalProperties": False}}, "fault": {"type": "string"}},
+    "required": ["label", "feet", "fault"], "additionalProperties": False}}}, "required": ["images"], "additionalProperties": False}
+NEAR = re.compile(r"close[- ]?up|close portrait|waist up|chest up|shoulders up", re.I)
+
+
+def _wrong_feet(shown: list[tuple[dict, Path]], settings: dict) -> dict[str, dict]:
+    """In the whole picture the reader missed a runner's third leg twice; with the lower half enlarged it found it, and found
+    nothing in the mended picture (27 Dec 2026). One request for all pictures that show people with their feet."""
+    import io
+
+    from stories import writer
+
+    images = []
+    for view, p in shown:
+        if view.get("characters") and not NEAR.search(view["picture"]):
+            with Image.open(p) as im:
+                im = im.convert("RGB")
+                im = im.crop((0, im.height // 2, im.width, im.height))
+                im = im.resize((im.width * 2, im.height * 2))
+                buf = io.BytesIO()
+                im.save(buf, "JPEG", quality=88)
+            images.append((p.stem, buf.getvalue()))
+    if not images:
+        return {}
+    result = writer.ask(settings, FEET_SYSTEM, "Count the feet in: " + ", ".join(n for n, _ in images), FEET_SCHEMA, images, good=True)
+    bad = {}
+    for r in result.get("images", []):
+        m = re.search(r"scene_\d+[b-f]?(?![a-z0-9])", r.get("label", ""))
+        if m and r.get("fault", "").strip().lower().rstrip(".") not in ("", "none", "empty", "no fault"):
+            bad[m[0]] = {"issue": r["fault"], "fix": "Every person has exactly two legs and two feet, each leg clearly joined to its own hip."}
+    return bad
+
+
 def check_pictures(script: dict, paths: list[Path], settings: dict, batch: int = 6, only: set[str] | None = None) -> dict[str, dict]:
     """Picture name ("scene_07", "scene_07b") -> {"issue", "fix"} for pictures that don't show what they should. Uses Gemini's
     vision (free tier). If it can't be reached the pictures are used as painted."""
@@ -456,6 +496,11 @@ def check_pictures(script: dict, paths: list[Path], settings: dict, batch: int =
                 bad[p.stem] = {"issue": r.get("issue", ""), "fix": r.get("fix", "")}
             elif not r and only is not None:      # no answer is not a yes: it is looked at again
                 bad[p.stem] = {"unseen": True, "issue": "", "fix": ""}
+        if only is not None:
+            try:
+                bad |= _wrong_feet([(v, p) for v, p in zip(script["scenes"][start:start + batch], paths[start:start + batch]) if p.stem not in bad], settings)
+            except RuntimeError as e:
+                raise PicturesWait("the picture reader has no free requests left today") from e
     return bad
 
 

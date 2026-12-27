@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import json
 import re
+import unicodedata
 
 from shorts.config import ROOT
 from shorts.log import log
@@ -582,7 +583,9 @@ ANY of these hold:
   third): quote the line. The hook of a drought that ends must not say who or what ended it;
 - the people know their own state wrongly, or a meeting, a talk or a deed was added between two events of the chapters (someone comes home
   and asks what happened, though the chapters do not say so);
-- the lesson or the closing question has nothing to do with what the viewer saw, or is a general saying that fits any story;
+- the lesson or the question to the viewers has nothing to do with what the viewer saw, or is a general saying that fits any story
+  (the very last line is something else: it is meant to be an unanswered question about the NEXT film, "{next_about}", and is right
+  there; do not reject it for being about another story);
 - the citation spoken at the end is not "{citation_spoken}";
 - incorrect or unnatural Tamil, English words, modern slang;
 - violence shown in a picture, sexual content, anything disrespectful to a god, sage, faith or group;
@@ -827,14 +830,39 @@ def to_story(data: dict, entry: tuple) -> dict:
     return story
 
 
-DRAFTS = 5
+DRAFTS = 5          # drafts the reviewer reads
+FORM_FAULTS = 4     # drafts sent back before that for their form (too few pictures, a missing place)
+_CHILLU = {"\u0d7a": "\u0ba3\u0bcd", "\u0d7b": "\u0ba9\u0bcd", "\u0d7c": "\u0bb0\u0bcd", "\u0d7d": "\u0bb2\u0bcd", "\u0d7e": "\u0bb3\u0bcd"}
+
+
+def tamil_letters(text: str) -> str:
+    """A word the writer slips into Malayalam letters is the same word in Tamil ones: two drafts of 27 Dec 2026 were thrown away
+    for one "he". What Tamil has no letter for stays, and validate() refuses it."""
+    text = "".join(_CHILLU.get(ch, ch) for ch in text)
+    return "".join(t if "\u0d00" <= ch <= "\u0d7f" and S._TAMIL.match(t := chr(ord(ch) - 0x180)) and unicodedata.name(t, "") else ch
+                   for ch in text)
+
+
+def _tidy(data: dict, source: str) -> None:
+    """Mends what needs no new draft."""
+    for t in data.get("cast", []):        # words that do not stand in the chapters are no description from the book; the reviewer sees the gap
+        if t.get("book_look", "").strip() and not in_book(t["book_look"], source):
+            t["book_look"] = ""
+    for scene in data.get("scenes", []):
+        for line in scene.get("lines", []):
+            line["text"] = tamil_letters(line.get("text", ""))
+    offers, pictures = data.get("offers", []), len(data.get("thumb_pictures", []))
+    good = [o for o in offers if not any(e.startswith("offer ") for e in offer_errors([o], len(data.get("scenes", [])), pictures))]
+    if len(good) >= 3:        # three good offers of five are enough to choose from
+        data["offers"] = good
 
 
 class NotGoodEnough(RuntimeError):
     """Every draft of this story was refused."""
 
 
-def write(settings: dict, told: list[str]) -> dict:
+def write(settings: dict, told: list[str], keep: Path | None = None) -> dict:
+    """keep: a file for the last refused draft and its faults, so that the next day's run mends it and does not begin again."""
     from stories.writer import ask
 
     entry = next_story(told)
@@ -858,12 +886,18 @@ def write(settings: dict, told: list[str]) -> dict:
         raise RuntimeError(f"the chapters for {entry[0]} ({written}) do not mention {entry[6]!r}: check STORIES")
     log.info("  %s, from %s (%d letters of source)", entry[0], written, len(text))
     user, feedback = "Write the episode from these chapters.\n\n" + text, ""
-    for draft in range(1, DRAFTS + 1):
-        log.info("  writing the story, draft %d", draft)
+    def faults(data: dict, problems: list[str]) -> str:
+        return ("\n\nYour previous answer had these problems; fix all of them:\n- " + "\n- ".join(problems)
+                + "\nPrevious answer:\n" + json.dumps(data, ensure_ascii=False))
+
+    if keep and keep.exists() and (old := json.loads(keep.read_text(encoding="utf-8"))).get("story_id") == entry[0]:
+        feedback = faults(old["data"], old["problems"])
+        log.info("  going on from the last refused draft")
+    reviews = form = 0
+    while reviews < DRAFTS and form < FORM_FAULTS:
+        log.info("  writing the story, draft %d", reviews + form + 1)
         data = ask(settings, system, user + feedback, SCHEMA, good=True)
-        for t in data["cast"]:        # words that do not stand in the chapters are no description from the book; the reviewer sees the gap
-            if t.get("book_look", "").strip() and not in_book(t["book_look"], text):
-                t["book_look"] = ""
+        _tidy(data, text)
         problems = validate(data, settings, entry)
         if not problems:
             review = ask(settings, REVIEW.format(**names),
@@ -871,13 +905,16 @@ def write(settings: dict, told: list[str]) -> dict:
                          S.REVIEW_SCHEMA, good=True)
             if review.get("ok"):
                 return to_story(data, entry)
+            reviews += 1
             problems = review.get("issues") or ["the reviewer rejected the script"]
             log.warning("  review rejected the draft: %s", "; ".join(problems)[:400])
         else:
+            form += 1
             log.warning("  draft rejected: %s", "; ".join(problems)[:400])
-        feedback = ("\n\nYour previous answer had these problems; fix all of them:\n- " + "\n- ".join(problems)
-                    + "\nPrevious answer:\n" + json.dumps(data, ensure_ascii=False))
-    raise NotGoodEnough(f"No epic story passed the checks and review after {DRAFTS} drafts")
+        feedback = faults(data, problems)
+        if keep:
+            keep.write_text(json.dumps({"story_id": entry[0], "problems": problems, "data": data}, ensure_ascii=False), encoding="utf-8")
+    raise NotGoodEnough(f"No epic story passed the checks and review after {reviews + form} drafts")
 
 
 def check_stories() -> list[str]:

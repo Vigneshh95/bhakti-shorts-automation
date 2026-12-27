@@ -195,3 +195,9 @@ mongoose spoke to the king in a palace (in the book it speaks to the Brahmanas o
   `breath`: the music alone for 3-4 seconds after three or four scenes.
 - GitHub starts jobs 4-6 hours late. `health.py` rings two days before a Friday without a film.
 - Still open: Gemini 3.1 speech may end from 30 Jan 2027; 3.8 needs its directions in `annotations[].style`, not in the text. Moving clips (Wan 2.2 on Kaggle) need a trial of two.
+
+## 27 Dec 2026: trials of the picture reader and the writer
+- The reader found the old wrong tears, but not the runner's third leg, also when told to count. With the lower half of the picture enlarged twice it found it and passed the mended picture: `make._wrong_feet` (one more request for each six pictures). Tried so on two pictures; not yet six in one request.
+- The trial of Rishyasringa: five drafts, none passed. Two fell for one word in Malayalam letters (now turned into Tamil: `tamil_letters`), one because the reviewer refused the wanted last line about the next film (now told), one for weak offers among good ones (three good of five are enough), one gave the answer away in scene 5 (rightly refused).
+- A refused draft is kept (`refused_draft.json`) and mended by the next run. Form faults no longer use up the five drafts.
+- Gemini's two best models were used up after about ten minutes of such trials, the others an hour later: never try them on the day before a film day.

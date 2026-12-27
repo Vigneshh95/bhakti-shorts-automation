@@ -245,7 +245,7 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
         tries = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
         told = [r["script"].get("story_id") for r in records if r["script"]] + [k for k, n in tries.items() if n >= 3]
         try:
-            script = epics.write(settings, told)
+            script = epics.write(settings, told, folder / "refused_draft.json")
         except writer.GoodModelsUsedUp as e:
             return f"{series}: the next story is waiting to be written tomorrow ({e})"
         except epics.NotGoodEnough:
