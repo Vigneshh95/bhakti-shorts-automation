@@ -1,0 +1,198 @@
+{
+ "title": "வீட்டை விட்டே போறேன்! ஆட்டோக்காரர் மகளின் கோபம்",
+ "description_ta": "வண்டி ஓட்ட ஆசைப்படும் மகள், பேங்க் வேலை வேண்டும் என்று சொல்லும் ஆட்டோக்கார அப்பா. அவர் பாதிச் சாப்பாட்டில் எழுந்து போனது ஏன் என்று குட்டி முருகனுக்குப் புரிந்தது.",
+ "description_en": "An auto driver's daughter wants to drive too, her father walks away from his meal, and baby Murugan sees what is behind it (Tamil comedy).",
+ "hook": "நான் போறேன்!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "girl",
+   "name": "Daughter",
+   "voice": "Autonoe",
+   "who": "twenty-one, hot-headed, quick, funny; later a proud driver",
+   "look": "Full-length portrait of a Tamil woman of twenty-one: lively brown face, long black plait, small dot on her forehead, plain orange cotton kurta, plain white cotton trousers, bare feet. Plain pale background."
+  },
+  {
+   "id": "father",
+   "name": "Father",
+   "voice": "Charon",
+   "who": "her father, fifty-two, an auto driver, stiff and worried, then happy as a boy",
+   "look": "Full-length portrait of a Tamil man of fifty-two: weathered dark brown face, thick grey moustache, short grey hair, plain khaki half-sleeved cotton shirt, plain khaki trousers, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "girl",
+   "text": "நான் இந்த வீட்டை விட்டே போறேன், முருகா!",
+   "tone": "furious, stuffing her bag",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "நானும் ஒரு தடவை கோவிச்சுட்டு மலைக்குப் போனேன். பழத்துக்காக!",
+   "tone": "delighted to have something in common",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "இது பழம் இல்ல, வண்டி! லைசன்ஸைக் காட்டினதும், அப்பா பாதிச் சோத்துல எழுந்து போயிட்டாரு.",
+   "tone": "hot, then hurt",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "உங்க அப்பாவும் ஆட்டோதானே ஓட்டுறாரு?",
+   "tone": "honestly puzzled",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "அதனாலதான்! நான் பட்ட கஷ்டம் போதும், நீ பேங்க் வேலைக்குப் போங்கிறாரு.",
+   "tone": "imitates him, softens in spite of herself",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்போ அது கோபம் இல்ல, பயம். சொன்னா போகாது. பின்னாடி உக்கார வச்சு, ஓட்டிக் காட்டு!",
+   "tone": "sees it at once, then a bright plan",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "அப்பா, ஏறுங்க. இன்னைக்கு நீங்கதான் சவாரி!",
+   "tone": "half shy, half commanding",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "முப்பது வருஷமா ஓட்டுறேன். பின்னாடி உக்காந்து ஊரைப் பாத்ததே இல்லம்மா.",
+   "tone": "slow wonder, looking out",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "வீடு வந்துருச்சுப்பா. இறங்குறீங்களா?",
+   "tone": "proud, a little nervous",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "இறங்கவா? அதெல்லாம் முடியாது. இன்னும் ஒரு சுத்து போ!",
+   "tone": "like a boy at a fair",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Morning in the small front yard of a simple blue-washed house in a narrow Madurai lane: {girl} kneels on the ground and angrily presses clothes into one open brown cloth bag with both hands, frowning. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Morning in the small front yard of a simple blue-washed house in a narrow Madurai lane: {god} sits on a low wall, his arms folded, his chin raised, a proud little smile; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture on a red-oxide floor in soft morning light: one steel plate with rice and sambar, half eaten, and one full steel tumbler of water beside it. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning in the small front yard of a simple blue-washed house in a narrow Madurai lane: one old well-kept yellow auto-rickshaw stands under a neem tree, its three wheels on swept earth, its front seat empty. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "father"
+   ],
+   "prompt": "Morning in the small front yard of a simple blue-washed house in a narrow Madurai lane: {father} stands with folded arms and a stern worried face beside an old yellow auto-rickshaw, looking at the ground. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Morning in the small front yard of a simple blue-washed house in a narrow Madurai lane: {god} sits alone on the back seat of an old yellow auto-rickshaw, both hands on the front rail, laughing with shining eyes; his tall golden vel leans against the seat beside him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Morning in the small front yard of a simple blue-washed house in a narrow Madurai lane: {girl} stands beside an old yellow auto-rickshaw with a brave smile, one hand on its roof, the other hand showing the empty back seat. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "father"
+   ],
+   "prompt": "Sunny morning street in Madurai with old houses and neem trees: {father} sits alone on the back seat of an open yellow auto-rickshaw and looks out at the street with wide wondering eyes, both hands on his knees. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Sunny morning street in Madurai with old houses and neem trees: {girl} sits on the driver's seat of a yellow auto-rickshaw, both hands on the handlebar, looking back over her shoulder with a proud smile. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "girl",
+    "father"
+   ],
+   "prompt": "Sunny morning street in Madurai with old houses and neem trees: {girl} sits in front at the handlebar of a yellow auto-rickshaw with both hands on it, laughing; {father} sits on the back seat behind her, leaning forward and laughing like a boy, one hand pointing down the road ahead. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "அப்பா மகள் பாசம்",
+  "ஆட்டோ டிரைவர்",
+  "பெண் ஓட்டுநர்",
+  "குட்டி முருகன்",
+  "auto driver tamil",
+  "appa magal comedy tamil",
+  "women driver tamil",
+  "baby murugan"
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "title": "பக்கத்து நாற்காலி இன்னைக்கும் காலிதான்...",
+ "description_ta": "பள்ளிக்கூட மீட்டிங்கில் எல்லாரும் ஜோடியாக வந்திருந்தார்கள். தனியாக வந்த ஒரு அம்மா, கடைசியில் ஒரு பெஞ்சைத் தூக்கினாள்.",
+ "description_en": "A mother raising her son alone sits beside an empty chair at the school meeting, until baby Murugan asks if it is free (Tamil short film).",
+ "hook": "காலி நாற்காலி",
+ "tag": "",
+ "cast": [
+  {
+   "id": "amma",
+   "name": "Mother",
+   "voice": "Aoede",
+   "who": "a woman of thirty-six raising a child alone, self-controlled, tired, used to doing everything herself",
+   "look": "Full-length portrait of a Tamil woman of thirty-six: narrow brown face, black hair in a long plait, small black dot on her forehead, plain leaf-green cotton sari, plain white blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "other",
+   "name": "Other mother",
+   "voice": "Sulafat",
+   "who": "a woman of forty, shy, warm, relieved to be spoken to",
+   "look": "Full-length portrait of a Tamil woman of forty: full brown face, black hair in a low bun, plain pink cotton salwar kameez with a white cotton dupatta, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "amma",
+   "text": "எல்லாரும் ஜோடியா வந்திருக்காங்க. என் பக்கத்து நாற்காலி மட்டும் காலி.",
+   "tone": "under her breath, looking straight ahead",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "நான் உக்காரலாமா? கால் எட்டல, தூக்கி விடுங்க!",
+   "tone": "bright whisper, struggling to climb",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "வா. இதுல யாரும் உக்காந்து, அஞ்சு வருஷமாச்சு.",
+   "tone": "a small smile, then the truth of it",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்போ வீட்ல எல்லாம் யாரு பண்ணுவாங்க?",
+   "tone": "just asking",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "நான்தான். ஜுரம் வந்தா ஓடுறதும் நான். ராத்திரி எழுந்து, பூட்டைப் பாக்கிறதும் நான்.",
+   "tone": "matter of fact, no pity wanted",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "மீட்டிங் முடிஞ்சது. இந்தப் பெஞ்சையும் நானே நகர்த்திடுறேன்.",
+   "tone": "getting up, a breath of effort",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "பெஞ்சுக்கு ரெண்டு பக்கம் இருக்கே, அம்மா. தனியாத் தூக்க முடிஞ்சாலும், ஒரு பக்கம் பிடிக்கச் சொல்லலாம்ல?",
+   "tone": "looking from one end to the other, gentle, honest",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "ஏங்க... கொஞ்சம் ஒரு கை பிடிக்கிறீங்களா?",
+   "tone": "hesitates; it is hard for her to ask",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "other",
+   "text": "இதோ! நானும் தனியாத்தாங்க வந்தேன். யாராவது பேச மாட்டாங்களான்னு இருந்துச்சு.",
+   "tone": "hurries over, shy, relieved",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "அடுத்த தடவை... என் பக்கத்துல உக்காருங்க.",
+   "tone": "warm, quiet, a real smile",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "In a plain government school classroom with pale yellow walls, afternoon light, {amma} sits upright on a plain wooden chair, hands folded in her lap, looking straight ahead; the wooden chair next to her is empty. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a plain government school classroom with pale yellow walls, afternoon light, {god} hangs with his stomach across the seat of a plain wooden chair, trying to climb up, legs in the air, laughing face turned to the viewer, both hands holding the seat; his tall golden vel leans against the wall behind. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "amma",
+    "god"
+   ],
+   "prompt": "In a plain government school classroom with pale yellow walls, afternoon light, {amma} on the left and {god} on the right sit side by side on two plain wooden chairs; she looks down at him with a small smile, hands in her lap; he looks up at her, legs dangling, hands on his knees; his tall golden vel leans against the wall behind them. Only these two people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Night in a small tailor's home, light of one small lamp: {amma} sits awake on the floor beside a sleeping child covered by a blanket up to the hair, one hand on the blanket, her other hand holding a wet folded white cloth. Only one woman and one sleeping child."
+  },
+  {
+   "line": 4,
+   "word": 6,
+   "cast": [],
+   "prompt": "Deep night inside a small home: a shut wooden door with a heavy iron bolt pushed across it, one thin line of moonlight on the floor. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "In a plain government school classroom with pale yellow walls, afternoon light, seen from the side: {amma} alone bends down and grips one end of a long heavy wooden school bench with both hands, its other end resting on the floor. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a plain government school classroom with pale yellow walls, afternoon light, {god} sits astride the middle of a long wooden school bench, looking up at the viewer with kind earnest eyes, one hand pointing to one end, the other hand resting on the wood; his tall golden vel leans against the wall behind. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 5,
+   "cast": [],
+   "prompt": "Close picture, afternoon light in a school classroom: the far end of a long heavy wooden bench standing on a bare floor, free, nobody at it, a warm patch of sunlight falling on the wood. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Close picture, afternoon light, pale yellow wall: {amma} looks to the side with an uncertain hopeful face, lips a little open, one hand half raised, the other arm at her side. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "amma",
+    "other"
+   ],
+   "prompt": "In a plain government school classroom with pale yellow walls, afternoon light, {amma} on the left and {other} on the right carry a long wooden school bench together, each holding one end with both hands, looking at each other over it with a surprised smile. Only these two people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "amma",
+    "other"
+   ],
+   "prompt": "Golden late afternoon in the yard of a government school under a big neem tree: {amma} and {other} sit side by side on a long wooden bench, turned to each other, smiling, hands in their laps. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "தனியா வளர்க்கும் அம்மா",
+  "சிங்கிள் மதர்",
+  "அம்மா தியாகம்",
+  "single mother tamil",
+  "amma emotional tamil",
+  "strong mother",
+  "baby murugan"
+ ]
+}

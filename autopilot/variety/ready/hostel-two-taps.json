@@ -1,0 +1,212 @@
+{
+ "title": "ஹாஸ்டல்ல ராத்திரி குழாய் ஏன் இவ்ளோ நேரம் ஓடுது?",
+ "description_ta": "ஹாஸ்டலுக்கு வந்து ஆறு நாள். அழுகைச் சத்தம் வெளியே கேட்காமல் இருக்கக் குழாயைத் திறந்துவிட்ட கவிதாவிடம், குட்டி முருகன் யானையைப் பற்றிக் கேட்டான்.",
+ "description_en": "A homesick girl hides her crying behind a running tap, until baby Murugan notices a second one (Tamil hostel short film).",
+ "hook": "உள்ள யானையா?",
+ "tag": "",
+ "cast": [
+  {
+   "id": "kavitha",
+   "name": "Kavitha",
+   "voice": "Autonoe",
+   "who": "a village girl of eighteen, new in the city, voice thick from crying, honest, then lit up",
+   "look": "Full-length portrait of a Tamil girl of eighteen: soft dark brown face, long black plait, small black dot on her forehead, plain lavender cotton salwar kameez, bare feet. Plain pale background."
+  },
+  {
+   "id": "nila",
+   "name": "Nila",
+   "voice": "Aoede",
+   "who": "another new girl of eighteen, heard through a door at first: sniffling, shy, very hungry for home",
+   "look": "Full-length portrait of a Tamil girl of eighteen: thin brown face, shoulder-length loose black hair, plain light green cotton long nightdress, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "murugan",
+   "text": "அக்கா, உள்ள யானையைக் குளிப்பாட்டுறியா?",
+   "tone": "calling in, full of hope",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "kavitha",
+   "text": "இல்லையே... ஏன்?",
+   "tone": "startled, wiping her face, thick voice",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "குழாய் அரை மணி நேரமா ஓடுதே!",
+   "tone": "simply reporting",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "kavitha",
+   "text": "நான் அழுறது யாருக்கும் கேக்கக் கூடாது முருகா. அம்மாகிட்ட, ஹாஸ்டல் சூப்பர்னு சொல்லிட்டேன்.",
+   "tone": "it comes out in one breath, then a sob",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஓ... பக்கத்துக் குழாயும் ரொம்ப நேரமா ஓடுது. அங்கயும் யானை இல்லையா?",
+   "tone": "thinking aloud, slowly",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "kavitha",
+   "text": "ஐயோ. அங்க யாரு?",
+   "tone": "a whisper; it dawns on her",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "எல்லாரும் குழாயைத் திறந்து வெச்சு அழுறீங்க. ஒருத்தர் மூடினாத்தானே, இன்னொருத்தர் சத்தம் கேக்கும்?",
+   "tone": "soft, puzzled, kind",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "kavitha",
+   "text": "ஹலோ... உனக்கும் வீட்டு ஞாபகமா?",
+   "tone": "knocks softly, shy",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "nila",
+   "text": "ம்... உங்கிட்ட ஊறுகாய் இருக்கா?",
+   "tone": "a long sniff behind the door, then very small",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "kavitha",
+   "text": "இருக்கு! மாங்காயா, நார்த்தங்காயா?",
+   "tone": "laughing through tears",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "nila",
+   "text": "ரெண்டும்!",
+   "tone": "no hesitation at all",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Night in the plain tiled wash place of a girls' hostel in Chennai with a row of steel taps over buckets, one yellow bulb: {god} stands in the wide open entrance, looking up with hopeful eyes, both hands joined behind his back; his tall golden vel leans against the tiled wall. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "kavitha"
+   ],
+   "prompt": "Night in the plain tiled wash place of a girls' hostel in Chennai with a row of steel taps over buckets, one yellow bulb: {kavitha} sits on an upturned blue bucket and wipes her wet cheek with the back of one hand, the other hand in her lap, startled eyes. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: water rushing from a steel tap into an overflowing blue bucket on a wet tiled floor, yellow lamplight. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "kavitha"
+   ],
+   "prompt": "Night in the plain tiled wash place of a girls' hostel in Chennai with a row of steel taps over buckets, one yellow bulb: {kavitha} sits on an upturned blue bucket with her face bent over her knees, both arms around them. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Night in the plain tiled wash place of a girls' hostel in Chennai with a row of steel taps over buckets, one yellow bulb: {god} sits on a low wall, head tilted, one hand cupped behind his ear, the other on his knee, listening to the side; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night, a plain closed light green door in a tiled hostel corridor, water shining on the floor under it, yellow light through the gap below. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture. Night in the plain tiled wash place of a girls' hostel in Chennai with a row of steel taps over buckets, one yellow bulb: {god} looks up with soft kind eyes, one hand resting on a closed steel tap. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 5,
+   "cast": [],
+   "prompt": "Close picture: a closed steel tap over a full blue bucket, one last drop hanging from it, still water below, yellow lamplight, deep quiet. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "kavitha"
+   ],
+   "prompt": "Night in a tiled hostel corridor with a yellow bulb: {kavitha} stands before a plain closed light green door and knocks gently with one hand, the other hand holding the end of her plait. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "nila"
+   ],
+   "prompt": "Night in a tiled hostel corridor: {nila} looks out through a door opened by a hand's breadth, red eyes, wet cheeks, one hand on the door. Only one person."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "kavitha",
+    "nila"
+   ],
+   "prompt": "Night on the floor of a plain hostel room, warm lamplight: {kavitha} and {nila} sit cross-legged side by side, laughing with wet cheeks, one steel plate of white curd rice and two small glass jars of pickle on the floor before them, their hands resting on their knees. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 8
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  5,
+  7
+ ],
+ "search_words": [
+  "ஹாஸ்டல் வாழ்க்கை",
+  "வீட்டு ஞாபகம்",
+  "அம்மா ஞாபகம்",
+  "கல்லூரி நண்பர்கள்",
+  "hostel life tamil",
+  "homesick tamil",
+  "hostel friends",
+  "baby murugan"
+ ]
+}

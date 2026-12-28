@@ -1,0 +1,217 @@
+{
+ "title": "மூணு வருஷம் கழிச்சு வந்த அப்பாவை, மகள் மாமான்னு கூப்பிட்டா",
+ "description_ta": "போனில் தினமும் முத்தம் கொடுத்த மகள், நேரில் வந்த அப்பாவைக் கண்டு கதவுக்குப் பின்னால் ஒளிந்துகொண்டாள். அப்பாவுக்கு ஒரு பூனைக்குட்டியின் ரகசியத்தைச் சொன்னான் குட்டி முருகன்.",
+ "description_en": "Home from the Gulf after three years, a father finds his little girl hiding from him, and baby Murugan tells him about kittens (Tamil short film).",
+ "hook": "இந்த மாமா யாரு?",
+ "tag": "",
+ "cast": [
+  {
+   "id": "appa",
+   "name": "Father",
+   "voice": "Orus",
+   "who": "a man of thirty-six back from work in the Gulf, big and gentle, heart in his throat; then playing the clown",
+   "look": "Full-length portrait of a Tamil man of thirty-six: sunburnt brown face, thick moustache, short black hair, plain sky-blue half-sleeved shirt, plain white cotton veshti, bare feet. Plain pale background."
+  },
+  {
+   "id": "paapa",
+   "name": "Little girl",
+   "voice": "Zephyr",
+   "who": "a girl of four, shy, suspicious, then bossy",
+   "look": "Full-length portrait of a Tamil girl of four: round brown face, short curly black hair with one small red ribbon, plain yellow cotton frock, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "paapa",
+   "text": "அம்மா, இந்த மாமா எப்போ போவாரு?",
+   "tone": "a loud whisper from behind a door",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "மாமா இல்ல முருகா... நான் அவ அப்பா.",
+   "tone": "trying to smile; it hurts",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "துபாய்ல மூணு வருஷம். தினமும் போன்ல முத்தம் குடுத்தவ, நேர்ல பாத்தா ஒளிஞ்சுக்குறா.",
+   "tone": "low, bewildered",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "போன்ல நீங்க இத்துனூண்டு இருந்தீங்க. திடீர்னு இவ்ளோ பெருசா வந்தா, பயமா இருக்காதா?",
+   "tone": "very reasonable, showing the sizes",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "பொம்மை குடுத்தேன், கூப்பிட்டேன். கிட்டவே வரல.",
+   "tone": "a helpless half laugh",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "பூனைக்குட்டியைப் பிடிக்கப் போனா ஓடும். சும்மா தரையில உக்காருங்க. அதுவே மடிக்கு வரும்.",
+   "tone": "whispering a trade secret",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "இது என் பஸ்ஸு. டுர்ர்ர்... யாராவது வர்றீங்களா?",
+   "tone": "a big man making a tiny bus noise, not looking at the door",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "எனக்கு ஒரு டிக்கெட்!",
+   "tone": "at once, loud",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "paapa",
+   "text": "எனக்கும்!",
+   "tone": "bursts out before she can stop herself",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "paapa",
+   "text": "அப்பா, தள்ளி உக்காருங்க. எனக்கு இடமே இல்ல!",
+   "tone": "bossy, quite at home",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "இருக்கு கண்ணா... நிறைய இடம் இருக்கு.",
+   "tone": "barely gets it out, laughing and crying",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "paapa"
+   ],
+   "prompt": "Morning in the front room of a simple village house in southern Tamil Nadu, whitewashed walls, red floor: {paapa} peeps out from behind a half open wooden door, both hands on its edge, only half her face showing, suspicious eyes. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "appa"
+   ],
+   "prompt": "Morning in the front room of a simple village house in southern Tamil Nadu, whitewashed walls, red floor: {appa} squats on the floor beside a big travel bag, both arms still held out empty, a hurt smile. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "appa"
+   ],
+   "prompt": "Night in a narrow workers' room with iron bunk beds, pale light: {appa} sits on a lower bed and kisses the air towards a small phone in his right hand, seen from its back. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 7,
+   "cast": [],
+   "prompt": "Morning in the front room of a simple village house in southern Tamil Nadu, whitewashed walls, red floor: a half closed old wooden door, below it only two small bare feet and the hem of a yellow frock can be seen behind it. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Morning in the front room of a simple village house in southern Tamil Nadu, whitewashed walls, red floor: {god} stands and shows something tiny between the thumb and finger of one hand, his other arm stretched high up, big round eyes; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning in the front room of a simple village house in southern Tamil Nadu, whitewashed walls, red floor: a new cloth doll and a big empty brown cardboard carton stand on the red floor, untouched, in a patch of sunlight. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Morning in the front room of a simple village house in southern Tamil Nadu, whitewashed walls, red floor: {god} sits cross-legged on the floor, perfectly still, with a small white and brown kitten asleep in his lap, one finger on his smiling lips; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "appa"
+   ],
+   "prompt": "Morning in the front room of a simple village house in southern Tamil Nadu, whitewashed walls, red floor: {appa} sits with drawn-up knees inside a big plain brown cardboard carton on the floor, both hands holding a round steel plate like a steering wheel, cheeks puffed. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "paapa"
+   ],
+   "prompt": "Morning in the front room of a simple village house in southern Tamil Nadu, whitewashed walls, red floor: {paapa} stands in the open doorway, one arm stretched up high, mouth wide open, eyes shining. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "paapa",
+    "appa"
+   ],
+   "prompt": "Morning in the front room of a simple village house in southern Tamil Nadu, whitewashed walls, red floor: {paapa} sits squeezed in front of {appa} in a big plain brown cardboard carton, holding a round steel plate like a steering wheel, her back leaning against him; {appa} looks down at her with wet eyes and an overjoyed smile, his hands on the edge of the carton. Only these two people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "appa"
+   ],
+   "prompt": "Close picture. Morning in the front room of a simple village house in southern Tamil Nadu, whitewashed walls, red floor: {appa} laughs with tears running down his cheeks, one hand on his own heart. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "childhood_1",
+   "line": 5
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 9
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "வெளிநாட்டு வாழ்க்கை",
+  "துபாய் அப்பா",
+  "அப்பா மகள் பாசம்",
+  "வெளிநாட்டில் வேலை",
+  "gulf tamil",
+  "appa magal tamil",
+  "foreign return father",
+  "baby murugan"
+ ]
+}

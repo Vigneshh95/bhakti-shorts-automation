@@ -1,0 +1,200 @@
+{
+ "title": "அம்மா போட்ட கடைசி ஊறுகாய், தொறக்கவே மனசு வரல",
+ "description_ta": "அம்மா போய் ஆறு மாதம்; அவர் கையால் போட்ட கடைசி ஊறுகாய் ஜாடியை வள்ளி யாரையும் தொடவிடவில்லை. உள்ளே புதையலா என்று குட்டி முருகன் கேட்டான்.",
+ "description_en": "A daughter guards the last jar of pickle her late mother made, and baby Murugan asks whether it is a treasure (a quiet Tamil short film).",
+ "hook": "யாரும் தொடாதீங்க!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "valli",
+   "name": "Valli",
+   "voice": "Aoede",
+   "who": "a woman of thirty-eight, sharp at first because she is afraid, then very soft; laughs with a wet voice at the end",
+   "look": "Full-length portrait of a Tamil woman of thirty-eight: soft brown face, tired eyes, black hair in a loose bun, small red dot on her forehead, plain rust-brown cotton sari, plain cream blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "yazhini",
+   "name": "Yazhini",
+   "voice": "Zephyr",
+   "who": "her daughter of nine, hungry, lively, innocent of the weight of the moment",
+   "look": "Full-length portrait of a Tamil girl of nine: round brown face, one long black plait, plain light green cotton frock, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "valli",
+   "text": "அந்த ஜாடியை மட்டும் யாரும் தொடாதீங்க!",
+   "tone": "sharp, too loud; it startles herself",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "உள்ள புதையலா?",
+   "tone": "an awed whisper",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "valli",
+   "text": "எங்க அம்மா போட்ட கடைசி ஊறுகாய் கண்ணா. அம்மா போய் ஆறு மாசம் ஆச்சு.",
+   "tone": "all the sharpness gone, low",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "valli",
+   "text": "இதுவும் தீந்துட்டா... அம்மா முழுசாப் போயிடுவாங்களோன்னு பயம்.",
+   "tone": "says it aloud for the first time",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "பாட்டி இப்போ வந்தா, ஜாடி எங்கன்னு கேப்பாங்களா? சாப்பிட்டியான்னு கேப்பாங்களா?",
+   "tone": "thinking it over, softly",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "valli",
+   "text": "சாப்பிட்டியான்னுதான்... எப்பவும் அதேதான்.",
+   "tone": "a sob that turns into a smile",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஊறுகாய் தீரும் அம்மா. பாட்டி கைப்பக்குவம் தீராது. அது உன் கையில இருக்கு.",
+   "tone": "very quiet, very near, sure of it",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "valli",
+   "text": "யாழினி... தட்டை எடுத்துட்டு வா. பாட்டி ஊறுகாய்!",
+   "tone": "calls out, steadying her voice",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "yazhini",
+   "text": "ஸ்ஸ்... காரம்! இன்னும் கொஞ்சம்! எனக்கும் ஊறுகாய் போடச் சொல்லித் தர்றியா?",
+   "tone": "sucks in air, delighted, mouth full",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "valli",
+   "text": "வெயில்ல காயுற மாங்காய்க்கு, நீதான் காவல். அது பாட்டி சட்டம்!",
+   "tone": "mock strict, exactly in her mother's tone, laughing through tears",
+   "gap": 2.7,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "valli"
+   ],
+   "prompt": "Noon in the kitchen of a small town house near Theni, pale yellow walls, sunlight through a barred window: {valli} turns round sharply from the stove, one hand stretched out in alarm, the other holding a wooden ladle. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Noon in the kitchen of a small town house near Theni, pale yellow walls, sunlight through a barred window: {god} stands on tiptoe before a wooden shelf and looks up at one brown and cream glazed clay jar with a cloth tied over its mouth, both hands on the edge of the shelf; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "valli"
+   ],
+   "prompt": "Noon in the kitchen of a small town house near Theni, pale yellow walls, sunlight through a barred window: {valli} holds one brown and cream glazed clay jar in both arms against her chest, her cheek close to its cloth cover, eyes lowered. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one brown and cream glazed clay jar with a white cloth tied over its mouth stands alone on a dark wooden shelf in a ray of sunlight, fine dust in the air. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Noon in the kitchen of a small town house near Theni, pale yellow walls, sunlight through a barred window: {god} sits on the floor with his chin on his drawn-up knees, both arms around them, looking up with gentle questioning eyes; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "valli"
+   ],
+   "prompt": "Close picture. Noon in the kitchen of a small town house near Theni, pale yellow walls, sunlight through a barred window: {valli} smiles with closed eyes and tears on her cheeks, one hand on her own heart. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture. Noon in the kitchen of a small town house near Theni, pale yellow walls, sunlight through a barred window: {god} looks up with great tenderness and lays his small hand on top of the open hand of a grown woman, of whom only the hand, the bare forearm and a fold of a rust-brown sari are seen. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "valli"
+   ],
+   "prompt": "Noon in the kitchen of a small town house near Theni, pale yellow walls, sunlight through a barred window: {valli} kneels on the floor and unties the white cloth from the mouth of one brown and cream glazed clay jar, one hand on the jar, the other on the cloth, a trembling smile. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "yazhini"
+   ],
+   "prompt": "Noon in the kitchen of a small town house near Theni, pale yellow walls, sunlight through a barred window: {yazhini} sits cross-legged on the floor before a steel plate of white curd rice with a small red heap of mango pickle, eyes squeezed shut from the sharp taste, laughing, one hand fanning her mouth, the other on her knee. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "yazhini",
+    "valli"
+   ],
+   "prompt": "Bright sun on the flat roof terrace of a small town house, green hills far away: pieces of green mango spread to dry on a white cloth; {yazhini} stands guard beside it with a long thin twig upright in one hand and a very serious face; {valli} sits beside her and laughs, her hands in her lap. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  3
+ ],
+ "search_words": [
+  "அம்மா நினைவு",
+  "அம்மா ஊறுகாய்",
+  "அம்மா பாசம்",
+  "மாங்காய் ஊறுகாய்",
+  "missing mother tamil",
+  "amma memories tamil",
+  "grief tamil short film",
+  "baby murugan"
+ ]
+}

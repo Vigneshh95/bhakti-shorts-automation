@@ -1,0 +1,199 @@
+{
+ "title": "ஊருக்குக் கிளம்புற அன்னைக்குத்தான் சண்டை வரும்!",
+ "description_ta": "நாளைக்கு அவர் வெளிநாடு கிளம்பணும். இன்னைக்கு ராத்திரி ஒரு ஊறுகாய் பாட்டில் மூடிக்குச் சண்டை.",
+ "description_en": "On the last night before he flies back to the Gulf a wife quarrels about a pickle bottle, and baby Murugan hears something else in it (Tamil short film).",
+ "hook": "போங்க!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "wife",
+   "name": "Wife",
+   "voice": "Aoede",
+   "who": "a wife of thirty-two, angry with a shaking voice, close to tears, later laughing through them",
+   "look": "Full-length portrait of a Tamil woman of thirty-two: oval brown face, black hair in a loose bun, small red dot on her forehead, plain violet cotton sari, plain cream blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "husband",
+   "name": "Husband",
+   "voice": "Orus",
+   "who": "a crane driver of thirty-seven who works abroad, helpless, quiet, loves her",
+   "look": "Full-length portrait of a Tamil man of thirty-seven: sunburnt dark brown face, short black hair, thick moustache, plain light green half-sleeved shirt, plain blue checked lungi, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "wife",
+   "text": "ஆமா, போங்க! போய் அங்கயே இருங்க!",
+   "tone": "explodes, voice already shaking",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "husband",
+   "text": "பாத்தியா முருகா? நாளைக்கு நான் துபாய் கிளம்பணும். இன்னைக்குத்தான் சண்டை போடுவா.",
+   "tone": "helpless, low, to the child beside him",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "எதுக்குச் சண்டை?",
+   "tone": "small, careful",
+   "gap": 0.2,
+   "facts": []
+  },
+  {
+   "who": "husband",
+   "text": "ஊறுகா பாட்டிலுக்கு! மூடி சரியில்லையாம்.",
+   "tone": "can hardly believe it himself",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "wife",
+   "text": "ஒரு மாசம்தான் இருப்பாரு. கூட இருக்கிறது பழகும்போதே, பெட்டியை எடுத்துடுவாரு.",
+   "tone": "turned away, the anger thins out",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அக்கா, இது சண்டை இல்ல. போகாதீங்கன்னு ஒரு வார்த்தை, வெளிய வர வழி தெரியாம கத்துது.",
+   "tone": "very soft, as if he had just seen a small lost animal",
+   "gap": 1.4,
+   "facts": []
+  },
+  {
+   "who": "wife",
+   "text": "போய்த்தான் ஆகணும்னு தெரியும். ஆனா... போகாதீங்க.",
+   "tone": "breaks, barely a whisper",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "husband",
+   "text": "எனக்கும் போகப் பிடிக்கல. சொன்னா நீ அழுவியேன்னு, சொல்லல.",
+   "tone": "rough, swallowing",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "husband",
+   "text": "ஊறுகா இருக்கட்டும். உன் பழைய புடவை ஒண்ணு குடு. தலகாணிக்குப் போட்டுக்குறேன்.",
+   "tone": "shy, gentle",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "wife",
+   "text": "நல்லவேளை... அதுக்கு மூடி கிடையாது.",
+   "tone": "laughs through her tears",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "wife"
+   ],
+   "prompt": "In the bedroom of a small house in a dry coastal village, night, one warm bulb, pink wall, {wife} stands beside a bed and speaks angrily with wet eyes, one hand pointing to the side, the other hand gripping the end of her sari. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "husband",
+    "god"
+   ],
+   "prompt": "In the bedroom of a small house in a dry coastal village, night, one warm bulb, pink wall, {husband} sits on the edge of the bed on the left with drooping shoulders and helpless face, both hands on his knees, looking at {god}, who sits beside him on the right with folded hands in his lap, looking up at him; the tall golden vel leans against the wall. Only these two people."
+  },
+  {
+   "line": 1,
+   "word": 6,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In the bedroom of a small house in a dry coastal village, night, one warm bulb, pink wall, {god} sits on the bed with his chin on both fists and big worried eyes looking up to the side; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture under warm bulb light: one glass jar of dark red mango pickle with a dented metal lid standing beside an open brown suitcase full of folded shirts. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "wife"
+   ],
+   "prompt": "In the bedroom of a small house in a dry coastal village, night, one warm bulb, pink wall, {wife} stands at a dark window with her back half turned, arms wrapped around herself, looking out sadly. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture, night, warm bulb light: {god} sits on the edge of a bed beside one open brown suitcase, looking up with great tender eyes, one hand on his own chest, the other hand resting on the edge of the suitcase; his tall golden vel leans against the pink wall. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "wife"
+   ],
+   "prompt": "Close picture, night, warm bulb light: {wife} has turned round, tears on her cheeks, lips a little open, one hand on her throat. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "husband",
+    "wife"
+   ],
+   "prompt": "In the bedroom of a small house in a dry coastal village, night, one warm bulb, pink wall, {husband} on the left and {wife} on the right stand facing each other, close, he with bent head and wet eyes, arms hanging, she with her hands folded at her waist, looking at him. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture under warm bulb light: a soft old faded rose-pink cotton sari, neatly folded, lying on top of the shirts in an open brown suitcase, a small white pillow beside the suitcase. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "wife",
+    "husband"
+   ],
+   "prompt": "In the bedroom of a small house in a dry coastal village, night, one warm bulb, pink wall, {wife} on the right laughs with tears on her cheeks, one hand wiping her eye; {husband} on the left looks at her and laughs softly, holding one folded faded rose-pink cotton sari in both arms. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 5
+  }
+ ],
+ "ambience": "night",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "வெளிநாட்டு வாழ்க்கை",
+  "கணவன் மனைவி பாசம்",
+  "வெளிநாட்டு கணவன்",
+  "gulf husband tamil",
+  "husband wife emotional tamil",
+  "long distance marriage",
+  "baby murugan"
+ ]
+}

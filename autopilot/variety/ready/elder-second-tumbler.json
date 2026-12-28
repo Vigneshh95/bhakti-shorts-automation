@@ -1,0 +1,206 @@
+{
+ "title": "தாத்தா தினமும் போடுற ரெண்டாவது காபி யாருக்கு?",
+ "description_ta": "மனைவி போய் ஐந்து மாதம் ஆனாலும், தாத்தாவின் கை இன்னும் ரெண்டு டம்ளர் காபி போடுகிறது. குட்டி முருகன் சொன்ன ஒரு வார்த்தைக்குப் பிறகு, சாத்தியிருந்த கதவு திறந்தது.",
+ "description_en": "A widower still makes two coffees every morning, until baby Murugan tells him about hearts and coffee (Tamil short film).",
+ "hook": "ரெண்டாவது டம்ளர்",
+ "tag": "",
+ "cast": [
+  {
+   "id": "thatha",
+   "name": "Grandfather",
+   "voice": "Algenib",
+   "who": "a gentle widower of seventy-four, slow, holding himself together, breaking into a wet laugh at the end",
+   "look": "Full-length portrait of a Tamil man of seventy-four: thin wrinkled brown face, short white hair, white stubble, steel-framed spectacles, plain white half-sleeved cotton shirt, plain white cotton veshti, bare feet. Plain pale background."
+  },
+  {
+   "id": "friend",
+   "name": "Friend",
+   "voice": "Charon",
+   "who": "his neighbour, sixty-eight, hearty, kind, a slow talker",
+   "look": "Full-length portrait of a stout Tamil man of sixty-eight: round dark brown face, bald head with white hair at the sides, thick white moustache, plain light brown half-sleeved shirt, plain white cotton veshti, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "thatha",
+   "text": "இன்னைக்கும் ரெண்டு டம்ளர் காபி போட்டுட்டேன்.",
+   "tone": "soft, half to himself, caught by his own hands",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஒண்ணு எனக்கா, தாத்தா?",
+   "tone": "hopeful, small",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "இல்லப்பா. அது மீனாட்சிக்கு. அவ போய் அஞ்சு மாசம் ஆச்சு. என் கைக்குத்தான் இன்னும் தெரியல.",
+   "tone": "very quiet, a small helpless smile in it",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அழுகை வந்தா என்ன பண்ணுவீங்க?",
+   "tone": "soft, honest question",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "எல்லாரும் தைரியமா இருங்கன்னு சொல்றாங்க. அதனால, கதவைச் சாத்திட்டு அழுவேன்.",
+   "tone": "ashamed, low",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "தனியா விட்டா, காபி ஆறிடும் தாத்தா. மனசு ஆறாது. கதவைத் திறந்து வைங்க.",
+   "tone": "slow and tender, a small child saying what he sees; a tiny pause after coffee",
+   "gap": 1.3,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "சண்முகம்... ஒரு வாய் காபி குடிச்சிட்டுப் போயேன்.",
+   "tone": "calling out to the street, voice unsure",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "friend",
+   "text": "மீனாட்சி அம்மா போட்டா, சர்க்கரை ஒரு கரண்டி தூக்கலா இருக்கும்.",
+   "tone": "after a sip, remembering warmly",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "உனக்கும் அது ஞாபகம் இருக்கா?",
+   "tone": "breath caught, eyes filling, glad",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "friend",
+   "text": "மறக்க முடியுமா? வேண்டாம்னு சொன்னாலும், கேக்க மாட்டாங்களே!",
+   "tone": "mock complaint, chuckling",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "ஆமா... என்கிட்டயும் அப்படித்தான்!",
+   "tone": "laughs aloud with tears in it, the first laugh in months",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Early morning in a simple small-town Tamil house with a tiled roof and red-oxide floor, soft light: close picture of two steel coffee tumblers standing side by side on a plain wooden kitchen shelf, steam rising from both, a brass coffee filter behind them. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Early morning in a simple small-town Tamil house with a tiled roof and red-oxide floor, soft light: {god} stands beside a low wooden table and looks up with big hopeful eyes, both hands resting on the table edge; his tall golden vel leans against the wall behind him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "thatha"
+   ],
+   "prompt": "Early morning in a simple small-town Tamil house with a tiled roof and red-oxide floor, soft light: {thatha} sits on a wooden chair at a small table, one steel tumbler in front of him and a second one in front of the empty chair opposite; both his hands rest on the table, he looks at the empty chair. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 6,
+   "cast": [],
+   "prompt": "Early morning in a simple small-town Tamil house with a tiled roof and red-oxide floor, soft light: close picture of one empty wooden chair at a small table, a full steel tumbler of coffee standing untouched in front of it, thin steam, soft window light. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "thatha"
+   ],
+   "prompt": "Early morning in a simple small-town Tamil house with a tiled roof and red-oxide floor, soft light: {thatha} sits alone on the edge of a wooden cot in a dim room with the shutters closed, head bent, both hands on his knees, one line of light from under the shut door. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Early morning in a simple small-town Tamil house with a tiled roof and red-oxide floor, soft light: {god} sits cross-legged on the red-oxide floor beside one steel tumbler of coffee and looks up tenderly, both hands in his lap; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "thatha"
+   ],
+   "prompt": "Early morning in a simple small-town Tamil house with a tiled roof and red-oxide floor, soft light: seen from inside the room, {thatha} stands in the wide open front door, one hand on the door frame, the other raised to call someone, golden sunlight pouring in on him. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "friend"
+   ],
+   "prompt": "Early morning in a simple small-town Tamil house with a tiled roof and red-oxide floor, soft light: on the verandah, {friend} sits on a wooden bench holding one steel tumbler in his right hand, his left hand on his knee, looking up as he remembers something good. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "thatha"
+   ],
+   "prompt": "Early morning in a simple small-town Tamil house with a tiled roof and red-oxide floor, soft light: on the verandah, close picture of {thatha} with wet shining eyes and lips just opening in surprise, one hand on his chest. Only one person."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "friend",
+    "thatha"
+   ],
+   "prompt": "Early morning in a simple small-town Tamil house with a tiled roof and red-oxide floor, soft light: on the sunny verandah, {friend} on the left and {thatha} on the right sit side by side on a wooden bench, laughing with their whole faces, each with a hand on his own knee, one steel tumbler standing beside each man. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "மனைவி நினைவு",
+  "தாத்தா பாட்டி பாசம்",
+  "தனிமை",
+  "காபி",
+  "widower tamil",
+  "old age loneliness tamil",
+  "grief tamil short film",
+  "குட்டி முருகன்",
+  "baby murugan"
+ ]
+}

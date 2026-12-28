@@ -1,0 +1,204 @@
+{
+ "title": "ராத்திரி ரெண்டு மணி... எல்லாரும் சந்தோஷமா இருக்காங்க",
+ "description_ta": "ராத்திரி ரெண்டு மணிக்குத் தோழியின் சிரிப்பைப் போனில் பார்த்துக்கொண்டே, தூக்கம் வராத ஒரு பெண். அந்தச் சிரிப்புக்குப் பின்னால் என்ன இருந்தது என்று அன்றைக்குத்தான் தெரிந்தது.",
+ "description_en": "At two at night a young woman looks at her friend's happy pictures from abroad, and then she calls her (Tamil short film).",
+ "hook": "மணி ரெண்டு",
+ "tag": "",
+ "cast": [
+  {
+   "id": "girl",
+   "name": "Young woman",
+   "voice": "Autonoe",
+   "who": "twenty-three, tired, dry, honest at night; later laughs softly",
+   "look": "Full-length portrait of a Tamil woman of twenty-three: oval brown face, tired eyes, loose black hair tied low, plain sea-green cotton kurta, plain white cotton trousers, bare feet. Plain pale background."
+  },
+  {
+   "id": "friend",
+   "name": "Friend",
+   "voice": "Aoede",
+   "who": "her college friend, twenty-four, on the phone from a cold country, bright at first, then very lonely",
+   "look": "Full-length portrait of a Tamil woman of twenty-four: round brown face, shoulder-length black hair, thick plain cream woollen sweater, plain dark brown trousers, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "girl",
+   "text": "எல்லாரும் சந்தோஷமா இருக்காங்க. என்னைத் தவிர.",
+   "tone": "lying awake, dull whisper",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "எல்லாரும் தூங்குறாங்களே! நீ எங்க பாத்த?",
+   "tone": "whispering, looks round the dark room",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "போன்லதான். கூடப் படிச்சவ வெளிநாட்டுல இருக்கா. அவ சிரிப்பைப் பாரு!",
+   "tone": "envy, tired of herself",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "வாசல்ல கோலம் போடுறாங்களே, வீட்டுக் குப்பையையும் அங்கயே வைப்பாங்களா?",
+   "tone": "thinking aloud, serious",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "சீ! குப்பையை யாராவது வெளிய காட்டுவாங்களா?",
+   "tone": "a surprised little laugh",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்போ அவ காட்டுறது கோலம். அதை ஏன் உன் வீட்டுக் குப்பையோட வச்சுப் பாக்குற?",
+   "tone": "gentle, simply asking",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "ஹலோ... நல்லா இருக்கியாடி?",
+   "tone": "unsure, soft",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "friend",
+   "text": "ஏய்! நீயா? நான் தமிழ்ல பேசியே பத்து நாளாச்சுடி...",
+   "tone": "a bright shout that breaks at the end",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "போட்டோவுல அப்படிச் சிரிச்சியே?",
+   "tone": "careful, moved",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "friend",
+   "text": "அது எடுக்க இருபது தடவை ஆச்சு! சரி, நீ எப்படி இருக்க? நிஜத்தைச் சொல்லு.",
+   "tone": "wet laugh, then really wants to know",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "நானா? முதல்ல என் ரூமைக் காட்டுறேன். பயந்துடாத!",
+   "tone": "laughs, wide awake and light",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Deep night in a small shared women's hostel room in Chennai, narrow iron beds, dark blue light from the window: {girl} lies on her side on a narrow bed with open eyes, one hand under her cheek, a cold bluish glow on her face. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Deep night in a small shared women's hostel room in Chennai, narrow iron beds, dark blue light from the window: {god} sits on the foot of an iron bed with one finger on his lips, the other hand on the iron rail, looking around with wide eyes; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Deep night in a small shared women's hostel room in Chennai, narrow iron beds, dark blue light from the window: close picture of {girl} half sitting against her pillow, holding one small dark phone in both hands, seen only from its plain back, the cold glow on her sad face. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Fresh dawn in front of a simple Tamil house: one large beautiful white rice-flour kolam of loops and dots on the damp swept earth before a closed wooden door. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dim corner inside a simple house: one old broom leans against the wall beside a small heap of dust and dry leaves on the floor. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Deep night in a small shared women's hostel room in Chennai, narrow iron beds, dark blue light from the window: close picture of {god}, a soft golden light on his face, head tilted, asking with kind eyes, both hands in his lap; his tall golden vel leans against the wall behind him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Deep night in a small shared women's hostel room in Chennai, narrow iron beds, dark blue light from the window: {girl} sits on the edge of her bed and holds one small dark phone to her ear with one hand, the other hand on the blanket, waiting. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "friend"
+   ],
+   "prompt": "Grey winter afternoon in a small bare room in a cold country, snow falling outside the window: {friend} sits alone on the floor against a radiator, one hand holding one small dark phone to her ear, the other hand over her mouth, eyes wet and happy. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "friend"
+   ],
+   "prompt": "Grey winter afternoon in a small bare room, snow outside the window: {friend} laughs with tears on her cheeks, one hand holding one small dark phone to her ear, her other arm around her knees; clothes lie in a messy heap beside her. Only one person."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Deep night in a small shared women's hostel room in Chennai, narrow iron beds, dark blue light from the window: {girl} sits cross-legged on her bed among a heap of clothes, laughing, one arm stretched out in front of her holding one small dark phone, the other hand in her hair. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_2",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 7
+  }
+ ],
+ "ambience": "night",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "தனிமை",
+  "தூக்கம் வரல",
+  "நட்பு",
+  "குட்டி முருகன்",
+  "social media comparison tamil",
+  "friendship tamil short film",
+  "hostel life tamil",
+  "baby murugan"
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "title": "என்ன சொன்னாலும் ம் மட்டும்தான் பதிலா?",
+ "description_ta": "காலையில் இருந்து அவள் ஒன்று சொல்ல வருகிறாள்; பேப்பருக்குப் பின்னால் இருந்து ம் மட்டும் வருகிறது. குட்டி முருகன் ஒரு யானையை வைத்துச் சோதித்துப் பார்த்தான்.",
+ "description_en": "A husband answers everything with 'mm', even an elephant in the kitchen, while his wife has been trying since morning to tell him something (Tamil comedy).",
+ "hook": "ம்!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "wife",
+   "name": "Wife",
+   "voice": "Sulafat",
+   "who": "a wife of fifty-one, dry, amused, long-suffering, enjoys the last laugh",
+   "look": "Full-length portrait of a Tamil woman of fifty-one: round brown face, greying hair in a neat bun, red dot on her forehead, thin gold-coloured spectacles, plain peacock-blue cotton sari, plain orange blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "husband",
+   "name": "Husband",
+   "voice": "Charon",
+   "who": "a husband of fifty-six, absent-minded behind his newspaper, then startled, sheepish",
+   "look": "Full-length portrait of a Tamil man of fifty-six: long brown face, grey moustache, thin grey hair, plain dark navy blue half-sleeved shirt, plain white cotton veshti, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "wife",
+   "text": "இருபத்தாறு வருஷமா, இவர்கிட்ட ஒரே பதில்தான். ம்!",
+   "tone": "dry, imitates the grunt",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "நான் கேட்டுப் பாக்கவா? மாமா! அடுப்படியில யானை நிக்குது!",
+   "tone": "delighted with his own plan, then calls out loudly",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "husband",
+   "text": "ம்.",
+   "tone": "not listening at all, reading",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "உங்க காப்பியைத் தும்பிக்கையால குடிக்குது!",
+   "tone": "trying harder, nearly bursting",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "husband",
+   "text": "ம்ம்... சரி, சரி.",
+   "tone": "soothing, still reading",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "wife",
+   "text": "பாத்தியா? காலையில இருந்து ஒண்ணு சொல்ல வர்றேன். காதுலயே வாங்கல.",
+   "tone": "gives up, amused but a little hurt",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "husband",
+   "text": "குக்கர்! மூணாவது விசில்! அடுப்பை நிறுத்து!",
+   "tone": "jumps up in alarm, wide awake",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "குக்கர் மூணு தடவை கூப்பிட்டா ஓடுறீங்க, மாமா. மனுஷங்களும் மூணு தடவைதான் கூப்பிடுவாங்க. அப்புறம் கூப்பிடவே மாட்டாங்க.",
+   "tone": "quiet, innocent, no reproach at all; the last words slow",
+   "gap": 1.3,
+   "facts": []
+  },
+  {
+   "who": "husband",
+   "text": "இந்தா, மடிச்சு வச்சுட்டேன். சொல்லு, என்ன சொல்ல வந்த?",
+   "tone": "ashamed, soft, turns fully to her",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "wife",
+   "text": "உங்க முதுகு பூரா கோலமாவு! அப்படியே பேங்குக்குப் போயிட்டு வந்துட்டீங்க.",
+   "tone": "waits a moment, then enjoys every word",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "husband",
+   "text": "அய்யோ! அதான் எல்லாரும் சிரிச்சாங்களா!",
+   "tone": "it dawns on him, horror, then he laughs",
+   "gap": 2.4,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "wife"
+   ],
+   "prompt": "In the hall of a middle-class town house in the morning, cream wall, wooden chairs, {wife} stands facing the viewer with raised eyebrows and a dry little smile, arms folded. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In the hall of a middle-class town house in the morning, cream wall, wooden chairs, {god} stands on a wooden chair, one hand beside his open mouth, calling loudly with sparkling eyes, the other arm at his side; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "husband"
+   ],
+   "prompt": "In the hall of a middle-class town house in the morning, cream wall, wooden chairs, {husband} sits in a wooden armchair, seen from the front, calm sleepy eyes looking down over the top edge of one big plain blank grey-white sheet of paper that he holds open with both hands. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "A funny daydream in a bright middle-class kitchen: a big friendly grey elephant stands beside the stone counter and dips the tip of its trunk into one small steel tumbler of coffee. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "wife",
+    "god"
+   ],
+   "prompt": "In the hall of a middle-class town house in the morning, cream wall, wooden chairs, {wife} on the left has thrown up both open hands and looks down at {god}, who stands on the right with one hand over his laughing mouth, the other arm at his side; his tall golden vel leans against the wall behind him. Only these two people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "In a bright middle-class kitchen: a round steel pressure cooker on a gas stove with a small blue flame, a strong white jet of steam shooting up from its lid. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a bright middle-class kitchen, soft white steam in the air: {god} sits on the stone counter with quiet earnest eyes, hands in his lap, legs hanging; his tall golden vel leans against the counter. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 6,
+   "cast": [
+    "wife"
+   ],
+   "prompt": "Close picture in a bright middle-class kitchen, soft white steam in the air: {wife} looks down and away with a quiet tired face, lips closed, one hand resting on the stone counter. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "husband"
+   ],
+   "prompt": "In the hall of a middle-class town house in the morning, cream wall, wooden chairs, {husband} sits in a wooden armchair, seen from the front, looking up with soft guilty eyes, both hands resting on a folded plain grey-white paper in his lap. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "husband",
+    "wife"
+   ],
+   "prompt": "In the hall of a middle-class town house in the morning, cream wall, wooden chairs, seen from behind: {husband} stands with his back to the viewer, the back of his dark navy blue shirt covered all over with big patches of white flour powder, his head turned to look over his shoulder; {wife} beside him points at his back with one finger and laughs. Only these two people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "husband"
+   ],
+   "prompt": "Close picture in a morning hall with a cream wall: {husband} faces the viewer, both hands on top of his head, mouth open, eyes squeezed in embarrassed laughter. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 7
+  },
+  {
+   "track": "childhood_1",
+   "line": 9
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  2,
+  8
+ ],
+ "search_words": [
+  "கணவன் மனைவி காமெடி",
+  "பேப்பர் படிக்கிற அப்பா",
+  "குக்கர் விசில்",
+  "husband wife comedy tamil",
+  "husband not listening",
+  "tamil family comedy",
+  "baby murugan"
+ ]
+}

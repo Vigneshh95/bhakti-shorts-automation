@@ -1,0 +1,223 @@
+{
+ "title": "திரும்பிப் பாக்காம வேலைக்குக் கிளம்பின அம்மா",
+ "description_ta": "காலையில் கதவைப் பிடித்துக்கொண்டு அழுத மகளைத் திரும்பிப் பார்க்காமல் வேலைக்கு வந்த ஒரு அம்மா. சாயங்காலம் வீட்டில் பையை இறக்கும் முன் ஒன்று செய்தாள்.",
+ "description_en": "A nurse who had to walk away from her crying little girl talks to baby Murugan about it (Tamil short film for working mothers).",
+ "hook": "அம்மா, போகாத!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "amma",
+   "name": "Mother",
+   "voice": "Aoede",
+   "who": "a nurse of thirty-one, controlled, guilt just under the voice, very tender with the child",
+   "look": "Full-length portrait of a Tamil woman of thirty-one: gentle brown face, black hair in a neat bun, small dot on her forehead, plain white cotton nurse's tunic and trousers, plain maroon wool cardigan, bare feet. Plain pale background."
+  },
+  {
+   "id": "child",
+   "name": "Little girl",
+   "voice": "Zephyr",
+   "who": "a girl of four, soft, serious, honest",
+   "look": "Full-length portrait of a Tamil girl of four: round brown cheeks, short curly black hair with two small red ribbons, plain pink wool sweater, plain dark blue cotton trousers, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "amma",
+   "text": "காலையில என் பொண்ணு, கதவைப் பிடிச்சுட்டு அழுதா.",
+   "tone": "low, it has been sitting in her all day",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "நீங்க என்ன பண்ணீங்க?",
+   "tone": "very quiet",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "திரும்பிப் பாக்கல. பாத்தா, என்னால போக முடியாது. பஸ்ல நானும் அழுதேன்.",
+   "tone": "holding herself together",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்படி என்ன வேலை?",
+   "tone": "innocent",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "அடுத்தவங்க குழந்தைகளைப் பாத்துக்கிறது.",
+   "tone": "plain, the irony hurts her",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "எங்க அம்மாவுக்கும் நிறைய வேலை. உலகத்தையே பாத்துக்கணும்ல!",
+   "tone": "proud, confiding",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "அப்போ நீ அழ மாட்டியா?",
+   "tone": "a small smile for the first time",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அழுவேனே! ஆனா அம்மா வந்ததும், என்னை ஒரு பார்வை பாப்பாங்க...",
+   "tone": "warm, remembering, smiling to himself",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "எத்தனை மணி நேரம் போச்சுன்னு, குழந்தைங்க எண்ண மாட்டாங்க. வந்ததும் பாக்கிற அந்தப் பார்வையைத்தான் எண்ணுவாங்க.",
+   "tone": "slowly, telling her a secret that only children know",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "பை அப்புறம். சமையல் அப்புறம். முதல்ல உன்னைப் பாக்கணும்.",
+   "tone": "evening, kneeling at the door, full of love",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "child",
+   "text": "அம்மா, இன்னைக்கு நான் அழவே இல்ல... கொஞ்சம்தான்.",
+   "tone": "proud, then honest and small",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "நானும், கொஞ்சம்தான்.",
+   "tone": "whispers, smiling, eyes wet",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "child"
+   ],
+   "prompt": "Cold blue early morning light, the inside of a small city flat: {child} stands at a half open wooden door, both small hands holding its edge, tears on her cheeks, looking at the viewer. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a quiet hospital corridor with a pale green wall and a long wooden bench, soft daylight: {god} sits on the bench, looking to the side with caring eyes, hands in his lap; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Cold misty city morning: {amma} sits alone at a bus window, face turned to the glass, a tear on her cheek, both hands on a brown cloth bag in her lap. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "In a calm children's ward with pale green walls, soft daylight: {amma} bends over a white cot and with one hand draws a small blanket over a sleeping baby whose little head alone is seen, her other hand on the rail. Only one woman and one sleeping baby."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god",
+    "amma"
+   ],
+   "prompt": "In a quiet hospital corridor with a pale green wall and a long wooden bench, soft daylight: {god} on the left sits on the bench, face lifted proudly, one hand on his chest; {amma} on the right sits beside him and looks at him with a small tired smile, hands in her lap; the tall golden vel leans against the wall. Only these two people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture, soft golden daylight on a pale green wall: {god} looks straight at the viewer with big loving eyes and a gentle smile, both hands resting on his knees; his tall golden vel leans against the wall beside him. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "child"
+   ],
+   "prompt": "Late afternoon in a small city flat, soft light: {child} sits alone on a low wooden stool at a window, chin on both hands, looking out patiently, a rag doll on the floor beside her. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 7,
+   "cast": [],
+   "prompt": "A little golden lit doorway of a small city flat at dusk, seen from the dark stairs: the wooden door open, a pair of very small red shoes standing neatly beside the doorstep. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "amma",
+    "child"
+   ],
+   "prompt": "Just inside the door of a small city flat, warm evening lamp light: {amma} on the left kneels on the floor, a brown cloth bag lying beside her, both hands resting on her knees, looking with shining eyes at {child}, who stands on the right, arms hanging, looking back at her. Only these two people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "child"
+   ],
+   "prompt": "Close picture, warm evening lamp light: {child} speaks with a serious honest face, one hand showing a tiny gap between thumb and finger, the other arm at her side. Only one person."
+  },
+  {
+   "line": 11,
+   "word": 0,
+   "cast": [
+    "amma",
+    "child"
+   ],
+   "prompt": "Warm evening lamp light, a small city flat: {amma} sits on the floor and holds {child} close in her arms, their foreheads touching, both smiling with closed wet eyes. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 5
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "வேலைக்குப் போகும் அம்மா",
+  "அம்மா பாசம்",
+  "அம்மா மகள்",
+  "working mother guilt tamil",
+  "nurse amma",
+  "mother daughter emotional tamil",
+  "baby murugan"
+ ]
+}

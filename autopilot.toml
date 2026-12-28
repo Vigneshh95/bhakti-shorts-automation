@@ -22,7 +22,7 @@ bank = "episodes/auto/spare_scripts"      # reviewed spare scripts for days when
 
 kits = "murugan_kits"                # Shorts made in advance (autopilot/variety), one folder each
 
-[variety]                           # five kinds of small films in turn (story, question, problem, temple, old line)
+[variety]                           # four everyday problems, then one checked fact (temple, question, old line, story)
 enabled = true                      # false = every day the usual Short (one picture, Murugan's message)
 
 [content]

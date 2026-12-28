@@ -1,0 +1,198 @@
+{
+ "title": "புத்தகத்துக்குள்ள போன்... கதவுல ஒரு கண்ணு",
+ "description_ta": "புத்தகத்துக்குள் போனை ஒளித்து வைத்து விளையாடும் பையன். அப்பாவிடம் உண்மையைச் சொல்லப் போனால், அங்கே வேறு ஒரு காட்சி.",
+ "description_en": "A boy hides the phone in his schoolbook, and when he finally goes to tell his father the truth he finds a surprise (Tamil comedy).",
+ "hook": "உஷ்! அப்பா...",
+ "tag": "",
+ "cast": [
+  {
+   "id": "boy1",
+   "name": "Boy",
+   "voice": "Zephyr",
+   "who": "a boy of fourteen, quick, whispering, always listening for steps; an innocent face",
+   "look": "Full-length portrait of a Tamil boy of fourteen: thin brown face, thick black hair falling on his forehead, plain light grey round-neck cotton shirt, plain dark blue trousers, bare feet. Plain pale background."
+  },
+  {
+   "id": "father",
+   "name": "Father",
+   "voice": "Charon",
+   "who": "his father, forty-five, a strict deep voice, now badly caught",
+   "look": "Full-length portrait of a Tamil man of forty-five: broad brown face, thick black moustache, black hair combed back, plain white half-sleeved cotton shirt, plain blue checked lungi, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "murugan",
+   "text": "அண்ணா, உன் புத்தகம் தலைகீழா இருக்கு.",
+   "tone": "helpful, far too loud",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "உஷ்! உள்ள போன் இருக்கு. இது கடைசி ஆட்டம்!",
+   "tone": "frantic whisper",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "இதுக்கு முன்னாடி ஆடினதும் கடைசி ஆட்டம்தானே?",
+   "tone": "counting, honestly confused",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "அது போன கடைசி! அய்யோ... அப்பா வர்றாரா? இல்ல. பக்கத்து வீடு.",
+   "tone": "starts, listens, breathes out",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஒரு கண்ணு போன்ல, ஒரு கண்ணு கதவுல. பாவம், உனக்குப் பாதி விளையாட்டுதான் கிடைக்குது!",
+   "tone": "full of real pity",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "போய்க் கேட்டுட்டு ஆடு. அப்பதான் முழுசா ஆடலாம்.",
+   "tone": "bright, as if giving away a secret trick",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "அப்பாகிட்டயா?... சரி. வர்றது வரட்டும்.",
+   "tone": "a gulp, then brave",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "அப்பா, நான் இவ்வளவு நேரம் படிக்கல, விளையாடினேன். இன்னும் அரை மணி நேரம் ஆடிக்கட்டுமா?",
+   "tone": "all in one breath, eyes shut",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "ஆங்! நான்... பேப்பர் படிச்சிட்டு இருக்கேன்டா. அப்புறம் வா.",
+   "tone": "startled, too stern, something rustles",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "அப்பா... உங்க பேப்பரும் தலைகீழா இருக்கு.",
+   "tone": "slow, a grin growing",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Evening in a small room of a simple flat in Tiruppur, one table lamp, plain cream walls: {god} stands at the end of a wooden table, his head tilted far to one side, looking puzzled, both hands on the table edge; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Evening in a small room of a simple flat in Tiruppur, one table lamp, plain cream walls: {boy1} sits at a wooden table behind one large open plain brown book held upright in both hands, a cold bluish glow on his face from behind the book, eyes wide in alarm. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Evening in a small room of a simple flat in Tiruppur, one table lamp, plain cream walls: {god} counts on the fingers of one hand with a deep frown, his other hand on the table; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Evening in a small room of a simple flat in Tiruppur, one table lamp, plain cream walls: {boy1} sits at a wooden table and turns his head sharply to the side, one hand cupped behind his ear, the other hand flat on a closed plain brown book. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Evening in a small room of a simple flat in Tiruppur, one table lamp, plain cream walls: close picture of {god}, his cheek in one hand, looking up with deep pity and kind eyes; his tall golden vel leans against the wall behind. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Evening in a small room of a simple flat in Tiruppur, one table lamp, plain cream walls: {god} leans over a wooden table with a bright secret smile, one hand beside his mouth as if whispering, the other hand flat on the table; his tall golden vel leans against the wall behind him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Evening in a small room of a simple flat in Tiruppur, one table lamp, plain cream walls: {boy1} stands before a closed wooden door, one hand raised to push it, the other hand in a fist on his chest, swallowing. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Evening in the simple living room of a flat, warm lamp light: {boy1} stands very straight with tightly shut eyes and both arms pressed to his sides. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "father"
+   ],
+   "prompt": "Evening in the simple living room of a flat, warm lamp light: {father} sits in a cane chair and holds one wide open plain blank sheet of pale grey paper in front of his chest with both hands, a cold bluish glow on his chin from behind it, his eyes wide and guilty. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "boy1",
+    "father"
+   ],
+   "prompt": "Evening in the simple living room of a flat, warm lamp light: {boy1} stands on the left with a wide knowing grin, hands behind his back; {father} sits on the right in a cane chair, the plain blank grey sheet of paper on his knees, one hand on his own forehead, a caught smile under his moustache. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "போன் அடிமை",
+  "அப்பா மகன் காமெடி",
+  "படிப்பு காமெடி",
+  "குட்டி முருகன்",
+  "mobile addiction tamil",
+  "appa magan comedy tamil",
+  "student comedy tamil",
+  "baby murugan"
+ ]
+}

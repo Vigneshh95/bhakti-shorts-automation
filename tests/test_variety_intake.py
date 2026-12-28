@@ -1,7 +1,6 @@
-"""The weekly scripts: only what is proven, new and complete gets into the stock."""
+"""Prepared scripts: only what is proven, new and complete gets into the stock."""
 import copy
 import json
-from datetime import date
 
 import pytest
 
@@ -63,7 +62,7 @@ def repo(monkeypatch, tmp_path):
     (tmp_path / "ready" / "order.txt").write_text(f"problem {ids[0]}\ntemple\nquestion\nold_line\nstory\n", encoding="utf-8")
     monkeypatch.setattr(refill, "BANK", tmp_path / "bank")
     monkeypatch.setattr(write, "READY", tmp_path / "ready")
-    return tmp_path, old, dict(id="a-new-one", entry=dict(id="a-new-one", kind="problem", subject_en="s", step="t"), script=new)
+    return tmp_path, old, dict(id="a-new-one", entry=dict(id="a-new-one", kind="problem", people="teen", subject_en="s", step="t"), script=new)
 
 
 def test_a_good_script_joins_the_stock_and_is_next_in_line(repo):
@@ -73,7 +72,7 @@ def test_a_good_script_joins_the_stock_and_is_next_in_line(repo):
     intake.take(good)
     assert (folder / "ready" / "order.txt").read_text(encoding="utf-8").splitlines()[0].split()[-1] == "a-new-one"
     assert "a-new-one" in {e["id"] for e in refill.bank()["problem"]} and "a-new-one" in intake.stock()
-    assert intake.judge([d]) == []                            # the same branch is seen again the next day
+    assert intake.judge([d]) == []                            # taken once
 
 
 def test_repeats_and_broken_files_are_refused_and_do_not_stop_the_good_one(repo):
@@ -84,7 +83,3 @@ def test_repeats_and_broken_files_are_refused_and_do_not_stop_the_good_one(repo)
     assert [g[0]["id"] for g in intake.judge([again, wrong_name, broken, d])] == ["a-new-one"]
     assert intake.read({"x/a.json": "no json", "x/b.json": "[]"}) == []
 
-
-def test_it_asks_for_scripts_without_an_end_date_and_not_too_many():
-    assert 0 < sum(intake.need(date(2040, 1, 1)).values()) <= 6
-    assert set(intake.need()) == set(refill.KINDS)

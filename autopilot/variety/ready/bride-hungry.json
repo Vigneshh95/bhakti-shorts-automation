@@ -1,0 +1,212 @@
+{
+ "title": "மாமியார் வீட்ல பசிச்சா யார்கிட்ட சொல்றது?",
+ "description_ta": "கல்யாணமாகிப் பத்து நாள். சாயங்காலம் நாலு மணிக்குப் பசி; அடுப்படியில் டப்பாவைத் திறக்கப் பயம்.",
+ "description_en": "A new bride is hungry at four o'clock and too shy to say so in her mother-in-law's house (Tamil comedy with baby Murugan).",
+ "hook": "பசிக்குது!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "bride",
+   "name": "Bride",
+   "voice": "Autonoe",
+   "who": "a new bride of twenty-three, whispering, anxious, funny without meaning to be",
+   "look": "Full-length portrait of a Tamil bride of twenty-three: round fresh brown face, long black plait with a little jasmine, small red dot on her forehead, plain parrot-green cotton sari, plain yellow blouse, a yellow thread around her neck, bare feet. Plain pale background."
+  },
+  {
+   "id": "athai",
+   "name": "Mother-in-law",
+   "voice": "Sulafat",
+   "who": "a mother-in-law of fifty-three, brisk loud village voice, warm, a rogue at heart",
+   "look": "Full-length portrait of a Tamil woman of fifty-three: broad cheerful brown face, greying hair in a bun, red dot on her forehead, plain brick-red cotton sari, plain dark blue blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "bride",
+   "text": "மாமியார் வீட்ல பசிச்சா, யார்கிட்ட சொல்றது?",
+   "tone": "an urgent whisper, one hand on her stomach",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "எதுக்குச் சொல்லணும்? அதோ அடுப்படி. போய்ச் சாப்பிடுங்க!",
+   "tone": "whispers back, sees no problem at all",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "bride",
+   "text": "வந்து பத்து நாள்தான் ஆகுது. டப்பாவைத் தொறந்தா, அத்தை என்ன நினைப்பாங்க?",
+   "tone": "horrified whisper",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அத்தை ஏதாவது சொன்னாங்களா?",
+   "tone": "like a little detective",
+   "gap": 0.2,
+   "facts": []
+  },
+  {
+   "who": "bride",
+   "text": "ஒண்ணும் சொல்லல. அதான் இன்னும் பயமா இருக்கு!",
+   "tone": "wails in a whisper",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அங்க வயலைப் பாருங்க. பிடுங்கி நட்ட நாத்து, முதல்ல வாடத்தான் செய்யும். வேர் பிடிக்கிற வரைக்கும், தண்ணி கேட்டா தப்பா?",
+   "tone": "gentle, pointing out of the window, simple as a child",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "bride",
+   "text": "அத்தை... எனக்குப் பசிக்குது.",
+   "tone": "tiny brave voice",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "athai",
+   "text": "இதை ஏன் ரகசியமா சொல்ற? அந்த அரிசி டப்பாவுக்குப் பின்னாடி கையை விடு!",
+   "tone": "loud, brisk, then drops to a conspirator's tone",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "bride",
+   "text": "முறுக்கு! இதை ஏன் ஒளிச்சு வச்சிருக்கீங்க?",
+   "tone": "a gasp of joy, then curious",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "athai",
+   "text": "நான் புதுசா வந்தப்போ, பசிச்சா சொல்ல வெக்கம். அப்போ வச்ச டப்பா! இனிமே நம்ம ரெண்டு பேருக்கும்.",
+   "tone": "lowers her voice, remembers, then giggles like a girl",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "மூணு பேருக்கு!",
+   "tone": "pops up, mouth full, very firm",
+   "gap": 2.4,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "bride"
+   ],
+   "prompt": "In the kitchen of a village house in the rice country, green wall, shelf with steel tins, afternoon light from a window, {bride} stands facing the viewer with worried eyes, one hand on her stomach, the other hand holding the edge of the wooden shelf. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In the kitchen of a village house in the rice country, green wall, shelf with steel tins, afternoon light from a window, {god} sits on a big closed sack of rice, pointing cheerfully with one hand to the side, the other hand on his knee; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture, a wooden kitchen shelf in a village house in afternoon light: a row of six round shining steel tins with tight lids, big and small. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god",
+    "bride"
+   ],
+   "prompt": "In the kitchen of a village house in the rice country, green wall, shelf with steel tins, afternoon light from a window, {god} on the left leans forward with narrowed clever eyes, hands behind his back, looking up at {bride}, who stands on the right with both hands pressed on her cheeks; his tall golden vel leans against the wall behind him. Only these two people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Afternoon sun over a flooded rice field in the river country: small rows of freshly planted pale green rice seedlings, some bending over limply, their roots in shining brown water, palm trees far away. No people."
+  },
+  {
+   "line": 5,
+   "word": 9,
+   "cast": [
+    "god"
+   ],
+   "prompt": "At a wide open window of a village house, green rice fields outside, afternoon light: {god} sits on the window sill and points out with one small hand, his face turned to the viewer, kind and serious, the other hand on the sill; his tall golden vel leans against the wall beside the window. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "bride",
+    "athai"
+   ],
+   "prompt": "In the doorway between kitchen and yard of a village house, afternoon light: {bride} stands on the left, head a little bent, hands clasped, looking up shyly at {athai}, who sits on the right on a low wooden stool, looking up surprised, both hands resting on her knees. Only these two people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "athai"
+   ],
+   "prompt": "In the kitchen of a village house in the rice country, green wall, shelf with steel tins, afternoon light from a window, {athai} stands with bright mischievous eyes, one hand beside her mouth like someone telling a secret, the other hand on her hip. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture, afternoon light: one old dented round steel tin standing open on a wooden shelf, full to the top with golden brown spiral murukku. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "bride",
+    "athai"
+   ],
+   "prompt": "In the kitchen of a village house in the rice country, green wall, shelf with steel tins, afternoon light from a window, {bride} on the left and {athai} on the right sit side by side on the floor, shoulder to shoulder, giggling like two girls, each holding one golden brown murukku, an old round steel tin on the floor between them. Only these two people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In the kitchen of a village house in the rice country, green wall, shelf with steel tins, afternoon light from a window, {god} sits on the floor behind an old open steel tin, cheeks round and full, wide triumphant smile, holding one golden brown murukku in one hand, the other hand on the tin; his tall golden vel leans against the wall. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 9
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "மாமியார் மருமகள்",
+  "புதுப் பொண்ணு",
+  "கல்யாணம் ஆன புதுசு",
+  "mamiyar marumagal comedy",
+  "new bride tamil",
+  "tamil family comedy",
+  "baby murugan"
+ ]
+}

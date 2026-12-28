@@ -1,0 +1,193 @@
+{
+ "title": "பாட்டியின் குட் மார்னிங்குக்கு ஏன் யாரும் பதில் போடல?",
+ "description_ta": "தினமும் பூப்படம் அனுப்பும் பாட்டிக்கு, குடும்ப குரூப்பில் ஒரு பதிலும் இல்லை. குட்டி முருகன் சொன்னபடி வேறு ஒன்றை அனுப்பினார்; போன் துள்ள ஆரம்பித்தது.",
+ "description_en": "Nobody answers grandmother's good-morning pictures, until baby Murugan tells her what to send instead (Tamil comedy).",
+ "hook": "பதிலே இல்ல!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "patti",
+   "name": "Grandmother",
+   "voice": "Gacrux",
+   "who": "a lively, dramatic grandmother of sixty-eight, sulking first, then a born storyteller",
+   "look": "Full-length portrait of a Tamil woman of sixty-eight: round wrinkled brown face, grey hair in a small bun, big round spectacles, small red dot on her forehead, plain mustard-yellow cotton sari, plain green blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "grandson",
+   "name": "Grandson",
+   "voice": "Zephyr",
+   "who": "an eight-year-old boy bursting with curiosity, heard over the phone",
+   "look": "Full-length portrait of a Tamil boy of eight: round brown face, messy short black hair, plain orange T-shirt, plain dark blue shorts, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "patti",
+   "text": "தினமும் குட் மார்னிங் அனுப்புறேன். ஒருத்தரும் பதிலே போடல!",
+   "tone": "deeply offended, fast",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "என்ன அனுப்புனீங்க, பாட்டி?",
+   "tone": "curious, settling close",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "இன்னைக்கு ரோஜா. நேத்து தாமரை. முந்தாநேத்து, பறக்குற புறா!",
+   "tone": "counting proudly",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அந்தப் புறா உங்க வீட்டுப் புறாவா?",
+   "tone": "truly wants to know",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "இல்லப்பா. யாரோ எனக்கு அனுப்புனாங்க. நான் அப்படியே அனுப்பிட்டேன்.",
+   "tone": "deflating as she hears herself",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "பூப்படம் எல்லார்கிட்டயும் இருக்கு, பாட்டி. உங்க கதை உங்ககிட்ட மட்டும்தான் இருக்கு!",
+   "tone": "bright and warm, as if telling her about a treasure in her own house",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "டேய் பசங்களா! இன்னைக்கு ஒரு குரங்கு, என் இட்லியைத் தட்டோட தூக்கிட்டுப் போயிடுச்சு!",
+   "tone": "speaking loudly into the phone, thrilled, full drama",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "ஐயோ! இந்தப் போன் ஏன் இப்படித் துள்ளுது?",
+   "tone": "startled, then delighted",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "grandson",
+   "text": "பாட்டி! அப்புறம் என்னாச்சு? குரங்கு சட்னி கேட்டுச்சா?",
+   "tone": "breathless, over a phone",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "அதை ஏன் கேக்குற! அதோட அம்மாவும் வந்துடுச்சு...",
+   "tone": "lowers her voice, settling into a long tale, enjoying every word",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "patti",
+    "god"
+   ],
+   "prompt": "Bright morning on the verandah of a simple small-town Tamil house with potted plants: {patti} sits on a cane chair with a sulky face, chin up, a plain dark phone lying face down in her lap, both hands folded over it; {god} sits on the step beside her, looking up at her, both hands on his knees; his tall golden vel leans against the pillar. Only these two people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Bright morning on the verandah of a simple small-town Tamil house with potted plants: close picture of one fresh red rose with dew on a garden bush, soft green leaves behind. No people."
+  },
+  {
+   "line": 2,
+   "word": 4,
+   "cast": [],
+   "prompt": "A white dove with spread wings flying in front of a big golden morning sun, soft clouds. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "patti"
+   ],
+   "prompt": "Bright morning on the verandah of a simple small-town Tamil house with potted plants: close picture of {patti}, mouth a little open, eyebrows raised, one finger on her chin, thinking. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Bright morning on the verandah of a simple small-town Tamil house with potted plants: {god} stands close beside a cane chair with a wide warm smile, one small hand open towards the viewer, the other at his side; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "patti"
+   ],
+   "prompt": "Bright morning on the verandah of a simple small-town Tamil house with potted plants: {patti} speaks with great excitement towards a plain dark phone which she holds flat in her right hand near her mouth, only its plain back is seen; her left arm is raised high, eyes wide. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 4,
+   "cast": [],
+   "prompt": "On the edge of a red tiled roof in morning light, a small brown monkey sits and holds a steel plate with three white idlis in its two hands, looking very pleased. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "patti"
+   ],
+   "prompt": "Bright morning on the verandah of a simple small-town Tamil house with potted plants: {patti} leans back in her cane chair, startled, eyebrows high, staring down at a plain dark phone that lies face down in her lap, both hands thrown up in surprise. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "grandson"
+   ],
+   "prompt": "In a bright city flat with a plain sofa, {grandson} kneels on the sofa and leans forward with huge curious eyes and a laughing open mouth, both hands on the sofa cushion. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "patti"
+   ],
+   "prompt": "Bright morning on the verandah of a simple small-town Tamil house with potted plants: {patti} leans back in her cane chair, eyes sparkling with mischief, one finger raised as she begins a long story, the other hand on the arm of the chair. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "பாட்டி காமெடி",
+  "குட் மார்னிங் மெசேஜ்",
+  "குடும்ப குரூப்",
+  "பாட்டி கதை",
+  "good morning message comedy tamil",
+  "patti comedy tamil",
+  "family group comedy",
+  "குட்டி முருகன்",
+  "baby murugan"
+ ]
+}

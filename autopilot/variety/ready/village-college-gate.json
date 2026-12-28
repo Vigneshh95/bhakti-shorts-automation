@@ -1,0 +1,193 @@
+{
+ "title": "காலேஜ் வாசல் வரைக்கும் வந்த அம்மா, ஏன் உள்ள போகல?",
+ "description_ta": "மகனுக்குப் புளிசாதம் கட்டிக்கொண்டு வந்த அம்மா, தன் காலைப் பார்த்து வாசலிலேயே நின்றுவிட்டாள். குட்டி முருகன் ஒரே ஒரு தடவை அவன் பேரைக் கூப்பிடச் சொன்னான்.",
+ "description_en": "A farm labourer is too shy of her cracked feet to enter her son's college, until baby Murugan asks her to call his name once (Tamil short film).",
+ "hook": "என் காலைப் பாரு",
+ "tag": "",
+ "cast": [
+  {
+   "id": "amma",
+   "name": "Mother",
+   "voice": "Sulafat",
+   "who": "a farm labourer of forty-six, shy in this place, tender, plain village speech",
+   "look": "Full-length portrait of a lean Tamil village woman of forty-six: sunburnt dark brown face, black hair with some grey in a simple knot, small red dot on her forehead, plain faded purple cotton sari, plain yellow blouse, bare dusty feet with cracked heels. Plain pale background."
+  },
+  {
+   "id": "son",
+   "name": "Son",
+   "voice": "Orus",
+   "who": "her son, nineteen, loud with joy, not a trace of shame",
+   "look": "Full-length portrait of a slim Tamil youth of nineteen: dark brown face, short black hair, thin moustache, plain white half-sleeved shirt, plain grey trousers, plain brown rubber slippers. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "amma",
+   "text": "நான் உள்ள வரல முருகா. என் காலைப் பாரு.",
+   "tone": "low, embarrassed, drawing back",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ரெண்டும் இருக்கே! வேற என்ன வேணும்?",
+   "tone": "looks and finds nothing wrong",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "நாத்து நட்டு நட்டு வெடிச்ச காலு. இதோட காலேஜுக்குள்ள போனா, என் பையனுக்குத்தான் சங்கடம்.",
+   "tone": "gentle, she has thought about it the whole bus ride",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்போ, இந்தப் புளிசாதம்?",
+   "tone": "worried for the food",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "வாட்ச்மேன்கிட்ட கொடுத்துட்டு, அடுத்த பஸ்ல போயிடுறேன்.",
+   "tone": "quick, already turning",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அவன் வெட்கப்படுவான்னு நீங்களே முடிவு பண்ணாதீங்க, அம்மா. ஒரே ஒரு தடவை, பேர் சொல்லிக் கூப்பிடுங்க.",
+   "tone": "soft, close, asking her as a child asks",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "செல்வம்...",
+   "tone": "tries, hardly a voice",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "அம்மா! டேய், எல்லாரும் வாங்கடா! எங்க அம்மா வந்திருக்காங்க!",
+   "tone": "a shout of joy from far, running nearer",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "மெதுவா, மெதுவா! என் காலு...",
+   "tone": "flustered, trying to hide her feet",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "கால் சுடுதாம்மா? இந்தா, என் செருப்பைப் போட்டுக்கோ. வா, உள்ள போலாம்.",
+   "tone": "sees only that the ground is hot; tender, matter-of-fact",
+   "gap": 2.8,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Hot bright noon at the big open iron gate of a plain cream-coloured college building with neem trees: {amma} stands outside beside the gate post, half hidden, looking down at her own bare feet, a cloth bundle held in both arms. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Hot bright noon at the big open iron gate of a plain cream-coloured college building with neem trees: {god} squats on the ground and looks with friendly attention at the earth before him, both hands on his knees; his tall golden vel leans against the gate post. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Bright morning in a flooded green paddy field: {amma} stands bent in the shining muddy water, pressing one small green seedling into the mud with her right hand, a small bunch of seedlings in her left. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Hot bright noon at the big open iron gate of a plain cream-coloured college building with neem trees: close picture of a round steel tiffin box tied in a clean checked cotton cloth standing on a low stone wall in the shade of a tree. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Hot bright noon at the big open iron gate of a plain cream-coloured college building with neem trees: {amma} turns away towards the road with lowered eyes, a cloth bundle held in both arms, the open gate behind her. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Hot bright noon at the big open iron gate of a plain cream-coloured college building with neem trees: {god} stands in the dappled shade and looks up with big pleading eyes, both small hands joined at his chest; his tall golden vel leans against the gate post. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Hot bright noon at the big open iron gate of a plain cream-coloured college building with neem trees: close picture of {amma}, eyes wet and unsure, lips just opened to call, one hand on her throat. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Hot bright noon at the big open iron gate of a plain cream-coloured college building with neem trees: {son} runs towards the viewer across a sunny college yard with a huge happy smile, both arms spread wide. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "son",
+    "amma"
+   ],
+   "prompt": "Hot bright noon at the big open iron gate of a plain cream-coloured college building with neem trees: {son} kneels on one knee on the ground before {amma} and sets a pair of plain brown rubber slippers in front of her feet with both hands, smiling up; she looks down at him with one hand over her mouth, eyes full of tears. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "அம்மா மகன் பாசம்",
+  "அம்மா",
+  "விவசாயி",
+  "கிராமத்து அம்மா",
+  "amma tamil short film",
+  "mother son love tamil",
+  "village mother tamil",
+  "குட்டி முருகன்",
+  "baby murugan"
+ ]
+}

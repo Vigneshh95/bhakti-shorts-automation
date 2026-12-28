@@ -1,0 +1,214 @@
+{
+ "title": "ஆறு மாசமா வேலை செய்யுறாரு, அவர் பேரு யாருக்கும் தெரியாது",
+ "description_ta": "பீகாரில் இருந்து வந்து திருப்பூர் டீக்கடையில் வேலை செய்யும் ஓர் இளைஞர். அவருடைய பெயரை இதுவரை ஒருவரும் கேட்டதில்லை; குட்டி முருகன் கேட்டான்.",
+ "description_en": "A young worker from Bihar has a name nobody in the Tamil tea shop has ever asked for, until baby Murugan does (Tamil short film).",
+ "hook": "என் பேரு என்ன?",
+ "tag": "",
+ "cast": [
+  {
+   "id": "suraj",
+   "name": "Suraj",
+   "voice": "Orus",
+   "who": "a young man of twenty-two from Bihar, gentle, quick, lonely; easy and natural with Murugan, slow and careful when he speaks Tamil to the owner",
+   "look": "Full-length portrait of an Indian man of twenty-two from Bihar: long light brown face, wavy black hair, thin moustache, plain faded red T-shirt, plain dark grey trousers, a clean white towel over his shoulder, simple rubber sandals. Plain pale background."
+  },
+  {
+   "id": "owner",
+   "name": "Shop owner",
+   "voice": "Charon",
+   "who": "a tea shop owner of fifty-five, loud, busy, good-hearted, taken aback",
+   "look": "Full-length portrait of a Tamil man of fifty-five: big round dark brown face, grey moustache, three lines of ash on his forehead, plain white half-sleeved shirt, plain checked blue lungi, brown leather sandals. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "suraj",
+   "text": "ஆறு மாசமா என் பேரு, ஏய் ஹிந்தி!",
+   "tone": "mimics the shout, a sore smile",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அது ஒரு பேரா, அண்ணா? உங்க அம்மா எப்படிக் கூப்பிடுவாங்க?",
+   "tone": "puzzled, then warm",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "suraj",
+   "text": "சூரஜ். இந்த ஊர்ல அதை யாருமே கேட்டதில்ல.",
+   "tone": "says his own name softly, as if it were precious",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "எனக்கும் ஊருக்கு ஒரு பேரு! இங்க முருகன். உங்க ஊர்ல கார்த்திகேயன்.",
+   "tone": "trading secrets",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "suraj",
+   "text": "அட, நீதானா அது? மயிலோட நிப்பியே!",
+   "tone": "joy of meeting someone from home",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ம்! உங்க முதலாளி பேரு என்ன?",
+   "tone": "nods, then quite casually",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "suraj",
+   "text": "முதலாளி பேரு... அட, எனக்கும் தெரியாது!",
+   "tone": "confident, stops dead, a surprised laugh",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்போ நீங்க முதல்ல கேளுங்க. பேரு, பந்து மாதிரி. நீங்க போட்டா, திரும்பி வரும்!",
+   "tone": "delighted with the idea, a throw in the voice",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "suraj",
+   "text": "அண்ணா... உங்க பேரு என்ன?",
+   "tone": "slow careful Tamil, heart beating",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "owner",
+   "text": "என் பேரா? செந்தில்... அட, உன் பேரு என்னப்பா?",
+   "tone": "taken aback, flattered; then it strikes him, softer",
+   "gap": 1.4,
+   "facts": []
+  },
+  {
+   "who": "owner",
+   "text": "சூரஜ்! வா, உக்காரு. ரெண்டு டீ, நமக்குத்தான்!",
+   "tone": "next morning, loud and hearty across the shop",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "suraj"
+   ],
+   "prompt": "In a simple roadside tea shop in Tiruppur with a tin roof and a brass tea boiler, warm early light: {suraj} carries a round steel tray with tea glasses in both hands and looks back over his shoulder with a sore smile. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a simple roadside tea shop in Tiruppur with a tin roof and a brass tea boiler, warm early light: {god} sits on a wooden bench with dangling feet, head tilted, both hands on his knees, looking up with a puzzled friendly face; his tall golden vel leans against the bench. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "suraj"
+   ],
+   "prompt": "Close picture. In a simple roadside tea shop in Tiruppur with a tin roof and a brass tea boiler, warm early light: {suraj} with lowered eyes and a soft homesick smile, both hands around one empty tea glass. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Morning mist in a green yard with a neem tree: {god} stands beside a splendid blue peacock, one arm around its neck, laughing, the other hand holding his tall golden vel upright. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "suraj"
+   ],
+   "prompt": "In a simple roadside tea shop in Tiruppur with a tin roof and a brass tea boiler, warm early light: {suraj} laughs with wide joyful eyes, one hand on his own chest, the other holding a white towel. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "suraj"
+   ],
+   "prompt": "In a simple roadside tea shop in Tiruppur with a tin roof and a brass tea boiler, warm early light: {suraj} stands with his mouth open in surprise, one hand scratching his head, the other hanging down. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a simple roadside tea shop in Tiruppur with a tin roof and a brass tea boiler, warm early light: {god} throws a small red ball up from his open right hand and looks up after it, laughing, the left hand open too; his tall golden vel leans against the bench. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "suraj",
+    "owner"
+   ],
+   "prompt": "In a simple roadside tea shop in Tiruppur with a tin roof and a brass tea boiler, warm early light: {suraj} stands shyly before the wooden counter, both hands folding a white towel, looking up; {owner} behind the counter looks down at one steel mug which he holds in both hands and has not looked up yet. Only these two people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "owner"
+   ],
+   "prompt": "Close picture. In a simple roadside tea shop in Tiruppur with a tin roof and a brass tea boiler, warm early light: {owner} looks up with raised eyebrows and a softened, touched face, one hand resting on the counter. Only one person."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "owner",
+    "suraj"
+   ],
+   "prompt": "Bright morning before a roadside tea shop with a tin roof: {owner} and {suraj} sit side by side on a wooden bench, each holding one small glass of tea in his right hand, the left hand on his knee, laughing at each other. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "childhood_1",
+   "line": 5
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 9
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "டீக்கடை",
+  "வெளியூர் தொழிலாளி",
+  "திருப்பூர்",
+  "பேரு என்ன",
+  "migrant worker tamil",
+  "tiruppur tamil",
+  "tea shop tamil",
+  "kartikeya murugan"
+ ]
+}

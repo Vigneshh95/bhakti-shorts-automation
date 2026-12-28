@@ -1,0 +1,186 @@
+{
+ "title": "எல்லாருக்கும் சாப்பாடு கொண்டு போறவர் சாப்பிட்டாரா?",
+ "description_ta": "மத்தியானம் மூணு மணி, பையில் பிரியாணி, வயிற்றில் ஒன்றுமில்லை. ஒரு டெலிவரி அண்ணனுக்குக் குட்டி முருகன் ஒரு புது முகவரி சொன்னான்.",
+ "description_en": "A delivery rider has fed eighteen houses and not himself; baby Murugan tells him of one more address (Tamil comedy).",
+ "hook": "பசி மணி மூணு",
+ "tag": "",
+ "cast": [
+  {
+   "id": "rider",
+   "name": "Rider",
+   "voice": "Orus",
+   "who": "a friendly delivery rider of twenty-nine, tired, joking, always in a hurry",
+   "look": "Full-length portrait of a wiry Tamil man of twenty-nine: brown face with light stubble, short black hair, plain bright yellow T-shirt, plain dark grey trousers, plain black sandals. Plain pale background."
+  },
+  {
+   "id": "wife",
+   "name": "Wife",
+   "voice": "Autonoe",
+   "who": "his young wife on the phone, caring, not easily fooled",
+   "look": ""
+  }
+ ],
+ "lines": [
+  {
+   "who": "rider",
+   "text": "பையில பிரியாணி வாசனை. என் வயித்துல ஒண்ணுமே இல்ல!",
+   "tone": "half groan, half joke, climbing stairs",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அந்தப் பிரியாணி உங்களோடது இல்லையா, அண்ணா?",
+   "tone": "sniffing, sorry for him",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "rider",
+   "text": "இல்லடா. நாலாவது மாடி அக்காவோடது. காலையிலேர்ந்து பதினெட்டு வீடு!",
+   "tone": "puffing",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "பதினெட்டு வீட்டுக்கும் நேரத்துக்குப் போனீங்களா?",
+   "tone": "impressed",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "rider",
+   "text": "பின்ன? ஒரு நிமிஷம் லேட்டானா, உடனே போன் வந்துடுமே.",
+   "tone": "of course; wry",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "உங்க வயிறும் ஒரு வீடுதான், அண்ணா. அங்கயும் நேரத்துக்குப் போங்க. பாவம், அதுக்குப் போன் பண்ணத் தெரியாது!",
+   "tone": "pity for the poor stomach, very earnest",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "wife",
+   "text": "என்னங்க... சாப்பிட்டீங்களா?",
+   "tone": "over the phone, the daily question",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "rider",
+   "text": "சாப்பிட்டேன்... இல்ல, கவிதா. இதோ, நீ கட்டின டப்பாவைத் திறக்குறேன்.",
+   "tone": "begins the daily lie, stops, tells the truth",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "wife",
+   "text": "அப்போ, தினமும் சாப்பிட்டேன்னு சொன்னதெல்லாம்?",
+   "tone": "slowly, eyes narrowing",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "rider",
+   "text": "வயிறு சார்... உங்க ஆர்டர் வந்தாச்சு! லேட்டுக்கு மன்னிச்சுக்கோங்க.",
+   "tone": "dodges the question; formal delivery voice to his own belly",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "rider"
+   ],
+   "prompt": "Hot bright afternoon at a plain city apartment building in Chennai: on a plain concrete staircase, {rider} climbs with a big square plain red delivery bag on his back, one hand on the railing, the other on his stomach, a hungry face. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Hot bright afternoon at a plain city apartment building in Chennai: on a plain concrete staircase, {god} sits on a step with closed eyes and lifted nose, smelling something delicious, both hands on his knees; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Hot bright afternoon at a plain city apartment building in Chennai: close picture of an open round pot of steaming golden biryani with mint leaves on a plain wooden table. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Hot bright afternoon at a plain city apartment building in Chennai: on a plain concrete staircase, {god} looks up with round admiring eyes and an open mouth, both hands on his cheeks; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "rider"
+   ],
+   "prompt": "Hot bright afternoon at a plain city apartment building in Chennai: in the street under a tree, {rider} stands beside a plain parked motorcycle and wipes his forehead with one hand, the other hand on the saddle, smiling wearily. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Hot bright afternoon at a plain city apartment building in Chennai: in the street under a tree, {god} sits on the saddle of a plain parked motorcycle and pats his own round belly with one hand, a pitying face, the other hand on the saddle; his tall golden vel leans against the tree trunk. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "rider"
+   ],
+   "prompt": "Hot bright afternoon at a plain city apartment building in Chennai: on a shady stone step under a tree, {rider} holds a plain dark phone to his ear with one hand, eyes caught and guilty, the other hand on his knee. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 3,
+   "cast": [],
+   "prompt": "Hot bright afternoon at a plain city apartment building in Chennai: close picture on a shady stone step: an open round steel lunch box with white curd rice, a small heap of red pickle and one green chilli. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "rider"
+   ],
+   "prompt": "Hot bright afternoon at a plain city apartment building in Chennai: on a shady stone step under a tree, {rider} sits with an open steel lunch box in one hand and looks down with a comic polite bow at his own stomach, the other hand laid on it, a big grin. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "டெலிவரி பாய்",
+  "உணவு டெலிவரி",
+  "சாப்பிட்டீங்களா",
+  "கணவன் மனைவி காமெடி",
+  "delivery boy tamil",
+  "food delivery comedy tamil",
+  "chennai life tamil",
+  "குட்டி முருகன்",
+  "baby murugan"
+ ]
+}

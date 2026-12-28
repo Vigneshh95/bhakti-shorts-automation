@@ -1,0 +1,208 @@
+{
+ "title": "ஊருக்குக் கிளம்பும்போது அம்மா கொடுக்குற அந்தப் பை!",
+ "description_ta": "லீவு முடிந்து ஊருக்குக் கிளம்பும் மகன் கையில், அம்மா ஒரு பெரிய பூசணிக்காயைக் கொடுத்தாள். குட்டி முருகன் சொன்ன கணக்கு அவனை யோசிக்க வைத்தது; பஸ்ஸில் இன்னொரு ஆச்சரியம்.",
+ "description_en": "Mother packs a whole pumpkin for the bus to the city, and baby Murugan explains how heavy it really is (Tamil comedy).",
+ "hook": "பஸ்ல பூசணியா?",
+ "tag": "",
+ "cast": [
+  {
+   "id": "son",
+   "name": "Son",
+   "voice": "Orus",
+   "who": "a young man of twenty-six, city manners, embarrassed, fond under it",
+   "look": "Full-length portrait of a Tamil man of twenty-six: clean brown face, short trimmed beard, neat black hair, plain olive green shirt, plain dark blue jeans, plain black sandals. Plain pale background."
+  },
+  {
+   "id": "amma",
+   "name": "Mother",
+   "voice": "Sulafat",
+   "who": "a village mother of fifty-two, unstoppable, sly, loving",
+   "look": "Full-length portrait of a sturdy Tamil village woman of fifty-two: cheerful broad brown face, black hair with grey in a bun, small red dot on her forehead, plain orange cotton sari, plain dark green blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "uncle",
+   "name": "Fellow passenger",
+   "voice": "Charon",
+   "who": "a mild man of fifty; he does not speak",
+   "look": "Full-length portrait of a mild Tamil man of fifty: round brown face, thick black moustache, neat greying hair, plain white half-sleeved shirt, plain white cotton veshti, plain brown sandals. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "son",
+   "text": "அம்மா, பஸ்ல பூசணிக்காயா? எல்லாரும் சிரிப்பாங்க!",
+   "tone": "pleading, mortified",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "சிரிக்கட்டும். இது நம்ம தோட்டத்துல காய்ச்சது!",
+   "tone": "unmoved, proud",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "அங்க கடையில எல்லாமே கிடைக்கும்மா! முருகா, நீயாவது சொல்லேன்.",
+   "tone": "losing, looking for an ally",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "பூசணிக்காய்க்கும் டிக்கெட் எடுக்கணுமா, அண்ணா?",
+   "tone": "serious travel question",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "விளையாடாத! கை வலிக்குது. இங்கேயே வெச்சிட்டுப் போயிடவா?",
+   "tone": "whispering so mother won't hear",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "எடுத்துட்டுப் போனா, உங்க கை ஒரு நாள் வலிக்கும். வெச்சிட்டுப் போனா, அம்மா மனசு அடுத்த பொங்கல் வரைக்கும் வலிக்கும்.",
+   "tone": "a child doing a sum aloud; slower and softer on the second half",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "சரி, கொடும்மா. அந்த முறுக்கு டப்பாவையும் வை.",
+   "tone": "gives in, warm",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "அதுக்கு அடியில ஒரு தேங்காயும் இருக்கு.",
+   "tone": "very quickly, as if it were nothing",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "முருகா! பக்கத்து சீட்டுக்காரர் மடியில என்ன தெரியுமா? பலாப்பழம்!",
+   "tone": "on the bus, a delighted whisper",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அவருக்கும் அம்மா இருக்காங்க போல!",
+   "tone": "quiet, happy, sure of it",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Golden evening in the front yard of a simple Tamil village house with a tiled roof and coconut palms: {son} stands with a travel bag on his shoulder, staring in horror at one huge orange pumpkin that he holds in both arms. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Golden evening in the front yard of a simple Tamil village house with a tiled roof and coconut palms: {amma} stands with one hand on her hip and a proud smile, the other hand pointing back to a green vegetable garden. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Golden evening in the front yard of a simple Tamil village house with a tiled roof and coconut palms: {son} looks to the side with pleading raised eyebrows, one hand on his forehead, the other hand on the strap of his shoulder bag. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Golden evening in the front yard of a simple Tamil village house with a tiled roof and coconut palms: {god} squats beside a huge orange pumpkin on the ground and pats it with one hand, thinking hard, the other hand on his chin; his tall golden vel leans against the house wall. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Golden evening in the front yard of a simple Tamil village house with a tiled roof and coconut palms: close picture of a huge orange pumpkin lying alone on the house step in evening light, a plain travel bag beside it. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Golden evening in the front yard of a simple Tamil village house with a tiled roof and coconut palms: {god} sits on the house step, one small open hand held out to each side as if weighing two things, a gentle face; his tall golden vel leans against the pillar behind him. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 7,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Golden evening in the front yard of a simple Tamil village house with a tiled roof and coconut palms: {amma} stands alone in the doorway of the house, looking into the distance, one hand on the door frame, a soft worried face. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "son",
+    "amma"
+   ],
+   "prompt": "Golden evening in the front yard of a simple Tamil village house with a tiled roof and coconut palms: {son} hugs a huge orange pumpkin to his chest with both arms and smiles at {amma}, who puts a round steel tin into his open shoulder bag with both hands, delighted. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Night inside a simple long-distance bus with dim yellow light: {son} sits by the window with a huge orange pumpkin on his lap, both arms around it, looking to the side with a wide amused grin. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 6,
+   "cast": [
+    "uncle"
+   ],
+   "prompt": "Night inside a simple long-distance bus with dim yellow light: {uncle} sits on a bus seat with one big green spiky jackfruit on his lap, both arms around it like a baby, a shy smile. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "அம்மா பாசம்",
+  "ஊருக்குப் போறது",
+  "அம்மா மகன் காமெடி",
+  "பொங்கல் லீவு",
+  "amma son comedy tamil",
+  "bus travel comedy tamil",
+  "village mother tamil",
+  "குட்டி முருகன்",
+  "baby murugan"
+ ]
+}

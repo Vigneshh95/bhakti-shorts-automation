@@ -1,0 +1,208 @@
+{
+ "title": "நூறு ரூபா தொலைஞ்சு போச்சு, வீட்டுக்குப் போக பயம்",
+ "description_ta": "அம்மா கொடுத்த நூறு ரூபாயைத் தொலைத்த சிறுவன், இருட்டிய பிறகும் வீட்டுக்குப் போகவில்லை. ஊருக்குள் ஒரு குரல் அவனைத் தேடிக்கொண்டிருந்தது.",
+ "description_en": "A boy who lost his mother's hundred rupees is afraid to go home, while someone in the dark village is searching (Tamil short film).",
+ "hook": "நூறு ரூபா...",
+ "tag": "",
+ "cast": [
+  {
+   "id": "boy1",
+   "name": "Boy",
+   "voice": "Zephyr",
+   "who": "a village boy of ten, frightened, stubborn, near tears",
+   "look": "Full-length portrait of a Tamil boy of ten: lean dark brown face, tousled black hair, plain faded green half-sleeved cotton shirt, plain khaki knee-length shorts, bare feet. Plain pale background."
+  },
+  {
+   "id": "mother",
+   "name": "Mother",
+   "voice": "Aoede",
+   "who": "a farm labourer of thirty-four, hoarse from calling, rough outside, all love",
+   "look": "Full-length portrait of a Tamil woman of thirty-four: lean dark brown face, black hair in a tight bun, small red dot on her forehead, plain faded blue cotton sari tucked up a little for work, plain brown blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "boy1",
+   "text": "நூறு ரூபா தொலைஞ்சு போச்சு. வீட்டுக்குப் போக மாட்டேன்.",
+   "tone": "choked, stubborn",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "எண்ணெய் வாங்க அம்மா குடுத்த காசா?",
+   "tone": "softly, sitting down with him",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "ம்ம். அது அம்மாவோட கூலி. பாக்கெட்ல ஓட்டை இருந்தது எனக்குத் தெரியாது.",
+   "tone": "miserable, turns the pocket",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "இருட்டிடுச்சே. இப்போ அம்மா எதைத் தேடிட்டு இருப்பாங்க?",
+   "tone": "looks at the dark road, wondering",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "வேற எதை? காசைத்தான்.",
+   "tone": "sure of it, bitter",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "இல்ல, உன்னை! காசு தொலைஞ்சா தொலைஞ்சது. அது கூட நீயும் தொலைஞ்சு போகாத.",
+   "tone": "simple and certain, very warm",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "mother",
+   "text": "டேய் கண்ணா! எங்கடா போன? ஊரெல்லாம் தேடிட்டேன்!",
+   "tone": "calling from far, hoarse, then running",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "அம்மா... அந்த நூறு ரூபா...",
+   "tone": "can hardly say it",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "mother",
+   "text": "அது கிடக்குது விடு! உனக்கு அடி கிடி ஏதும் படலையே?",
+   "tone": "brushes it aside, feeling his arms, breathless",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "அடி இல்லம்மா. ஓட்டைதான்.",
+   "tone": "sniffing, honest",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "mother",
+   "text": "இதைத் தைக்காம விட்டது நான்தானே! வா, சோறு ஆறுது.",
+   "tone": "a wet laugh, pulls him along",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Dusk at the edge of a dry village near Dindigul, violet sky, a banyan tree and an earthen road: {boy1} sits hunched on a thick root of the banyan tree, hugging his knees, eyes full of tears. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Dusk at the edge of a dry village near Dindigul, violet sky, a banyan tree and an earthen road: {god} sits on a thick root of the banyan tree, chin on both hands, looking up with a kind face; his tall golden vel leans against the trunk. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Close picture at dusk: {boy1} stands and looks down in misery at the empty turned-out white cloth pocket of his khaki shorts, which he holds with one hand, his other arm at his side; the pocket has a small hole. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Nightfall over a small Tamil village with tiled roofs, a dark earthen road, one far small yellow lantern light moving between the houses. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Dusk at the edge of a dry village near Dindigul, violet sky, a banyan tree and an earthen road: close picture of {boy1} looking down at the ground with pressed lips, one hand wiping his cheek. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Early night under a banyan tree, soft moonlight: {god} stands and holds out one open hand with a warm sure smile; his other hand holds his tall golden vel upright. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "mother"
+   ],
+   "prompt": "Early night on an earthen village road between tiled houses: {mother} hurries forward holding up one lit oil lantern in her right hand, her left arm at her side, her face anxious, calling. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Early night on an earthen village road, lantern light: {boy1} stands with his head bowed and his arms hanging, one lit oil lantern stands on the ground before him. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "mother",
+    "boy1"
+   ],
+   "prompt": "Early night on an earthen village road, light of an oil lantern standing on the ground: {mother} kneels and holds both arms of {boy1}, looking him over anxiously; he looks at her with wet eyes. Only these two people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "mother",
+    "boy1"
+   ],
+   "prompt": "Night, the warm lit doorway of a small tiled village house: {mother} walks toward the door with one arm around the shoulders of {boy1}, both smile with wet eyes, their free arms at their sides. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 6
+  }
+ ],
+ "ambience": "night",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "அம்மா பாசம்",
+  "அம்மா மகன்",
+  "கிராமத்து கதை",
+  "குட்டி முருகன்",
+  "amma magan tamil",
+  "mother love tamil short film",
+  "village story tamil",
+  "baby murugan"
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "title": "அப்பா அம்மா சண்டை... கதவுக்குப் பின்னால ஒரு குழந்தை",
+ "description_ta": "அப்பாவும் அம்மாவும் சண்டை போடும்போது, கதவுக்குப் பின்னால் ஒரு சின்னப் பையன். எல்லாம் தன்னால்தான் என்று நினைத்தவனிடம் குட்டி முருகன் மழையைக் காட்டினான்.",
+ "description_en": "A little boy behind a closed door is sure his parents are quarrelling because of him, and baby Murugan shows him the thunder (Tamil short film).",
+ "hook": "என்னாலதானா?",
+ "tag": "",
+ "cast": [
+  {
+   "id": "boy1",
+   "name": "Small boy",
+   "voice": "Zephyr",
+   "who": "a boy of eight, frightened, whispering, trying to be big",
+   "look": "Full-length portrait of a Tamil boy of eight: thin brown face, large worried eyes, short black hair, plain faded orange cotton round-neck shirt, plain grey knee-length shorts, bare feet. Plain pale background."
+  },
+  {
+   "id": "mother",
+   "name": "Mother",
+   "voice": "Aoede",
+   "who": "his mother, thirty-three, still breathless from the quarrel, then shaken and very tender",
+   "look": "Full-length portrait of a Tamil woman of thirty-three: tired oval brown face, black hair in a loose plait, small red dot on her forehead, plain light violet cotton sari, plain dark violet blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "father",
+   "name": "Father",
+   "voice": "Charon",
+   "who": "his father, silent",
+   "look": "Full-length portrait of a Tamil man of thirty-eight: square brown face, short beard, short black hair, plain light blue half-sleeved cotton shirt, plain brown cotton trousers, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "boy1",
+   "text": "கதவைச் சாத்தினாலும் அவங்க சண்டை கேக்குது, முருகா.",
+   "tone": "whispering, hands over his ears",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "இடிச் சத்தத்தை விட பெருசாவா?",
+   "tone": "whispering too, close beside him",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "ம்ம். என் ஸ்கூல் ஃபீஸுக்காகத்தான் சண்டை. எல்லாம் என்னாலதான்.",
+   "tone": "very small, a secret he has carried",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "மேல ரெண்டு மேகம் முட்டிக்குது. கீழ நனையுற கோழிக்குஞ்சு என்ன தப்பு பண்ணுச்சு?",
+   "tone": "slow, looking out at the rain, wondering",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "அதுவா? அது ஒண்ணுமே பண்ணலையே. பாவம்!",
+   "tone": "at once, sorry for the chick",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "நீயும் அப்படித்தான். அவங்க சண்டை உன் தப்பு இல்ல. பயமா இருந்தா, உள்ளயே வச்சுக்காத. சொல்லு.",
+   "tone": "very gentle and sure, close to his ear",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "அம்மா... நீங்க சண்டை போட்டா, எனக்கு பயமா இருக்கு.",
+   "tone": "trembling, but he says it",
+   "gap": 1.3,
+   "facts": []
+  },
+  {
+   "who": "mother",
+   "text": "அய்யோ, கண்ணா... இவ்வளவு நேரம் இங்கயா இருந்த?",
+   "tone": "the anger falls off her in one breath, shocked, soft",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "ஃபீஸ் வேணாம்மா. நான் வேற ஸ்கூலுக்குப் போறேன்.",
+   "tone": "offering all he has",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "mother",
+   "text": "அது எங்க கவலைடா. உன்னோடது இல்ல. வா... மடியில படுத்துக்கோ.",
+   "tone": "close to tears, holding him, whispering",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Night in a small plain city flat with pale blue walls, heavy rain outside the window, dim yellow light: {boy1} sits on the floor with his back against a closed wooden door, knees drawn up, both hands over his ears. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Night in a small plain city flat with pale blue walls, heavy rain outside the window, dim yellow light: {god} sits cross-legged on the floor close beside a closed wooden door, leaning forward to listen, both hands on his knees; his tall golden vel leans against the wall beside him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night in a small plain city flat with pale blue walls, heavy rain outside the window, dim yellow light: close picture of a small worn dark blue school bag standing on the floor beside a closed wooden door, a thin line of yellow light under the door. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night rain over a small yard: two huge dark clouds meet in the sky with a soft glow of lightning between them, wet tin roofs below. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture, rainy night, soft lamp light: one tiny yellow chick, its down wet, stands under the edge of an upturned bamboo basket in a small yard, raindrops around it. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god",
+    "boy1"
+   ],
+   "prompt": "Night in a small plain city flat with pale blue walls, heavy rain outside the window, dim yellow light: {god} sits on the floor on the right and lays one small hand on the shoulder of {boy1}, who sits on the left with his arms around his knees and looks at him; the tall golden vel leans against the wall behind. Only these two people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Night in a small plain city flat with pale blue walls, heavy rain outside the window, dim yellow light: {boy1} stands in an open doorway, one hand on the door frame, the other arm at his side, looking up with wet eyes. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "mother",
+    "boy1"
+   ],
+   "prompt": "Night in a small plain city flat with pale blue walls, heavy rain outside the window, dim yellow light: {mother} kneels on the floor and holds {boy1} by both shoulders, her face shaken and tender; he looks at her. Only these two people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "father"
+   ],
+   "prompt": "Night in a small plain city flat with pale blue walls, heavy rain outside the window, dim yellow light: {father} sits down on the floor beside a wall, his head bowed, one hand over his eyes, the other hand open on his knee, soft light on his face. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 5,
+   "cast": [
+    "mother",
+    "boy1"
+   ],
+   "prompt": "Night in a small plain city flat with pale blue walls, heavy rain outside the window, dim yellow light: {mother} sits on the floor with {boy1} lying curled up, his head in her lap, her hand on his hair, her eyes closed. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 6
+  }
+ ],
+ "ambience": "rain",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "அப்பா அம்மா சண்டை",
+  "குழந்தை மனசு",
+  "குழந்தை வளர்ப்பு",
+  "குட்டி முருகன்",
+  "parents fight tamil",
+  "parenting tamil",
+  "amma magan sentiment",
+  "baby murugan"
+ ]
+}

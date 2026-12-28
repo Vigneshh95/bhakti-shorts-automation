@@ -1,0 +1,197 @@
+{
+ "title": "முன்பல்லு விழுந்தாச்சு, நாளைக்கு ஸ்கூல்ல போட்டோ!",
+ "description_ta": "ரெண்டு முன்பல்லும் விழுந்த சிறுமி, கையால் வாயை மூடிக்கொண்டே பேசுகிறாள். நாளைக்குப் பள்ளியில் போட்டோ; குட்டி முருகனுக்கோ அவள் ஏன் ஒளிக்கிறாள் என்றே புரியவில்லை.",
+ "description_en": "A little girl without front teeth hides her mouth the day before the class photo, and baby Murugan cannot see why (Tamil comedy).",
+ "hook": "பல்லு போச்சு!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "girl",
+   "name": "Little girl",
+   "voice": "Zephyr",
+   "who": "a girl of seven, dramatic, speaks behind her hand, then giggles without end",
+   "look": "Full-length portrait of a Tamil girl of seven: round brown face, black hair in two short plaits, small black dot on her forehead, two upper front teeth missing, plain pink cotton frock with short sleeves, bare feet. Plain pale background."
+  },
+  {
+   "id": "patti",
+   "name": "Grandmother",
+   "voice": "Gacrux",
+   "who": "a village grandmother of seventy-two, shy about her teeth, then laughs from the belly",
+   "look": "Full-length portrait of a Tamil woman of seventy-two: wrinkled dark brown face, white hair in a small bun, small ash mark on her forehead, plain brick-red cotton sari, plain white blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "murugan",
+   "text": "நீ ஏன் கையால வாயை மூடிக்கிட்டே பேசுற?",
+   "tone": "loud, frankly curious",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "முன்பல்லு ரெண்டும் விழுந்துருச்சு! நாளைக்கு ஸ்கூல்ல போட்டோ எடுக்குறாங்க.",
+   "tone": "muffled behind her hand, a tragedy",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "எங்க, காட்டு... அடடா! குட்டி வாசல் மாதிரி இருக்கு!",
+   "tone": "peers in, thrilled, giggles",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "பாத்தியா, நீயே சிரிக்கிற! நான் போட்டோவுல வாயைத் திறக்கவே மாட்டேன்.",
+   "tone": "insulted, clamps her hand back",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "பல்லு போனா என்ன? சிரிப்பு வெளிய வர, வாசல் பெருசாயிடுச்சு. இன்னும் நல்லாச் சிரி!",
+   "tone": "overjoyed, as if it were the best luck in the world",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "பாட்டி... நீங்களும் ஏன் வாயை மூடிட்டே சிரிக்கிறீங்க?",
+   "tone": "a new thought; turns slowly",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "எனக்கு மிச்சம் இருக்கிறதே நாலு பல்லுதான் கண்ணு. ஒரே வெக்கம்.",
+   "tone": "caught, shy, behind her sari end",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "ஐ! பாட்டி, உங்க வாசல் என்னோடதை விட பெருசு!",
+   "tone": "squeals with admiration",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "அடி வாயாடி! வா, ரெண்டு பேரும் சேர்ந்தே போட்டோ எடுப்போம்.",
+   "tone": "bursts out laughing, full and free",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "நானும் வரேன்! ஆனா எனக்கு எல்லாப் பல்லும் இருக்கே. பரவாயில்லையா?",
+   "tone": "running up, suddenly worried",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Bright morning on the red-oxide verandah of an old tiled village house near Tirunelveli, palmyra trees beyond: {girl} stands facing the viewer with one hand flat over her mouth, wide worried eyes, the other arm at her side. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture in soft morning light: two tiny white milk teeth lying on a small green betel leaf on a red-oxide floor. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Bright morning on the red-oxide verandah of an old tiled village house near Tirunelveli, palmyra trees beyond: {god} bends forward with both hands on his knees and peers with wide delighted eyes, laughing; his tall golden vel leans against a wooden pillar. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Bright morning on the red-oxide verandah of an old tiled village house near Tirunelveli, palmyra trees beyond: close picture of {girl} with an offended frown, both hands pressed over her mouth. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Bright morning on the red-oxide verandah of an old tiled village house near Tirunelveli, palmyra trees beyond: {god} stands with both arms spread wide open and a huge happy smile; his tall golden vel leans against a wooden pillar behind him. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "girl",
+    "patti"
+   ],
+   "prompt": "Bright morning on the red-oxide verandah of an old tiled village house near Tirunelveli, palmyra trees beyond: {girl} stands on the left and looks up with a curious face at {patti}, who sits on the verandah edge on the right, holding the end of her sari over her mouth with one hand. Only these two people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "patti"
+   ],
+   "prompt": "Bright morning on the red-oxide verandah of an old tiled village house near Tirunelveli, palmyra trees beyond: close picture of {patti} with shy smiling eyes, holding the end of her sari over her mouth with one hand. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Bright morning on the red-oxide verandah of an old tiled village house near Tirunelveli, palmyra trees beyond: close picture of {girl} laughing with a wide open mouth that shows the gap of her two missing front teeth, both hands on her own cheeks. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "patti",
+    "girl"
+   ],
+   "prompt": "Bright morning on the red-oxide verandah of an old tiled village house near Tirunelveli, palmyra trees beyond: {patti} sits laughing with a wide open mouth with few teeth, eyes squeezed shut, one arm around {girl}, who leans on her and laughs. Only these two people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Bright morning on the red-oxide verandah of an old tiled village house near Tirunelveli, palmyra trees beyond: {god} stands very straight with a worried questioning little smile that shows all his small white teeth, one finger touching his own chin, the other arm at his side; his tall golden vel leans against a wooden pillar. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "பால் பல்லு",
+  "பாட்டி பேத்தி",
+  "பாட்டி பேத்தி காமெடி",
+  "குட்டி முருகன்",
+  "patti pethi comedy tamil",
+  "kids comedy tamil",
+  "school photo tamil",
+  "baby murugan"
+ ]
+}

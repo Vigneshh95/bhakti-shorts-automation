@@ -1,0 +1,214 @@
+{
+ "title": "நான் சொன்னப்போ யாரும் கேக்கல, அவர் சொன்னதும் கைத்தட்டு",
+ "description_ta": "மீட்டிங்கில் ஒரு பெண் சொன்ன யோசனையை யாரும் கவனிக்கவில்லை; வேறொருவர் சொன்னதும் கைத்தட்டல். டீ இடைவேளையில் குட்டி முருகன் தன் சேவலைப் பற்றிச் சொன்னான்.",
+ "description_en": "Her idea is ignored until a colleague repeats it, and baby Murugan tells her how his rooster wakes a village (Tamil office comedy).",
+ "hook": "அவருக்குக் கைத்தட்டு!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "priya",
+   "name": "Priya",
+   "voice": "Aoede",
+   "who": "an office worker of thirty-three, sharp, funny, boiling inside; later perfectly calm",
+   "look": "Full-length portrait of a Tamil woman of thirty-three: slim brown face, shoulder-length black hair tied back, tiny black dot on her forehead, plain teal cotton kurta, plain white cotton trousers, simple brown sandals. Plain pale background."
+  },
+  {
+   "id": "arun",
+   "name": "Arun",
+   "voice": "Orus",
+   "who": "a colleague of thirty-five, friendly, thoughtless, honestly embarrassed",
+   "look": "Full-length portrait of a Tamil man of thirty-five: friendly brown face, short black hair, trimmed beard, plain light grey full-sleeved shirt, plain black trousers, black shoes. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "priya",
+   "text": "என் யோசனைக்கு, அவருக்குக் கைத்தட்டு!",
+   "tone": "hissing over her tea, furious and funny",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "எப்படி? ரெண்டு பேருக்கும் ஒரே மூளையா?",
+   "tone": "amazed, takes it literally",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "priya",
+   "text": "இல்ல கண்ணா! நான் சொன்னப்போ யாருமே நிமிரல. பத்து நிமிஷம் கழிச்சு அவர் அதையே சொன்னாரு. சூப்பர்னு கைத்தட்டுறாங்க!",
+   "tone": "fast, acting it out",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்புறம் நீ என்ன சொன்ன?",
+   "tone": "leaning in",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "priya",
+   "text": "ஒண்ணும் சொல்லல. டீ குடிச்சுக்கிட்டே, மனசுக்குள்ள கத்தினேன்.",
+   "tone": "deflated, dry",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "என் சேவல் ஒரு தடவையா கூவுது? ஊர் முழிக்கிற வரைக்கும் கூவும்.",
+   "tone": "proud of his rooster",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அதுக்கு யார் மேலயும் கோபம் இல்லக்கா. ஆனா, நிறுத்தாது!",
+   "tone": "soft, then a small firm nod",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "priya",
+   "text": "ஒரு நிமிஷம். இது நான் சொன்ன யோசனை. மீதியையும் நானே சொல்றேன்.",
+   "tone": "in the meeting next day: calm, clear, friendly",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "arun",
+   "text": "அட, ஆமா! சாரிங்க. நீங்க சொல்லுங்க.",
+   "tone": "caught, honest, warm",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "கொக்கரக்கோ!",
+   "tone": "a triumphant little crow from under the table",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "priya",
+   "text": "ஷ்ஷ்! மீட்டிங் நடக்குது.",
+   "tone": "whispering, choking back a laugh",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "priya"
+   ],
+   "prompt": "In a small office tea corner in Chennai with a window and green trees outside: {priya} stands holding one steel tumbler of tea with both hands, eyebrows drawn together, lips pressed, furious. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a small office tea corner in Chennai with a window and green trees outside: {god} sits on the window sill with his mouth open in wonder, one finger on the side of his own head, the other hand on his knee; his tall golden vel leans against the wall beside the window. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "priya"
+   ],
+   "prompt": "In a bright plain office meeting room in Chennai with a long wooden table and big windows: {priya} sits at the table and speaks with one hand raised, hopeful face, the chairs around her empty in soft shadow. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 6,
+   "cast": [
+    "arun"
+   ],
+   "prompt": "In a bright plain office meeting room in Chennai with a long wooden table and big windows: {arun} stands at the head of the table with a wide pleased smile, both hands resting on the back of a chair. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "priya"
+   ],
+   "prompt": "Close picture. In a small office tea corner in Chennai with a window and green trees outside: {priya} looks sideways over the rim of a steel tumbler which she holds with both hands, cheeks puffed with swallowed anger. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "First golden light of dawn over the tiled roofs of a Tamil village: a splendid red and dark green rooster stands on a roof ridge, neck stretched up, beak open, crowing. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a small office tea corner in Chennai with a window and green trees outside: {god} sits on the window sill beside a calm red and dark green rooster, one arm around the bird, smiling softly; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "priya"
+   ],
+   "prompt": "In a bright plain office meeting room in Chennai with a long wooden table and big windows: {priya} stands upright at the table, one open hand resting on it, the other at her side, calm shining eyes and a friendly smile. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "arun"
+   ],
+   "prompt": "In a bright plain office meeting room in Chennai with a long wooden table and big windows: {arun} sits at the table with an embarrassed honest smile, one hand on his own chest, the other pointing politely to the side. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Under a long wooden table in a bright office: {god} squats on the floor between the table legs with his hands cupped around his open mouth, eyes full of mischief; his tall golden vel leans against a chair beside him. Only one person."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "priya"
+   ],
+   "prompt": "Close picture. In a bright plain office meeting room in Chennai with a long wooden table and big windows: {priya} looks down to the side, one finger on her lips, her eyes laughing. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "hero_motif_1",
+   "line": 5
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  9
+ ],
+ "search_words": [
+  "ஆபீஸ் மீட்டிங்",
+  "வேலைக்குப் போகும் பெண்கள்",
+  "முருகன் சேவல்",
+  "பேசக் கற்றுக்கொள்",
+  "office comedy tamil",
+  "women at work tamil",
+  "idea stolen office",
+  "baby murugan"
+ ]
+}

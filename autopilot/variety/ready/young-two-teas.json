@@ -1,0 +1,198 @@
+{
+ "title": "ரெண்டு டீ... இல்ல, ஒண்ணு போதும்",
+ "description_ta": "தினமும் ரெண்டு பேராக வந்த டீக்கடைக்கு, இன்றைக்கு அவன் தனியாக வந்தான். பழக்கத்தில் ரெண்டு டீ சொல்லிவிட்டான்.",
+ "description_en": "Out of habit a student orders two teas at the stall where the two of them always sat (Tamil short film with baby Murugan).",
+ "hook": "ரெண்டு டீ...",
+ "tag": "",
+ "cast": [
+  {
+   "id": "boy1",
+   "name": "Student",
+   "voice": "Orus",
+   "who": "a student of twenty-one, trying to sound normal, hollow; a first small laugh at the end",
+   "look": "Full-length portrait of a Tamil man of twenty-one: soft brown face, thin moustache, wavy black hair, plain dark green cotton shirt with rolled sleeves, plain blue trousers, bare feet. Plain pale background."
+  },
+  {
+   "id": "teaman",
+   "name": "Tea seller",
+   "voice": "Algenib",
+   "who": "the tea seller, sixty-five, dry and kind, has seen it all",
+   "look": "Full-length portrait of a Tamil man of sixty-five: thin wrinkled brown face, white stubble, thin white hair, plain cream cotton shirt with short sleeves, plain blue checked lungi, a white cotton towel over his shoulder, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "boy1",
+   "text": "ரெண்டு டீ, தாத்தா. இல்ல... ஒண்ணு போதும்.",
+   "tone": "out of habit, then it hits him",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "teaman",
+   "text": "ரெண்டும் போட்டுட்டேனே தம்பி. அந்தப் பொண்ணு வரலையா?",
+   "tone": "busy, friendly, suspects nothing",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "இனிமே... வராது, தாத்தா.",
+   "tone": "swallows; very quiet",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அந்த இடத்தையே பாத்துட்டு இருக்கியே. அங்க யாரு வரணும்?",
+   "tone": "softly, sitting down on the ground by the bench",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "தெரியல. ரெண்டு வருஷமா அவ உக்காந்த இடம். சும்மா இருக்கிறதைப் பாக்க முடியல.",
+   "tone": "slow, honest",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "கொஞ்ச நாள் சும்மாவே இருக்கட்டும். அவசரம் இல்ல. ஆனா, உன் டீயை ஆற விடாத.",
+   "tone": "very gentle, pushes the glass nearer",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "ம்ம்... தாத்தா, டீ ஏன் இவ்வளவு இனிப்பா இருக்கு?",
+   "tone": "sips; blinks; surprised",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "teaman",
+   "text": "இந்தப் பெஞ்சுல அழுதவங்க நிறைய பேரு, தம்பி. அவங்களுக்கெல்லாம் ஒரு கரண்டி கூடத்தான்!",
+   "tone": "dry, kind, a smile in it",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்போ அந்த ரெண்டாவது டீ யாருக்கு?",
+   "tone": "hopeful, eyeing the glass",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "teaman",
+   "text": "அதுவா? எனக்குத்தான். கொஞ்சம் தள்ளிக்கோ, நானும் உக்காருறேன்.",
+   "tone": "settling down with a small groan, warm",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Early evening at a small roadside tea stall with a tin roof near a college in Coimbatore, blue hills far away, one wooden bench: {boy1} stands at the wooden counter with two fingers half raised, his face falling as he remembers, the other arm at his side. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Early evening at a small roadside tea stall with a tin roof near a college in Coimbatore, blue hills far away, one wooden bench: close picture of two small glasses of hot milky brown tea side by side on a worn wooden counter, steam rising. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Early evening at a small roadside tea stall with a tin roof near a college in Coimbatore, blue hills far away, one wooden bench: {boy1} sits at one end of the wooden bench and looks at the empty place beside him, both hands on his knees. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Early evening at a small roadside tea stall with a tin roof near a college in Coimbatore, blue hills far away, one wooden bench: {god} sits cross-legged on the ground beside the wooden bench, looking up with quiet kind eyes, both hands in his lap; his tall golden vel leans against the bench. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture in low evening light: the empty half of a worn wooden bench beside a road, one dry yellow leaf lying on it. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Early evening at a small roadside tea stall with a tin roof near a college in Coimbatore, blue hills far away, one wooden bench: {god} stands at the wooden bench and pushes one small glass of steaming tea along the wood with both hands, smiling gently; his tall golden vel leans against the bench. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Early evening at a small roadside tea stall with a tin roof near a college in Coimbatore, blue hills far away, one wooden bench: {boy1} sits on the wooden bench and drinks from one small glass of tea held in both hands, wet surprised eyes over the rim. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "teaman"
+   ],
+   "prompt": "Early evening at a small roadside tea stall with a tin roof near a college in Coimbatore, blue hills far away, one wooden bench: {teaman} stands behind his wooden counter with a knowing kind smile, one long spoon in his right hand, his left hand on a round tin of sugar. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Early evening at a small roadside tea stall with a tin roof near a college in Coimbatore, blue hills far away, one wooden bench: close picture of {god} resting his chin and both hands on the edge of a wooden counter, looking with big hopeful eyes at one small glass of tea; his tall golden vel leans against the counter. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "teaman",
+    "boy1"
+   ],
+   "prompt": "Blue dusk at a small roadside tea stall with a tin roof, warm light of one lantern: {teaman} sits on the wooden bench beside {boy1}, each holds one small glass of tea in both hands; the student smiles a little, the old man looks at the road. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  2
+ ],
+ "search_words": [
+  "காதல் தோல்வி",
+  "டீக்கடை",
+  "தனிமை",
+  "குட்டி முருகன்",
+  "breakup tamil",
+  "love failure tamil",
+  "tea kadai tamil short film",
+  "baby murugan"
+ ]
+}

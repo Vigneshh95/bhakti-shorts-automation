@@ -1,0 +1,223 @@
+{
+ "title": "அம்மா யாருன்னு அவளுக்கு அன்னைக்குத்தான் தெரிஞ்சுது!",
+ "description_ta": "கல்யாணத்துக்கு அப்புறம் அம்மா மறந்துபோன ஒன்று இருந்தது. அடுப்புச் சாம்பலைத் தள்ளிப் பார்த்த குட்டி முருகன் அதைக் கண்டுபிடித்துவிட்டான்.",
+ "description_en": "A mother gave up something she loved long ago, and one evening her daughter finds out what it was (Tamil comedy with baby Murugan).",
+ "hook": "அம்மாவா இது?",
+ "tag": "",
+ "cast": [
+  {
+   "id": "amma",
+   "name": "Mother",
+   "voice": "Aoede",
+   "who": "a village mother of thirty-eight, wistful, then a fierce playful athlete wakes up in her",
+   "look": "Full-length portrait of a Tamil woman of thirty-eight: strong lean dark brown face, black hair in a tight bun, red dot on her forehead, plain red cotton sari with the end tucked in at the waist, plain black blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "girl",
+   "name": "Daughter",
+   "voice": "Autonoe",
+   "who": "a girl of thirteen, bored, cheeky, then thunderstruck",
+   "look": "Full-length portrait of a Tamil girl of thirteen: thin lively brown face, two short black plaits, plain yellow cotton half-sleeved top, plain long brown cotton skirt, bare feet. Plain pale background."
+  },
+  {
+   "id": "young",
+   "name": "Mother as a schoolgirl",
+   "voice": "Sulafat",
+   "who": "the mother at sixteen, only painted, silent",
+   "look": "Full-length portrait of a Tamil schoolgirl of sixteen: strong lean dark brown face, two black plaits, plain white half-sleeved cotton shirt, plain dark green knee-length shorts, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "amma",
+   "text": "நான் கபடி ஆடுவேன்னு, என் பொண்ணுக்கே தெரியாது!",
+   "tone": "a secret slips out, half laughing",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "நீங்களா? புடவை கட்டிக்கிட்டா?",
+   "tone": "open-mouthed wonder",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "அப்போ ஏது புடவை! ஸ்கூல்ல நான் பாடிப் போனா, நாலு பேரைத் தொட்டுட்டுத்தான் திரும்புவேன்.",
+   "tone": "proud, eyes shining, talks faster",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்புறம் ஏன் விட்டுட்டீங்க?",
+   "tone": "simply wants to know",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "கல்யாணம், குழந்தை, வயல் வேலை... எல்லாம் அணைஞ்சு போச்சு, கண்ணா.",
+   "tone": "the shine goes out, smiles it away",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "இந்த அடுப்பும் அணைஞ்ச மாதிரிதான் இருக்கு. சாம்பலைக் கொஞ்சம் தள்ளிப் பாருங்க. உள்ள நெருப்பு முழிச்சிட்டுதான் இருக்கு!",
+   "tone": "peering in, whispering, then thrilled at what he sees",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "அம்மா, விளையாட யாருமே இல்ல! போர் அடிக்குது.",
+   "tone": "calls from the yard, whining",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "கோடு போடு. என்னைப் பிடி, பாக்கலாம்!",
+   "tone": "suddenly low and dangerous, grinning",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "உன்னையா? பாவம்மா நீ!",
+   "tone": "laughs, sure of herself",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "கபடி கபடி கபடி கபடி கபடி!",
+   "tone": "quick, breathless, on one breath, fierce joy",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "அம்மா... நீ யாரும்மா?",
+   "tone": "flat on the ground, stunned, out of breath, full of awe",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "In a simple village kitchen with a clay wood-fire stove on the floor, soot-dark wall, evening light, {amma} sits on a low wooden stool beside the stove and looks at the viewer with a sudden shy secret smile, one hand on her cheek, the other hand on her knee. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a simple village kitchen with a clay wood-fire stove on the floor, soot-dark wall, evening light, {god} sits cross-legged on the floor with round eyes and an open mouth, both hands on his cheeks; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "young"
+   ],
+   "prompt": "A memory in golden dust, a village school playground: {young} crouches alone behind a white chalk line on brown earth, arms spread wide, eyes fierce and happy. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 7,
+   "cast": [],
+   "prompt": "Close picture in golden evening dust: one straight white chalk line on brown earth of a school playground, fresh prints of bare feet on both sides of it, a little dust still in the air. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "In a simple village kitchen with a clay wood-fire stove on the floor, soot-dark wall, evening light, {amma} sits on a low wooden stool and looks down at the stove with a faded smile, both hands lying in her lap. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a simple village kitchen with a clay wood-fire stove on the floor, soot-dark wall, evening light, {god} squats in front of the clay stove and peers into it with curious eyes, one hand on his knee, the other holding a thin dry stick that touches the grey ash; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 9,
+   "cast": [],
+   "prompt": "Close picture inside a clay wood-fire stove: soft grey ash pushed aside, and in the middle glowing bright orange embers lighting up the dark clay. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "In the front yard of a small village house with a tiled roof, evening sun, bare brown earth, {girl} sits on the doorstep with a bored face, chin on both hands, elbows on her knees. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "In the front yard of a small village house with a tiled roof, evening sun, bare brown earth, {amma} stands with feet apart and slightly bent knees, the end of her sari tucked tight at her waist, both hands on her thighs, a dangerous happy grin. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "amma",
+    "girl"
+   ],
+   "prompt": "In the front yard of a small village house with a tiled roof, evening sun, bare brown earth, {amma} on the left springs low and fast across a white chalk line, arms spread, mouth open, fierce joy; {girl} on the right leans back with wide startled eyes, both arms out. Only these two people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "In the front yard of a small village house with a tiled roof, evening sun, bare brown earth, {girl} sits flat on the ground with legs stretched out, dusty, plaits untidy, looking up with a wide open mouth and shining admiring eyes, both hands on the ground behind her. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "hiding_1",
+   "line": 4
+  },
+  {
+   "track": "hero_motif_1",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  10
+ ],
+ "search_words": [
+  "அம்மா கனவு",
+  "அம்மா மகள் பாசம்",
+  "கபடி",
+  "amma magal comedy tamil",
+  "mother dream tamil",
+  "kabaddi amma",
+  "baby murugan"
+ ]
+}

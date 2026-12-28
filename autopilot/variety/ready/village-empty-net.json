@@ -1,0 +1,179 @@
+{
+ "title": "ராத்திரி முழுக்க கடல்ல, வலையில ஒண்ணுமே இல்ல",
+ "description_ta": "ஒரு மீனும் கிடைக்காமல் கரை திரும்பும் அப்பா, காத்திருக்கும் மகளை எப்படிப் பார்ப்பது என்று கலங்கினார். குட்டி முருகன் படகைப் பார்த்து ஒன்று சொன்னான்.",
+ "description_en": "A fisherman comes home with an empty net and dreads his waiting daughter, until baby Murugan looks at the boat (Tamil short film).",
+ "hook": "காலி வலை",
+ "tag": "",
+ "cast": [
+  {
+   "id": "father",
+   "name": "Fisherman",
+   "voice": "Charon",
+   "who": "a fisherman of thirty-eight, tired to the bone, few words, ashamed",
+   "look": "Full-length portrait of a strong Tamil fisherman of thirty-eight: very dark sunburnt face, short curly black hair, black moustache and stubble, plain faded blue sleeveless cotton vest, plain checked brown lungi folded to the knee, bare feet. Plain pale background."
+  },
+  {
+   "id": "girl",
+   "name": "Daughter",
+   "voice": "Zephyr",
+   "who": "a girl of six, all joy, loud",
+   "look": "Full-length portrait of a small Tamil girl of six: dark brown round face, two short black plaits, plain red cotton frock, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "father",
+   "text": "ராத்திரி முழுக்க கடல்ல. வலையில ஒண்ணுமே இல்ல.",
+   "tone": "hoarse, worn out",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஒரு குட்டி மீன் கூடவா, மாமா?",
+   "tone": "whispering, looking into the net",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "டீசல் காசு கூடத் தேறல. அங்க பாரு... கரையில என் பொண்ணு நிக்கிறா.",
+   "tone": "bitter, then his voice drops",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "தினமும் வருவாளா?",
+   "tone": "quiet",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "விடியறதுக்கு முன்னாடியே வந்துடுவா. இன்னைக்கு வெறுங்கையோட, எப்படிடா அவகிட்ட போவேன்?",
+   "tone": "ashamed, throat tight",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "வலைதான் காலியா வருது, மாமா. படகு காலியா வரலையே! நீங்க இருக்கீங்க.",
+   "tone": "simple wonder, as a child who just counted; last words very soft",
+   "gap": 1.5,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "அப்பா வந்தாச்சு! அம்மா, அப்பா வந்தாச்சு!",
+   "tone": "shouting from the shore, jumping",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "கண்ணு... இன்னைக்கு மீன் ஒண்ணும் இல்லடா. பாரு, கை காலி.",
+   "tone": "kneeling, can hardly look at her",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "காலியா? ஐ! அப்போ என்னைத் தூக்குங்கப்பா!",
+   "tone": "thinks for a blink, then bright delight",
+   "gap": 2.8,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "father"
+   ],
+   "prompt": "First pale light before sunrise on a calm grey sea off the Tamil coast: {father} sits bent in a simple painted wooden fishing boat, both hands lying in an empty heap of brown net on his knees, exhausted face. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "First pale light before sunrise on a calm grey sea off the Tamil coast: {god} kneels in a simple wooden fishing boat and peers into an empty heap of brown net, both hands on the boat's edge; his tall golden vel leans against the side of the boat. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 4,
+   "cast": [],
+   "prompt": "First pale light before sunrise on a calm grey sea off the Tamil coast: seen from far over the water, a sandy beach with palm trees, and on the sand one tiny figure in a red dress standing quite alone, waiting. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "father"
+   ],
+   "prompt": "First pale light before sunrise on a calm grey sea off the Tamil coast: close picture of {father} in the boat, eyes lowered, jaw tight, one hand covering his brow. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "First pale light before sunrise on a calm grey sea off the Tamil coast: {god} sits at the front end of a simple wooden fishing boat, turned back with a warm trusting smile, both hands resting on the wood, the sky behind him turning gold; his tall golden vel leans against the front of the boat. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Golden sunrise on a sandy Tamil beach with small waves: {girl} jumps with joy, both arms high in the air, mouth wide open in a happy shout. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "father",
+    "girl"
+   ],
+   "prompt": "Golden sunrise on a sandy Tamil beach beside a wooden fishing boat: {father} kneels on one knee in the sand, holding out both open empty hands with a sad face; {girl} stands before him and looks at his palms, her hands behind her back. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 3,
+   "cast": [
+    "father",
+    "girl"
+   ],
+   "prompt": "Golden sunrise on a sandy Tamil beach, waves shining: {father} stands and lifts {girl} high above him with both strong hands under her arms, both laughing with their whole faces, her arms spread like wings. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "painful_journey_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 6
+  }
+ ],
+ "ambience": "sea",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "மீனவர்",
+  "மீனவர் வாழ்க்கை",
+  "அப்பா மகள் பாசம்",
+  "கடல்",
+  "fisherman tamil",
+  "appa magal tamil",
+  "father daughter tamil short film",
+  "குட்டி முருகன்",
+  "baby murugan"
+ ]
+}

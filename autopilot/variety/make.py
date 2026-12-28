@@ -42,6 +42,12 @@ STYLE = (" Rich detailed South Indian devotional painting, soft painterly finish
 FIGURES = ("The main figure's face is in the upper half. Correct anatomy: every person has exactly two arms, two hands, two legs and five "
            "fingers on each hand.")
 NOBODY = "A landscape without any main figure: no portrait, no face, no head and no god anywhere in the picture or in the sky."
+# everyday problems happen now: their phones, autos and offices must not be forbidden
+TODAY = (" Rich detailed South Indian painting, soft painterly finish, natural light, vivid colours, tall vertical picture, everyday life in India "
+         "today, simple and true. {figures} The lower quarter of the picture is calm. No text, no letters, no numbers, no logos, no symbols in the sky, only the things "
+         "that are described.")
+EMPTY = "There is no human being, no human face and no god anywhere in the picture or in the sky."
+PART = "Only this detail: no face and no god anywhere in the picture or in the sky."
 GOD = ("the child god Murugan from image {n} (same face, same curly black hair, about five years old, orange and gold clothes, gold necklaces and "
        "armlets, three white sacred ash lines and a small red dot on his forehead, no crown)")
 BOY = ("the little boy from image {n} (same face, same curly black hair), about five years old, dressed as a poor cowherd: only a plain short "
@@ -195,6 +201,10 @@ def _fades(n: int, up: float, down: float) -> np.ndarray:
 
 # ---------------------------------------------------------------- pictures
 
+def style(s: dict, figures: str = FIGURES) -> str:
+    return (TODAY if s.get("kind") == "problem" else STYLE).format(figures=figures)
+
+
 def _prompt(s: dict, shot: dict) -> str:
     text, uses = shot["prompt"], shot.get("cast", [])
     for n, who in enumerate(uses, 1):
@@ -208,7 +218,7 @@ def _prompt(s: dict, shot: dict) -> str:
     if re.search(r"\{\w+\}", text):
         raise ValueError(f"{s['id']} shot {shot['pic']}: someone in the prompt is not in its cast")
     # asked for a face, the painter puts one into the sky of an empty landscape
-    return text + STYLE.format(figures=FIGURES if shot.get("cast") else NOBODY)
+    return text + style(s, FIGURES if shot.get("cast") else NOBODY if s.get("kind") != "problem" else EMPTY if "no people" in text.lower() else PART)
 
 
 def _b64(im: Image.Image, side: int = 704) -> str:
@@ -233,7 +243,7 @@ def paint(specs: list[dict], only: dict[str, set[str]] | None = None, seed: int 
             if done.exists():                              # the same person as in the shots already painted
                 portraits[f"{s['id']}-{who}"] = _b64(Image.open(done).convert("RGB"))
             else:
-                sheets.append(dict(id=f"{s['id']}-{who}", prompt=s["cast"][who]["look"] + STYLE.format(figures=FIGURES)))
+                sheets.append(dict(id=f"{s['id']}-{who}", prompt=s["cast"][who]["look"] + style(s)))
         scenes += [dict(name=f"{s['id']}-{x['pic']}", prompt=_prompt(s, x), seed=seed,
                         cast=["kid" if c in ("god", "kid") else f"{s['id']}-{c}" for c in x.get("cast", [])],
                         people=bool(re.search(r"workers|pilgrims", x["prompt"]))) for x in shots]

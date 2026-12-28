@@ -1,0 +1,1330 @@
+[
+ {
+  "id": "child-lost-hundred",
+  "kind": "problem",
+  "people": "child",
+  "subject_en": "A boy of ten in a village near Dindigul lost the hundred rupees his mother, a farm labourer, gave him for oil, and does not dare to go home though it is getting dark.",
+  "advice_en": "Your mother is looking for you, not for the money; the money is lost, don't get lost along with it.",
+  "step": "He goes home and says it at once, and shows her the hole in his pocket."
+ },
+ {
+  "id": "child-seesaw-new-school",
+  "kind": "problem",
+  "people": "child",
+  "subject_en": "A girl of eight whose family moved from a village near Theni to Chennai eats alone at lunch; for four days nobody in the new school has spoken to her.",
+  "advice_en": "You don't need the whole school; one person is enough, so go and ask one.",
+  "step": "She asks one other child to sit on the other end of the seesaw."
+ },
+ {
+  "id": "child-thunder-quarrel",
+  "kind": "problem",
+  "people": "child",
+  "subject_en": "A boy of eight in a small city flat sits behind the closed door while his parents quarrel over his school fees, and he is sure it is his fault.",
+  "advice_en": "The quarrel of grown-ups is not your fault; if you are afraid, tell someone that you are afraid.",
+  "step": "He opens the door and tells his mother: when you two quarrel, I am afraid."
+ },
+ {
+  "id": "child-tooth-photo",
+  "kind": "problem",
+  "people": "child",
+  "subject_en": "A girl of seven in a village near Tirunelveli has lost both front teeth and speaks with her hand over her mouth, because the class photo is tomorrow.",
+  "advice_en": "When a tooth falls out, the door for your laughter only gets bigger, so laugh all the more.",
+  "step": "She takes her hand away and laughs with her grandmother, who has been hiding her own teeth."
+ },
+ {
+  "id": "teen-bench-water",
+  "kind": "problem",
+  "people": "teen",
+  "subject_en": "A boy of fourteen in a coastal village has been in the volleyball team for three years and has only ever carried the water.",
+  "advice_en": "The one standing outside sees the whole game; say what you have seen.",
+  "step": "He tells the coach what he has seen from the bench."
+ },
+ {
+  "id": "teen-left-out-flower",
+  "kind": "problem",
+  "people": "teen",
+  "subject_en": "A girl of fourteen in Srirangam, daughter of a flower seller, learns that all her friends went to the cinema and nobody told her; they stopped talking when she came in.",
+  "advice_en": "If there was no room for you in their garland, that is no fault of the flower; its scent is still there.",
+  "step": "She tells her mother that her heart is heavy today."
+ },
+ {
+  "id": "teen-phone-in-book",
+  "kind": "problem",
+  "people": "teen",
+  "subject_en": "A boy of fourteen in Tiruppur plays on the phone hidden inside his schoolbook, one ear on the door for his father's steps.",
+  "advice_en": "With one eye on the phone and one on the door, you get only half the game; ask, and play it whole.",
+  "step": "He goes to his father, says he was playing, and asks for half an hour."
+ },
+ {
+  "id": "teen-yellow-colour",
+  "kind": "problem",
+  "people": "teen",
+  "subject_en": "A girl of sixteen in a delta town is told by her aunt, in front of the whole textile shop, that yellow does not suit her dark skin.",
+  "advice_en": "The rain cloud is dark too, and the whole village smiles on seeing it; your colour is nothing to hide.",
+  "step": "She wears the yellow half-sari and answers her aunt with a joke."
+ },
+ {
+  "id": "young-auto-daughter",
+  "kind": "problem",
+  "people": "young",
+  "subject_en": "A woman of twenty-one in Madurai, an auto driver's daughter, wants to drive for a living; when she showed her licence her father left his meal half eaten, he wants a bank job for her.",
+  "advice_en": "That is not anger but fear; words don't help a frightened person, so let him sit behind you and see.",
+  "step": "She seats her father in the back of his own auto and drives him round."
+ },
+ {
+  "id": "young-lost-job-beach",
+  "kind": "problem",
+  "people": "young",
+  "subject_en": "A man of twenty-five in Chennai lost his job twenty days ago; he still leaves home every morning with his bag and sits on the beach with the lunch his mother packed.",
+  "advice_en": "What makes the bag heavy is what you have told no one; set it down with one person at home.",
+  "step": "He tells his father the truth at the door that evening."
+ },
+ {
+  "id": "young-midnight-kolam",
+  "kind": "problem",
+  "people": "young",
+  "subject_en": "A woman of twenty-three in a shared room in Chennai scrolls at two at night through the happy pictures of a college friend abroad and feels she alone has failed.",
+  "advice_en": "What they show is the kolam at the door; don't hold it against the dust inside your own house.",
+  "step": "She calls the friend instead of looking at her picture."
+ },
+ {
+  "id": "young-two-teas",
+  "kind": "problem",
+  "people": "young",
+  "subject_en": "A college student of twenty-one in Coimbatore, just after a breakup, orders two teas out of habit at the stall where they always sat.",
+  "advice_en": "Let that place stay empty for a while, there is no hurry; but don't let your own tea go cold.",
+  "step": "He drinks his own tea while it is hot, and lets the old tea man sit beside him."
+ },
+ {
+  "id": "bride-hungry",
+  "kind": "problem",
+  "people": "couple",
+  "subject_en": "A bride of 23, ten days in her husband's house in a village near Thanjavur, is hungry at four in the afternoon and dares not open a tin in the kitchen.",
+  "advice_en": "A seedling pulled up and planted elsewhere droops at first; until it takes root there is nothing wrong in asking for water.",
+  "step": "Say one plain need aloud to the elder in the house."
+ },
+ {
+  "id": "closed-envelope",
+  "kind": "problem",
+  "people": "father",
+  "subject_en": "A bus conductor of 48 in Tiruchirappalli has kept his unopened medical report for three weeks behind Murugan's picture on the prayer shelf.",
+  "advice_en": "In a closed envelope only the fear grows; I will come along, but let the doctor do the reading.",
+  "step": "Ask one person of the house to come to the doctor with you."
+ },
+ {
+  "id": "cooker-whistle",
+  "kind": "problem",
+  "people": "couple",
+  "subject_en": "A wife of 51 in Coimbatore, twenty-six years married, tries since morning to tell her husband something; behind his newspaper he only says 'mm'.",
+  "advice_en": "You run when the cooker calls three times; people call three times too, and then they stop calling.",
+  "step": "Put down what you hold and ask: what did you want to say?"
+ },
+ {
+  "id": "empty-chair",
+  "kind": "problem",
+  "people": "mother",
+  "subject_en": "A tailor of 36 in Hyderabad raising her son alone sits at the parents' meeting among couples, the chair beside her empty; afterwards she drags the bench back by herself.",
+  "advice_en": "A bench has two ends; even if you can lift it alone you may ask someone to take the other end.",
+  "step": "Ask one person near you to take the other end of one thing."
+ },
+ {
+  "id": "fees-gate",
+  "kind": "problem",
+  "people": "father",
+  "subject_en": "A goods-van driver of 41 in Dharmapuri has only half of his son's school fee in his pocket and has walked past the school gate three times.",
+  "advice_en": "It is called a 'gate' (in Tamil the word is the same as 'having asked'): it opens when you ask.",
+  "step": "Go in and ask for a little more time."
+ },
+ {
+  "id": "first-dosa",
+  "kind": "problem",
+  "people": "father",
+  "subject_en": "A retired clerk of 61 in Kumbakonam who wanted an engineer tells people lies about his son's work; the son has a roadside dosa stall where the father has never eaten.",
+  "advice_en": "You planted what you took for a coconut palm and a mango tree grew; nobody refuses the mangoes for that.",
+  "step": "Go and taste, see or hear once what your grown child really does."
+ },
+ {
+  "id": "kabaddi-amma",
+  "kind": "problem",
+  "people": "mother",
+  "subject_en": "A farm labourer's wife of 38 in a village near Cuddalore was the best kabaddi player of her school; her own daughter of thirteen has no idea.",
+  "advice_en": "A stove full of ash looks dead; push the ash aside and the fire in it is awake.",
+  "step": "Show your child the thing you were once good at, today, for five minutes."
+ },
+ {
+  "id": "nurse-little-one",
+  "kind": "problem",
+  "people": "mother",
+  "subject_en": "A nurse of 31 in a Delhi children's ward leaves home at seven while her daughter of four holds the door and cries; all day she looks after other people's children.",
+  "advice_en": "Children don't count the hours you were away; they count the look you give them when you come in.",
+  "step": "When you come home, look at the child first, before the bag, the phone or the kitchen."
+ },
+ {
+  "id": "shift-notes",
+  "kind": "problem",
+  "people": "couple",
+  "subject_en": "A garment-factory tailor of 29 in Bengaluru works days, her husband is a night watchman; they only meet through scraps of paper that say 'buy milk, pay the bill'.",
+  "advice_en": "Even the sun, who never works together with the moon, leaves her a little of his light when he goes: leave a little of yourself.",
+  "step": "Add one line about yourself to the note you leave."
+ },
+ {
+  "id": "suitcase-quarrel",
+  "kind": "problem",
+  "people": "couple",
+  "subject_en": "The last night of a crane driver's one month of leave from the Gulf, in a village near Ramanathapuram: his wife quarrels over the lid of a pickle bottle, as she does each time.",
+  "advice_en": "This isn't a quarrel; it is the words 'don't go' shouting because they can't find the way out.",
+  "step": "Say the sentence that hides behind the quarrel: 'don't go' or 'I will miss you'."
+ },
+ {
+  "id": "summa-at-home",
+  "kind": "problem",
+  "people": "mother",
+  "subject_en": "A homemaker of 45 in a village near Madurai tells the man who writes down every household that she has no work, 'just at home', while her hands are stringing jasmine.",
+  "advice_en": "In a garland only the flowers are seen, not the thread; but pull the thread out and every flower falls.",
+  "step": "Say aloud, once today, what the woman at home does; she herself or someone of the house."
+ },
+ {
+  "id": "city-curry-leaves",
+  "kind": "problem",
+  "people": "city",
+  "subject_en": "A young woman in a Coimbatore apartment has lived a year opposite a neighbour whose name she does not know; in the lift both stare at the ceiling.",
+  "advice_en": "If you are shy to knock for nothing, knock for curry leaves: one sprig is enough to open a door.",
+  "step": "She rings the bell and asks for a few curry leaves."
+ },
+ {
+  "id": "city-rider-lunch",
+  "kind": "problem",
+  "people": "city",
+  "subject_en": "A food delivery rider of 29 in Chennai carries biryani up the stairs at three in the afternoon, and has not eaten himself.",
+  "advice_en": "Your stomach is a house on your route too, but it never phones to complain: deliver there on time.",
+  "step": "He sits down on a step and opens the lunch box his wife packed."
+ },
+ {
+  "id": "city-sweeper-street",
+  "kind": "problem",
+  "people": "city",
+  "subject_en": "A street sweeper of 48 in Madurai: by the time she reaches one end of the street, the other end is dirty again, and nobody sees that she worked.",
+  "advice_en": "The good you do cannot be seen, because thanks to you nobody was hurt.",
+  "step": "She tells a schoolgirl with a broken slipper that on her street she may walk barefoot."
+ },
+ {
+  "id": "elder-garlic",
+  "kind": "problem",
+  "people": "elder",
+  "subject_en": "A mother-in-law of 70 moved from her village to her son's flat in Chennai; the kind daughter-in-law lets her do nothing at all, and she feels like the chair.",
+  "advice_en": "Do not ask 'shall I do something?'; say 'the garlic is mine'.",
+  "step": "She takes the garlic as her own job, without asking."
+ },
+ {
+  "id": "elder-good-morning",
+  "kind": "problem",
+  "people": "elder",
+  "subject_en": "A grandmother of 68 in Palani town sends a flower picture to the family phone group every morning, and nobody ever answers.",
+  "advice_en": "The whole world has those flower pictures, but your stories are only with you: send those.",
+  "step": "She sends her own voice instead, telling what the monkey did to her idli today."
+ },
+ {
+  "id": "elder-second-tumbler",
+  "kind": "problem",
+  "people": "elder",
+  "subject_en": "A widower of 74 in a small-town house near Thanjavur still makes two tumblers of coffee every morning, five months after his wife died, and cries only behind a shut door.",
+  "advice_en": "Left alone, coffee cools, but a heart does not heal: keep the door open.",
+  "step": "He opens the door and calls the friend who walks past to drink the second coffee and talk about her."
+ },
+ {
+  "id": "elder-spectacles",
+  "kind": "problem",
+  "people": "elder",
+  "subject_en": "A grandfather of 76 in Coimbatore could not find his own granddaughter's name this morning; he laughed it off and is frightened, and tells no one.",
+  "advice_en": "We cannot see what sits on our own forehead, but those beside us can: tell them.",
+  "step": "He tells his daughter, in one sentence, that he forgets more and is afraid."
+ },
+ {
+  "id": "village-college-gate",
+  "kind": "problem",
+  "people": "village",
+  "subject_en": "A farm labourer woman from a village near Tiruchi stands outside her son's college with tamarind rice and will not go in, because of her cracked feet.",
+  "advice_en": "Do not decide for him that he will be ashamed; call him by his name once.",
+  "step": "She calls her son's name aloud at the gate."
+ },
+ {
+  "id": "village-empty-net",
+  "kind": "problem",
+  "people": "village",
+  "subject_en": "A fisherman of 38 near Nagapattinam comes home at dawn after a whole night at sea with an empty net, and dreads his little girl waiting on the shore.",
+  "advice_en": "Only the net came back empty; the boat did not, for you are in it.",
+  "step": "He shows her his empty hands, and lifts her up with them."
+ },
+ {
+  "id": "village-pumpkin-bus",
+  "kind": "problem",
+  "people": "village",
+  "subject_en": "A young man going back from his village near Theni to work in the city is embarrassed by the pumpkin his mother has packed for the bus.",
+  "advice_en": "Carry it and your hand aches for a day; leave it and mother's heart aches till next Pongal.",
+  "step": "He takes the pumpkin, and the murukku tin as well."
+ },
+ {
+  "id": "village-weaver-wife",
+  "kind": "problem",
+  "people": "village",
+  "subject_en": "A silk weaver of 56 near Kanchipuram has woven wedding saris for thirty years, and his wife who winds the thread has never had one.",
+  "advice_en": "The sari has a price, but telling her she is beautiful costs nothing.",
+  "step": "He stops the loom and tells her she is beautiful."
+ },
+ {
+  "id": "bihar-boy-name",
+  "kind": "problem",
+  "people": "away",
+  "subject_en": "A young man from Bihar has worked six months in a Tiruppur tea shop; everybody calls him 'Hey Hindi', nobody has ever asked his name.",
+  "advice_en": "If nobody asks your name, ask theirs first; a name is like a ball, throw it and it comes back.",
+  "step": "He asks the owner his name first, and gets his own name back."
+ },
+ {
+  "id": "father-drinks-schoolbag",
+  "kind": "problem",
+  "people": "heavy",
+  "subject_en": "A girl of ten can tell by the sound of the slippers whether her father has been drinking; she lies down and pretends to sleep, and has told nobody.",
+  "advice_en": "It is not because of you; this secret is heavier than your school bag, so put it down with a grown-up you trust.",
+  "step": "She tells one grown-up she trusts, her teacher."
+ },
+ {
+  "id": "gulf-father-uncle",
+  "kind": "problem",
+  "people": "away",
+  "subject_en": "A man of 36 comes home from Dubai after three years; his little daughter, who kissed the phone every day, hides behind the door and asks when this uncle will leave.",
+  "advice_en": "Run after a kitten and it runs away; sit down on the floor, and it comes to your lap by itself.",
+  "step": "He stops calling her and sits down inside the empty carton, playing bus on his own."
+ },
+ {
+  "id": "hostel-two-taps",
+  "kind": "problem",
+  "people": "away",
+  "subject_en": "A girl of 18 from a Theni village cries at the hostel wash place with the tap open so that nobody hears, after telling her mother that all is super.",
+  "advice_en": "Everyone cries with the tap open; only when one of you turns it off can she hear the other.",
+  "step": "She closes the tap and knocks on the next door, where another tap has been running just as long."
+ },
+ {
+  "id": "last-pickle-jar",
+  "kind": "problem",
+  "people": "heavy",
+  "subject_en": "A woman of 38 lost her mother six months ago; the last jar of pickle her mother made stands on the shelf and nobody may touch it, for fear that it will be finished.",
+  "advice_en": "The pickle will run out, but your mother's touch won't: it is in your own hands.",
+  "step": "She opens the jar and puts a little on her daughter's plate."
+ },
+ {
+  "id": "office-rooster",
+  "kind": "problem",
+  "people": "working_woman",
+  "subject_en": "A woman of 33 in a Chennai office offers an idea in a meeting and nobody looks up; ten minutes later a man says the same and gets the applause.",
+  "advice_en": "The rooster does not crow just once, it goes on till the village wakes, and it is angry with nobody.",
+  "step": "The next day she says calmly that it was her idea and explains the rest herself."
+ },
+ {
+  "id": "police-outside-temple",
+  "kind": "problem",
+  "people": "working_woman",
+  "subject_en": "A woman constable has stood on crowd duty outside a Murugan temple since four in the morning on Thaipusam; her own small daughter waved from the queue and she could not go to her.",
+  "advice_en": "To stand and make way for others is also a way of worshipping.",
+  "step": "She bends down and lets her little daughter put the sacred ash on her forehead."
+ },
+ {
+  "id": "question-at-doorstep",
+  "kind": "problem",
+  "people": "heavy",
+  "subject_en": "A couple of 35, eight years married without a child, come home from a relative's bangle ceremony; nobody asked if she had eaten, they asked if there was 'any good news'.",
+  "advice_en": "That question only stuck to you on the road; leave it at the doorstep with your slippers and come in without it.",
+  "step": "She takes off her slippers at the door and leaves the day's three questions there too; her husband shakes off his five."
+ },
+ {
+  "id": "soldier-snow-pongal",
+  "kind": "problem",
+  "people": "away",
+  "subject_en": "A young Tamil soldier in the snow on Pongal morning: his mother's murukku has arrived by post as powder, and at home the pot is boiling over without his shout.",
+  "advice_en": "If you can't go home today, call home to where you are; a small pot is enough.",
+  "step": "He melts snow and boils a small tin of pongal with his Punjabi comrade."
+ },
+ {
+  "id": "tailor-own-blouse",
+  "kind": "problem",
+  "people": "working_woman",
+  "subject_en": "A tailor of 42 with a one-machine shop in a small town has stitched forty blouses for Pongal week; her own cloth has been lying on the shelf for three years.",
+  "advice_en": "Write your own name in the order book too; you are also somebody in the queue.",
+  "step": "She writes her own name in the order book, with a delivery day."
+ },
+ {
+  "id": "teacher-small-chalk",
+  "kind": "problem",
+  "people": "working_woman",
+  "subject_en": "A schoolteacher of 36 in a district town is patient with forty children all day and snaps at her own son's one question at night; he says he wishes he were in her class.",
+  "advice_en": "Chalk that wrote for forty gets small, that is no fault; the little piece left over is enough to play with your own.",
+  "step": "She uses the last bit of chalk to draw a hopscotch in the yard and plays with him."
+ },
+ {
+  "id": "wheelchair-saree-shop",
+  "kind": "problem",
+  "people": "heavy",
+  "subject_en": "A woman of 24 in a wheelchair goes to buy a sari, and the salesman asks her brother which colour she likes.",
+  "advice_en": "A folded sari hides its flowers; speak for yourself, and their eyes will open by themselves.",
+  "step": "She speaks to the salesman herself: the sari is for me, show me the mango yellow."
+ },
+ {
+  "id": "child-homework-stomach",
+  "kind": "problem",
+  "people": "child",
+  "subject_en": "A boy of seven in Trichy gets a stomach ache every Monday morning at the school gate, because the maths teacher calls him to the board.",
+  "advice_en": "A stomach also speaks when the mouth stays shut, so let the mouth say it first.",
+  "step": "He tells his mother the real reason while she ties his laces."
+ },
+ {
+  "id": "child-cycle-fall",
+  "kind": "problem",
+  "people": "child",
+  "subject_en": "A girl of nine in Erode fell off her brother's cycle in front of the street boys and has not touched it for a week.",
+  "advice_en": "The cycle fell down as well and is not ashamed; hold on to the wall as long as you like.",
+  "step": "She walks the cycle to the corner and back, then puts one foot on the pedal."
+ },
+ {
+  "id": "child-best-friend-moved",
+  "kind": "problem",
+  "people": "child",
+  "subject_en": "A boy of ten in a town near Salem finds the bench beside him empty: his best friend's family has moved to another town.",
+  "advice_en": "A kite that flies far is still on your string as long as you don't let go of your end.",
+  "step": "He draws their old cricket ground and asks his mother to post it."
+ },
+ {
+  "id": "child-rain-leak",
+  "kind": "problem",
+  "people": "child",
+  "subject_en": "A girl of eleven in a hut near Cuddalore is ashamed to bring a school friend home because the roof leaks into three pots.",
+  "advice_en": "A friend comes to see you, not the roof.",
+  "step": "She lets the friend in, and they listen to the three different notes of the pots."
+ },
+ {
+  "id": "child-tamil-medium-english",
+  "kind": "problem",
+  "people": "child",
+  "subject_en": "A boy of eight in a new English school in Coimbatore says nothing all day, because the class laughed when he said one word wrong.",
+  "advice_en": "Even the cuckoo croaks before its first song; a wrong word is a word on its way.",
+  "step": "He says the word again, slowly, to the watchman, who asks him to teach it."
+ },
+ {
+  "id": "child-pet-died",
+  "kind": "problem",
+  "people": "child",
+  "subject_en": "A boy of nine in a village near Karur keeps filling the water bowl of the dog that died last week.",
+  "advice_en": "Missing him is not wrong; that is love still looking for its bowl.",
+  "step": "He tells his grandfather that he misses the dog, and they put the bowl out for the street puppies."
+ },
+ {
+  "id": "child-second-hand-bag",
+  "kind": "problem",
+  "people": "child",
+  "subject_en": "A girl of ten in Vellore always gets her elder sister's old uniform, books and bag, never a new one.",
+  "advice_en": "The river flows on old stones too, yet the water that comes today is new.",
+  "step": "She sews one small red button of her own on the old bag."
+ },
+ {
+  "id": "child-minds-brothers",
+  "kind": "problem",
+  "people": "child",
+  "subject_en": "A girl of twelve on the edge of Hosur looks after two small brothers till her mother returns from the factory, and never gets to play.",
+  "advice_en": "Even the hen calls another hen when she has to go for a drink; ask for one half hour.",
+  "step": "She tells her mother that she wants one half hour, and the neighbour aunt watches the boys."
+ },
+ {
+  "id": "child-doctor-injection",
+  "kind": "problem",
+  "people": "child",
+  "subject_en": "A boy of six in a government clinic in Madurai holds the door post with both hands because of the needle.",
+  "advice_en": "A brave one is allowed to shout; being afraid and still sitting down is the brave part.",
+  "step": "He squeezes his grandmother's finger and lets himself shout one loud shout."
+ },
+ {
+  "id": "child-lost-race",
+  "kind": "problem",
+  "people": "child",
+  "subject_en": "A girl of nine from a hill village near Yercaud came last in the sports day race while everybody clapped for the first.",
+  "advice_en": "You did not come last from the start; you came all the way to the end.",
+  "step": "She goes back and claps for the little boy who is still running."
+ },
+ {
+  "id": "child-bully-lunch",
+  "kind": "problem",
+  "people": "child",
+  "subject_en": "A boy of eleven in Tirunelveli gives his snacks to a bigger boy every day out of fear and says at home he was hungry.",
+  "advice_en": "One twig is pulled out easily; go with a friend and tell the teacher, that is not telling tales.",
+  "step": "He tells his class teacher, with a friend standing beside him."
+ },
+ {
+  "id": "teen-marks-lie",
+  "kind": "problem",
+  "people": "teen",
+  "subject_en": "A girl of seventeen in Namakkal told everybody at home a higher mark than she got, and now relatives bring sweets.",
+  "advice_en": "A small stone in the slipper hurts at every step; stop once and take it out.",
+  "step": "She tells her mother the true mark in the kitchen before the next guest comes."
+ },
+ {
+  "id": "teen-group-choice",
+  "kind": "problem",
+  "people": "teen",
+  "subject_en": "A boy of sixteen in Tiruvannamalai took the science group for his friends' sake and does not understand one word of physics.",
+  "advice_en": "Go back to the turning where you lost the way, not to the start of the road.",
+  "step": "He asks the teacher to begin again from the page where he got lost."
+ },
+ {
+  "id": "teen-pimple-mask",
+  "kind": "problem",
+  "people": "teen",
+  "subject_en": "A boy of fifteen in Chennai still wears a mask at school only to hide his pimples.",
+  "advice_en": "A mango tree in blossom has spots as well; people wait for the fruit, they don't count spots.",
+  "step": "He takes it off at lunch, and nobody stops chewing."
+ },
+ {
+  "id": "teen-first-period",
+  "kind": "problem",
+  "people": "teen",
+  "subject_en": "A girl of thirteen in a village near Ariyalur has stains on her skirt at school and sits on when everybody leaves.",
+  "advice_en": "Your body is only growing, there is no fault in it; call one woman whom you trust.",
+  "step": "She tells the woman teacher, who hands her own shawl over without a word."
+ },
+ {
+  "id": "teen-dance-boy",
+  "kind": "problem",
+  "people": "teen",
+  "subject_en": "A boy of fifteen in Thanjavur learns Bharatanatyam and hides his ankle bells in his cricket bag.",
+  "advice_en": "Bells are made to ring; a bag full of cloth will not keep them quiet.",
+  "step": "He walks past the ground with the bells ringing and invites his friends to the show."
+ },
+ {
+  "id": "teen-night-bus-tuition",
+  "kind": "problem",
+  "people": "teen",
+  "subject_en": "A girl of sixteen near Kanchipuram wants to give up tuition because a man stares at her at the bus stop every evening.",
+  "advice_en": "You did nothing wrong; don't change your way alone, tell those who can walk with you.",
+  "step": "She tells her father and her teacher that same evening, and somebody comes along to the stop."
+ },
+ {
+  "id": "teen-voice-breaks",
+  "kind": "problem",
+  "people": "teen",
+  "subject_en": "A boy of thirteen, the temple choir's best singer in Kumbakonam, croaks in the middle of the song because his voice is changing.",
+  "advice_en": "The calf's moo changes too when it becomes a bull; keep the beat till the new voice arrives.",
+  "step": "He keeps the beat with the cymbals and grins when the next croak comes."
+ },
+ {
+  "id": "teen-friend-secret",
+  "kind": "problem",
+  "people": "teen",
+  "subject_en": "A girl of fifteen in Pollachi told one friend her secret, and by lunch the whole class was whispering it.",
+  "advice_en": "When milk is spilt it is not the fault of the milk; tell the one who tipped the pot that it hurt.",
+  "step": "She walks to the friend and says only: that hurt me."
+ },
+ {
+  "id": "teen-farm-help-exam",
+  "kind": "problem",
+  "people": "teen",
+  "subject_en": "A boy of sixteen near Theni irrigates the field before dawn and falls asleep in class; the class laughs.",
+  "advice_en": "If you don't say who woke before the cock, they think you only sleep.",
+  "step": "He tells the teacher why he sleeps, and she moves his test to the afternoon."
+ },
+ {
+  "id": "teen-sibling-topper",
+  "kind": "problem",
+  "people": "teen",
+  "subject_en": "A boy of fourteen in Nagercoil is called only 'the topper's brother' by every teacher.",
+  "advice_en": "The moon and the lamp both shine; nobody asks the lamp why it is not the moon.",
+  "step": "He repairs the class fan, and tells the teacher his own name when she says the topper's brother did it."
+ },
+ {
+  "id": "young-college-english",
+  "kind": "problem",
+  "people": "young",
+  "subject_en": "A girl of nineteen from a village near Pudukkottai has the right answer in a Chennai college and stays silent because of her English.",
+  "advice_en": "The answer is the water, the language is only the tumbler.",
+  "step": "She gives the answer half in Tamil, and the lecturer writes it on the board."
+ },
+ {
+  "id": "young-first-job-mistake",
+  "kind": "problem",
+  "people": "young",
+  "subject_en": "A man of twenty-two in his first month at a Hosur factory spoiled a whole batch and wants to stay away tomorrow.",
+  "advice_en": "The first dosa always sticks; nobody throws the pan away.",
+  "step": "He goes early and tells the supervisor himself what went wrong."
+ },
+ {
+  "id": "young-delivery-rider",
+  "kind": "problem",
+  "people": "young",
+  "subject_en": "A graduate of twenty-four in Chennai delivers food and turns his face away when a classmate opens the door.",
+  "advice_en": "You climbed four floors with a hot meal in your hands; which part of that is to be hidden?",
+  "step": "He says hello first and wishes him a good meal."
+ },
+ {
+  "id": "young-government-exam",
+  "kind": "problem",
+  "people": "young",
+  "subject_en": "A woman of twenty-six in Madurai has missed the government exam for the fourth time by two marks, and relatives ask at every function.",
+  "advice_en": "A field is left empty for a season too, and nobody calls that field a failure.",
+  "step": "She tells her father she will decide herself after one week of not opening a book."
+ },
+ {
+  "id": "young-love-tell-parents",
+  "kind": "problem",
+  "people": "young",
+  "subject_en": "A man of twenty-five in Tirupur has been wanting for a year to tell his parents about the girl he loves, and talks about the weather instead.",
+  "advice_en": "Open one pod first; the whole basket need not be shelled today.",
+  "step": "He begins with one sentence to his mother while they shell peas."
+ },
+ {
+  "id": "young-roommate-dishes",
+  "kind": "problem",
+  "people": "young",
+  "subject_en": "Three young men share a room in Bengaluru, and nobody washes the one pan; a paper war goes on for a week.",
+  "advice_en": "The pan does not know whose turn it is; it only knows who is hungry.",
+  "step": "One washes the pan and cooks upma for all three, and the other two race for the tap."
+ },
+ {
+  "id": "young-wedding-friends",
+  "kind": "problem",
+  "people": "young",
+  "subject_en": "A woman of twenty-six in Salem comes home from her last single friend's wedding with a gift bag and an empty evening.",
+  "advice_en": "You cook a feast for one guest; tonight the guest is you.",
+  "step": "She cooks for herself what she ordered only for company, and sits down to it."
+ },
+ {
+  "id": "young-gym-body",
+  "kind": "problem",
+  "people": "young",
+  "subject_en": "A thin man of twenty in a village near Tirunelveli no longer comes along to bathe at the field pump with his friends, because they joke about his ribs.",
+  "advice_en": "The pump pours the same water on everyone and has never asked anyone to gain weight.",
+  "step": "He goes along, and is the first to stand under the pump."
+ },
+ {
+  "id": "young-nurse-first-night",
+  "kind": "problem",
+  "people": "young",
+  "subject_en": "A nurse of twenty-two on her first night shift in Tiruchi lost a patient and goes on folding the same sheet.",
+  "advice_en": "A lamp that burned for someone all night may also be set down for a moment.",
+  "step": "She tells the senior nurse she cannot go in just now, and they sit down together for five minutes."
+ },
+ {
+  "id": "young-weaver-son",
+  "kind": "problem",
+  "people": "young",
+  "subject_en": "A weaver's son of twenty-three in Kanchipuram works at a computer and is ashamed that he can no longer throw the shuttle his father throws.",
+  "advice_en": "A thread that has snapped is tied with one small knot, and the cloth goes on.",
+  "step": "He sits down at the loom on Sunday and lets his father laugh at his first crooked line."
+ },
+ {
+  "id": "young-train-goodbye",
+  "kind": "problem",
+  "people": "young",
+  "subject_en": "A woman of twenty-one leaves Nagercoil by night train for a job in Pune, and neither she nor her mother says a word about it on the platform.",
+  "advice_en": "Tears are not a bad omen; the train will leave all the same, so say what you want to say.",
+  "step": "She puts her old dupatta round her mother's shoulders and says: keep it till I come back."
+ },
+ {
+  "id": "tea-first-morning",
+  "kind": "problem",
+  "people": "couple",
+  "subject_en": "A newly married couple in Pune, from two different home languages: he cannot say one sentence to her mother on the phone and hands it back in panic.",
+  "advice_en": "A parrot says it wrong too, and still everyone comes running to hear.",
+  "step": "Learn one sentence of the other's home language and say it, mistakes and all."
+ },
+ {
+  "id": "son-in-the-middle",
+  "kind": "problem",
+  "people": "couple",
+  "subject_en": "A bank cashier in Erode comes home to two silences: mother on the verandah and wife in the kitchen each wait for him to take her side.",
+  "advice_en": "A bridge doesn't belong to either bank; it only has to stand, and carry no stones across.",
+  "step": "Sit down with both for one tumbler of coffee and tell no tale from one to the other."
+ },
+ {
+  "id": "salary-more",
+  "kind": "problem",
+  "people": "couple",
+  "subject_en": "A delivery supervisor in Chennai whose wife now earns more than he does laughs it off before friends and sleeps badly.",
+  "advice_en": "A boat with two oars never asks which oar brought it further.",
+  "step": "Tell her in plain words that you are proud of her."
+ },
+ {
+  "id": "weekend-train",
+  "kind": "problem",
+  "people": "couple",
+  "subject_en": "A teacher in Kanyakumari and her husband, a clerk in Hyderabad, meet twice a month and spend the one Sunday on washing and bills.",
+  "advice_en": "The train stops only two minutes at a small station, and nobody sweeps the platform in those two minutes.",
+  "step": "Leave one job undone and sit together for one hour."
+ },
+ {
+  "id": "forty-years-tablets",
+  "kind": "problem",
+  "people": "couple",
+  "subject_en": "In a Kolkata flat a man of seventy counts out his wife's tablets each night and grumbles; in forty years he has never once said a tender word.",
+  "advice_en": "The well never says it loves you; look how smooth the rope has worn its stone.",
+  "step": "Notice one daily act of the other and say 'I saw that'."
+ },
+ {
+  "id": "mothers-house-visit",
+  "kind": "problem",
+  "people": "couple",
+  "subject_en": "A wife in a Tirunelveli village packs for three days at her mother's; her husband says 'go, no problem', then asks where every single thing in the kitchen is.",
+  "advice_en": "A lamp's place is noticed when someone takes the lamp to the next room.",
+  "step": "Say 'I will miss you' instead of 'where is the sugar'."
+ },
+ {
+  "id": "birthday-forgotten",
+  "kind": "problem",
+  "people": "couple",
+  "subject_en": "A mechanic in Vellore forgot his wife's birthday; she says 'it's nothing' and washes the vessels very loudly.",
+  "advice_en": "Rain that comes a day late is still let in by the earth.",
+  "step": "Ask late rather than never, and wash the vessels beside her."
+ },
+ {
+  "id": "old-photo-body",
+  "kind": "problem",
+  "people": "couple",
+  "subject_en": "A woman in Ahmedabad stops standing beside her husband in photos since she put on weight after two births.",
+  "advice_en": "One day the children will look for you in that picture, not for your size; a picture without you has a hole in it.",
+  "step": "Stand next to each other for one picture today."
+ },
+ {
+  "id": "in-laws-two-festivals",
+  "kind": "problem",
+  "people": "couple",
+  "subject_en": "A young couple in Bengaluru quarrels every year in October about whose parents they go to for Deepavali.",
+  "advice_en": "One lamp can't stand in two windows, but the first flame can be lit for both; let them hear it being lit.",
+  "step": "Ring the parents you will not visit first, together, before the festival."
+ },
+ {
+  "id": "hostel-empty-plate",
+  "kind": "problem",
+  "people": "mother",
+  "subject_en": "The first evening after her son left for a hostel in Coimbatore a mother in Karur puts out four plates instead of three.",
+  "advice_en": "The nest isn't empty; it is the place he measures every other place by.",
+  "step": "Send one ordinary line about today's supper, not a question."
+ },
+ {
+  "id": "teen-door",
+  "kind": "problem",
+  "people": "mother",
+  "subject_en": "A daughter of fifteen in Mumbai shuts her door; her mother stands outside with cut fruit and does not know if she may knock.",
+  "advice_en": "A bud that is pulled open by hand never becomes a flower; keep watering near it.",
+  "step": "Leave the plate, say 'I am in the kitchen', and go."
+ },
+ {
+  "id": "cold-tea",
+  "kind": "problem",
+  "people": "mother",
+  "subject_en": "A young mother in Tiruppur with twins has warmed up the same tea three times and has not drunk it.",
+  "advice_en": "Even the lamp that lights the whole house is given its oil first; drink yours while it is hot.",
+  "step": "Drink one thing hot today while someone else holds the babies."
+ },
+ {
+  "id": "not-crying-of-joy",
+  "kind": "problem",
+  "people": "mother",
+  "subject_en": "Eighteen days after giving birth a mother near Theni cries at night and is ashamed, for everybody says she must be happy.",
+  "advice_en": "After a great rain the river is muddy for a while; call someone to sit on the bank with you.",
+  "step": "Tell your mother, a friend and the village nurse or doctor exactly this."
+ },
+ {
+  "id": "special-child",
+  "kind": "problem",
+  "people": "mother",
+  "subject_en": "A mother in Puducherry whose boy does not speak is stared at in the bus and has stopped taking him out.",
+  "advice_en": "The peacock doesn't explain his voice to anyone; walk with him and let them look.",
+  "step": "Take one short trip with one friend beside you."
+ },
+ {
+  "id": "own-doctor",
+  "kind": "problem",
+  "people": "mother",
+  "subject_en": "A mother in Madurai knows the date of every vaccination in the house but has put off her own check-up for two years.",
+  "advice_en": "The one who carries the umbrella for all gets wet at her own shoulder; ask someone to hold it.",
+  "step": "Give the date of your own check-up to someone who will go with you."
+ },
+ {
+  "id": "last-piece",
+  "kind": "problem",
+  "people": "mother",
+  "subject_en": "At a table in Trichy the mother always says 'I don't like it' about the last piece of sweet; her little son believed it for years.",
+  "advice_en": "If you always say you don't like it, how will they ever learn to share with you?",
+  "step": "Break the last piece in half and eat your half in front of them."
+ },
+ {
+  "id": "quarry-night-school",
+  "kind": "problem",
+  "people": "mother",
+  "subject_en": "A stone-quarry worker near Krishnagiri cannot read her daughter's homework and pretends her eyes hurt.",
+  "advice_en": "I was small when I explained something to my father, and he bent down to listen; he didn't get any smaller.",
+  "step": "Ask your child to teach you to write your name."
+ },
+ {
+  "id": "interest-man",
+  "kind": "problem",
+  "people": "father",
+  "subject_en": "A small shopkeeper in Cuddalore hides behind the shutter when the money lender's scooter stops outside.",
+  "advice_en": "In the dark every rope is a snake; bring a lamp and one person, and count it together.",
+  "step": "Write down the whole sum and show it to one honest relative or the legal aid office."
+ },
+ {
+  "id": "son-taller",
+  "kind": "problem",
+  "people": "father",
+  "subject_en": "A father in Kochi notices that his son of seventeen no longer needs his hand to cross the road and does not know what to do with his hand.",
+  "advice_en": "When the calf outruns the bull, they can still graze in the same field.",
+  "step": "Ask him to teach you something."
+ },
+ {
+  "id": "bald-photo",
+  "kind": "problem",
+  "people": "father",
+  "subject_en": "A father of forty-four in Bengaluru combs three hairs over his head for ten minutes before every meeting.",
+  "advice_en": "A coconut is bald too, once the husk is off, and it's the one they carry to the temple first.",
+  "step": "Go out once without hiding it, and laugh first."
+ },
+ {
+  "id": "old-parent-and-child",
+  "kind": "problem",
+  "people": "father",
+  "subject_en": "A clerk of fifty in Tirunelveli pays his mother's hospital bill and his daughter's college in the same week and feels he fails both.",
+  "advice_en": "A pillar in the middle holds two roofs; it is allowed to ask for a second pillar.",
+  "step": "Divide the errands on paper with a brother or sister and ring them today."
+ },
+ {
+  "id": "wedding-loan",
+  "kind": "problem",
+  "people": "father",
+  "subject_en": "A father in Virudhunagar is ready to borrow a frightening sum so that the wedding will look as big as his brother's.",
+  "advice_en": "People remember whether the guests were smiled at; nobody can remember how high the arch was.",
+  "step": "Ask your daughter what she really wants before you sign."
+ },
+ {
+  "id": "migrant-mason",
+  "kind": "problem",
+  "people": "father",
+  "subject_en": "A mason from Bihar on a Chennai building site shares a room with six men and tells his little girl on the phone that he lives in the tall house he is building.",
+  "advice_en": "You don't live in it, but it will stand on your hands for a hundred rains; that is no lie to tell.",
+  "step": "Tell her which part of it your own hands made."
+ },
+ {
+  "id": "stent-stairs",
+  "kind": "problem",
+  "people": "father",
+  "subject_en": "After his heart operation a father of fifty-four in Thane is afraid of the stairs and pretends to wait for the newspaper.",
+  "advice_en": "My hill has steps so that people may sit down in between.",
+  "step": "Tell the doctor and one at home of the fear, and go down with someone."
+ },
+ {
+  "id": "daughter-wedding-eve",
+  "kind": "problem",
+  "people": "father",
+  "subject_en": "The night before the wedding a father in Kumbakonam checks the banana trees, the lights and the water again and again and does not go in to her.",
+  "advice_en": "You have looked at every lamp in the hall but one, and that one is waiting awake.",
+  "step": "Go in and sit beside her for two minutes, without any work in your hands."
+ },
+ {
+  "id": "elder-ceiling-fan-call",
+  "kind": "problem",
+  "people": "elder",
+  "subject_en": "A grandfather in Salem on a video call to his granddaughter in Toronto: she sees only the ceiling fan, everybody shouts 'lower, lower!', and he gives the phone away.",
+  "advice_en": "Don't hunt for your own face, grandpa; show her what you are looking at.",
+  "step": "He shows her the guava tree he planted when she was born."
+ },
+ {
+  "id": "elder-never-unpacks",
+  "kind": "problem",
+  "people": "elder",
+  "subject_en": "A mother of 72 lives one month with one son in Madurai and one with the other in Hosur, and never unpacks her cloth bag.",
+  "advice_en": "A bag that is never opened turns every house into a bus stop.",
+  "step": "She takes her comb and one photo out of the bag and gives them a place on the shelf."
+ },
+ {
+  "id": "elder-hidden-fall",
+  "kind": "problem",
+  "people": "elder",
+  "subject_en": "A grandmother of 75 in Tirunelveli slipped in the bathroom at night, and pulls her sari over the bruise when her daughter visits.",
+  "advice_en": "You would warn me about a slippery step, grandma; warn them about yours.",
+  "step": "She shows her daughter the bruise and the wet spot on the floor."
+ },
+ {
+  "id": "elder-english-grandson",
+  "kind": "problem",
+  "people": "elder",
+  "subject_en": "A grandmother visits her son in Hyderabad and cannot follow the English of her six-year-old grandson; both smile and fall silent.",
+  "advice_en": "You have a box of words and he has a box of words: swap one a day.",
+  "step": "She trades him one word for one word: pumpkin for parangikkai."
+ },
+ {
+  "id": "elder-tv-remote",
+  "kind": "problem",
+  "people": "elder",
+  "subject_en": "An old couple in Erode fights every evening at seven: her serial or his news.",
+  "advice_en": "The news will be old tomorrow, but she will tell you this story herself.",
+  "step": "He sits down and asks her who the villain is."
+ },
+ {
+  "id": "elder-house-sold",
+  "kind": "problem",
+  "people": "elder",
+  "subject_en": "A man of 78 must leave his sold house near Karaikudi; on the door post are the scratches of his children's heights.",
+  "advice_en": "The house can't come along, grandpa, but its stories fit in your mouth.",
+  "step": "He walks through each room with his grandson and tells one thing that happened there."
+ },
+ {
+  "id": "elder-widow-jasmine",
+  "kind": "problem",
+  "people": "elder",
+  "subject_en": "A widow of 61 in a small town in Andhra loves jasmine and has not worn it for four years, afraid of what the street will say.",
+  "advice_en": "The jasmine never asked who may wear it, grandma.",
+  "step": "She lets her granddaughter pin a small string in her hair."
+ },
+ {
+  "id": "elder-hill-steps",
+  "kind": "problem",
+  "people": "elder",
+  "subject_en": "A woman of 70 can no longer climb the temple hill with her group and says she will stay at home this year.",
+  "advice_en": "The hill begins at its lowest step, and whoever sits there has also come to the hill.",
+  "step": "She comes along and sits on the lowest step, minding everyone's slippers and stories."
+ },
+ {
+  "id": "elder-last-friend",
+  "kind": "problem",
+  "people": "elder",
+  "subject_en": "A retired postman of 80 in Kerala has a phone book full of friends who are gone, and is afraid to ring the last one.",
+  "advice_en": "He may be sitting there afraid of ringing you, grandpa.",
+  "step": "He rings, and they quarrel at once about an old card game."
+ },
+ {
+  "id": "elder-daughters-house",
+  "kind": "problem",
+  "people": "elder",
+  "subject_en": "A mother staying with her married daughter in Pune eats little and hides that she would like more: 'it is my daughter's house, after all'.",
+  "advice_en": "When you gave her milk you didn't ask whose house it was; why ask about the coffee?",
+  "step": "She holds out her tumbler and asks for a second coffee."
+ },
+ {
+  "id": "elder-shaking-hands",
+  "kind": "problem",
+  "people": "elder",
+  "subject_en": "A carpenter of 74 in Kumbakonam: his hands shake now, and he has locked his tool box.",
+  "advice_en": "A hand that shakes can still point, grandpa.",
+  "step": "He unlocks it and tells his granddaughter where to hold the hammer."
+ },
+ {
+  "id": "village-paddy-rain",
+  "kind": "problem",
+  "people": "village",
+  "subject_en": "Sudden rain over paddy spread to dry on a road near Thanjavur; the only other person near is the neighbour he quarrelled with over the field border.",
+  "advice_en": "A sheet has four corners and you have two hands: call him now, quarrel when it's dry.",
+  "step": "He throws him the other end of the tarpaulin."
+ },
+ {
+  "id": "village-worn-thumb",
+  "kind": "problem",
+  "people": "village",
+  "subject_en": "An old brick worker in Odisha: the ration machine will not read his worn thumb, and the queue sighs behind him.",
+  "advice_en": "Your lines went into all those walls, grandpa; you didn't lose them, so ask with your head up.",
+  "step": "He asks the shopkeeper aloud what else can be done, and the youth behind him stands by him."
+ },
+ {
+  "id": "village-potter-road",
+  "kind": "problem",
+  "people": "village",
+  "subject_en": "A potter in Manamadurai sits all day beside his pots while cars stop for plastic bottles.",
+  "advice_en": "Don't tell them the pot is good, uncle; let them drink.",
+  "step": "He puts one pot of cold water and a tumbler by the road, free for anyone."
+ },
+ {
+  "id": "village-shop-supermarket",
+  "kind": "problem",
+  "people": "village",
+  "subject_en": "A village shopkeeper of 60 sees people come home with bags from the big shop in town; they come to him only for matches.",
+  "advice_en": "That shop knows every price, grandpa; you know every name.",
+  "step": "He calls a passing child by name and asks how her loose tooth is."
+ },
+ {
+  "id": "village-new-bride-cow",
+  "kind": "problem",
+  "people": "village",
+  "subject_en": "A town girl newly married into a farm in Haryana is chased by the cow every morning and the whole yard laughs.",
+  "advice_en": "The cow has a stranger in her house too, sister; introduce yourself.",
+  "step": "From behind the fence, with an old hand of the farm beside her, she tells the cow her name and where she comes from."
+ },
+ {
+  "id": "village-women-wage",
+  "kind": "problem",
+  "people": "village",
+  "subject_en": "A woman farm labourer in Telangana gets less than the man in the next row for the same work, and has swallowed it for years.",
+  "advice_en": "One frog is hardly heard, aunt; when the whole pond calls, everybody wakes.",
+  "step": "She asks the three women beside her to go and ask with her."
+ },
+ {
+  "id": "village-long-school-road",
+  "kind": "problem",
+  "people": "village",
+  "subject_en": "A girl of 12 in the Kolli hills walks an hour to school and today does not want to go any more.",
+  "advice_en": "The road doesn't get shorter, sister, but a story makes your feet forget to count.",
+  "step": "She tells the smaller girl a story on the way, and stops at the most exciting place till tomorrow."
+ },
+ {
+  "id": "village-locked-houses",
+  "kind": "problem",
+  "people": "village",
+  "subject_en": "An old woman in a village near Sivaganga where eight of ten houses are locked, all children gone to the cities.",
+  "advice_en": "A house forgets nobody, grandma, if someone still greets its door.",
+  "step": "She draws a small kolam before the locked house next door too."
+ },
+ {
+  "id": "village-bullock-sold",
+  "kind": "problem",
+  "people": "village",
+  "subject_en": "A farmer in Vidarbha must sell his two old bullocks tomorrow and cannot go into the shed tonight.",
+  "advice_en": "He walked every furrow with you, uncle; don't let him go without a goodbye.",
+  "step": "He goes in, feeds them by hand, and in the morning tells the buyer their names and which one likes jaggery."
+ },
+ {
+  "id": "city-auto-one-face",
+  "kind": "problem",
+  "people": "city",
+  "subject_en": "An auto driver in Chennai comes home every night full of the day's quarrels over fares, and falls asleep on them.",
+  "advice_en": "The meter remembers the kilometres, uncle; you remember one face.",
+  "step": "He tells his wife about one passenger who made him smile."
+ },
+ {
+  "id": "city-maid-tumbler",
+  "kind": "problem",
+  "people": "city",
+  "subject_en": "A domestic worker in a Delhi flat gets her tea in a tumbler that is kept apart from the others.",
+  "advice_en": "The tea is the same colour in both, sister; let the tumblers live on one shelf.",
+  "step": "The daughter of the house takes that tumbler for herself, sits down beside her and hands her one from the family shelf."
+ },
+ {
+  "id": "city-conductor-home",
+  "kind": "problem",
+  "people": "city",
+  "subject_en": "A town bus conductor in Madurai comes home and shouts at the family in his bus voice: 'Move inside, move inside!'",
+  "advice_en": "The bus sleeps at the depot, uncle; let the whistle sleep too.",
+  "step": "He hangs his whistle on the nail at the door before he comes in."
+ },
+ {
+  "id": "city-night-shift-lazy",
+  "kind": "problem",
+  "people": "city",
+  "subject_en": "A call-centre worker of 24 in Gurugram comes home at dawn, and the neighbours say the girl sleeps till noon.",
+  "advice_en": "The moon sleeps all day too, sister, and nobody calls it lazy.",
+  "step": "She invites the neighbour for tea at six in the evening: 'that is my morning'."
+ },
+ {
+  "id": "city-festival-far",
+  "kind": "problem",
+  "people": "city",
+  "subject_en": "A building worker from Bihar in Coimbatore on the biggest festival of his home, with no leave and no train.",
+  "advice_en": "For a festival you need one more person, brother, not a train.",
+  "step": "He shares the sweet from home with the Tamil mason beside him and tells him what is happening there just now."
+ },
+ {
+  "id": "city-traffic-horn",
+  "kind": "problem",
+  "people": "city",
+  "subject_en": "A man in Bengaluru traffic has pressed the horn for ten minutes; the car in front has not moved a foot.",
+  "advice_en": "If shouting moved things, uncle, the crows would have moved the whole hill by now.",
+  "step": "He takes his hand off, and hears the song from the auto next to him."
+ },
+ {
+  "id": "city-lunch-alone",
+  "kind": "problem",
+  "people": "city",
+  "subject_en": "A new office worker from a village college eats alone in the stairwell in Hyderabad because his English is slow.",
+  "advice_en": "Pickle needs no grammar, brother.",
+  "step": "He sits down at the others' table and pushes his mango pickle into the middle."
+ },
+ {
+  "id": "city-dosa-master",
+  "kind": "problem",
+  "people": "city",
+  "subject_en": "A dosa master in a Chennai hotel stands at the hot stone from five in the morning; the praise goes to the waiter.",
+  "advice_en": "People don't write you a letter, uncle; they send the plate back empty.",
+  "step": "He looks once through the hatch at the plates coming back."
+ },
+ {
+  "id": "city-driver-sleeping-son",
+  "kind": "problem",
+  "people": "city",
+  "subject_en": "A cab driver in Kochi leaves before his son wakes and returns after he sleeps; the boy asked his mother when father is coming for a visit.",
+  "advice_en": "If your eyes can't meet, uncle, let your things meet.",
+  "step": "He leaves a folded paper boat beside the pillow each night, and one morning finds a small one in his shoe."
+ },
+ {
+  "id": "self-help-treasurer",
+  "kind": "problem",
+  "people": "working_woman",
+  "subject_en": "A woman of 43 in a Namakkal village keeps the accounts of a savings group of twenty women without one mistake, and asks her husband's leave for a bus ticket.",
+  "advice_en": "The hand that twenty women trust may trust itself for one bus ride.",
+  "step": "She tells him at breakfast where she is going, buys the ticket and takes the window seat."
+ },
+ {
+  "id": "garment-last-row",
+  "kind": "problem",
+  "people": "working_woman",
+  "subject_en": "A garment worker of 24 on a Tiruppur line sews only collars, eight hundred a day, and says she makes nothing.",
+  "advice_en": "Without your small piece the big thing has no neck; look for your work in the world.",
+  "step": "On the bus she looks for a shirt with a collar and smiles at the stranger wearing it."
+ },
+ {
+  "id": "bus-window-seat",
+  "kind": "problem",
+  "people": "working_woman",
+  "subject_en": "A bank clerk of 45 travels two hours each way from Chengalpattu; the bus ride is the only time that belongs to her and she spends it on worry about dinner.",
+  "advice_en": "A bus takes your worries along whether you hold them or not; put them on the floor and look out.",
+  "step": "She buys ten rupees' worth of jasmine and does nothing at all till her stop."
+ },
+ {
+  "id": "back-after-baby",
+  "kind": "problem",
+  "people": "working_woman",
+  "subject_en": "A woman of 31 returns to her Coimbatore office after three years at home with a child; the software is new and the trainee is 22.",
+  "advice_en": "A bicycle left leaning for three years needs only air, not a new rider.",
+  "step": "She asks the trainee to show her once more, and shows him how to calm an angry customer."
+ },
+ {
+  "id": "flower-seller-math",
+  "kind": "problem",
+  "people": "working_woman",
+  "subject_en": "A flower seller of 58 at the Madurai market always says 'I am only a flower seller' when her granddaughter's teacher asks about her work.",
+  "advice_en": "Take the word 'only' out of the sentence; see how tall it stands.",
+  "step": "She tells the teacher how she reckons forty strings and three prices in her head before sunrise."
+ },
+ {
+  "id": "boss-calls-at-dinner",
+  "kind": "problem",
+  "people": "working_woman",
+  "subject_en": "A supervisor of 38 in Hosur jumps up from every dinner because the phone may be work.",
+  "advice_en": "Even the temple closes its door at noon, and nobody is angry with god.",
+  "step": "She lays the phone in the rice drum until the plates are washed."
+ },
+ {
+  "id": "credit-to-luck",
+  "kind": "problem",
+  "people": "working_woman",
+  "subject_en": "A woman of 40 is made manager; to every congratulation she says it was only luck.",
+  "advice_en": "When someone gives you a garland, don't hang it on the door behind you.",
+  "step": "To the next one she says just 'thank you, I worked for it', and turns red."
+ },
+ {
+  "id": "construction-shade",
+  "kind": "problem",
+  "people": "working_woman",
+  "subject_en": "A construction worker of 33 carries bricks in Chennai while her baby sleeps in a sari cradle at the site; she feels she is a bad mother.",
+  "advice_en": "The cradle knows your hands, not the address.",
+  "step": "At the tea break she sings the same two lines to the cradle, and the whole gang hums along."
+ },
+ {
+  "id": "anganwadi-names",
+  "kind": "problem",
+  "people": "working_woman",
+  "subject_en": "An anganwadi worker of 50 in a Dharmapuri village thinks nobody remembers her after thirty years of other people's children.",
+  "advice_en": "You sow where others will sit in the shade; one of the trees may drive a bus.",
+  "step": "A bus driver stops in the wrong place for her: she once taught him to wash his hands."
+ },
+ {
+  "id": "husband-cooks-guest",
+  "kind": "problem",
+  "people": "working_woman",
+  "subject_en": "A shop assistant of 35 is praised by guests for a meal her husband cooked while she worked, and she lets it pass from fear of talk.",
+  "advice_en": "A lamp doesn't ask who lit it; let the true name be said.",
+  "step": "She says aloud 'he made it', and he drops the ladle."
+ },
+ {
+  "id": "period-day-factory",
+  "kind": "problem",
+  "people": "working_woman",
+  "subject_en": "A packing worker of 26 in Sivakasi hides her pain on the first day of her period because the supervisor is a man.",
+  "advice_en": "Pain that is hidden stands all day; say it to one, and it may sit down.",
+  "step": "She tells the older woman beside her, who silently changes places so that she can sit."
+ },
+ {
+  "id": "no-to-extra",
+  "kind": "problem",
+  "people": "working_woman",
+  "subject_en": "A college clerk of 47 says yes to every extra job, then cries on the back stairs.",
+  "advice_en": "My mother's pot has a rim too; what is poured after that only wets the floor.",
+  "step": "She says 'not today, tomorrow after eleven' for the first time, and the sky stays up."
+ },
+ {
+  "id": "delhi-tamil-word",
+  "kind": "problem",
+  "people": "away",
+  "subject_en": "A Tamil student of 20 in Delhi has not spoken his language aloud for eleven days.",
+  "advice_en": "Say one word aloud in your own tongue; somebody near is waiting for it.",
+  "step": "At a vegetable stall he mutters 'ayyo' at the price, and the woman behind him answers in Tamil."
+ },
+ {
+  "id": "mumbai-grandmothers",
+  "kind": "problem",
+  "people": "away",
+  "subject_en": "A Tamil grandmother of 68, moved to her son's flat in Mumbai, and a Marathi grandmother next door smile every day and have no common word.",
+  "advice_en": "Two ladles understand each other; send the bowl first, words will come later.",
+  "step": "She takes over a bowl of rasam and comes back with a bowl of amti."
+ },
+ {
+  "id": "kashmiri-shawl-seller",
+  "kind": "problem",
+  "people": "away",
+  "subject_en": "A Kashmiri shawl seller of 35 walks from door to door in Kumbakonam every winter; doors close before he has untied his bundle.",
+  "advice_en": "Ask for water before you show the shawl; a house that has given water has already opened its door.",
+  "step": "At the next door he asks only for water; the grandmother asks him about the snow."
+ },
+ {
+  "id": "singapore-maid-room",
+  "kind": "problem",
+  "people": "away",
+  "subject_en": "A woman of 44 from Pudukkottai cleans a home in Singapore and has seen her daughter grow up in photographs only.",
+  "advice_en": "Don't ask only for the festival; ask what the cat did today, that is where home lives.",
+  "step": "She asks the daughter not for a photo but for the boring story of an ordinary day."
+ },
+ {
+  "id": "bengaluru-auto-kannada",
+  "kind": "problem",
+  "people": "away",
+  "subject_en": "A Tamil delivery rider of 23 in Bengaluru is afraid of speaking wrong Kannada and says nothing.",
+  "advice_en": "Even I spoke baby talk first; whoever laughs with you is already teaching you.",
+  "step": "He says 'oota aaytha?' (have you eaten?) to the guard and gets a banana and a corrected vowel."
+ },
+ {
+  "id": "soldier-leave-ends",
+  "kind": "problem",
+  "people": "away",
+  "subject_en": "A soldier of 34 packs on the last night of leave; his son has hidden one of his boots.",
+  "advice_en": "Whoever goes should leave a small duty behind, then nobody is only waiting.",
+  "step": "He leaves his old cap with the boy as guard of the house and gets the boot back."
+ },
+ {
+  "id": "saudi-driver-voice",
+  "kind": "problem",
+  "people": "away",
+  "subject_en": "A driver of 50 in Saudi Arabia sends money for the third sister's wedding and will watch it on a phone from the car park.",
+  "advice_en": "He who built the pandal is in it; keep a chair for him.",
+  "step": "The bride's mother puts the phone on a chair in the front row, with a garland on the chair."
+ },
+ {
+  "id": "nepal-watchman-winter",
+  "kind": "problem",
+  "people": "away",
+  "subject_en": "A night watchman of 30 from Nepal in Coimbatore salutes everyone; no one in the flats greets him first.",
+  "advice_en": "Whoever keeps awake for you should not eat last.",
+  "step": "A small girl brings him the first vadai of the feast before the guests."
+ },
+ {
+  "id": "hostel-mess-food",
+  "kind": "problem",
+  "people": "away",
+  "subject_en": "A boy of 17 at a Trichy college hostel throws away his curry leaves all year as at home, and one day finds he misses his mother's scolding for it.",
+  "advice_en": "Some scolding is a lullaby with the volume up; ask for it.",
+  "step": "He rings her and lets her scold him for five minutes with closed eyes."
+ },
+ {
+  "id": "assam-girl-hair",
+  "kind": "problem",
+  "people": "away",
+  "subject_en": "A woman of 21 from Assam at a salon in Madurai is asked daily which country she is from.",
+  "advice_en": "When they ask where you are from, begin with what already joins you both.",
+  "step": "She draws a tea bush and says 'your morning tea is from my village'."
+ },
+ {
+  "id": "fisherman-night-sea",
+  "kind": "problem",
+  "people": "away",
+  "subject_en": "A young man from inland Bihar on a Rameswaram boat has never seen the sea at night and hides his fear from the crew.",
+  "advice_en": "Whoever says 'I am afraid' gets a hand on the shoulder; the silent one gets none.",
+  "step": "He tells the old boatman, who says he sings for the same reason."
+ },
+ {
+  "id": "sisters-loan-back-row",
+  "kind": "problem",
+  "people": "heavy",
+  "subject_en": "A woman of 39 near Theni borrowed from her sister for a hospital bill; since then she stands in the back row in every family photo.",
+  "advice_en": "You owe your sister money, not your place beside her.",
+  "step": "She goes to her sister, says how much is still missing, and stands beside her."
+ },
+ {
+  "id": "hospital-corridor-son",
+  "kind": "problem",
+  "people": "heavy",
+  "subject_en": "A son of 28 sleeps on the floor of a Madurai hospital corridor beside his father's ward and has not eaten since yesterday.",
+  "advice_en": "The one who leans on you leans on your legs; feed them.",
+  "step": "He lets the stranger on the next mat watch the door while he eats two idlis."
+ },
+ {
+  "id": "old-theft-guilt",
+  "kind": "problem",
+  "people": "heavy",
+  "subject_en": "A man of 60 still thinks of the ten rupees he stole from his mother's box at twelve, for which his brother was beaten.",
+  "advice_en": "A thorn that is fifty years old still comes out the way it went in: show it to someone.",
+  "step": "He tells his brother, who laughs: he had always known."
+ },
+ {
+  "id": "late-marriage-photo",
+  "kind": "problem",
+  "people": "heavy",
+  "subject_en": "A woman of 34 in Kumbakonam is photographed again for a marriage proposal, with the instruction to look younger.",
+  "advice_en": "You are not a sweet with a date on the box.",
+  "step": "She asks for one more picture, laughing, in the clothes she likes, for herself."
+ },
+ {
+  "id": "mother-forgets-name",
+  "kind": "problem",
+  "people": "heavy",
+  "subject_en": "A daughter of 48 cares for her mother, who no longer knows her name and calls her 'sister'.",
+  "advice_en": "If she can't come to your door any more, go in at hers.",
+  "step": "She stops correcting her and asks, as the sister, what they used to play."
+ },
+ {
+  "id": "miscarriage-silence",
+  "kind": "problem",
+  "people": "heavy",
+  "subject_en": "A couple of 29 lost a baby in the fourth month; everyone says 'you are young', nobody says 'I am sorry'. (careful: no promise of another child)",
+  "advice_en": "What was small in the world was not small in you; you may weep for it.",
+  "step": "They light one small lamp in the evening and say aloud the pet name they had chosen."
+ },
+ {
+  "id": "harvest-lost",
+  "kind": "problem",
+  "people": "heavy",
+  "subject_en": "A farmer of 52 near Thanjavur stands before a flooded field three days before harvest and cannot go home to tell them. (careful: no self-harm; he is not left alone)",
+  "advice_en": "Don't stand alone before the water; those with wet feet should walk together.",
+  "step": "His neighbour, whose field is flooded too, walks home with him."
+ },
+ {
+  "id": "stammer-phone",
+  "kind": "problem",
+  "people": "heavy",
+  "subject_en": "A young man of 25 who stammers lets others order his food for him and has never asked for his favourite.",
+  "advice_en": "The word is on its way like the temple car; it is big, it may take its time.",
+  "step": "He orders it himself; the old waiter waits with his pencil and doesn't help."
+ },
+ {
+  "id": "first-festival-without",
+  "kind": "problem",
+  "people": "heavy",
+  "subject_en": "The first Deepavali after the father's death: the mother forbids sweets, the small son has hidden one sparkler. (careful: respects the custom of mourning)",
+  "advice_en": "Grief and a little light can sit in the same room.",
+  "step": "They light it together before his photograph, in silence."
+ },
+ {
+  "id": "estranged-son-shoes",
+  "kind": "problem",
+  "people": "heavy",
+  "subject_en": "A mother of 63 has not heard from her son for two years after a quarrel about his marriage; she still polishes his old shoes.",
+  "advice_en": "Leave the door on the latch, don't stand in it with folded arms.",
+  "step": "She sends one line: 'your shoes are ready', and nothing about the quarrel."
+ },
+ {
+  "id": "laughs-without-hearing",
+  "kind": "problem",
+  "people": "heavy",
+  "subject_en": "A woman of 66 in Tirunelveli is losing her hearing; at family dinners she laughs when the others laugh and has not caught one joke in a year.",
+  "advice_en": "A joke told twice is not old; ask for your own.",
+  "step": "She taps her grandson's arm: 'once more, slowly, just for me', and the joke is funnier the second time."
+ }
+]

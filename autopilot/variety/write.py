@@ -68,11 +68,18 @@ def ask(system: str, user: str, schema: dict, images: list | None = None, models
 
 
 KINDS = {
-    "problem": """KIND: an everyday problem. A tiny comedy or drama of one home, invented, about the situation given.
-- Banter between ONE person and baby Murugan (id "murugan"), then the step really being done at the end with the other person there. Never a sermon.
-- Murugan is a playful five-year-old who asks an innocent question that makes the person catch themself. He never explains the lesson, and nobody else does.
-- Spoken Tamil as families talk at home ("பண்றது", "கேக்குறேன்"), not written Tamil. End on the act or a laugh.
-- The situation is a guide; make it concrete (what is on the plate, whose slipper). No medicine, no money advice, no cures.""",
+    "problem": """KIND: an everyday problem. One real difficulty of one real kind of person, invented as a tiny scene, and what Murugan says to them.
+- Someone who lives with this must think "that is me" in the first five seconds: name the exact small moment that hurts (what is on the plate, whose slipper, what the boss
+  said), not the topic. The entry says who they are and where they live; their words, work, house and clothes are those of such a person.
+- Baby Murugan (id "murugan") is with them as a friend: the child who once taught his own father. First he hears them and asks one innocent or funny question. Then comes HIS
+  ADVICE, the heart of the Short: one or two short lines, from him, warm and plain, that a grandmother could repeat to someone tomorrow. He says it through a thing in the scene
+  (the kolam, the cycle, the seed), as a small child sees it, never as a teacher: no "you should always", no list, no saying, no scolding.
+- After it the person does one small thing that anybody could do today; end on that act, a look or a laugh. The trouble need not be solved. Nobody sums up.
+- Funny where the trouble is small, quiet where it is heavy. Never laugh at the person, their work, body, money, caste, faith, language or state. Nobody is the villain.
+- Heavy troubles (grief, illness, drink at home, debt, fear of someone): no cure, no blame, no "it will all be fine"; the small thing is to tell one person they trust or to ask
+  for help. No one is told to bear being hurt. No medicine, no money tips, no promise that prayer brings luck, marks, a job or a child.
+- Spoken Tamil as families talk at home ("பண்றது", "கேக்குறேன்"), not written Tamil.
+- It happens today: today's clothes, rooms and work. A phone may be held or lie there; a screen, writing or a logo is never shown.""",
     "question": """KIND: a question about Murugan or his worship. Someone inside the picture, or a storyteller who speaks straight to the viewer, asks what
 people half know; the answer comes in steps and the best part comes last. Admit early what everyone already knows, then give the part they don't.""",
     "temple": """KIND: a real temple. ONE storyteller, low and gripping, as if telling a true mystery at night. No child, no quiz. Start with the odd thing itself.
@@ -153,9 +160,11 @@ Give scores 1-10 (7 = good enough to publish, 9 = people send it to someone):
 - pull: does every line make her want the next one; is there a real turn; no sag, no lecture, no repeated idea?
 - tamil: is it how Tamils really say it aloud: right grammar, one register for each speaker, no translated English, no stiff book words in a home, easy to follow by ear?
 - ending: does it land, and stop there?
+- heart: would the very person it is about feel understood, not lectured? In an everyday problem: does Murugan himself give one clear, warm piece of advice that is wise, safe and
+  worth telling someone tomorrow? (Under 7 when there is none, or when it is a saying or a sermon. In the other kinds: does it move?)
 - pictures: do the shots show what is said at that moment, can each be painted as described, and do they keep the secret until its line?
 problems: every concrete fault with the line number and a better wording. Be specific. Do not praise."""
-EDITOR_SCHEMA = _obj(hook=_I, pull=_I, tamil=_I, ending=_I, pictures=_I, problems=_list(_S))
+EDITOR_SCHEMA = _obj(hook=_I, pull=_I, tamil=_I, ending=_I, heart=_I, pictures=_I, problems=_list(_S))
 PASS = 7
 
 
@@ -314,7 +323,7 @@ def write(entry: dict, name: str, recent: list[str], examples: str = "") -> dict
                 wrong.append("the fact reader found nothing to check: tell the entry's facts")
         if not wrong:
             e = ask(EDITOR_SYSTEM, f"Kind: {entry['kind']}\n{shown}", EDITOR_SCHEMA)
-            marks = {k: e[k] for k in ("hook", "pull", "tamil", "ending", "pictures")}
+            marks = {k: e[k] for k in ("hook", "pull", "tamil", "ending", "heart", "pictures")}
             log.info("  the editor: %s", marks)
             if min(marks.values()) >= PASS:
                 return finished(d, entry, name)

@@ -1,0 +1,197 @@
+{
+ "title": "ஒரு வருஷமா எதிர் வீடு, ஆனா பேரு கூடத் தெரியாது!",
+ "description_ta": "லிஃப்ட்டில் தினமும் பார்க்கிறார்கள், ஆனால் பேசியதே இல்லை. கதவைத் தட்டக் குட்டி முருகன் ஒரு வழி சொன்னான்; கடைசியில் அவனே ஒரு ரகசியத்தைப் போட்டு உடைத்தான்.",
+ "description_en": "Two neighbours have never spoken in a year, until baby Murugan suggests a handful of curry leaves (Tamil comedy).",
+ "hook": "பேரு தெரியாது!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "nila",
+   "name": "Young woman",
+   "voice": "Autonoe",
+   "who": "a woman of twenty-nine, bright, shy with strangers, quick",
+   "look": "Full-length portrait of a slim Tamil woman of twenty-nine: bright brown face, shoulder-length black hair, small dot on her forehead, plain turquoise cotton tunic, plain white cotton trousers, bare feet. Plain pale background."
+  },
+  {
+   "id": "akka",
+   "name": "Neighbour",
+   "voice": "Sulafat",
+   "who": "the neighbour, fifty, warm and hungry for company, talks in a flood",
+   "look": "Full-length portrait of a plump Tamil woman of fifty: friendly round brown face, black hair in a bun, red dot on her forehead, plain maroon cotton sari, plain pale yellow blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "nila",
+   "text": "ஒரு வருஷமா எதிர் வீடு. பேரு கூடத் தெரியாது!",
+   "tone": "amazed at herself",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "தினமும் லிஃப்ட்ல பாப்பீங்களே, அக்கா?",
+   "tone": "puzzled",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "nila",
+   "text": "பாப்போம். உடனே ரெண்டு பேரும், மேல ஓடுற நம்பரைப் பாப்போம்.",
+   "tone": "confessing, amused",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஏன்? பாக்கலைன்னா, நம்பர் எறங்கி ஓடிடுமா?",
+   "tone": "truly alarmed",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "nila",
+   "text": "பேச ஆசைதான். சும்மா போய் எப்படிடா கதவைத் தட்டுறது?",
+   "tone": "laughs, then a little lonely",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "சும்மா தட்ட வெட்கமா இருந்தா, கறிவேப்பிலை கேட்டுத் தட்டுங்க. ஒரு கதவு திறக்க, ஒரு கொத்து போதும்!",
+   "tone": "sly and sunny, letting her in on a trick",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "nila",
+   "text": "அக்கா... கொஞ்சம் கறிவேப்பிலை இருக்குமா?",
+   "tone": "small nervous voice at a door",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "akka",
+   "text": "அப்பாடா! யாராவது தட்ட மாட்டாங்களான்னு, நானும் ஒரு வருஷமா காத்துக்கிட்டிருக்கேன். உள்ள வாம்மா!",
+   "tone": "a great sigh of relief, then a flood of warmth",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "நிலா அக்கா! உங்க வீட்டுலதான் கறிவேப்பிலை நிறைய இருக்கே?",
+   "tone": "loud, innocent, at the worst moment",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "nila",
+   "text": "ஷ்ஷ்! முருகா!",
+   "tone": "a fierce whisper, trying not to laugh",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "nila"
+   ],
+   "prompt": "Daylight on the plain landing of a modern apartment building with two wooden doors facing each other: {nila} leans on the frame of her own open door and looks with curiosity at the shut wooden door opposite, arms folded. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "nila",
+    "akka"
+   ],
+   "prompt": "Seen from the waist up, inside a small plain steel lift with soft light: {nila} on the left and {akka} on the right stand stiffly side by side, both looking straight up at the ceiling, arms at their sides. Only these two people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Inside a small plain steel lift with soft light: {god} looks up anxiously with both arms raised, ready to catch something that might fall; his tall golden vel leans against the steel wall. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "nila"
+   ],
+   "prompt": "Daylight on the plain landing of a modern apartment building with two wooden doors facing each other: {nila} stands before the shut wooden door, one hand raised to knock but stopped in the air, biting her lip, the other hand at her side. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Daylight on the plain landing of a modern apartment building with two wooden doors facing each other: {god} stands beside a potted plant with a sly happy smile, holding one small green sprig of curry leaves up in his right hand, the left hand behind his back; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "nila"
+   ],
+   "prompt": "Daylight on the plain landing of a modern apartment building with two wooden doors facing each other: {nila} stands before the wooden door with a nervous smile, both hands joined in front of her. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "akka"
+   ],
+   "prompt": "Daylight on the plain landing of a modern apartment building with two wooden doors facing each other: {akka} stands in her wide open door with both arms spread in welcome and a beaming face, warm light behind her. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Daylight on the plain landing of a modern apartment building with two wooden doors facing each other: {god} stands in the middle of the landing, one finger on his chin, looking up with huge innocent eyes, the other hand at his side; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 5,
+   "cast": [],
+   "prompt": "In a bright modern kitchen, a big glass jar on the counter stuffed full with fresh green curry leaf branches, more green branches lying around it. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "nila"
+   ],
+   "prompt": "Daylight on the plain landing of a modern apartment building with two wooden doors facing each other: close picture of {nila}, one finger pressed to her lips, eyes wide, cheeks puffed with held-back laughter. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "அபார்ட்மென்ட் வாழ்க்கை",
+  "பக்கத்து வீடு",
+  "கறிவேப்பிலை",
+  "நகர வாழ்க்கை",
+  "apartment life comedy tamil",
+  "neighbours tamil",
+  "city life tamil",
+  "குட்டி முருகன்",
+  "baby murugan"
+ ]
+}

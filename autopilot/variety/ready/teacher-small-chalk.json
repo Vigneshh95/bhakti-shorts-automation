@@ -1,0 +1,211 @@
+{
+ "title": "நாப்பது பேருக்குப் பொறுமை, பெத்த பையனுக்கு மட்டும் கோபம்",
+ "description_ta": "பள்ளியில் நாற்பது பேருக்குப் பொறுமை; வீட்டில் மகன் ஒரு சந்தேகம் கேட்டால் கோபம். டீச்சரம்மாவின் பைக்குள் உருண்டது என்ன என்று குட்டி முருகன் கேட்டான்.",
+ "description_en": "A teacher has patience for forty pupils and none left for her own son, until baby Murugan finds the last bit of chalk in her bag (Tamil family short).",
+ "hook": "உன் கிளாஸ்ல படிக்கணும்",
+ "tag": "",
+ "cast": [
+  {
+   "id": "amma",
+   "name": "Teacher",
+   "voice": "Aoede",
+   "who": "a schoolteacher of thirty-six, worn out after a long day, loving, guilty; later playful like a girl",
+   "look": "Full-length portrait of a Tamil woman of thirty-six: oval brown face, black hair in a neat long plait, small maroon dot on her forehead, plain cream cotton sari with a thin maroon border, plain maroon blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "son",
+   "name": "Son",
+   "voice": "Zephyr",
+   "who": "a boy of seven, quiet and hurt in the first line, later bubbling over",
+   "look": "Full-length portrait of a Tamil boy of seven: round brown face, tousled short black hair, plain orange cotton T-shirt, plain grey shorts, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "son",
+   "text": "அம்மா, நான் உன் கிளாஸ்ல படிச்சிருக்கலாம்மா.",
+   "tone": "small, not angry, just a wish; that is why it hurts",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "சுருக்குனு குத்துச்சு முருகா. ஸ்கூல்ல நாப்பது பேருக்குப் பொறுமையாச் சொல்லித் தர்றேன்.",
+   "tone": "low, confessing to a friend",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "வீட்டுல இவன் ஒரு சந்தேகம் கேட்டா, கத்திடுறேன்.",
+   "tone": "ashamed, trailing off",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "உன் பைக்குள்ள என்னமோ உருளுதே. மிட்டாயா?",
+   "tone": "ears pricked, hopeful",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "சாக்பீஸ் கண்ணா. காலையில முழுசா இருந்துச்சு.",
+   "tone": "a tired smile",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "நாப்பது பேருக்கு எழுதினா, குட்டியாத்தான் ஆகும். அது தப்பு இல்லம்மா.",
+   "tone": "gentle, matter of fact, consoling",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "மிச்சம் இருக்குற துண்டு போதும். அதுல பாடம் வேண்டாம், அவன்கூட விளையாடு!",
+   "tone": "brightening, a secret plan",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "டேய் கண்ணா! வாசலுக்கு வா. பாண்டி ஆடலாம்!",
+   "tone": "calling out, suddenly a girl again",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "பாண்டியா? உனக்கு ஆடத் தெரியுமா?",
+   "tone": "cannot believe it",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "நான் யாரு தெரியுமா? எங்க தெரு சாம்பியன்!",
+   "tone": "boasting, out of breath from hopping",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "டீச்சர்! கோட்டை மிதிச்சுட்டீங்க. நீங்க அவுட்!",
+   "tone": "stern like a schoolmaster, then giggles",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Evening in the front room of a modest town house in Tamil Nadu, light blue walls, one warm lamp: {son} stands with a closed notebook hugged to his chest with both arms and looks up with sad quiet eyes. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Evening in the front room of a modest town house in Tamil Nadu, light blue walls, one warm lamp: {amma} sits on a plain wooden chair, one hand on her heart, the other in her lap, looking at the floor with hurt eyes. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening in the front room of a modest town house in Tamil Nadu, light blue walls, one warm lamp: an open doorway to a dim room, a small pair of boy's school shoes lying beside it, a thin line of lamplight on the floor. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Evening in the front room of a modest town house in Tamil Nadu, light blue walls, one warm lamp: {god} kneels on the floor beside a brown cloth handbag and holds his ear close to it, both hands on the bag, big curious eyes; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: the open palm of a Tamil woman holding one very small stub of white chalk, warm lamplight, chalk dust on her fingers. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Evening in the front room of a modest town house in Tamil Nadu, light blue walls, one warm lamp: {god} sits on the floor and looks up with a gentle smile, holding one very small stub of white chalk in his right hand, the left hand on his knee; his tall golden vel leans against the wall behind him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 4,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Evening in the front room of a modest town house in Tamil Nadu, light blue walls, one warm lamp: {god} hops on one foot in the lamplight, both arms spread out for balance, laughing up with a secret plan in his eyes; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Early evening just after sunset, warm lamplight falling from the open door on the cement front yard of a modest town house in Tamil Nadu with a hibiscus bush: {amma} squats and draws a plain white line on the ground with a small stub of chalk in her right hand, looking up with a bright laughing face. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Early evening just after sunset, warm lamplight falling from the open door on the cement front yard of a modest town house in Tamil Nadu with a hibiscus bush: {son} stands in the open doorway with wide amazed eyes and open mouth, both hands on the door frame. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Early evening just after sunset, warm lamplight falling from the open door on the cement front yard of a modest town house in Tamil Nadu with a hibiscus bush: {amma} hops on one foot inside a simple row of white chalk squares on the ground, holding her sari a little up with one hand, the other arm out for balance, laughing. Only one person."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "son",
+    "amma"
+   ],
+   "prompt": "Early evening just after sunset, warm lamplight falling from the open door on the cement front yard of a modest town house in Tamil Nadu with a hibiscus bush: {son} points at the ground with one finger and a very stern face, his other hand on his hip; {amma} stands before him on the chalk squares with her hand over her laughing mouth. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "childhood_1",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [],
+ "search_words": [
+  "டீச்சர் அம்மா",
+  "வேலைக்குப் போகும் அம்மா",
+  "அம்மா மகன்",
+  "பாண்டி விளையாட்டு",
+  "teacher mother tamil",
+  "working mother guilt",
+  "amma magan tamil",
+  "baby murugan"
+ ]
+}

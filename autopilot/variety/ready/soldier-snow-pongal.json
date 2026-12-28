@@ -1,0 +1,209 @@
+{
+ "title": "பனி மலையில் ஒரு பொங்கல், அம்மா அனுப்பிய முறுக்கு மாவு",
+ "description_ta": "ஊரில் பொங்கல் பானை பொங்கும் நேரம்; மகன் பனி மலையில் காவலில் நிற்கிறான். அம்மா அனுப்பிய முறுக்கு நொறுங்கிப்போய் வந்து சேர்ந்தது.",
+ "description_en": "On Pongal morning a Tamil soldier stands in the snow with his mother's crushed murukku, and baby Murugan asks for a small pot (Tamil short film).",
+ "hook": "முறுக்கு மாவாச்சு!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "veeran",
+   "name": "Soldier",
+   "voice": "Orus",
+   "who": "a soldier of twenty-six from a Tamil village, cheerful on the outside, homesick beneath",
+   "look": "Full-length portrait of a Tamil soldier of twenty-six: lean dark brown face, thin moustache, short black hair, thick plain olive-green padded winter jacket and trousers, brown woollen cap on his head, heavy brown boots. Plain pale background."
+  },
+  {
+   "id": "singh",
+   "name": "Gurpreet",
+   "voice": "Charon",
+   "who": "his Punjabi comrade of thirty-five, big warm voice, speaks Tamil gladly and well enough, eager",
+   "look": "Full-length portrait of a Punjabi Sikh soldier of thirty-five: broad friendly face, full black beard, plain olive-green turban, thick plain olive-green padded winter jacket and trousers, heavy brown boots. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "veeran",
+   "text": "அம்மா அனுப்பின முறுக்கு, மாவா வந்திருக்கு!",
+   "tone": "opening the parcel, laughs, but not only a laugh",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "மறுபடியும் முறுக்கு சுட்டுடலாமா?",
+   "tone": "helpful, practical",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "veeran",
+   "text": "சுத்தி பனி மட்டும்தான் முருகா. இன்னைக்கு ஊர்ல பொங்கல். இந்நேரம் வாசல்ல பானை வெச்சிருப்பாங்க.",
+   "tone": "looking far away, slower",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "பொங்கும்போது, நீதான் முதல்ல கத்துவியா?",
+   "tone": "can see it before him, delighted",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "veeran",
+   "text": "எப்பவும் நான்தான். இந்த வருஷம், என் சத்தம் இல்லாமலே பொங்கிடும்.",
+   "tone": "smile goes out",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஊருக்குப் போக முடியலன்னா, ஊரை இங்க கூப்பிடு அண்ணா. குட்டிப் பானை போதும்!",
+   "tone": "cosy, sure of himself",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "veeran",
+   "text": "பனியை உருக்கினா தண்ணி. அரிசி இருக்கு, சக்கரை இருக்கு. குர்ப்ரீத், அடுப்பைப் பத்த வை!",
+   "tone": "counting off, faster and faster",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "singh",
+   "text": "பொங்குது, பொங்குது! நான் என்ன சொல்லணும் தம்பி?",
+   "tone": "thrilled, watching the pot",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "veeran",
+   "text": "பொங்கலோ பொங்கல்! மலைக்கே கேக்கணும்.",
+   "tone": "grinning",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "singh",
+   "text": "பொங்கலோ பொங்கல்!",
+   "tone": "with the whole chest, echoing",
+   "gap": 1.4,
+   "facts": []
+  },
+  {
+   "who": "veeran",
+   "text": "அம்மா... உனக்கும் கேட்டுச்சா?",
+   "tone": "very soft, towards the valley",
+   "gap": 2.8,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "veeran"
+   ],
+   "prompt": "Clear cold morning on a high Himalayan mountain slope with deep snow, a small green canvas tent: {veeran} sits on a wooden box and looks down with a crooked smile into an open tin on his knees full of golden crumbs, both hands holding the tin. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Clear cold morning on a high Himalayan mountain slope with deep snow, a small green canvas tent: {god} sits on a snowy rock wrapped in a thick brown woollen blanket, a golden crumb between the fingers of one hand, bright helpful face; his tall golden vel leans against the snowy rock beside him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "veeran"
+   ],
+   "prompt": "Clear cold morning on a high Himalayan mountain slope with deep snow, a small green canvas tent: {veeran} stands with his arms at his sides and looks far out over endless white mountain ridges, his breath a small cloud. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 7,
+   "cast": [],
+   "prompt": "Early golden sun in the yard of a Tamil village house, a big colourful kolam on the ground: a clay pot tied with green turmeric leaves stands on three bricks over a small wood fire, white foam rising to its rim, two sugar canes leaning against the wall. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "veeran"
+   ],
+   "prompt": "Close picture. Clear cold morning on a high Himalayan mountain slope with deep snow, a small green canvas tent: {veeran} with lowered eyes and a fading smile, a few snowflakes on his brown woollen cap, both hands pressed together under his chin. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Clear cold morning on a high Himalayan mountain slope with deep snow, a small green canvas tent: {god} sits on a wooden box wrapped in a thick brown woollen blanket and holds out one small round steel cooking pot in both hands with a sure happy smile; his tall golden vel leans against the wooden box beside him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "veeran"
+   ],
+   "prompt": "Clear cold morning on a high Himalayan mountain slope with deep snow, a small green canvas tent: {veeran} kneels and fills a small round steel cooking pot with clean snow, one hand holding the pot, the other full of snow, eager face. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "singh"
+   ],
+   "prompt": "Clear cold morning on a high Himalayan mountain slope with deep snow, a small green canvas tent: {singh} squats before a small camp stove on which a small steel pot foams over, both hands lifted in delight, eyes wide. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "singh",
+    "veeran"
+   ],
+   "prompt": "Clear cold morning on a high Himalayan mountain slope with deep snow, a small green canvas tent: {singh} and {veeran} stand side by side with heads thrown back and shout joyfully up at the mountains, each with one arm around the other's shoulder. Only these two people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "veeran"
+   ],
+   "prompt": "Close picture. Clear cold morning on a high Himalayan mountain slope with deep snow, a small green canvas tent: {veeran} looks out over the valley with wet shining eyes and a small smile, holding a steaming steel cup in both hands. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "painful_journey_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 5
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 10
+  }
+ ],
+ "ambience": "wind",
+ "quiet": [],
+ "search_words": [
+  "ராணுவ வீரர்",
+  "பொங்கல்",
+  "அம்மா பாசம்",
+  "பொங்கலோ பொங்கல்",
+  "tamil soldier",
+  "indian army tamil",
+  "pongal away from home",
+  "baby murugan"
+ ]
+}

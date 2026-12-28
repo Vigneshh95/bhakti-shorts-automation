@@ -1,0 +1,213 @@
+{
+ "title": "பையன் என்ன பண்றான்னு கேட்டா பொய் சொல்ற அப்பா",
+ "description_ta": "இன்ஜினியர் ஆக்க நினைத்த மகன் தோசைக் கடை வைத்திருக்கிறான். அப்பா அங்கே ஒரு தடவை கூடச் சாப்பிட்டதில்லை.",
+ "description_en": "A father hides what his son does for a living, and baby Murugan has only one question: is the dosa good? (Tamil short film)",
+ "hook": "பெரிய ரகசியம்!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "appa",
+   "name": "Father",
+   "voice": "Charon",
+   "who": "a retired clerk of sixty-one, stiff, disappointed, stingy with words, melting without admitting it",
+   "look": "Full-length portrait of a Tamil man of sixty-one: long brown face, white moustache, thin white hair combed back, black-rimmed spectacles, plain cream half-sleeved shirt, plain white cotton veshti, bare feet. Plain pale background."
+  },
+  {
+   "id": "son",
+   "name": "Son",
+   "voice": "Orus",
+   "who": "a young stall keeper of twenty-eight, cheerful by trade, suddenly a nervous little boy before his father",
+   "look": "Full-length portrait of a Tamil man of twenty-eight: round friendly brown face, short black hair, short beard, plain dark red half-sleeved shirt with a white cotton towel on one shoulder, plain blue checked lungi, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "appa",
+   "text": "பையன் என்ன பண்றான்னு யாராவது கேட்டா, பொய் சொல்லிடுறேன்.",
+   "tone": "stiff, confessing to nobody in particular",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அவ்ளோ பெரிய ரகசியமா? என்கிட்ட மட்டும் சொல்லுங்க!",
+   "tone": "thrilled whisper",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "இன்ஜினியர் ஆக்கணும்னு நினைச்சேன். தோசைக் கடை வச்சிருக்கான்.",
+   "tone": "heavy, an old disappointment",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஐ! தோசை நல்லா இருக்குமா?",
+   "tone": "his whole face lights up",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "தெரியாது. நான் சாப்பிட்டதே இல்ல.",
+   "tone": "slower; he hears himself say it",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "தென்னைன்னு நினைச்சு வச்சீங்க, மாமரமா வளந்துடுச்சு. அதுக்காக, மாம்பழத்தை வேண்டாம்னு சொல்லுவாங்களா? நான் சொல்ல மாட்டேன்!",
+   "tone": "simple logic of a child, then a cheeky smile about himself and mangoes",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "தம்பி... ஒரு தோசை.",
+   "tone": "gruff, awkward, at the stall",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "அப்பா? நீங்களா? உக்காருங்கப்பா! இதோ, ஒரே நிமிஷம்!",
+   "tone": "shock, then hurrying happily",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "ம்... உப்பு கொஞ்சம் கம்மி.",
+   "tone": "chewing slowly, like a judge",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "நல்லா இல்லியாப்பா?",
+   "tone": "small, afraid of the answer",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "இன்னொண்ணு போடு.",
+   "tone": "gruff, looking at his plate, full of love",
+   "gap": 2.7,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "appa"
+   ],
+   "prompt": "On the stone steps of an old house in a temple town, afternoon light: {appa} sits very upright and looks away with a stiff unhappy face, both hands on his knees. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "On the stone steps of an old house in a temple town, afternoon light: {god} squats on a step with one hand behind his ear, leaning to the side, eyes shining with curiosity, the other hand on his knee; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Afternoon light in an old town house: a small wooden shelf with a pile of thick old books with plain blank covers tied with string, dusty, and a brown leather school bag hanging beside it from an iron nail. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god",
+    "appa"
+   ],
+   "prompt": "On the stone steps of an old house in a temple town, afternoon light: {god} on the right sits close to {appa} and looks up at him with a big hungry smile, both hands on his stomach; {appa} on the left looks down at him, surprised, hands on his knees; the tall golden vel leans against the house wall. Only these two people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Bright sun: one big old mango tree full of ripe yellow mangoes, growing alone in the yard of an old tiled house. No people."
+  },
+  {
+   "line": 5,
+   "word": 6,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Bright sunlight under green leaves: {god} sits on a low thick branch of a mango tree, holding one big ripe yellow mango in both hands against his cheek, a cheeky happy smile; his tall golden vel leans against the trunk. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "appa"
+   ],
+   "prompt": "At a small roadside dosa stall in a temple town, evening, warm light of one bulb, a big black iron griddle, {appa}, seen from the knees up, stands before the stall, stiff and shy, looking down over his spectacles, one hand holding the end of his veshti, the other arm hanging. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "At a small roadside dosa stall in a temple town, evening, warm light of one bulb, a big black iron griddle, {son} stands behind the griddle, frozen, with wide astonished happy eyes, one flat iron turner in one hand, the other hand on his own chest. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "appa"
+   ],
+   "prompt": "At a small roadside dosa stall in a temple town, evening, warm light of one bulb, a big black iron griddle, {appa} sits on a plain wooden stool with one steel plate with a golden brown dosa on his knees, chewing with a very stern face, one hand holding the plate, the other hand resting on its edge. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Close picture, warm light of one bulb at night: {son} looks to the side with anxious hopeful eyes like a small boy, both hands gripping the white towel on his shoulder. Only one person."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "appa",
+    "son"
+   ],
+   "prompt": "At a small roadside dosa stall in a temple town, evening, warm light of one bulb, a big black iron griddle, {appa} on the left sits on a wooden stool, eyes lowered, the smallest smile under his moustache, holding out one empty steel plate with one hand, his other hand on his knee; {son} on the right behind the griddle looks at him with wet eyes and a huge smile, both hands resting on the counter. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  9
+ ],
+ "search_words": [
+  "அப்பா மகன் பாசம்",
+  "தோசைக் கடை",
+  "அப்பா பாசம்",
+  "appa magan tamil",
+  "father son emotional tamil",
+  "dosa kadai",
+  "baby murugan"
+ ]
+}

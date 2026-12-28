@@ -1,0 +1,210 @@
+{
+ "title": "பேத்தி பேரே மறந்து போச்சு, தாத்தா அதை யார்கிட்டயும் சொல்லல",
+ "description_ta": "காலையில் பேத்தியின் பேர் தாத்தாவுக்கு ஞாபகம் வரவில்லை; சிரித்து மழுப்பிவிட்டார். காணாமல் போன ஒரு கண்ணாடியை வைத்து, குட்டி முருகன் அவரிடம் ஒன்று சொன்னான்.",
+ "description_en": "A grandfather hides that he is beginning to forget, until baby Murugan finds his spectacles (Tamil short film).",
+ "hook": "பேரே வரல",
+ "tag": "",
+ "cast": [
+  {
+   "id": "thatha",
+   "name": "Grandfather",
+   "voice": "Algenib",
+   "who": "a proud, soft-spoken man of seventy-six, frightened underneath, with a dry sense of humour",
+   "look": "Full-length portrait of a Tamil man of seventy-six: long gentle wrinkled brown face, neat thin white hair, clean-shaven, thin gold-framed spectacles pushed up on his forehead, plain pale blue half-sleeved cotton shirt, plain white cotton veshti, bare feet. Plain pale background."
+  },
+  {
+   "id": "daughter",
+   "name": "Daughter",
+   "voice": "Aoede",
+   "who": "his daughter, forty-two, calm, warm, hides that she is moved",
+   "look": "Full-length portrait of a Tamil woman of forty-two: kind oval brown face, black hair in a long plait, small red dot on her forehead, plain dark pink cotton sari, plain cream blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "thatha",
+   "text": "இன்னைக்குக் காலையில, என் பேத்தி பேரே ஞாபகம் வரல.",
+   "tone": "barely above a whisper, a secret",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "உங்க மடியில தூங்குவாளே, அந்தக் குட்டியா?",
+   "tone": "soft, surprised",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "அவதான். சும்மா சிரிச்சு மழுப்பிட்டேன். வீட்டுல சொன்னா, பயந்துடுவாங்க.",
+   "tone": "trying to sound light, failing",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "உங்களுக்குப் பயமா இல்லையா?",
+   "tone": "gentle, direct",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "ரொம்ப. சரி, அதை விடு... என் கண்ணாடி எங்க?",
+   "tone": "one honest word, then hurries to change the subject",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "உங்க நெத்தியிலதான், தாத்தா!",
+   "tone": "a delighted giggle",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "நம்ம நெத்தி நமக்குத் தெரியாது, தாத்தா. பக்கத்துல இருக்கிறவங்களுக்குத் தெரியும். அவங்ககிட்ட சொல்லுங்க.",
+   "tone": "the giggle has gone soft; simple and close",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "கவிதா... எனக்கு மறதி அதிகமாகுதும்மா. பயமா இருக்கு.",
+   "tone": "it costs him everything; plain",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "daughter",
+   "text": "நல்லவேளை சொன்னீங்கப்பா. நாளைக்கே டாக்டரைப் பாக்கலாம். நானும் கூட வரேன்.",
+   "tone": "swallows, then steady and warm",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "சரிம்மா. முதல்ல என் கண்ணாடியைக் கண்டுபிடி!",
+   "tone": "relief; a rascal's twinkle, he knows very well where it is",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "daughter",
+   "text": "அப்பா! நெத்தியில!",
+   "tone": "laughs out loud, close to tears",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "thatha"
+   ],
+   "prompt": "Soft morning light in the living room of a simple modern Tamil family flat with cream walls and a wooden sofa: {thatha} sits alone at the end of the wooden sofa, looking down at his two hands resting open on his knees, a lost worried face. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Soft morning light in the living room of a simple modern Tamil family flat with cream walls and a wooden sofa: {god} sits cross-legged on the floor and looks up with gentle surprised eyes, both hands on his ankles; his tall golden vel leans against the wall behind him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Soft morning light in the living room of a simple modern Tamil family flat with cream walls and a wooden sofa: close picture of a small cloth doll with black wool hair lying alone on the wooden sofa beside a folded pale blue towel. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "thatha"
+   ],
+   "prompt": "Soft morning light in the living room of a simple modern Tamil family flat with cream walls and a wooden sofa: close picture of {thatha}, who smiles with his mouth only while his eyes are frightened, one hand at his cheek. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 4,
+   "cast": [
+    "thatha"
+   ],
+   "prompt": "Soft morning light in the living room of a simple modern Tamil family flat with cream walls and a wooden sofa: {thatha} bends and looks under a sofa cushion that he lifts with one hand, the other hand on the sofa, his spectacles sitting high on his forehead. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Soft morning light in the living room of a simple modern Tamil family flat with cream walls and a wooden sofa: {god} laughs with squeezed eyes and points one finger at his own forehead, the other hand on his belly; his tall golden vel leans against the wall behind him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Soft morning light in the living room of a simple modern Tamil family flat with cream walls and a wooden sofa: {god} stands beside the wooden sofa and looks up very tenderly, one small hand resting on the arm of the sofa, the other at his side; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "thatha",
+    "daughter"
+   ],
+   "prompt": "Soft morning light in the living room of a simple modern Tamil family flat with cream walls and a wooden sofa: in the kitchen doorway, {thatha} stands with one hand on the door frame, eyes wet, speaking with difficulty; {daughter} has turned towards him, her hands joined in front of her, listening. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 1,
+   "cast": [
+    "daughter",
+    "thatha"
+   ],
+   "prompt": "Soft morning light in the living room of a simple modern Tamil family flat with cream walls and a wooden sofa: {daughter} and {thatha} sit close side by side on the wooden sofa; she holds his one hand in both of hers and looks at him warmly. Only these two people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "daughter",
+    "thatha"
+   ],
+   "prompt": "Soft morning light in the living room of a simple modern Tamil family flat with cream walls and a wooden sofa: {daughter} laughs with wet eyes and points at the spectacles on the forehead of {thatha}, who sits beside her on the wooden sofa with a rascal's smile, both hands on his knees. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "மறதி",
+  "வயதானவர்கள்",
+  "அப்பா மகள் பாசம்",
+  "தாத்தா பேத்தி",
+  "memory loss tamil",
+  "old age tamil",
+  "appa magal tamil",
+  "குட்டி முருகன்",
+  "baby murugan"
+ ]
+}

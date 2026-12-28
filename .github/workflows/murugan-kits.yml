@@ -1,5 +1,6 @@
 name: Murugan Shorts - make the next ones
-# Keeps about six ready-made Murugan Shorts waiting (autopilot/variety/refill.py): picks the next checked topic, writes, speaks,
+# Keeps about six ready-made Murugan Shorts waiting (autopilot/variety/refill.py): four of five are Murugan's advice for an everyday
+# problem, for every group of people in turn; new problems are thought up when few are left (people.py). It picks the next topic, writes, speaks,
 # paints, films and checks it, and puts it in the private files. short-murugan.yml posts them, one on each of its days.
 # Nobody has to do anything. Stop it: Actions > this pipeline > "..." > Disable workflow, or pipeline_pause.bat (murugan-kits).
 # It uses only what the others leave of the free allowances: evenings of the weekly film's days, and Sundays (see painting_is_free).
@@ -10,7 +11,7 @@ on:
     - cron: "40 17 * * 0,2,4,6"   # 23:10 IST: carries on
   workflow_dispatch:
     inputs:
-      ahead: {description: "How many ready Shorts to keep", default: "6"}
+      ahead: {description: "How many ready everyday Shorts to keep (and one with a checked fact)", default: "6"}
       most: {description: "How many to make at most in this run", default: "2"}
 permissions:
   contents: read
@@ -113,14 +114,6 @@ jobs:
             $open = gh issue list --repo $env:GITHUB_REPOSITORY --state open --json title --jq ".[].title"
             if ($open -notcontains $title) {
               gh issue create --repo $env:GITHUB_REPOSITORY --title $title --assignee $env:GITHUB_REPOSITORY_OWNER --body "Only $ready are waiting. Days without one get the usual Murugan Short, so the channel is never empty. What happened: https://github.com/$env:GITHUB_REPOSITORY/actions/runs/$env:GITHUB_RUN_ID"
-            }
-          }
-          $scripts = Get-Content kits.log | Select-String "(\d+) prepared scripts left$" | Select-Object -Last 1
-          if ($scripts -and [int]$scripts.Matches.Groups[1].Value -lt 40) {
-            $title = "Few Murugan scripts are left"
-            $open = gh issue list --repo $env:GITHUB_REPOSITORY --state open --json title --jq ".[].title"
-            if ($open -notcontains $title) {
-              gh issue create --repo $env:GITHUB_REPOSITORY --title $title --assignee $env:GITHUB_REPOSITORY_OWNER --body "Fewer than 40 prepared scripts are left (about 80 days). The weekly Claude task that writes them has probably stopped: https://claude.ai/code/routines"
             }
           }
           $global:LASTEXITCODE = 0

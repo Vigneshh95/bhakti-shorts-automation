@@ -1,22 +1,18 @@
-"""Takes new scripts into the stock by itself, but only those that pass every check here.
+"""Takes prepared scripts into the stock, but only those that pass every check here.
 
-A weekly Claude task (AUTHOR.md) writes them and pushes a branch claude/murugan-scripts-<date> that holds one file for each
-script: autopilot/variety/incoming/<entry id>.json = {"entry": {...}, "script": {...}} ("entry" is left out when the bank
-has it already). murugan-scripts.yml runs this on the main branch every day; of the other branch it reads those files and nothing else.
-  python -m autopilot.variety.intake need           how many to write now, and of which kinds
-  python -m autopilot.variety.intake check          the files in incoming/ of this checkout (changes nothing)
-  python -m autopilot.variety.intake take BRANCH    puts the good ones into bank/weekly.json, ready/ and ready/order.txt"""
+autopilot/variety/incoming/<entry id>.json = {"entry": {...}, "script": {...}} ("entry" is left out when the bank has it already).
+  python -m autopilot.variety.intake check     looks at them (changes nothing)
+  python -m autopilot.variety.intake take      puts the good ones into bank/more.json, ready/ and ready/order.txt
+How to write them: AUTHOR.md. The pipeline does not need this: without a prepared script the free writer (write.py) writes one."""
 from __future__ import annotations
 
 import html
 import json
 import re
-import subprocess
 import sys
 import unicodedata
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date
 from pathlib import Path
 from urllib.parse import quote, urlsplit, urlunsplit
 
@@ -24,9 +20,6 @@ from autopilot.variety import refill, write
 from shorts.config import ROOT
 
 INCOMING = "autopilot/variety/incoming"
-MOST = 10                      # files read from one branch
-KEEP = 100                     # scripts waiting: about half a year of one Short every second day
-FIRST_USED, BEFORE = date(2027, 1, 6), 6        # the stock's first posting day, and the ready films that wait ahead of it
 
 # where facts may come from. Wikipedia only together with another of these.
 TRUSTED = ("projectmadurai.org", "ta.wikisource.org", "kaumaram.com", "murugan.org", "himalayanacademy.com", "sangamtranslationsbyvaidehi.com", "tamilvu.org",
@@ -76,7 +69,9 @@ def entry_faults(e: dict) -> list[str]:
     if e.get("kind") not in refill.KINDS:
         return ["unknown kind"]
     if e["kind"] == "problem":
-        return [] if e.get("subject_en") and e.get("step") else ["a problem needs subject_en and step"]
+        from autopilot.variety import people
+
+        return [] if e.get("subject_en") and e.get("step") and e.get("people") in people.PEOPLE else ["a problem needs subject_en, step and people"]
     out = [f"{k} is missing" for k in ("facts", "sources", "names_ta", "hook") if not e.get(k)]
     out += ["careful is missing"] if "careful" not in e else []
     if out:
@@ -157,21 +152,9 @@ def stock() -> dict[str, dict]:
     return {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in sorted(write.READY.glob("*.json"))}
 
 
-def need(today: date | None = None) -> dict[str, int]:
-    """How many scripts to write now of each kind, so that about KEEP are always waiting."""
-    order = {l.split()[0]: l.split()[1:] for l in (write.READY / "order.txt").read_text(encoding="utf-8").splitlines() if l.strip()}
-    used = max(0, ((today or date.today()) - FIRST_USED).days // 2 + BEFORE)
-    left = {k: len(v) - used / len(order) for k, v in order.items()}
-    want = {k: 0 for k in refill.KINDS}
-    for _ in range(min(6, max(0, round(KEEP - sum(left.values()))))):
-        k = min(refill.KINDS, key=lambda k: left[k] + want[k])
-        want[k] += 1
-    return want
-
-
 def read(texts: dict[str, str]) -> list[dict]:
     out = []
-    for f, t in sorted(texts.items())[:MOST]:
+    for f, t in sorted(texts.items()):
         name = f.rsplit("/", 1)[-1].removesuffix(".json")
         try:
             d = json.loads(t)
@@ -200,8 +183,8 @@ def judge(files: list[dict]) -> list[tuple[dict, dict]]:
 
 def take(good: list[tuple[dict, dict]]) -> None:
     known = {e["id"] for es in refill.bank().values() for e in es}
-    weekly, order = refill.BANK / "weekly.json", write.READY / "order.txt"
-    entries = json.loads(weekly.read_text(encoding="utf-8")) if weekly.exists() else []
+    more, order = refill.BANK / "more.json", write.READY / "order.txt"
+    entries = json.loads(more.read_text(encoding="utf-8")) if more.exists() else []
     lines = [l.split() for l in order.read_text(encoding="utf-8").splitlines() if l.strip()]
     for d, entry in good:
         if d["id"] not in known:
@@ -209,27 +192,14 @@ def take(good: list[tuple[dict, dict]]) -> None:
         next(l for l in lines if l[0] == entry["kind"]).append(d["id"])
         (write.READY / f"{d['id']}.json").write_text(json.dumps(d["script"], ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
     if entries:
-        weekly.write_text(json.dumps(entries, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
+        more.write_text(json.dumps(entries, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
     order.write_text("\n".join(map(" ".join, lines)) + "\n", encoding="utf-8", newline="\n")
 
 
-def _git(*a: str) -> str:
-    return subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, text=True, encoding="utf-8", check=True).stdout
-
-
 if __name__ == "__main__":
-    what = sys.argv[1] if len(sys.argv) > 1 else "check"
-    if what == "need":
-        print(json.dumps(need()))
-    elif what == "check":
-        files = read({p.name: p.read_text(encoding="utf-8") for p in (ROOT / INCOMING).glob("*.json")})
-        sys.exit(len(judge(files)) != len(files) or not files)
-    elif what == "take":
-        names = [n for n in _git("-c", "core.quotepath=off", "ls-tree", "--name-only", sys.argv[2], INCOMING + "/").splitlines() if n.endswith(".json")]
-        have = stock()
-        good = judge(read({n: _git("show", f"{sys.argv[2]}:{n}") for n in names if Path(n).stem not in have}))
-        if good:
-            take(good)
-        print(f"{len(good)} new scripts taken from {sys.argv[2]}")
-    else:
-        sys.exit(__doc__)
+    files = read({p.name: p.read_text(encoding="utf-8") for p in (ROOT / INCOMING).glob("*.json")})
+    good = judge(files)
+    if sys.argv[1:] == ["take"] and good:
+        take(good)
+        print(f"{len(good)} new scripts taken")
+    sys.exit(len(good) != len(files) or not files)

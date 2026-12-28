@@ -1,0 +1,204 @@
+{
+ "title": "மூணு வருஷமா டீம்ல இருக்கேன், தண்ணி தூக்க மட்டும்",
+ "description_ta": "டீமில் பேர் இருக்கிறது, ஆனால் ஒரு நாள் கூட ஆட இறக்கியதில்லை. வெளியே நின்ற பையனின் கண்ணில் மட்டும் ஒரு விஷயம் பட்டிருந்தது.",
+ "description_en": "For three years a boy has only carried the water for the village volleyball team, but his eyes have not been idle (Tamil comedy).",
+ "hook": "தண்ணி மட்டும்?",
+ "tag": "",
+ "cast": [
+  {
+   "id": "boy1",
+   "name": "Boy",
+   "voice": "Zephyr",
+   "who": "a boy of fourteen, sour and funny about his lot, then excited",
+   "look": "Full-length portrait of a Tamil boy of fourteen: thin dark brown face, short curly black hair, plain loose sky-blue sleeveless cotton shirt, plain black knee-length shorts, bare feet. Plain pale background."
+  },
+  {
+   "id": "coach",
+   "name": "Coach",
+   "voice": "Orus",
+   "who": "the coach, thirty-six, loud, impatient, fair; laughs at himself",
+   "look": "Full-length portrait of a Tamil man of thirty-six: strong dark brown face, short beard, short black hair, plain red half-sleeved cotton shirt, plain long grey trousers, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "boy1",
+   "text": "மூணு வருஷமா டீம்ல என் வேலை, தண்ணி தூக்குறதுதான்!",
+   "tone": "bitter joke, puts the can down",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "நல்ல வேளை நீ இருக்க. எனக்குத் தாகமா இருக்கு!",
+   "tone": "cheerful, hand out",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "கிண்டல் பண்ணாத. ஒரு நாள் கூட என்னை ஆட விட்டதில்ல.",
+   "tone": "sulky",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "சரி, அந்த உயரமான அண்ணன் இப்போ எந்தப் பக்கம் அடிப்பாரு?",
+   "tone": "already watching the game",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "இடது பக்கம். அடிக்கிறதுக்கு முன்னாடி, காலை ஒரு தடவை தேய்ப்பாரு பாரு!",
+   "tone": "bored, sure, knows it by heart",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அட, ஆமா! உள்ள இருக்கிறவங்களுக்கு இது தெரியுமா?",
+   "tone": "thrilled whisper",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அவங்க பந்தை மட்டும் பாக்குறாங்க. வெளிய நிக்கிற உனக்குத்தான் முழு ஆட்டமும் தெரியுது. சொல்லு!",
+   "tone": "discovering it as he says it, then a push",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "சார்! அவரு காலைத் தேய்ச்சா, பந்து இடது பக்கம்!",
+   "tone": "shouting from the line",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "coach",
+   "text": "டேய்... அப்படியே வருதே! இத்தனை நாளா ஏன்டா சொல்லல?",
+   "tone": "stunned, turning round",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "நீங்க தண்ணி மட்டும்தானே சார் கேட்டீங்க!",
+   "tone": "plain truth, no reproach",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "coach",
+   "text": "தண்ணி இருக்கட்டும்டா. வா, என் பக்கத்துல நில்லு.",
+   "tone": "a short laugh, then gruff and warm",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Late afternoon on a sandy village volleyball ground near the coast, one plain net between two wooden posts, palmyra trees: {boy1} stands at the side of the ground holding one big plain steel water can with both hands, a sour face, looking at the viewer. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Late afternoon on a sandy village volleyball ground near the coast, one plain net between two wooden posts, palmyra trees: {god} sits on a wooden bench, one hand held out with the palm up, smiling; his tall golden vel leans against the bench. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Late afternoon on a sandy village volleyball ground near the coast, one plain net between two wooden posts, palmyra trees: one plain white ball hangs high in the golden sky above the net. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture in low golden light: a pair of bare young feet on a sandy ground, one foot scraping the sand, a little dust rising, seen only below the knees. Only these two feet, nobody else."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Late afternoon on a sandy village volleyball ground near the coast, one plain net between two wooden posts, palmyra trees: {god} stands on a wooden bench on tiptoe, one hand shading his eyes, mouth open in wonder; the other hand holds his tall golden vel upright. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Late afternoon on a sandy village volleyball ground near the coast, one plain net between two wooden posts, palmyra trees: close picture of {god}, bright excited eyes, one arm pointing forward, the other hand holding his tall golden vel upright. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Late afternoon on a sandy village volleyball ground near the coast, one plain net between two wooden posts, palmyra trees: {boy1} stands at the edge of the ground, both hands cupped around his mouth, shouting with all his might. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "coach",
+    "boy1"
+   ],
+   "prompt": "Late afternoon on a sandy village volleyball ground near the coast, one plain net between two wooden posts, palmyra trees: {coach} stands on the left with a stunned open mouth, one hand on his own head, looking at {boy1}, who stands on the right with his arms at his sides and an innocent face. Only these two people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Late afternoon on a sandy village volleyball ground near the coast, one plain net between two wooden posts, palmyra trees: one big plain steel water can stands alone on an empty wooden bench, long golden shadows. No people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "coach",
+    "boy1"
+   ],
+   "prompt": "Late afternoon on a sandy village volleyball ground near the coast, one plain net between two wooden posts, palmyra trees: {coach} stands with one hand on the shoulder of {boy1}, who stands beside him very straight with a wide proud smile, his hands at his sides. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "hero_motif_1",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "வாலிபால்",
+  "கிராமத்து விளையாட்டு",
+  "தன்னம்பிக்கை",
+  "குட்டி முருகன்",
+  "volleyball tamil",
+  "sports motivation tamil",
+  "tamil comedy short film",
+  "baby murugan"
+ ]
+}

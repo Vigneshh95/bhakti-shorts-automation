@@ -1,0 +1,203 @@
+{
+ "title": "வேலை போயிடுச்சு, ஆனா தினமும் பையோட கிளம்புறேன்",
+ "description_ta": "வேலை போனதை வீட்டில் சொல்ல முடியாமல், தினமும் பையை மாட்டிக்கொண்டு கிளம்பும் ஒரு மகன். கடற்கரையில் குட்டி முருகன் அந்தப் பையைத் தூக்கிப் பார்த்தான்; அது ஏனோ மிகவும் கனமாக இருந்தது.",
+ "description_en": "A son who lost his job still leaves home with his bag every morning, and baby Murugan wonders why the bag is so heavy (Tamil short film).",
+ "hook": "இருபது நாளாச்சு",
+ "tag": "",
+ "cast": [
+  {
+   "id": "son",
+   "name": "Son",
+   "voice": "Orus",
+   "who": "twenty-five, neat, ashamed, keeps his voice level; breaks when he says it",
+   "look": "Full-length portrait of a Tamil man of twenty-five: lean brown face, light stubble, short neat black hair, plain pale blue full-sleeved shirt, plain dark grey trousers, bare feet. Plain pale background."
+  },
+  {
+   "id": "father",
+   "name": "Father",
+   "voice": "Algenib",
+   "who": "his father, sixty, retired mill worker, slow, few words, immense quiet love",
+   "look": "Full-length portrait of a Tamil man of sixty: lined dark brown face, grey moustache, short grey hair, plain white sleeveless cotton vest, plain white cotton veshti, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "son",
+   "text": "வேலை போய் இருபது நாளாச்சு. வீட்டுல யாருக்கும் தெரியாது.",
+   "tone": "low, says it for the first time",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்போ தினமும் பையை மாட்டிட்டு எங்க போற?",
+   "tone": "quiet, curious",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "இங்கதான். அம்மா கட்டிக் குடுத்த டிபனை, இங்க உக்காந்து சாப்பிடுறேன்.",
+   "tone": "looks at the sea, ashamed",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "யப்பா! இந்தப் பை ஏன் இவ்வளவு கனமா இருக்கு?",
+   "tone": "tugging at the bag, groaning",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "கனமா? டிபன் பாக்ஸ் மட்டும்தானே இருக்கு.",
+   "tone": "puzzled",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "யார்கிட்டயும் சொல்லாதது உள்ள இருக்கே! அதை வீட்டுல ஒருத்தர்கிட்டயாவது இறக்கி வை.",
+   "tone": "soft, sure, patting the bag",
+   "gap": 1.3,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "அப்பா... எனக்கு வேலை போயிடுச்சுப்பா.",
+   "tone": "at the door, evening; the voice gives way",
+   "gap": 1.5,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "தெரியும்டா. தினமும் உன் செருப்புல கடல் மண் இருந்துச்சு.",
+   "tone": "after a silence, calm, no reproach",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "ஏன்பா... எதுவும் கேக்கல?",
+   "tone": "hardly a voice",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "நீயா சொல்லட்டும்னு இருந்தேன்.",
+   "tone": "simple, looking away",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "நாளைக்கு ரெண்டு பேருக்கும் டிபன் கட்டச் சொல்றேன். நானும் வரேன்.",
+   "tone": "gruff, tender, as if arranging a small errand",
+   "gap": 2.7,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Morning on the wide sandy beach of Chennai, pale sun, quiet waves, one old wooden fishing boat: {son} sits alone on the sand beside the boat, a plain black shoulder bag next to him, arms around his knees, looking out at the sea. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Morning on the wide sandy beach of Chennai, pale sun, quiet waves, one old wooden fishing boat: {god} sits on the edge of the old wooden boat, looking down with calm curious eyes, both hands on the wood; his tall golden vel leans against the boat. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning on the wide sandy beach of Chennai, pale sun, quiet waves, one old wooden fishing boat: close picture of one open round steel lunch box with lemon rice, standing on a folded cloth on the sand, the sea soft behind it. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Morning on the wide sandy beach of Chennai, pale sun, quiet waves, one old wooden fishing boat: {god} pulls with both hands at the strap of a plain black shoulder bag that lies on the sand, leaning back with all his weight, cheeks puffed; his tall golden vel leans against the old wooden boat. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Morning on the wide sandy beach of Chennai, pale sun, quiet waves, one old wooden fishing boat: {god} sits on the sand beside a plain black shoulder bag, one small hand laid gently on it, looking up with tender eyes; his tall golden vel leans against the old wooden boat. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Dusk at the doorway of a small plain old house in a narrow city lane, yellow light from inside: {son}, seen from the knees up, stands before the door with bowed head, a plain black bag hanging from his shoulder, his arms at his sides. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "father"
+   ],
+   "prompt": "Dusk at the doorway of a small plain old house, yellow light from inside: {father} sits on the stone doorstep, hands on his knees, looking up with calm kind eyes. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 3,
+   "cast": [],
+   "prompt": "Close picture in yellow evening light: one pair of worn brown leather sandals stands on a stone doorstep, pale sea sand in their seams and a little sand on the stone. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "son",
+    "father"
+   ],
+   "prompt": "Night at the doorway of a small plain old house, yellow light from inside: {son} sits on the stone doorstep beside {father} and hides his face in his hands; the father lays one hand on his back and looks straight ahead. Only these two people."
+  },
+  {
+   "line": 10,
+   "word": 3,
+   "cast": [],
+   "prompt": "Early morning in a simple old kitchen, soft window light: two round closed steel lunch boxes stand side by side on a stone shelf. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "painful_journey_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 7
+  }
+ ],
+ "ambience": "sea",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "வேலை போயிடுச்சு",
+  "அப்பா மகன் பாசம்",
+  "வேலை இல்லா பட்டதாரி",
+  "குட்டி முருகன்",
+  "job loss tamil",
+  "appa magan tamil",
+  "father son emotional tamil",
+  "baby murugan"
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "title": "ஒரே வீட்ல இருந்தும், பேசுறது துண்டுச் சீட்டுலதான்!",
+ "description_ta": "அவளுக்குப் பகல் வேலை, அவருக்கு ராத்திரி வேலை. பால் வாங்கு, பில் கட்டு என்று மட்டுமே பேசிய சீட்டில் ஒரு நாள் புதிதாக ஒரு வரி வந்தது.",
+ "description_en": "A couple on opposite shifts talk only through scraps of paper, until baby Murugan asks where the husband is in his note (Tamil short film).",
+ "hook": "துண்டுச் சீட்டு!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "wife",
+   "name": "Wife",
+   "voice": "Aoede",
+   "who": "a garment worker of twenty-nine, tired after work, dry humour, missing her husband",
+   "look": "Full-length portrait of a Tamil woman of twenty-nine: slim brown face, long black plait, small dot on her forehead, plain mustard yellow cotton salwar kameez with a maroon cotton dupatta, bare feet. Plain pale background."
+  },
+  {
+   "id": "husband",
+   "name": "Husband",
+   "voice": "Orus",
+   "who": "a night watchman of thirty-three, just home at dawn, sleepy, honest, tender in a clumsy way",
+   "look": "Full-length portrait of a Tamil man of thirty-three: lean brown face, short black hair, thin moustache, plain grey half-sleeved shirt, plain dark blue trousers, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "wife",
+   "text": "நானும் அவரும் பேசுறதே துண்டுச் சீட்டுலதான், முருகா!",
+   "tone": "half laughing, half fed up, holding it up",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஒரே வீட்லதான இருக்கீங்க? அப்புறம் எதுக்குத் தபால்?",
+   "tone": "truly puzzled",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "wife",
+   "text": "எனக்குப் பகல் வேலை, அவருக்கு ராத்திரி வேலை. நான் வர்றதுக்குள்ள அவரு கிளம்பிடுவாரு.",
+   "tone": "explaining as she has done many times, tired",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "இன்னைக்கு என்ன எழுதியிருக்காரு?",
+   "tone": "curious, whispering as if it were a secret",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "wife",
+   "text": "பால் வாங்கு. கரண்ட் பில் கட்டு. அவ்ளோதான்.",
+   "tone": "reads flatly, a small sigh",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "பால் இருக்கு, பில்லு இருக்கு. அதுல அவரு எங்க?",
+   "tone": "turns the paper round, looking for him",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "சூரியன் போகும்போது, கொஞ்சம் வெளிச்சத்தை நிலாகிட்ட விட்டுட்டுப் போகுது. உங்க சீட்டுல, உங்களையும் கொஞ்சம் வைங்க!",
+   "tone": "soft, looking up at the moon, sharing a discovery",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "wife",
+   "text": "உப்புமா வச்சிருக்கேன். நீங்க இல்லாம, ருசியே இல்ல.",
+   "tone": "says slowly what she is writing, shy smile",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "husband",
+   "text": "உப்புமா, உண்மையிலேயே ருசியா இல்ல.",
+   "tone": "dawn, sleepy, chewing, dead honest",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "husband",
+   "text": "ஆனா இந்தச் சீட்டை, நாலு தடவை படிச்சேன்.",
+   "tone": "low, almost to himself, moved",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "wife"
+   ],
+   "prompt": "In the small rented one-room home of a young couple, a gas stove on a stone counter, a steel water pot, a blue wall, evening bulb light: {wife} stands facing the viewer, tired smile, holding up one small torn blank scrap of paper in one hand, her other hand on her hip. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In the small rented one-room home of a young couple, a gas stove on a stone counter, a steel water pot, a blue wall, evening bulb light: {god} sits on the stone counter beside the steel water pot, head tilted, puzzled wide eyes, both hands on his knees; his tall golden vel leans against the wall beside him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture on a blue wall: two iron hooks side by side, on the left hook hangs a woman's plain cloth handbag, the right hook is empty, warm evening light from a window. No people."
+  },
+  {
+   "line": 2,
+   "word": 6,
+   "cast": [
+    "husband"
+   ],
+   "prompt": "Blue evening in a narrow city lane of small houses: {husband}, seen from behind and from the knees up, walks away under a street lamp, one hand holding a small steel lunch box, the other arm hanging. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god",
+    "wife"
+   ],
+   "prompt": "In the small rented one-room home of a young couple, a gas stove on a stone counter, a steel water pot, a blue wall, evening bulb light: {god} on the left stands on tiptoe on a low wooden stool, full of curiosity, looking at {wife}, who stands on the right and looks down with a flat tired face at one small blank scrap of paper in one hand, her other arm at her side; the tall golden vel leans against the wall. Only these two people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture, evening bulb light: {god} holds one small blank scrap of paper up in front of his face with both hands and looks with one eye past its edge, searching; his tall golden vel leans against the wall behind him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night at an open window of a small city home: a big full moon over dark flat rooftops, silver moonlight falling on the window sill where one steel tumbler stands. No people."
+  },
+  {
+   "line": 6,
+   "word": 7,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Night at an open window of a small city home, moonlight: {god} sits on the window sill, chin on one hand, and looks up at the sky with a gentle smile, the other hand on his knee; his tall golden vel leans beside the window. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "wife"
+   ],
+   "prompt": "In the small rented one-room home of a young couple, a gas stove on a stone counter, a steel water pot, a blue wall, night, warm bulb light: {wife} sits cross-legged on the floor, bends over one small blank paper on a low wooden stool and writes with one short pencil, a shy smile; beside her a covered steel bowl. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "husband"
+   ],
+   "prompt": "In the small rented one-room home of a young couple, a gas stove on a stone counter, a steel water pot, a blue wall, first grey-golden light of dawn: {husband} sits cross-legged on the floor, one steel plate of white upma on the floor before him, chewing with a very honest unconvinced face, both hands on his knees. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "husband"
+   ],
+   "prompt": "Close picture, golden light of dawn in a small home: {husband} looks down with soft shining eyes and a small smile at one small blank scrap of paper that he holds in both hands. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "கணவன் மனைவி பாசம்",
+  "நைட் ஷிப்ட்",
+  "வேலைக்குப் போகும் மனைவி",
+  "husband wife love tamil",
+  "night shift couple",
+  "tamil couple short film",
+  "baby murugan"
+ ]
+}

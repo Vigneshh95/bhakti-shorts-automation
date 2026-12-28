@@ -1,6 +1,7 @@
 """Keeps the shelf of ready Shorts full, by itself:  python -m autopilot.variety.refill [--ahead 6] [--most 2] [--keep-here]
 
-Takes the kind that was made longest ago, the next unused entry of its bank, writes, speaks, paints, films and checks
+Most Shorts are Murugan's advice for an everyday problem, for every group of people in turn (people.py); one in five tells a
+checked fact: a temple, a question, an old line or a story. It takes the next unused entry of the bank, writes, speaks, paints, films and checks
 it (write.py, make.py, look.py), and puts the finished kit on the shelf in the private files. The daily run posts it.
 - A free allowance used up: it stops and the next run carries on where it was (.cache/variety is kept between runs).
 - An entry that fails twice is set aside. Nothing half good is put on the shelf; an empty shelf means the usual Short.
@@ -14,10 +15,11 @@ import shutil
 import subprocess
 import sys
 import time
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from autopilot.variety import look, make as M, shelf, write
+from autopilot.variety import look, make as M, people, shelf, write
 from autopilot.variety.write import Wait
 from shorts.config import ROOT
 from shorts.log import log, setup_logging
@@ -51,6 +53,7 @@ def bank() -> dict[str, list[dict]]:
     for f in sorted(BANK.glob("*.json")):
         for e in json.loads(f.read_text(encoding="utf-8")):
             out[e["kind"]].append(e)
+    out["problem"] += people.ideas()
     known = json.loads((ROOT / "stories" / "sources" / "aathichoodi.json").read_text(encoding="utf-8"))
     out["old_line"] += [dict(id=f"aathichoodi-{l['n']}", kind="old_line", line=l["line"], work_ta="ஆத்திசூடி", author_ta="ஔவையார்", ref=str(l["n"]), meaning=l["gloss"],
                              facts=[dict(n=1, type="text", text=f"Avvaiyar wrote this line; it is line {l['n']} of her Aathichoodi, short lines for children to learn. Its meaning: {l['gloss']}")],
@@ -73,12 +76,16 @@ class Ledger:
 
     def note(self, entry: dict, status: str, **more) -> None:
         old = self.d.get(entry["id"], {})
-        self.d[entry["id"]] = {**old, "kind": entry["kind"], "status": status, "at": datetime.now(timezone.utc).isoformat(), **more}
+        self.d[entry["id"]] = {**old, "kind": entry["kind"], **({"people": entry["people"]} if "people" in entry else {}), "status": status, "at": datetime.now(timezone.utc).isoformat(), **more}
         self.path.parent.mkdir(parents=True, exist_ok=True)
         self.path.write_text(json.dumps(self.d, ensure_ascii=False, indent=1), encoding="utf-8")
 
     def free(self, entry: dict) -> bool:
         return self.d.get(entry["id"], {}).get("status") not in ("made", "set_aside")
+
+    def last_for(self, group: str) -> str:
+        """When a Short for this group of people was last made ("" = never)."""
+        return max((r["at"] for r in self.d.values() if r.get("people") == group and r["status"] == "made"), default="")
 
     def last(self, kind: str) -> str:
         """When this kind was last made ("" = never); the first five, made by hand, count in their order."""
@@ -86,9 +93,19 @@ class Ledger:
         return max(times) if times else f"0{list(BY_HAND.values()).index(kind)}"
 
 
-def next_entry(entries: dict[str, list[dict]], ledger: Ledger, tried: set[str]) -> dict | None:
-    for kind in sorted(KINDS, key=ledger.last):
+def wanted(ready: Counter, ahead: int) -> str | None:
+    """What the shelf needs next: "problem", "fact" (any of the other kinds) or nothing."""
+    facts = sum(ready.values()) - ready["problem"]
+    if ready["problem"] < 2:
+        return "problem"
+    return "fact" if not facts else "problem" if ready["problem"] < ahead else None
+
+
+def next_entry(entries: dict[str, list[dict]], ledger: Ledger, tried: set[str], want: str = "problem") -> dict | None:
+    for kind in sorted(KINDS, key=lambda k: ((k == "problem") != (want == "problem"), ledger.last(k))):
         free = [e for e in entries[kind] if e["id"] not in tried and ledger.free(e)]
+        if kind == "problem":
+            free.sort(key=lambda e: ledger.last_for(e.get("people", "")))         # the group that has waited longest (the order stays within a group)
         e = next((e for e in free if (write.READY / f"{e['id']}.json").exists()), free[0] if free else None)      # prepared ones first
         if e:
             return e
@@ -96,7 +113,15 @@ def next_entry(entries: dict[str, list[dict]], ledger: Ledger, tried: set[str]) 
     return None
 
 
-def _example(kind: str) -> str:
+def _example(entry: dict) -> str:
+    """A finished script of this kind; for an everyday problem one for the same people."""
+    kind = entry["kind"]
+    if kind == "problem":
+        like = [f for e in bank()[kind] if e.get("people") == entry.get("people") and "advice_en" in e and e["id"] != entry["id"] and (f := write.READY / f"{e['id']}.json").exists()]
+        if like:
+            d = json.loads(like[int(hashlib.md5(entry["id"].encode()).hexdigest(), 16) % len(like)].read_text(encoding="utf-8"))
+            return json.dumps(dict(title=d["title"], hook=d["hook"], lines=[{k: l[k] for k in ("who", "text", "tone")} for l in d["lines"]],
+                                   shots=[x["prompt"] for x in d["shots"]]), ensure_ascii=False)
     s = M.spec(EXAMPLE[kind])
     return json.dumps(dict(title=s["title"], hook=s["hook"], lines=[{k: l[k] for k in ("who", "text", "tone")} for l in s["lines"]],
                            shots=[x["prompt"] for x in s["shots"] if "prompt" in x]), ensure_ascii=False)
@@ -108,7 +133,7 @@ def make_one(entry: dict, name: str, recent: list[str]) -> Path:
 
     work = M.WORK / name
     if not (work / "script.json").exists():
-        s = write.write(entry, name, recent, _example(entry["kind"]))
+        s = write.write(entry, name, recent, _example(entry))
         work.mkdir(parents=True, exist_ok=True)
         (work / "script.json").write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
     s = M.spec(name)
@@ -149,7 +174,9 @@ def save(names: list[str], message: str) -> None:
     (CLONE / "murugan_kits").mkdir(exist_ok=True)
     for n in names:
         shutil.copytree(M.KITS / n, CLONE / "murugan_kits" / n, dirs_exist_ok=True)
-    shutil.copyfile(M.KITS / "ledger.json", CLONE / "murugan_kits" / "ledger.json")
+    for f in ("ledger.json", "ideas.json"):
+        if (M.KITS / f).exists():
+            shutil.copyfile(M.KITS / f, CLONE / "murugan_kits" / f)
     git("add", "murugan_kits")
     if git("diff", "--cached", "--quiet").returncode == 0:
         return
@@ -162,6 +189,17 @@ def save(names: list[str], message: str) -> None:
         if git("push", "-q").returncode == 0:
             return
     raise RuntimeError("the private files could not be sent up")
+
+
+def _new_ideas(entries: dict[str, list[dict]], ledger: Ledger) -> None:
+    """The everyday problems never run out: new ones are thought up before that."""
+    unused = [e for e in entries["problem"] if ledger.free(e)]
+    if len(unused) >= people.LOW:
+        return
+    try:
+        entries["problem"] += people.think_up(entries["problem"], unused)
+    except Exception as e:  # noqa: BLE001 -- there are still some left; the next run tries again
+        log.warning("  no new everyday problems now: %s", str(e)[:200])
 
 
 def refill(ahead: int = 6, most: int = 2, minutes: float = 100, keep_here: bool = False, topic: str = "") -> int:
@@ -180,12 +218,15 @@ def refill(ahead: int = 6, most: int = 2, minutes: float = 100, keep_here: bool 
     if not writing_is_free():
         log.info("  ⏸ these hours' free allowances belong to the weekly film: nothing is made now")
 
-    while writing_is_free() and (ready := shelf.left(settings, history)) < ahead and made < most and fails < 3 and time.time() < end:
+    elif not topic:
+        _new_ideas(entries, ledger)
+
+    while writing_is_free() and (want := topic or wanted(shelf.kinds(settings, history), ahead)) and made < most and fails < 3 and time.time() < end:
         started = [n.name for n in M.WORK.glob("2*_*") if (n / "entry.json").exists() and not (M.KITS / n.name).exists()]
         entry = next((e for n in sorted(started) if ledger.free(e := json.loads((M.WORK / n / "entry.json").read_text(encoding="utf-8"))) and e["id"] not in tried), None)
         name = next((n for n in sorted(started) if entry and n.endswith(f"_{entry['id']}")), None)
         if entry is None:
-            entry = next_entry(entries, ledger, tried)
+            entry = next_entry(entries, ledger, tried, "problem" if want == "problem" else "fact")
             if entry is None:
                 log.warning("  the bank is empty")
                 break
@@ -214,7 +255,7 @@ def refill(ahead: int = 6, most: int = 2, minutes: float = 100, keep_here: bool 
         log.info("✅ %s is ready", name)
         if not keep_here:
             save([name], f"Murugan Shorts: {name}")
-    if not keep_here and (M.KITS / "ledger.json").exists():
+    if not keep_here and ((M.KITS / "ledger.json").exists() or people.ideas()):
         save([], "Murugan Shorts: the ledger")
     log.info("▶ %d prepared scripts left", sum((write.READY / f"{e['id']}.json").exists() for v in bank().values() for e in v if ledger.free(e)))
     log.info("✅ %d made now, %d Shorts ready", made, ready := shelf.left(settings, history))

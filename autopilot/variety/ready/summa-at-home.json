@@ -1,0 +1,198 @@
+{
+ "title": "வேலை ஒண்ணும் இல்ல, சும்மா வீட்லதான் இருக்கேன்!",
+ "description_ta": "கணக்கெடுக்க வந்தவர் வேலை என்ன என்று கேட்டார்; சும்மாதான் என்றாள் அவள். கையில் இருந்த பூமாலை வேறு ஒரு பதில் சொன்னது.",
+ "description_en": "Asked about her work, a village homemaker says 'nothing, I am just at home', and baby Murugan begins to count (Tamil comedy).",
+ "hook": "சும்மாவா?",
+ "tag": "",
+ "cast": [
+  {
+   "id": "amma",
+   "name": "Homemaker",
+   "voice": "Sulafat",
+   "who": "a village homemaker of forty-five, modest, brisk, humorous; finds her pride",
+   "look": "Full-length portrait of a Tamil woman of forty-five: round dark brown face, black hair with a little grey in a bun, red dot on her forehead, plain turmeric-yellow cotton sari, plain green blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "officer",
+   "name": "Officer",
+   "voice": "Orus",
+   "who": "a young government man of thirty-four who goes from house to house, polite, bored, then touched",
+   "look": "Full-length portrait of a Tamil man of thirty-four: slim brown face, neat black hair, small moustache, plain light blue half-sleeved shirt, plain grey trousers, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "amma",
+   "text": "எனக்கு வேலையா? ஒண்ணும் இல்ல சார், சும்மா வீட்லதான்.",
+   "tone": "waves it away, a little embarrassed",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "officer",
+   "text": "சரிங்க. வேலை இல்லைன்னு எழுதிக்கிறேன்.",
+   "tone": "polite, flat, writing",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அம்மா, காலையில அஞ்சு மணிக்கு எழுந்தது யாரு?",
+   "tone": "innocent, sweet",
+   "gap": 0.2,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "நான்தான்.",
+   "tone": "without thinking",
+   "gap": 0.2,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "தண்ணி பிடிச்சது? துணி தோச்சது? ஆட்டுக்குத் தழை வெட்டுனது?",
+   "tone": "counting on his fingers, faster and faster",
+   "gap": 0.2,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "எல்லாம் நான்தான். ஆனா, அதெல்லாம் ஒரு வேலையா?",
+   "tone": "laughs, honestly means it",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "உங்க கையில இருக்கிற மாலையைப் பாருங்க. பூதான் தெரியுது, நாரு தெரியல. நாரை உருவிட்டா, எல்லாப் பூவும் கொட்டிடும்!",
+   "tone": "looking closely at it, wondering, soft",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "சார், நில்லுங்க! சும்மான்னு எழுதினதை அடிச்சிடுங்க. லீவே இல்லாத வேலைன்னு எழுதுங்க!",
+   "tone": "calls after him, head up, laughing pride",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "officer",
+   "text": "எங்க வீட்லயும், சும்மா ஒருத்தங்க இருக்காங்க...",
+   "tone": "stops, thinks of his own wife, slow",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "officer",
+   "text": "அந்தப் பூவுல, ஒரு முழம் கிடைக்குமாங்க?",
+   "tone": "shy, quiet",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "On the red-oxide verandah of a small village house with a tiled roof, bright morning light, {amma} sits cross-legged on the floor, looking up with a modest embarrassed smile, one hand holding a short string of white jasmine flowers, the other hand waving it off; a flat cane basket of loose white jasmine before her. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "officer"
+   ],
+   "prompt": "In the front yard of a small village house, bright morning light: {officer}, seen from the knees up, stands, looking down with a bored polite face at one plain brown wooden writing board that he holds in one hand, a pen in the other hand. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "On the red-oxide verandah of a small village house with a tiled roof, bright morning light, {god} lies on his stomach on the floor, chin on both hands, looking up sweetly at the viewer, feet in the air; his tall golden vel leans against a wooden pillar. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Bright morning at the back of a small village house: three shining full water pots stand in a row beside a stone, wet coloured clothes hang on a rope between two trees, and one brown goat eats from a fresh bundle of green leaves on the ground. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "amma",
+    "god"
+   ],
+   "prompt": "On the red-oxide verandah of a small village house with a tiled roof, bright morning light, {amma} on the right laughs with her head a little back, one hand on her chest; {god} on the left sits beside her, holding up both hands with all fingers spread, very serious; the tall golden vel leans against the wooden pillar. Only these two people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "On the red-oxide verandah of a small village house with a tiled roof, bright morning light, {god} kneels beside a flat cane basket and looks with wondering eyes at one long thick string of white jasmine flowers that he holds up with both hands; his tall golden vel leans against the wooden pillar. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 9,
+   "cast": [],
+   "prompt": "Close picture in soft morning light on a red-oxide floor: a bare thin thread of banana fibre lying alone, and around it loose white jasmine flowers scattered everywhere. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "On the red-oxide verandah of a small village house with a tiled roof, bright morning light, {amma} stands upright at the edge of the verandah, chin up, laughing proudly, one arm raised to call somebody back, the other hand on her hip. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "officer"
+   ],
+   "prompt": "Close picture in the front yard of a small village house, bright morning light: {officer} stands still and looks down thoughtfully with soft eyes, his writing board pressed against his chest with one arm, the other arm hanging. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "officer",
+    "amma"
+   ],
+   "prompt": "In the front yard of a small village house, bright morning light: {officer} on the left holds out one open hand with a shy smile; {amma} on the right smiles warmly and holds one string of white jasmine flowers over his hand; both seen from the knees up. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "இல்லத்தரசி",
+  "வீட்டு வேலை",
+  "அம்மா உழைப்பு",
+  "housewife tamil",
+  "homemaker respect tamil",
+  "amma comedy tamil",
+  "baby murugan"
+ ]
+}

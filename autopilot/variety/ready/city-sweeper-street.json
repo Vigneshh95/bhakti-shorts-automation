@@ -1,0 +1,197 @@
+{
+ "title": "பெருக்கி முடிக்கிறதுக்குள்ள, மறுபடியும் குப்பை!",
+ "description_ta": "இருபது வருஷமாக ஒரே தெருவைப் பெருக்கும் அக்காவுக்கு, தன் வேலை கண்ணுக்கே தெரியவில்லை என்ற வருத்தம். குட்டி முருகன் அவர் கையில் இருந்ததைப் பார்த்து ஒன்று சொன்னான்.",
+ "description_en": "A street sweeper feels that nobody can see her work, until baby Murugan notices what she has picked up (Tamil short film).",
+ "hook": "மறுபடியும் குப்பை!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "akka",
+   "name": "Sweeper",
+   "voice": "Sulafat",
+   "who": "a street sweeper of forty-eight, witty, weary, grows tall with pride",
+   "look": "Full-length portrait of a strong Tamil woman of forty-eight: dark brown face with lively eyes, black hair in a tight bun, small red dot on her forehead, plain blue cotton sari tucked up at the waist, plain orange sleeveless work jacket over a blue blouse, plain black rubber sandals. Plain pale background."
+  },
+  {
+   "id": "girl",
+   "name": "Schoolgirl",
+   "voice": "Zephyr",
+   "who": "a girl of nine, polite, cheerful, out of breath",
+   "look": "Full-length portrait of a Tamil girl of nine: brown face, two black plaits with white ribbons, plain white school blouse, plain dark green knee-length skirt, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "akka",
+   "text": "இப்போதான் பெருக்குனேன். அதுக்குள்ள மறுபடியும் குப்பை!",
+   "tone": "exasperated, funny",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "தெரு உங்ககூட விளையாடுதா, அக்கா?",
+   "tone": "delighted by the game",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "akka",
+   "text": "இருபது வருஷமா இதே விளையாட்டுதான்! பண்ணின வேலை, யார் கண்ணுக்கும் தெரியாது.",
+   "tone": "a snort of laughter, then it goes thin",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அது என்ன, முறத்துல மின்னுது?",
+   "tone": "peering",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "akka",
+   "text": "உடைஞ்ச கண்ணாடிடா. நடு ரோட்டுல கிடந்துச்சு. யார் கால்லயாவது குத்தியிருக்கும்.",
+   "tone": "matter-of-fact",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஆனா யாருக்கும் குத்தலையே! நீங்க பண்ற நல்லது கண்ணுக்குத் தெரியாது, அக்கா. ஏன்னா, யாருக்கும் ஒண்ணும் ஆகல!",
+   "tone": "works it out as he speaks, then shines",
+   "gap": 1.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "அக்கா! என் செருப்பு அறுந்துடுச்சு. வெறுங்கால்ல நடந்தா, ஏதாவது குத்துமா?",
+   "tone": "running up, a broken slipper in hand",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "akka",
+   "text": "என் தெருவுலயா? தாராளமா நட, கண்ணு!",
+   "tone": "a pause, then proud, chin up",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "இது உங்க தெருவா, அக்கா?",
+   "tone": "wide-eyed, impressed",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "akka",
+   "text": "ஆமா. இந்த முனையிலேர்ந்து, அந்த முனை வரைக்கும்!",
+   "tone": "like a queen showing her kingdom, a smile breaking out",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "akka"
+   ],
+   "prompt": "Fresh early morning light in a clean narrow street of old small houses in a Tamil town: {akka} stands with a long broom in both hands and looks back over her shoulder with a comic angry face. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Fresh early morning light in a clean narrow street of old small houses in a Tamil town: {god} crouches behind a small heap of dry leaves as if playing hide and seek, laughing, both hands on his knees; his tall golden vel leans against a house wall. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "akka"
+   ],
+   "prompt": "Fresh early morning light in a clean narrow street of old small houses in a Tamil town: {akka} leans on a long broom held upright in both hands and looks down the long street with a tired wry smile. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Fresh early morning light in a clean narrow street of old small houses in a Tamil town: close picture of a flat bamboo winnowing tray lying on the ground with dry leaves and a few small pieces of clear glass glittering in the sun. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "akka"
+   ],
+   "prompt": "Fresh early morning light in a clean narrow street of old small houses in a Tamil town: {akka} squats and drops a small shining piece from her right hand onto a flat bamboo tray that stands on the ground, her left hand on her knee. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Fresh early morning light in a clean narrow street of old small houses in a Tamil town: {god} sits on a clean house step and looks up with shining eyes and a wide smile, both hands pressed together under his chin; his tall golden vel leans against the door frame. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 3,
+   "cast": [],
+   "prompt": "Fresh early morning light in a clean narrow street of old small houses in a Tamil town: the long empty street lies spotless and shining in the low sun, every doorstep clean, one long broom leaning against a house wall. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Fresh early morning light in a clean narrow street of old small houses in a Tamil town: {girl} stands barefoot on one leg with a school bag on her back, holding up one small broken brown slipper in her right hand, her left hand on a house wall. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 2,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Fresh golden morning light in a clean narrow street of old small houses in a Tamil town: seen from behind, {girl} skips barefoot down the middle of the spotless street, plaits flying, arms swinging. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 2,
+   "cast": [
+    "akka"
+   ],
+   "prompt": "Fresh early morning light in a clean narrow street of old small houses in a Tamil town: {akka} stands tall at the head of the long clean street like a queen, one arm stretched out wide to show it, a long broom held upright in the other hand, golden sunrise at the far end. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "hero_motif_1",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "தூய்மைப் பணியாளர்",
+  "தெரு பெருக்குறது",
+  "உழைப்பு",
+  "sanitation worker tamil",
+  "street sweeper tamil",
+  "respect workers tamil",
+  "குட்டி முருகன்",
+  "baby murugan"
+ ]
+}

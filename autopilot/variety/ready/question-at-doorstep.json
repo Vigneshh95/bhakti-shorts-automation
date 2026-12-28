@@ -1,0 +1,213 @@
+{
+ "title": "விசேஷம் உண்டா? எட்டு வருஷமா இதே கேள்விதான்!",
+ "description_ta": "கல்யாணமாகி எட்டு வருஷம்; போகும் இடமெல்லாம் அதே கேள்வி. சிரித்துவிட்டு வந்தவள் தன் வீட்டு வாசலில் உடைந்துபோனாள்; குட்டி முருகன் அவள் செருப்பைக் காட்டினான்.",
+ "description_en": "Eight years of the same question from relatives, and baby Murugan points at the mud on her slippers (Tamil short film about a childless couple).",
+ "hook": "விசேஷம் உண்டா?",
+ "tag": "",
+ "cast": [
+  {
+   "id": "meena",
+   "name": "Meena",
+   "voice": "Aoede",
+   "who": "a woman of thirty-five, brave in company, breaks at her own door; then a freed laugh",
+   "look": "Full-length portrait of a Tamil woman of thirty-five: gentle brown face, black hair in a plait with jasmine, small red dot on her forehead, plain peacock-blue silk sari, plain gold-coloured blouse, a few glass bangles, bare feet. Plain pale background."
+  },
+  {
+   "id": "kumar",
+   "name": "Kumar",
+   "voice": "Orus",
+   "who": "her husband of thirty-eight, quiet, the same hurt, hides it in a joke",
+   "look": "Full-length portrait of a Tamil man of thirty-eight: kind brown face, moustache, neat black hair, plain cream shirt, plain white veshti, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "meena",
+   "text": "சாப்பிட்டியான்னு கேக்கல. விசேஷம் உண்டான்னு கேட்டாங்க!",
+   "tone": "holding herself together, a thin voice",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "விசேஷம்னா... பாயசமா?",
+   "tone": "bright, innocent",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "meena",
+   "text": "குழந்தை வருதான்னு அர்த்தம் கண்ணா. கல்யாணமாகி எட்டு வருஷமா, அதே கேள்வி.",
+   "tone": "smiles at him, then the smile gives way",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "meena",
+   "text": "அங்க சிரிச்சுட்டேன். நம்ம வாசல் வந்ததும்... முடியல.",
+   "tone": "breaks on the last word",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அக்கா, உன் செருப்பெல்லாம் சேறு. அப்படியே உள்ள போவியா?",
+   "tone": "looks down, seems to change the subject",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "meena",
+   "text": "சேச்சே! வாசல்லயே விட்டுடுவேன்.",
+   "tone": "automatic, a housewife's reflex",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அந்தக் கேள்வியும் வழியில ஒட்டிக்கிட்டதுதான். அதையும் இங்கயே விட்டுட்டு, உள்ள வா அக்கா.",
+   "tone": "low, warm, holding out his hand",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "meena",
+   "text": "ஏங்க... இன்னைக்கு மூணு கேள்வி. எல்லாத்தையும் வாசல்லயே விட்டுட்டேன்.",
+   "tone": "trying it out, half a laugh",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "kumar",
+   "text": "மூணுதானா? எனக்கு அஞ்சு! இரு, நானும் உதறிட்டு வர்றேன்.",
+   "tone": "so he was asked too; makes a joke of it",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "இப்பவாவது பாயசம் உண்டா?",
+   "tone": "patience at an end",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "meena",
+   "text": "உண்டு கண்ணா. நம்ம மூணு பேருக்கும்!",
+   "tone": "laughing freely",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "meena"
+   ],
+   "prompt": "Late afternoon at the front door of a neat small house in Madurai, a red doorstep, a thin kolam, soft light after rain: seen from the waist up, {meena} stands before the closed door, holding the end of her sari with both hands, a fixed brave smile and wet eyes. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Late afternoon at the front door of a neat small house in Madurai, a red doorstep, a thin kolam, soft light after rain: {god} sits on the red doorstep, looking up with a bright hopeful face, both hands on his knees; his tall golden vel leans against the door frame. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "A bright festive hall in Tamil Nadu: a brass tray heaped with red and green glass bangles, turmeric and flowers on a low wooden table, an empty chair in soft shadow at the side. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "meena"
+   ],
+   "prompt": "Late afternoon at the front door of a neat small house in Madurai, a red doorstep, a thin kolam, soft light after rain: close picture of {meena} from the waist up, leaning against the door frame with her face turned to the side, one hand covering her eyes, the other holding the end of her sari. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: the two feet of a woman in simple brown slippers caked with wet red mud, the hem of a peacock-blue silk sari above them, on the wet ground just before a clean red doorstep. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "meena"
+   ],
+   "prompt": "Close picture. Late afternoon at the front door of a neat small house in Madurai, a red doorstep, a thin kolam, soft light after rain: {meena} looks down with raised eyebrows, forgetting her tears, one hand on her chest. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Late afternoon at the front door of a neat small house in Madurai, a red doorstep, a thin kolam, soft light after rain: {god} stands inside the open door in warm lamplight and holds out one open hand with a tender smile, the other holding his tall golden vel upright. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "meena"
+   ],
+   "prompt": "Late afternoon at the front door of a neat small house in Madurai, a red doorstep, a thin kolam, soft light after rain: {meena} stands barefoot on the red doorstep, her muddy brown slippers left on the ground beside it, looking back over her shoulder with half a smile, one hand on the door frame. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "kumar"
+   ],
+   "prompt": "Late afternoon at the front door of a neat small house in Madurai, a red doorstep, a thin kolam, soft light after rain: {kumar} stands barefoot on the doorstep, holding on to the door frame with one hand and shaking one brown sandal with the other, the second sandal lying on the ground, a wry warm grin. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Evening in a small neat house in Madurai with cream walls, warm lamplight: {god} sits cross-legged on the floor before an empty steel bowl, chin in both hands, impatient; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "meena",
+    "kumar"
+   ],
+   "prompt": "Evening in a small neat house in Madurai with cream walls, warm lamplight: {meena} and {kumar} sit cross-legged on the floor laughing, three small steel bowls of creamy payasam before them, their hands resting on their knees. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  1
+ ],
+ "search_words": [
+  "குழந்தை இல்லை",
+  "விசேஷம் உண்டா",
+  "உறவினர் கேள்வி",
+  "கணவன் மனைவி",
+  "childless couple tamil",
+  "relatives question tamil",
+  "husband wife tamil",
+  "baby murugan"
+ ]
+}

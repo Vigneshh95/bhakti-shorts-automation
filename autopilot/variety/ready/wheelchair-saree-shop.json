@@ -1,0 +1,209 @@
+{
+ "title": "புடவை அவளுக்கு, கேள்வி மட்டும் அவ அண்ணனுக்கா?",
+ "description_ta": "வீல்சேரில் இருக்கும் திவ்யா புடவை எடுக்கப் போனாள்; கடைக்காரர் அவளுடைய அண்ணனிடம் கேட்டார். புடவை கட்டிக்கொள்ளப் போவது யார் என்று குட்டி முருகனுக்கு ஒரு சந்தேகம்.",
+ "description_en": "She came in her wheelchair to buy a sari and the salesman asks her brother about it, which puzzles baby Murugan (Tamil comedy).",
+ "hook": "என்னைக் கேளுங்க!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "divya",
+   "name": "Divya",
+   "voice": "Autonoe",
+   "who": "a young woman of twenty-four, witty, quick, used to this and tired of it; never self-pitying",
+   "look": "Full-length portrait of a Tamil woman of twenty-four sitting in a simple black wheelchair: bright brown face, lively eyes, long black plait over her shoulder, small red dot on her forehead, plain white and red cotton salwar kameez, simple brown sandals. Plain pale background."
+  },
+  {
+   "id": "sales",
+   "name": "Salesman",
+   "voice": "Charon",
+   "who": "a sari salesman of fifty, very polite, means well, mortified",
+   "look": "Full-length portrait of a Tamil man of fifty: round brown face, grey moustache, neat oiled hair, plain white half-sleeved shirt, plain white veshti, bare feet. Plain pale background."
+  },
+  {
+   "id": "annan",
+   "name": "Brother",
+   "voice": "Orus",
+   "who": "her brother of twenty-eight, never speaks",
+   "look": "Full-length portrait of a Tamil man of twenty-eight: cheerful brown face, curly black hair, a very loud orange shirt with huge purple flowers, plain brown trousers, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "sales",
+   "text": "சார், இவங்களுக்கு என்ன கலர் பிடிக்கும்?",
+   "tone": "polite, talking over her head to someone else",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "divya",
+   "text": "பாத்தியா முருகா? புடவை எனக்கு. கேள்வி எங்க அண்ணனுக்கு!",
+   "tone": "aside, dry",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்போ, அண்ணன்தான் கட்டிக்கப் போறாரா?",
+   "tone": "honestly picturing it",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "divya",
+   "text": "எங்க போனாலும் இப்படித்தான். நான் வீல்சேர்ல இருக்கேனா, என் தலைக்கு மேலயே பேசிடுவாங்க.",
+   "tone": "laughs first, then it shows that it hurts",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "divya",
+   "text": "ஹோட்டல்ல கூட, இவங்க என்ன சாப்பிடுவாங்கன்னு அவனைத்தான் கேப்பாங்க.",
+   "tone": "quieter",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "மடிச்ச புடவையில பூ தெரியாதுக்கா. நீயே பேசு. அவங்க கண்ணு தன்னால திறக்கும்!",
+   "tone": "eager, a conspirator",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "divya",
+   "text": "சார், இங்க பாருங்க. புடவை எனக்குத்தான். அந்த மாம்பழ மஞ்சளை எடுங்க.",
+   "tone": "clear, friendly, certain",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "sales",
+   "text": "அடடா! மன்னிச்சுக்கோங்க மேடம். இதோ. அண்ணனுக்கும் பிடிக்குதான்னு...",
+   "tone": "flustered, hurrying, and does it again",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "divya",
+   "text": "அவனையா கேக்குறீங்க? முதல்ல அவன் சட்டையைப் பாருங்க!",
+   "tone": "pounces, laughing",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஐயோ! கண்ணு கூசுது!",
+   "tone": "shrieks with laughter",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "sales"
+   ],
+   "prompt": "In a bright textile shop in a Tamil town, wooden shelves full of folded coloured saris: {sales} stands behind a low counter and looks up past the viewer with a polite smile, both hands resting on a pile of folded saris. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "divya"
+   ],
+   "prompt": "In a bright textile shop in a Tamil town, wooden shelves full of folded coloured saris: {divya} sits in her black wheelchair before the counter with one eyebrow raised and a dry smile, both hands on the armrests. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a bright textile shop in a Tamil town, wooden shelves full of folded coloured saris: {god} sits on a heap of folded saris and thinks hard, one finger on his chin, the other hand on his knee; his tall golden vel leans against the shelf. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "divya"
+   ],
+   "prompt": "Close picture. In a bright textile shop in a Tamil town, wooden shelves full of folded coloured saris: {divya} in her black wheelchair looks up with a laugh that does not reach her eyes, one hand on the wheel. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "divya"
+   ],
+   "prompt": "A simple bright restaurant in a Tamil town: {divya} sits in her black wheelchair at a table with a fresh banana leaf laid before her, looking patiently to the side, chin on one hand, the other hand on the table. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a bright textile shop in a Tamil town, wooden shelves full of folded coloured saris: {god} kneels on the counter and with both hands spreads out a fold of a deep red silk sari on which small golden flowers appear, laughing; his tall golden vel leans against the shelf behind him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "divya"
+   ],
+   "prompt": "In a bright textile shop in a Tamil town, wooden shelves full of folded coloured saris: {divya} sits upright in her black wheelchair, chin up, a friendly sure smile, one arm stretched out, pointing at the shelves. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "sales"
+   ],
+   "prompt": "In a bright textile shop in a Tamil town, wooden shelves full of folded coloured saris: {sales} bends down over the counter with an embarrassed smile and holds out one shining mango-yellow silk sari on both arms. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "annan"
+   ],
+   "prompt": "In a bright textile shop in a Tamil town, wooden shelves full of folded coloured saris: {annan} stands in his very loud orange shirt with huge purple flowers and looks down at himself, puzzled, both hands holding the hem of the shirt. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "divya",
+    "god"
+   ],
+   "prompt": "In a bright textile shop in a Tamil town, wooden shelves full of folded coloured saris: {divya} in her black wheelchair throws her head back and laughs, a mango-yellow silk sari over her shoulder; {god} beside her laughs too and covers his eyes with both hands; his tall golden vel leans against the counter. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 5
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  2
+ ],
+ "search_words": [
+  "மாற்றுத்திறனாளி",
+  "புடவை கடை",
+  "வீல்சேர்",
+  "அண்ணன் தங்கை",
+  "wheelchair tamil",
+  "disability respect tamil",
+  "saree shop comedy",
+  "baby murugan"
+ ]
+}

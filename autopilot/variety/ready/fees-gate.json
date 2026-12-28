@@ -1,0 +1,206 @@
+{
+ "title": "பாதி ஃபீஸோட ஸ்கூல் வாசல்ல நின்ன அப்பா",
+ "description_ta": "சட்டைப் பையில் பாதிப் பணம்தான். மூன்று தடவை பள்ளிக்கூட வாசலைத் தாண்டிப் போய்விட்டார்; குட்டி முருகன் அந்தக் கதவின் பெயரைக் கேட்டான்.",
+ "description_en": "A father with only half the school fee walks past the gate three times, until baby Murugan asks him what it is called (Tamil comedy with a lump in the throat).",
+ "hook": "பாதிதான் இருக்கு",
+ "tag": "",
+ "cast": [
+  {
+   "id": "appa",
+   "name": "Father",
+   "voice": "Charon",
+   "who": "a goods-van driver of forty-one, embarrassed, dry humour over real worry",
+   "look": "Full-length portrait of a Tamil man of forty-one: broad dark brown face, thick black moustache, short black hair, plain khaki half-sleeved shirt, plain dark brown trousers, bare feet. Plain pale background."
+  },
+  {
+   "id": "clerk",
+   "name": "School clerk",
+   "voice": "Sulafat",
+   "who": "a school office woman of fifty, brisk, busy, kind underneath",
+   "look": "Full-length portrait of a Tamil woman of fifty: calm brown face, greying black hair in a bun, black-rimmed spectacles, plain grey-blue cotton sari, plain white blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "appa",
+   "text": "ஃபீஸ் பணம் பாதிதான் இருக்கு. எப்படி உள்ள போறது?",
+   "tone": "muttering to himself, feeling his shirt pocket",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "மாமா, மூணு தடவை இந்த வாசலைத் தாண்டிப் போயிட்டீங்க. உள்ள புலி இருக்கா?",
+   "tone": "whispers, very interested",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "புலின்னா கூட போயிடுவேன். ஆபீஸ்ல, ஃபீஸ் எங்கன்னு கேப்பாங்களே!",
+   "tone": "wry, honest",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "கட்டிட்டியாப்பான்னு பையன் கேட்டான். பொய்யாத் தலையை ஆட்டிட்டேன்.",
+   "tone": "quieter; this is what really hurts",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "மாமா, இதுக்குப் பேரு என்ன?",
+   "tone": "knocks on the iron, changing the subject",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "இதுவா? கேட்டு.",
+   "tone": "puzzled",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "பேர்லயே இருக்கே, மாமா! கேட்டாத்தான் தொறக்கும்.",
+   "tone": "delighted, as if he had found a treasure; clear and slow",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "அம்மா... பாதிதான் கொண்டு வந்திருக்கேன். மீதிக்கு, கொஞ்ச நாள் கிடைக்குமாங்க?",
+   "tone": "at the office, dry throat, but says it",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "clerk",
+   "text": "அந்தப் பெஞ்சுல உக்காருங்க. இதே கேள்வியோட, உங்களுக்கு முன்னாடி நாலு அப்பா வந்திருக்காங்க.",
+   "tone": "brisk, then a kind tone",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "நாலு பேரா?",
+   "tone": "astonished; a weight slips off him",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "கொஞ்சம் தள்ளி உக்காருங்க, மாமா! அஞ்சாவது அப்பா வந்தாச்சு.",
+   "tone": "announces cheerfully to the whole bench",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "appa"
+   ],
+   "prompt": "Outside the tall blue iron gate of a small-town school with a cream wall, bright morning, {appa}, seen from the knees up, stands with a worried face, looking down, one hand flat on his shirt pocket, the other arm hanging. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Outside the tall blue iron gate of a small-town school with a cream wall, bright morning, {god} sits on top of a low wall beside the gate, leaning forward with big curious eyes, one hand beside his mouth, the other hand on the wall; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "A funny daydream in a plain school office: a big friendly orange tiger sits upright and polite on a wooden chair behind a wooden desk, both paws on the desk. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "appa"
+   ],
+   "prompt": "Evening in a small simple home, warm bulb light, a memory: {appa} sits on the floor and looks away to the side with a guilty face, one hand on the back of his neck, the other hand on his knee; a small blue school bag lies on the floor beside him. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "god",
+    "appa"
+   ],
+   "prompt": "Outside the tall blue iron gate of a small-town school with a cream wall, bright morning, {god} on the right knocks with one small fist on the blue iron bars, looking up at {appa}, who stands on the left with raised eyebrows, arms hanging; the tall golden vel leans against the gate post. Both seen from the knees up. Only these two people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture, bright morning: {god} stands between two tall blue iron gate wings that stand open just wide enough for him, one hand on each wing, beaming at the viewer; his tall golden vel leans against the wall beside the gate. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "appa",
+    "clerk"
+   ],
+   "prompt": "In a plain school office with cream walls: {appa} on the left stands with a bent head and holds a few folded notes of money in both hands; {clerk} on the right sits behind a wooden desk and looks up at him over her spectacles, hands on the desk. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "clerk"
+   ],
+   "prompt": "Close picture in a plain school office with cream walls: {clerk} smiles a little and points to the side with one hand, the other hand on her wooden desk. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 3,
+   "cast": [],
+   "prompt": "Close picture in a school corridor with a cream wall, soft daylight: four pairs of worn men's leather sandals stand in one neat row on the bare floor beside an open wooden office door. No people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "appa",
+    "god"
+   ],
+   "prompt": "In a school corridor with a cream wall: {appa} sits at the end of a long wooden bench, laughing with relief, hands on his knees; {god} stands beside him on the bench with one arm raised high like an announcer, the other hand on the man's shoulder; his tall golden vel leans against the wall. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  3
+ ],
+ "search_words": [
+  "ஸ்கூல் ஃபீஸ்",
+  "அப்பா கஷ்டம்",
+  "அப்பா மகன் பாசம்",
+  "school fees tamil",
+  "appa emotional tamil",
+  "middle class appa",
+  "baby murugan"
+ ]
+}

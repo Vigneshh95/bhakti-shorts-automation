@@ -1,0 +1,196 @@
+{
+ "title": "இந்தக் கலர் உனக்கு எடுக்காது! கடையில அத்தை சொன்ன வார்த்தை",
+ "description_ta": "ஜவுளிக்கடையில் எல்லார் முன்னாலும் ஒரு வார்த்தை, ஒரு பெண்ணின் மனசில் நின்றுவிட்டது. வயல்வெளியில் ஊரே வானத்தை அண்ணாந்து பார்த்துக்கொண்டிருந்தது.",
+ "description_en": "A girl is told in front of the whole shop that yellow is not for her skin, while her village is looking up at the sky (Tamil short film).",
+ "hook": "எடுக்காதா?",
+ "tag": "",
+ "cast": [
+  {
+   "id": "girl",
+   "name": "Girl",
+   "voice": "Autonoe",
+   "who": "a girl of sixteen, hurt and tired of hearing it, sharp-tongued; later playful and proud",
+   "look": "Full-length portrait of a Tamil girl of sixteen: beautiful deep dark brown face, bright eyes, long black plait, small dot on her forehead, plain mustard-yellow cotton half-sari with a plain maroon blouse and long maroon skirt, bare feet. Plain pale background."
+  },
+  {
+   "id": "aunt",
+   "name": "Aunt",
+   "voice": "Aoede",
+   "who": "her aunt, forty, loud, well-meaning, thoughtless; laughs easily",
+   "look": "Full-length portrait of a Tamil woman of forty: plump brown face, black hair in a bun, red dot on her forehead, plain parrot-green cotton sari, plain dark green blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "aunt",
+   "text": "அந்த மஞ்சள் வேணாம்டி. உன் நிறத்துக்கு எடுக்காது!",
+   "tone": "loud, brisk, thinks she is helping",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "கடையில எல்லார் முன்னாடியும் சொல்லிட்டாங்க, முருகா.",
+   "tone": "low, stung",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அந்த மஞ்சளே வந்து உன்னை வேணாம்னு சொல்லுச்சா?",
+   "tone": "seriously checking the facts",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "விளையாடாத. சின்ன வயசுல இருந்தே இப்படித்தான். வெயில்ல போகாத, இதைப் பூசு, அதைப் பூசு!",
+   "tone": "tired mimicry, hurt under it",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அங்க ஏன் ஊரே வானத்தை அண்ணாந்து பாக்குது?",
+   "tone": "distracted, pointing up",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "மழை மேகம் வந்துருச்சே! ரெண்டு மாசமா இதுக்குத்தான் காத்திருந்தோம்.",
+   "tone": "lights up for a second",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அந்த மேகமும் கறுப்புதானே? அதைப் பாத்து ஊரே சந்தோஷப்படுது. நீ ஏன் உன்னை ஒளிச்சுக்குற?",
+   "tone": "soft, truly not understanding, full of love",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "aunt",
+   "text": "அடியே! அந்த மஞ்சளையே போட்டுட்டு வந்துட்டியா?",
+   "tone": "astonished",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "ஆமா அத்தை. மழை மேகம் வந்தாச்சு. குடை எடுத்துக்கோங்க!",
+   "tone": "chin up, sparkling, cheeky",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "aunt",
+   "text": "வாயாடி! கிட்ட வா... நிஜமாவே அழகா இருக்கடி.",
+   "tone": "laughs, then honest and a little ashamed",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "aunt"
+   ],
+   "prompt": "Bright day inside a small-town textile shop near Thanjavur with wooden shelves full of plain folded cloth: {aunt} stands in front of a wooden counter piled with plain cloth and waves one hand in refusal at one folded mustard-yellow cloth lying on it, her other hand on the counter. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Bright day inside a small-town textile shop near Thanjavur with wooden shelves full of plain folded cloth: close picture of one folded plain mustard-yellow cloth pushed aside, alone at the far end of a long wooden counter. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Bright day inside a small-town textile shop near Thanjavur with wooden shelves full of plain folded cloth: {god} sits on a long wooden counter, one hand on one folded plain mustard-yellow cloth beside him, his ear bent down to it as if listening; his tall golden vel leans against the counter. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Afternoon in a simple small-town room: one round brass hand mirror lying face down on a wooden table beside one small closed plain white jar, soft window light. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Under a dark monsoon sky beside green-brown paddy fields near Thanjavur, a cool wind: {god} stands on the narrow earth ridge and points up to the sky with one hand, his other hand holds his tall golden vel upright. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Huge beautiful dark blue-black rain clouds roll over wide paddy fields near Thanjavur, a row of coconut palms bends in the wind, one last band of golden light at the horizon. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture under a dark monsoon sky, soft silver light: {god} looks up with gentle wide questioning eyes, his cheek resting on one hand; his tall golden vel leans on his shoulder. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Bright doorway of a simple small-town tiled house, dark clouds in the sky: {girl} stands in the doorway with her chin up and a radiant smile, one hand on her hip, the other hand on the door frame. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 2,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "In front of a simple small-town tiled house, first raindrops falling: {girl} stands with one palm held out to catch the rain, the other arm at her side, laughing. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "aunt",
+    "girl"
+   ],
+   "prompt": "In front of a simple small-town tiled house, soft rain light: {aunt} laughs and holds the chin of {girl} with one hand, her other arm at her side; the girl smiles at her, arms at her sides. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "childhood_1",
+   "line": 7
+  }
+ ],
+ "ambience": "wind",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "கறுப்பு நிறம்",
+  "நிறம் அழகு",
+  "அத்தை மருமகள் காமெடி",
+  "குட்டி முருகன்",
+  "dark skin tamil",
+  "self confidence tamil",
+  "tamil girls short film",
+  "baby murugan"
+ ]
+}

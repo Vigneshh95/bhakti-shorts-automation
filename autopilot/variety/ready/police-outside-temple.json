@@ -1,0 +1,198 @@
+{
+ "title": "கோவில் வாசல் வரை வந்தும் உள்ளே போக முடியாத போலீஸ் அக்கா",
+ "description_ta": "தைப்பூசக் கூட்டத்தில் காலையிலிருந்து காவலுக்கு நிற்கும் ஒரு போலீஸ் அம்மா. எல்லோரும் முருகனைப் பார்க்க உள்ளே போனார்கள்; ஒரு குழந்தை மட்டும் அவரைப் பார்க்க வெளியே வந்தது.",
+ "description_en": "A policewoman on festival duty cannot go in to see Murugan, and a small child comes out to talk to her (Tamil devotional short film).",
+ "hook": "நீ உள்ள வரலையா?",
+ "tag": "",
+ "cast": [
+  {
+   "id": "police",
+   "name": "Constable",
+   "voice": "Sulafat",
+   "who": "a police constable of thirty-four, dutiful, sun-tired, holding back a lump in her throat",
+   "look": "Full-length portrait of a Tamil police woman of thirty-four: strong brown face, black hair in a tight bun, small red dot on her forehead, plain khaki shirt and khaki trousers with a brown belt, no badges, brown shoes. Plain pale background."
+  },
+  {
+   "id": "magal",
+   "name": "Daughter",
+   "voice": "Zephyr",
+   "who": "the constable's daughter of six, breathless, proud, tender",
+   "look": "Full-length portrait of a Tamil girl of six: round brown face, two short plaits with jasmine, bright pink cotton long skirt and yellow blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "murugan",
+   "text": "போலீஸ் அக்கா, நீ உள்ள வரலையா?",
+   "tone": "friendly, looking up at her",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "police",
+   "text": "எப்படி வர்றது கண்ணா? காலையில நாலு மணியில இருந்து, இங்கதான் டியூட்டி.",
+   "tone": "kind, dry throat, does not take her eyes off the crowd",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "police",
+   "text": "வரிசையில என் பொண்ணு போனா. கையை ஆட்டினா... என்னால போக முடியல.",
+   "tone": "tries to say it lightly; the voice catches",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "இவ்ளோ நேரம் நின்னு என்ன பண்ணின?",
+   "tone": "curious, no reproach",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "police",
+   "text": "ஒரு பாட்டிக்கு வழி விட்டேன். தொலைஞ்சுபோன பாப்பாவை, அம்மாகிட்ட சேத்தேன். அவ்ளோதான்.",
+   "tone": "shrugs, as if it were nothing",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "நாலு பேருக்கு வழி விட்டு நிக்கிறதும், சாமி கும்பிடுறதுதான் அக்கா.",
+   "tone": "quiet, warm, very sure",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "police",
+   "text": "நீ யாரு கண்ணா? உங்க அம்மா எங்க?",
+   "tone": "turning, suddenly struck; nobody is there",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "magal",
+   "text": "அம்மா, கொஞ்சம் குனி! உனக்கும் விபூதி கொண்டு வந்தேன்.",
+   "tone": "running up, breathless",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "magal",
+   "text": "உள்ள முருகனும், உன்னை மாதிரியே நின்னுக்கிட்டுத்தான் இருக்காரும்மா!",
+   "tone": "whispering a great discovery",
+   "gap": 2.4,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Outside a South Indian temple with a tall colourful carved gateway tower, bright hot noon of a festival, marigold garlands on a bamboo fence: {god} stands at the bamboo fence and looks up with a friendly smile, one hand on the fence, the other holding his tall golden vel upright. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "police"
+   ],
+   "prompt": "Outside a South Indian temple with a tall colourful carved gateway tower, bright hot noon of a festival, marigold garlands on a bamboo fence: {police} stands straight beside the bamboo fence, sweat on her forehead, one hand resting on the fence, looking ahead. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "magal"
+   ],
+   "prompt": "Outside a South Indian temple with a tall colourful carved gateway tower, bright hot noon of a festival, marigold garlands on a bamboo fence: {magal} seen from a little distance among soft blurred festival colours, one hand raised high, waving, looking back over her shoulder. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 6,
+   "cast": [
+    "police"
+   ],
+   "prompt": "Close picture. Outside a South Indian temple with a tall colourful carved gateway tower, bright hot noon of a festival, marigold garlands on a bamboo fence: {police} looks to the side with wet eyes and pressed lips, her chin up. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Outside a South Indian temple with a tall colourful carved gateway tower, bright hot noon of a festival, marigold garlands on a bamboo fence: {god} sits on a low stone step, looking up with curious eyes, one hand on his knee, the other holding his tall golden vel upright. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "police"
+   ],
+   "prompt": "Outside a South Indian temple with a tall colourful carved gateway tower, bright hot noon of a festival, marigold garlands on a bamboo fence: {police} bends and holds the hand of a tiny white-haired grandmother in a plain white sari who walks with a stick, showing her the way with her other open hand. Only these two people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture. Bright noon, soft marigold colours behind: {god} smiles up warmly with shining eyes, one hand on his own heart, the other holding his tall golden vel upright. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Outside a South Indian temple with a tall colourful carved gateway tower, bright hot noon of a festival, marigold garlands on a bamboo fence: an empty low stone step beside the bamboo fence, one fresh peacock feather lying on it in the sunlight. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "police",
+    "magal"
+   ],
+   "prompt": "Outside a South Indian temple with a tall colourful carved gateway tower, bright hot noon of a festival, marigold garlands on a bamboo fence: {police} kneels on one knee with closed eyes; {magal} stands before her and touches her forehead with one finger to put a mark of white ash, holding a folded piece of banana leaf in her other hand. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "police",
+    "magal"
+   ],
+   "prompt": "Close picture. Outside a South Indian temple with a tall colourful carved gateway tower, bright hot noon of a festival, marigold garlands on a bamboo fence: {police} with three lines of white ash on her forehead looks at {magal} with wet eyes and an astonished smile; {magal} whispers with one hand beside her mouth. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "painful_journey_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 5
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "பெண் போலீஸ்",
+  "தைப்பூசம்",
+  "போலீஸ் அம்மா",
+  "முருகன் கோவில்",
+  "thaipusam tamil",
+  "lady police tamil",
+  "amma magal",
+  "murugan devotional"
+ ]
+}

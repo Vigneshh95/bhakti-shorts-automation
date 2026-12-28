@@ -103,7 +103,7 @@ def _portraits(s: dict) -> dict[str, Image.Image]:
         if not todo:
             break
         # tried under another name first: a face that was not looked at is never used
-        C.many([(f"try_{w}", s["cast"][w]["look"] + M.STYLE.format(figures=M.FIGURES), [], C.SHEET, 7 + 50 * turn) for w in todo], folder)
+        C.many([(f"try_{w}", s["cast"][w]["look"] + M.style(s), [], C.SHEET, 7 + 50 * turn) for w in todo], folder)
         seen = _judge(s, [(f"try_{w}", "one person alone, full length: " + s["cast"][w]["look"]) for w in todo if (folder / f"try_{w}.png").exists()], {})
         for w in todo:
             if seen.get(f"try_{w}", {}).get("ok"):

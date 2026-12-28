@@ -1,0 +1,199 @@
+{
+ "title": "புதுப் பள்ளிக்கூடம்... நாலு நாளா யாருமே பேசல",
+ "description_ta": "கிராமத்திலிருந்து சென்னைக்கு வந்த சிறுமிக்கு, புதுப் பள்ளிக்கூடத்தில் பேச ஒரு ஆள் கூட இல்லை. குட்டி முருகன் ஒரு ஏற்ற இறக்கப் பலகையில் தனியாக ஏறி உட்கார்ந்தான்.",
+ "description_en": "For four days nobody in the new school has spoken to a little girl, until baby Murugan gets stuck on a seesaw (Tamil short film).",
+ "hook": "யாருமே பேசல",
+ "tag": "",
+ "cast": [
+  {
+   "id": "girl",
+   "name": "Little girl",
+   "voice": "Zephyr",
+   "who": "a village girl of eight, lively by nature, lonely now, a little proud; later bursting with joy",
+   "look": "Full-length portrait of a Tamil girl of eight: round dark brown face, big eyes, black hair in two short oiled plaits with plain red ribbons, plain white half-sleeved school blouse, plain dark green pleated skirt to the knees, bare feet. Plain pale background."
+  },
+  {
+   "id": "akka",
+   "name": "Older girl",
+   "voice": "Autonoe",
+   "who": "a shy schoolgirl of eleven, hardly believes she is being asked",
+   "look": "Full-length portrait of a Tamil girl of eleven: thin light brown face, shy eyes, one long black plait, plain white half-sleeved school blouse, plain dark green long pleated skirt, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "girl",
+   "text": "நாலு நாளாச்சு. என்கிட்ட யாருமே பேசல, முருகா.",
+   "tone": "small flat voice, trying not to care",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "யாருமேவா? அந்தக் காக்கா கூடவா?",
+   "tone": "astonished, points it out in all seriousness",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "அது மட்டும்தான் வந்துச்சு. அதுவும் என் சோத்துக்காக!",
+   "tone": "grumbling, half a laugh against her will",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "எங்க ஊர்ல எல்லாருக்கும் என் பேரு தெரியும். இங்க நான் வெறும் புதுப் பொண்ணு.",
+   "tone": "quieter, the real hurt comes out",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "இந்தப் பலகை ஏன் மேல போகவே மாட்டேங்குது?",
+   "tone": "puffing and bouncing, honestly puzzled",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "எதிர்ப் பக்கம் ஒரு ஆள் உக்காரணும்! தனியா எப்படிப் போகும்?",
+   "tone": "laughs, explains like a big sister",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஓ! பள்ளிக்கூடம் முழுக்க வேணாம், ஒரே ஒரு ஆள் போதுமா? அப்போ போய் ஒருத்தரைக் கேளு!",
+   "tone": "a delighted discovery, then a warm push",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "அக்கா... இந்தப் பக்கம் உக்காருறீங்களா?",
+   "tone": "gathers courage, small voice",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "akka",
+   "text": "என்னையா கூப்பிட்ட? ரெண்டு வருஷமா இங்க படிக்கிறேன். யாரும் கேட்டதே இல்ல!",
+   "tone": "cannot believe it, almost a whisper, then a shy smile",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "அப்போ கெட்டியாப் பிடிச்சுக்கோங்க. மேல போறோம்!",
+   "tone": "ringing with joy",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Noon in the sandy playground of a plain city school in Chennai, one big rain tree, pale yellow school wall behind: {girl} sits alone on a low stone ledge under the tree, one open steel lunch box on her lap, both hands resting on it, looking up at the viewer with sad proud eyes. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture, bright noon: one glossy black crow stands on a low stone ledge under a big rain tree, its head tilted, beside a few grains of cooked white rice. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Noon in the sandy playground of a plain city school in Chennai, one big rain tree, pale yellow school wall behind: close picture of {girl} pulling her steel lunch box close to her chest with both arms, a grumpy little half-smile. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Golden morning in a small green village at the foot of blue hills near Theni: an earthen lane between tiled houses, one small school building with a tiled roof, a coconut tree. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Noon in the sandy playground of a plain city school in Chennai, one big rain tree, pale yellow school wall behind: {god} sits on the low end of a simple wooden seesaw, both hands on its wooden handle, cheeks puffed with effort; the other end of the seesaw is high in the air and empty. His tall golden vel leans against the tree trunk. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Noon in the sandy playground of a plain city school in Chennai, one big rain tree, pale yellow school wall behind: {girl} stands and laughs with one hand pointing to the side, the other hand on her hip. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture, bright noon under a big rain tree: {god} sits astride a wooden seesaw plank and smiles with shining eyes, one finger raised, the other hand on the plank; his tall golden vel leans against the tree behind him. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "girl",
+    "akka"
+   ],
+   "prompt": "Noon in the sandy playground of a plain city school in Chennai, one big rain tree, pale yellow school wall behind: {girl} stands on the left with her hands clasped in front of her, looking up shyly at {akka}, who sits alone on a stone step on the right with her hands on her knees. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "akka"
+   ],
+   "prompt": "Noon in the sandy playground of a plain city school in Chennai, one big rain tree, pale yellow school wall behind: close picture of {akka}, wide surprised eyes and the start of a smile, one hand on her own chest. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "girl",
+    "akka"
+   ],
+   "prompt": "Noon in the sandy playground of a plain city school in Chennai, one big rain tree, pale yellow school wall behind: {girl} sits laughing on the high end of a simple wooden seesaw, both hands on its handle, plaits flying; {akka} sits laughing on the low end, both hands on its handle. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  3
+ ],
+ "search_words": [
+  "புது பள்ளிக்கூடம்",
+  "பள்ளி நட்பு",
+  "குழந்தைகள் கதை",
+  "குட்டி முருகன்",
+  "new school tamil",
+  "friendship tamil short film",
+  "kids moral story tamil",
+  "baby murugan"
+ ]
+}

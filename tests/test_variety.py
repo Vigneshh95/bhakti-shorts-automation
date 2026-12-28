@@ -32,6 +32,19 @@ def _kit(settings, name, kind="story", dur=30.0):
     return folder
 
 
+def test_four_everyday_problems_then_one_fact(settings, tmp_path):
+    h, told = History(tmp_path / "h.json"), []
+    for i in range(12):
+        _kit(settings, f"p{i:02}", "problem")
+    for i in range(3):
+        _kit(settings, f"a{i}", "temple")
+    for _ in range(10):
+        k = shelf.next_kit(DAY, settings, h)
+        told.append(shelf.load(k)["kind"])
+        h.add({"date": "2026-12-28", "kit": k.name, "kind": told[-1], "video_id": k.name})
+    assert told == (["problem"] * 4 + ["temple"]) * 2
+
+
 def test_shelf_goes_in_order_but_not_the_same_kind_twice_running(settings, tmp_path):
     h = History(tmp_path / "h.json")
     assert shelf.next_kit(DAY, settings, h) is None                       # no shelf at all

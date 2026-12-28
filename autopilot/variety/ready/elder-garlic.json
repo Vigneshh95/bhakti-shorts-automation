@@ -1,0 +1,192 @@
+{
+ "title": "'நீங்க உக்காருங்க அத்தை!' மூணு மாசமா இதே பாட்டு",
+ "description_ta": "பாசமான மருமகள் அத்தையை ஒரு வேலையும் செய்ய விடுவதில்லை. குட்டி முருகன் சொன்ன ஒரு குறும்பு யோசனை, அந்த வீட்டின் பூண்டைக் கைமாற்றியது.",
+ "description_en": "A loving daughter-in-law lets her mother-in-law do nothing, until baby Murugan teaches the old lady one sentence (Tamil family comedy).",
+ "hook": "உக்காருங்க அத்தை!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "patti",
+   "name": "Mother-in-law",
+   "voice": "Gacrux",
+   "who": "a brisk village woman of seventy, bored to the bone, dry humour, triumphant later",
+   "look": "Full-length portrait of a sturdy Tamil woman of seventy: broad wrinkled dark brown face, white hair in a tight bun, small red dot on her forehead, plain brick-red cotton sari, plain dark blue blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "sudha",
+   "name": "Daughter-in-law",
+   "voice": "Autonoe",
+   "who": "a kind, always hurrying woman of thirty",
+   "look": "Full-length portrait of a slim Tamil woman of thirty: soft brown face, black hair in a loose plait, small dot on her forehead, plain light green cotton salwar and tunic with a white cotton shawl, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "sudha",
+   "text": "அத்தை, நீங்க ஒண்ணும் பண்ண வேண்டாம். உக்காருங்க!",
+   "tone": "sweet, hurried, truly loving",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "கேட்டியா முருகா? வந்து மூணு மாசம் ஆச்சு. நானும் இந்த நாற்காலியும் ஒண்ணாயிட்டோம்.",
+   "tone": "dry, under her breath",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "நாற்காலிக்கு நாலு காலு. உங்களுக்கு ரெண்டுதானே, பாட்டி?",
+   "tone": "checking carefully",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "பாசம்தான். ஆனா, அம்பது வருஷம் சமைச்ச கை! ஏதாவது பண்ணட்டுமான்னு கேட்டா, வேண்டாம்னு சொல்றா.",
+   "tone": "fond, then aching",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்படிக் கேக்காதீங்க, பாட்டி. பூண்டு என்னோடதுன்னு சொல்லிடுங்க!",
+   "tone": "a conspirator's whisper, very pleased with the idea",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "சுதா! இனிமே இந்த வீட்டுல பூண்டு என்னோடது!",
+   "tone": "announces it like a queen",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "sudha",
+   "text": "ஐயோ அத்தை, எதுக்கு... அடடா, அதுக்குள்ள உரிச்சிட்டீங்களா? எப்படி?",
+   "tone": "protesting, then stops, amazed",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "அதுல ஒரு வித்தை இருக்கு. வா, சொல்லித் தரேன்.",
+   "tone": "casual, hugely proud",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "sudha",
+   "text": "அடுப்புல குழம்பு இருக்கு அத்தை...",
+   "tone": "worried, half turning away",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "அதை நான் பாத்துக்குறேன். நீ ஒண்ணும் பண்ண வேண்டாம். உக்காரு!",
+   "tone": "giving the same words back, laughing, all love",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "sudha"
+   ],
+   "prompt": "Daylight in the small neat kitchen and dining corner of a modern Chennai flat with pale tiles: {sudha} stands at the kitchen counter, smiling over her shoulder, one hand held out as if to say please sit, the other hand on a steel pot. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "patti"
+   ],
+   "prompt": "Daylight in the small neat kitchen and dining corner of a modern Chennai flat with pale tiles: {patti} sits stiffly on a plain wooden chair with a bored long face, both hands on the arms of the chair. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Daylight in the small neat kitchen and dining corner of a modern Chennai flat with pale tiles: {god} squats on the floor and looks closely at the four legs of an empty wooden chair, one finger pointing at a leg, the other hand on his knee; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Daylight in the small neat kitchen and dining corner of a modern Chennai flat with pale tiles: close picture of the two wrinkled hands of an old woman lying idle in the lap of a brick-red cotton sari. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Daylight in the small neat kitchen and dining corner of a modern Chennai flat with pale tiles: {god} stands on tiptoe with one hand beside his mouth as if whispering a secret, eyes full of mischief, the other hand resting on a wooden table; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "patti"
+   ],
+   "prompt": "Daylight in the small neat kitchen and dining corner of a modern Chennai flat with pale tiles: {patti} stands up very straight like a queen and holds one big white garlic bulb high in her right hand, her left hand on her hip. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 3,
+   "cast": [],
+   "prompt": "Daylight in the small neat kitchen and dining corner of a modern Chennai flat with pale tiles: close picture of a steel bowl full of peeled shining white garlic cloves on a wooden table, a heap of thin dry skins beside it. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "sudha",
+    "patti"
+   ],
+   "prompt": "Daylight in the small neat kitchen and dining corner of a modern Chennai flat with pale tiles: {sudha} bends over the wooden table with round amazed eyes, both hands flat on the table; {patti} sits behind the table with a proud small smile, one hand on a steel bowl of peeled garlic. Only these two people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "sudha",
+    "patti"
+   ],
+   "prompt": "Daylight in the small neat kitchen and dining corner of a modern Chennai flat with pale tiles: {sudha} sits on the wooden chair laughing, both hands in her lap; {patti} stands in front of her, laughing too, one hand on the young woman's shoulder and a wooden ladle in the other. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "மாமியார் மருமகள்",
+  "மாமியார் மருமகள் பாசம்",
+  "பாட்டி சமையல்",
+  "குடும்ப காமெடி",
+  "mamiyar marumagal tamil",
+  "mother in law comedy tamil",
+  "old age tamil",
+  "குட்டி முருகன்",
+  "baby murugan"
+ ]
+}

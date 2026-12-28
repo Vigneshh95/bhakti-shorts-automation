@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 
 import pytest
 
-from autopilot.variety import look, make, refill, write
+from autopilot.variety import look, make, people, refill, write
 from autopilot.variety.write import Wait
 from test_autopilot import settings  # noqa: F401 -- fixture
 
@@ -50,6 +50,17 @@ def test_faulty_drafts_are_sent_back(change, word):
     assert any(word in p for p in write.problems(d, ENTRY, []))
 
 
+def test_everyday_pictures_may_show_today_and_old_stories_may_not():
+    d = draft()
+    d["shots"][1]["prompt"], d["shots"][2]["prompt"] = "A crow on a school wall. No people.", "Close picture: two feet on a red step."
+    s = write.finished(d, ENTRY, "x")
+    assert "no modern things" in make._prompt(s, s["shots"][1])
+    s["kind"] = "problem"
+    crow, feet = (make._prompt(s, s["shots"][i]) for i in (1, 2))
+    assert "modern" not in crow and "landscape" not in crow and "no human being" in crow
+    assert "no human being" not in feet and "no face" in feet
+
+
 def test_an_old_line_is_said_exactly_once_and_last():
     e = {**ENTRY, "kind": "old_line", "line": "யாதும் ஊரே யாவரும் கேளிர்", "work_ta": "புறநானூறு", "author_ta": "கணியன் பூங்குன்றனார்", "ref": "192"}
     d = draft()
@@ -82,7 +93,7 @@ def test_a_claim_without_a_source_is_sent_back(monkeypatch):
         if schema is write.FACTS_SCHEMA:
             ok = len([1 for u in asked if "sent back" in u]) > 0
             return dict(claims=[dict(where="line 1", claim="oldest temple", supported=ok, why="not in the entry")], respectful=True, note="")
-        return dict(hook=8, pull=8, tamil=8, ending=8, pictures=8, problems=[])
+        return dict(hook=8, pull=8, tamil=8, ending=8, heart=8, pictures=8, problems=[])
     monkeypatch.setattr(write, "ask", ask)
     assert write.write(ENTRY, "n", [])["id"] == "n" and any("oldest temple" in u for u in asked[2:])
     monkeypatch.setattr(write, "ask", lambda sy, u, sc, images=None: draft() if sc is write.SCHEMA else
@@ -108,7 +119,7 @@ def test_every_entry_of_the_bank_is_usable():
             assert re.fullmatch(r"[a-z0-9-]+", e["id"]) and e["id"] not in seen and e["kind"] == kind, e["id"]
             seen.add(e["id"])
             if kind == "problem":
-                assert e["subject_en"] and e["step"]
+                assert e["subject_en"] and e["step"] and e["people"] in people.PEOPLE, e["id"]
                 continue
             assert e["facts"] and e["sources"] and e["careful"] is not None, e["id"]
             numbers = {s["n"] for s in e["sources"]}
@@ -135,7 +146,8 @@ def world(monkeypatch, settings, tmp_path):  # noqa: F811
     monkeypatch.setattr(make, "WORK", tmp_path / "work")
     monkeypatch.setattr(make, "KITS", tmp_path / "kits")
     monkeypatch.setattr("autopilot.settings.load_settings", lambda *a, **k: settings)
-    monkeypatch.setattr(refill, "bank", lambda: {k: [dict(ENTRY, id=f"{k.replace('_', '')}-{i}", kind=k) for i in range(3)] for k in refill.KINDS})
+    monkeypatch.setattr(refill, "bank", lambda: {k: [dict(ENTRY, id=f"{k.replace('_', '')}-{i}", kind=k) for i in range(9 if k == "problem" else 3)] for k in refill.KINDS})
+    monkeypatch.setattr(people, "think_up", lambda *a: [])
     monkeypatch.setattr(refill, "writing_is_free", lambda *a: True)
     made = []
 
@@ -147,11 +159,53 @@ def world(monkeypatch, settings, tmp_path):  # noqa: F811
     return made
 
 
-def test_it_fills_the_shelf_with_every_kind_in_turn_and_then_stops(world):
-    assert refill.refill(ahead=6, most=9, keep_here=True) == 6
+def test_it_fills_the_shelf_with_everyday_problems_and_one_fact_and_then_stops(world):
+    assert refill.refill(ahead=6, most=9, keep_here=True) == 7
     kinds = [w.rsplit("-", 1)[0] for w in world]
-    assert sorted(kinds[:5]) == sorted(k.replace("_", "") for k in refill.KINDS) and kinds[5] == kinds[0] and len(set(world)) == 6
-    assert refill.refill(ahead=6, most=9, keep_here=True) == 6 and len(world) == 6             # full: nothing is made
+    assert kinds.count("problem") == 6 and kinds[2] != "problem" and len(set(world)) == 7
+    assert refill.refill(ahead=6, most=9, keep_here=True) == 7 and len(world) == 7             # full: nothing is made
+
+
+def test_every_group_of_people_gets_its_turn(tmp_path):
+    ledger = refill.Ledger(tmp_path / "l.json")
+    entries = {k: [] for k in refill.KINDS} | {"problem": [dict(id=f"{g}-{i}", kind="problem", people=g) for g in people.PEOPLE for i in range(2)]}
+    told = []
+    for _ in range(2 * len(people.PEOPLE)):
+        e = refill.next_entry(entries, ledger, set())
+        ledger.note(e, "made")
+        told.append(e["people"])
+    n = len(people.PEOPLE)
+    assert set(told[:n]) == set(people.PEOPLE) and told[n:] == told[:n]
+    assert refill.next_entry(entries, ledger, set()) is None                                   # neither problems nor facts are left
+
+
+def test_new_problems_are_thought_up_and_weak_or_repeated_ones_thrown_out(monkeypatch, tmp_path):
+    monkeypatch.setattr(make, "KITS", tmp_path)
+    old = [dict(id="lost-umbrella", kind="problem", people="teen", subject_en="A schoolgirl hides that she lost the new umbrella again.", step="x")]
+    new = lambda i, s: dict(id=i, people="elder", subject_en=s, advice_en="Ask the kettle to wait for two.", step="He calls his neighbour for tea.")
+    got = [new("two-plates", "A widower of seventy lays two plates every evening, then puts one back."),
+           new("lost-umbrella", "An old potter finds nobody to carry his clay to market."),
+           new("umbrella-again", "A schoolgirl hides that she lost the umbrella again."),
+           new("weak-one", "A grandmother waits for the postman although letters stopped coming.")]
+    asked = []
+
+    def ask(system, user, schema):
+        asked.append(user)
+        return dict(ideas=got if system == people.SYSTEM else [dict(id=i, keep=i != "weak-one", why="") for i in ("two-plates", "weak-one")])
+    monkeypatch.setattr(write, "ask", ask)
+    assert [e["id"] for e in people.think_up(old, old)] == ["two-plates"] and len(asked) == 2
+    assert "two-plates" in {e["id"] for e in refill.bank()["problem"]} and "- teen" not in asked[0]
+
+
+def test_new_problems_only_when_few_are_left_and_a_used_up_allowance_does_no_harm(monkeypatch, tmp_path):
+    ledger, calls = refill.Ledger(tmp_path / "l.json"), []
+    monkeypatch.setattr(people, "think_up", lambda *a: calls.append(1) or (_ for _ in ()).throw(Wait("used up")))
+    many = {"problem": [dict(id=f"p-{i}", kind="problem") for i in range(people.LOW)]}
+    refill._new_ideas(many, ledger)
+    assert not calls
+    ledger.note(many["problem"][0], "made")
+    refill._new_ideas(many, ledger)
+    assert calls and len(many["problem"]) == people.LOW
 
 
 def test_a_used_up_allowance_waits_and_the_same_topic_goes_on(world, monkeypatch):

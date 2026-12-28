@@ -1,0 +1,204 @@
+{
+ "title": "எல்லாரும் போனாங்க, என்கிட்ட மட்டும் சொல்லல",
+ "description_ta": "தோழிகள் எல்லாரும் சினிமாவுக்குப் போன விஷயம், அவளுக்கு மட்டும் கடைசியாகத் தெரிந்தது. பூக்கடையில் மாலையில் சேராத ஒரே ஒரு பூ மிச்சம் இருந்தது.",
+ "description_en": "All her friends went out and nobody told her; in her mother's flower stall one single flower is left over too (Tamil short film).",
+ "hook": "என்னை மட்டும்...",
+ "tag": "",
+ "cast": [
+  {
+   "id": "girl",
+   "name": "Girl",
+   "voice": "Autonoe",
+   "who": "a girl of fourteen, holding back tears, speaks low and evenly",
+   "look": "Full-length portrait of a Tamil girl of fourteen: soft oval brown face, long black hair in one thick plait, small red dot on her forehead, plain white half-sleeved school blouse, plain dark blue long pleated skirt, bare feet. Plain pale background."
+  },
+  {
+   "id": "mother",
+   "name": "Mother",
+   "voice": "Aoede",
+   "who": "a flower seller of thirty-eight, busy hands, sees everything, says little",
+   "look": "Full-length portrait of a Tamil woman of thirty-eight: warm round brown face, black hair in a bun, red dot on her forehead, plain turmeric-yellow cotton sari, plain dark red blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "girl",
+   "text": "எல்லாரும் சினிமாவுக்குப் போனாங்க. என்கிட்ட யாருமே சொல்லல.",
+   "tone": "flat, as if it did not matter",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "மறந்துட்டாங்களோ?",
+   "tone": "hopeful",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "இல்ல. காலைல நான் உள்ள போனதும், எல்லாரும் பேச்சை நிறுத்திட்டாங்க.",
+   "tone": "the voice breaks a little at the end",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "இந்தப் பூவை ஏன் தனியா வச்சுட்ட?",
+   "tone": "after a hush, small voice, looking at the tray",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "மாலை கட்டி முடிச்சாச்சு. இதுக்கு அதுல இடம் இல்ல.",
+   "tone": "absent, hands working",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஆனா வாசம் அப்படியே இருக்கே! அந்த மாலையில இடம் இல்லைன்னா, பூ மேலயா தப்பு?",
+   "tone": "smells it, amazed, then very tender",
+   "gap": 1.4,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "அம்மா... இன்னைக்கு மனசே சரியில்லம்மா.",
+   "tone": "lets it out at last, almost a whisper",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "mother",
+   "text": "தெரியும்டி. வந்ததுல இருந்து நீ ஒரு பாட்டு கூட பாடல. இங்க வா.",
+   "tone": "soft, not surprised, puts her work down",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "mother",
+   "text": "இந்த ஒத்தப் பூவை ஒருத்தர் விலை கேட்டாரு.",
+   "tone": "casual, picking up the flower",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "குடுத்திருக்கலாமே?",
+   "tone": "sniffs, puzzled",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "mother",
+   "text": "இது விக்கிறதுக்கு இல்ல. என் பொண்ணு தலைக்கு.",
+   "tone": "low, proud, close to her ear",
+   "gap": 2.7,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Evening in a small street-side flower stall in Srirangam, warm light of one bulb, heaps of white jasmine: {girl} sits on a low wooden stool, a string of white jasmine in her lap, both hands resting on it, looking away with hurt eyes. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Evening in a small street-side flower stall in Srirangam, warm light of one bulb, heaps of white jasmine: {god} sits cross-legged on a mat among round bamboo baskets of white flowers, looking up with hopeful eyes, both hands on his knees; his tall golden vel leans against a wooden post. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning light in an empty school corridor with plain yellow walls: a half-open classroom door, a bright empty threshold, long shadows on the floor. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture in warm evening light: one single large white jasmine flower lies alone on a dark wooden tray. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture in warm evening light: one finished thick round garland of white jasmine lies coiled in a round bamboo basket. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Evening in a small street-side flower stall in Srirangam, warm light of one bulb, heaps of white jasmine: {god} holds one single white jasmine flower to his nose with one hand, eyes closed, blissful, his other hand on his knee; his tall golden vel leans against a wooden post. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Evening in a small street-side flower stall in Srirangam, warm light of one bulb, heaps of white jasmine: close picture of {girl}, tears standing in her eyes, both hands in her lap. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "mother",
+    "girl"
+   ],
+   "prompt": "Evening in a small street-side flower stall in Srirangam, warm light of one bulb, heaps of white jasmine: {mother} sits on a low wooden stool on the right and draws {girl}, who sits beside her on another low stool, close with one arm; the girl leans her head on her mother's shoulder. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "mother"
+   ],
+   "prompt": "Evening in a small street-side flower stall in Srirangam, warm light of one bulb, heaps of white jasmine: close picture of {mother}, a small secret smile, looking at one single white jasmine flower between her fingers. Only one person."
+  },
+  {
+   "line": 10,
+   "word": 3,
+   "cast": [
+    "girl",
+    "mother"
+   ],
+   "prompt": "Evening in a small street-side flower stall in Srirangam, warm light of one bulb, heaps of white jasmine: {girl} sits on a low wooden stool, {mother} stands behind her and sets one single white jasmine flower into the girl's black hair above her ear with one hand, her other hand on the girl's shoulder; the girl smiles with wet eyes, her hands in her lap. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  2
+ ],
+ "search_words": [
+  "அம்மா மகள் பாசம்",
+  "நட்பு வலி",
+  "தனிமை",
+  "குட்டி முருகன்",
+  "friends left out tamil",
+  "amma magal tamil",
+  "tamil emotional short film",
+  "baby murugan"
+ ]
+}

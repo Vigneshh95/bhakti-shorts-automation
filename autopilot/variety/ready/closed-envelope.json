@@ -1,0 +1,200 @@
+{
+ "title": "மூணு வாரமா அப்பா பிரிக்காத ஒரு கவர்",
+ "description_ta": "மூன்று வாரமாக ஒரு கவரைப் பிரிக்காமல் முருகன் படத்துக்குப் பின்னால் வைத்திருந்தார். அதைப் பற்றிக் குட்டி முருகன் கேட்ட கேள்வி அவரை யோசிக்க வைத்தது.",
+ "description_en": "A father hides his unopened medical report behind the picture of Murugan, who would like to know whether the letter is for him (Tamil short film).",
+ "hook": "பிரிக்கவே இல்ல!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "appa",
+   "name": "Father",
+   "voice": "Charon",
+   "who": "a bus conductor of forty-eight, uneasy, whispering in his own house, frightened for his family",
+   "look": "Full-length portrait of a Tamil man of forty-eight: round brown face, black moustache with grey, thinning black hair, plain khaki half-sleeved shirt, plain white cotton veshti, bare feet. Plain pale background."
+  },
+  {
+   "id": "girl",
+   "name": "Daughter",
+   "voice": "Autonoe",
+   "who": "a daughter of twenty, calm, loving, a little cheeky",
+   "look": "Full-length portrait of a Tamil woman of twenty: bright brown face, long black plait, small dot on her forehead, plain lavender cotton salwar kameez with a white cotton dupatta, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "appa",
+   "text": "முருகா, இந்தக் கவரை இன்னும் கொஞ்ச நாள் நீயே வச்சுக்கோ.",
+   "tone": "a hurried whisper, looking over his shoulder",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "மூணு வாரமா, என் படத்துக்குப் பின்னாடியே இருக்கே. எனக்கு வந்த லெட்டரா?",
+   "tone": "whispers back, hopeful, he loves letters",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "இல்ல கண்ணா. எனக்கு எடுத்த டெஸ்ட் ரிப்போர்ட். பிரிக்கவே பயமா இருக்கு.",
+   "tone": "ashamed of being afraid",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "பிரிக்கலன்னா, உள்ள இருக்கிறது மாறிடுமா?",
+   "tone": "an honest question, no trick",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "மாறாது. ஆனா எனக்கு ஏதாவதுன்னா, இவங்களை யாரு பாத்துப்பாங்க?",
+   "tone": "the real fear, voice drops",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "மூடி வச்ச கவர்ல, பயம்தான் வளரும் மாமா. நான் கூடவே வர்றேன். ஆனா படிக்கிறதை, டாக்டர்கிட்ட விட்டுடுங்க.",
+   "tone": "warm, close, holding the envelope out to him",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "பாப்பா... நாளைக்கு என்கூட ஆஸ்பத்திரிக்கு வர்றியா?",
+   "tone": "after a breath, tries to sound casual, fails",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "வர்றேன்பா. நீங்க எப்போ கேப்பீங்கன்னுதான் இருந்தேன்.",
+   "tone": "at once, gentle, no surprise",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "appa",
+   "text": "உனக்கு எப்படித் தெரியும்?",
+   "tone": "caught, amazed",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "சாமி படத்தைத் தினமும் துடைக்கிறது யாரு? நான்தானே!",
+   "tone": "a smile in the voice, tears just behind it",
+   "gap": 2.6,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "appa"
+   ],
+   "prompt": "In the small prayer corner of a simple town house, a wooden shelf with one small brass lamp burning and marigold flowers, evening, {appa} stands and looks back over his shoulder with frightened eyes, one hand pushing a plain brown envelope behind a small wooden picture frame that is seen only from the side, the other arm at his side. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In the small prayer corner of a simple town house, a wooden shelf with one small brass lamp burning and marigold flowers, evening, {god} sits on the shelf beside the lamp, legs dangling, holding one closed plain brown envelope with both hands, hopeful shining smile; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "appa"
+   ],
+   "prompt": "In the small prayer corner of a simple town house, a wooden shelf with one small brass lamp burning and marigold flowers, evening, {appa} sits on the floor with bent shoulders, one hand on his forehead, the other hand on his knee, looking down. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god",
+    "appa"
+   ],
+   "prompt": "In the small prayer corner of a simple town house, a wooden shelf with one small brass lamp burning and marigold flowers, evening, {god} on the left holds one closed plain brown envelope up against the light of the lamp with both hands and squints at it; {appa} on the right sits on the floor and looks at him with tired eyes, hands in his lap; the tall golden vel leans against the wall. Only these two people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Evening in a simple town house, seen from a dark room through an open door into a warm lit kitchen: {girl} sits on the kitchen floor and laughs, both hands around a steel tumbler. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture, light of one small brass lamp: one closed plain brown envelope lying on a dark wooden shelf, throwing a huge dark shadow on the wall behind it. No people."
+  },
+  {
+   "line": 5,
+   "word": 6,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture, warm light of one small brass lamp: {god} holds out one closed plain brown envelope with one hand and lays his other hand on his own heart, looking up with loving steady eyes; his tall golden vel leans against the wall behind him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "appa"
+   ],
+   "prompt": "Evening in the kitchen doorway of a simple town house, warm light: {appa} stands leaning on the door frame with one hand, trying to smile, a plain brown envelope in the other hand hanging at his side. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "girl",
+    "appa"
+   ],
+   "prompt": "Evening in the kitchen of a simple town house, warm light: {girl} on the right has stood up and lays one hand, her other arm at her side, on the arm of {appa}, who stands on the left with lowered eyes, a plain brown envelope in one hand, his other arm hanging. Only these two people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "In the small prayer corner of a simple town house, a wooden shelf with one small brass lamp burning and marigold flowers, evening, {girl} looks round with a loving cheeky smile and wet eyes, one hand holding a small white cloth, the other hand resting on the shelf beside the lamp. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 5
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "அப்பா உடம்பு",
+  "அப்பா மகள் பாசம்",
+  "ரிப்போர்ட் பயம்",
+  "health fear tamil",
+  "appa magal emotional",
+  "father daughter tamil",
+  "baby murugan"
+ ]
+}

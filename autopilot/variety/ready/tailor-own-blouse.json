@@ -1,0 +1,192 @@
+{
+ "title": "ஊருக்கே தைக்கிற அக்கா, தன் துணியை மட்டும் மறந்துட்டாங்க",
+ "description_ta": "நாற்பது பேருக்குத் தைத்து முடித்த தையல்கார அக்காவின் சொந்தத் துணி மூன்று பொங்கலாக அலமாரியில் கிடக்கிறது. குட்டி முருகன் அந்தத் தூசியில் தும்மினான்.",
+ "description_en": "A small-town tailor has stitched for everyone but herself, until baby Murugan sneezes at the dust on her own cloth (Tamil comedy).",
+ "hook": "என்னுது மட்டும் இல்ல!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "selvi",
+   "name": "Selvi",
+   "voice": "Aoede",
+   "who": "a tailor of forty-two, quick, cheerful, tired, talks while her hands work; dry humour",
+   "look": "Full-length portrait of a Tamil woman of forty-two: round brown face, lively eyes, black hair in a low bun, small red dot on her forehead, plain parrot-green cotton sari, plain mustard blouse, a plain yellow tailor's tape without any marks around her neck, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "selvi",
+   "text": "நாப்பது ஜாக்கெட் முடிச்சாச்சு. என்னுது மட்டும் இல்ல!",
+   "tone": "proud of the pile, then a tired little laugh",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அச்சூ! இந்தத் துணி யாரோடது அக்கா? இவ்ளோ தூசி!",
+   "tone": "a real sneeze, then curious",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "selvi",
+   "text": "அதுவா? என்னுது. மூணு பொங்கலா அங்கேயே கிடக்கு. வர்றவங்க எல்லாரும் அவசரம்னு சொல்றாங்களே!",
+   "tone": "waves it away, busy, matter of fact",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "உனக்கு அவசரம் இல்லைன்னு யாரு சொன்னா?",
+   "tone": "simple, honestly wants to know",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "selvi",
+   "text": "யாரும் சொல்லல... நானேதான் சொல்லிக்கிட்டேன்.",
+   "tone": "starts to answer, stops; quiet surprise at herself",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்போ ஆர்டர் நோட்டுல உன் பேரையும் எழுது அக்கா. வரிசையில நீயும் ஒரு ஆளுதானே?",
+   "tone": "warm, plain, as if it were the simplest thing in the world",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "selvi",
+   "text": "என் கடை நோட்டுல, என் பேரா?",
+   "tone": "laughs, half shy",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "selvi",
+   "text": "செல்வி... ஒரு ஜாக்கெட்... வியாழக்கிழமை.",
+   "tone": "writing slowly, saying each word, a smile growing",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "வியாழக்கிழமை குடுக்கலன்னா?",
+   "tone": "worried on her behalf",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "selvi",
+   "text": "கடைக்காரிகிட்ட சண்டை போடுவேன்! என்னைப் பத்தி அவளுக்குத் தெரியாது.",
+   "tone": "mock fierce, then bursts out laughing",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "selvi"
+   ],
+   "prompt": "In a tiny tailoring shop in a small Tamil town, pale green walls, bright morning light from the open front: {selvi} sits behind an old black sewing machine, one hand resting on a high neat pile of folded bright blouses beside her, tired proud smile. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a tiny tailoring shop in a small Tamil town, pale green walls, bright morning light from the open front: {god} stands in front of a low wooden shelf, eyes squeezed shut in a sneeze, both hands over his nose, a little cloud of dust in the sunlight; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture of a low wooden shelf in a small tailoring shop: one folded piece of deep blue silk cloth, grey with dust, lying alone at the back; soft morning light. No people."
+  },
+  {
+   "line": 2,
+   "word": 6,
+   "cast": [
+    "selvi"
+   ],
+   "prompt": "In a tiny tailoring shop in a small Tamil town, pale green walls, bright morning light from the open front: {selvi} bends over the old black sewing machine and guides a piece of red cloth with both hands, brows drawn together, hurried. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a tiny tailoring shop in a small Tamil town, pale green walls, bright morning light from the open front: {god} sits cross-legged on a heap of folded cloths, chin on one hand, the other hand on his knee, looking up with honest questioning eyes; his tall golden vel leans against the wall. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "selvi"
+   ],
+   "prompt": "Close picture. In a tiny tailoring shop in a small Tamil town, pale green walls, bright morning light from the open front: {selvi} sits still, her hands resting on the sewing machine, looking into the distance as if she had just understood something. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a tiny tailoring shop in a small Tamil town, pale green walls, bright morning light from the open front: {god} sits on the edge of a wooden cutting table with dangling feet and a warm smile, one hand resting on a thick closed notebook with a plain red cover lying beside him; his tall golden vel leans against the table. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "selvi"
+   ],
+   "prompt": "Close picture. In a tiny tailoring shop in a small Tamil town, pale green walls, bright morning light from the open front: {selvi} laughs shyly with one hand over her mouth, the other hand on the measuring tape around her neck. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "selvi"
+   ],
+   "prompt": "In a tiny tailoring shop in a small Tamil town, pale green walls, bright morning light from the open front: {selvi} bends over the cutting table and writes with a pencil in her right hand in an open notebook seen from its back, so that only the plain red cover is visible; a shy smile. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "selvi"
+   ],
+   "prompt": "In a tiny tailoring shop in a small Tamil town, pale green walls, bright morning light from the open front: {selvi} stands holding a piece of deep blue silk cloth against her shoulder with both hands and laughs with her whole face. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "தையல் கடை",
+  "தையல்காரி",
+  "பெண்கள் வாழ்க்கை",
+  "உனக்காகவும் நேரம்",
+  "tailor tamil",
+  "working women tamil",
+  "self care tamil",
+  "baby murugan"
+ ]
+}
