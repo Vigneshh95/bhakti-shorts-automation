@@ -1,0 +1,238 @@
+{
+ "title": "சூரபத்மன் சபையில், முருகனின் தூதருக்கு இடம் இல்லையா?",
+ "description_ta": "சூரபத்மனின் சபைக்குத் தூது வந்த வீரவாகு தேவருக்கு யாரும் இடம் கொடுக்கவில்லை. அவர் சண்டை போடவில்லை; என்ன நடந்தது என்று கந்தபுராணம் சொல்கிறது.",
+ "description_en": "In Kandapuranam nobody offers Murugan's envoy Veerabahu a seat in Surapadman's court; this is what happens next.",
+ "hook": "இடம் இல்லை!",
+ "tag": "வீரவாகு தூது",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of fifty; speaks to you as if you stood in that hall; dry, tight, then quietly triumphant",
+   "look": ""
+  },
+  {
+   "id": "vira",
+   "name": "Veerabahu",
+   "voice": "Orus",
+   "who": "",
+   "look": "Full-length portrait of Veerabahu, a noble warrior chief of old Indian legend, about thirty-five: strong and calm, black beard and moustache, long black hair, three lines of sacred ash on the forehead, a gold crown and armlets, a deep blue silk veshti with a gold belt, a sheathed sword hanging at his belt, bare feet. Plain pale background."
+  },
+  {
+   "id": "king",
+   "name": "Surapadman",
+   "voice": "Algenib",
+   "who": "",
+   "look": "Full-length portrait of Surapadman, a mighty proud asura king of old Indian legend: tall and powerful, dark skin, thick black curled moustache, long black hair, a high golden crown, heavy gold necklaces, a royal purple silk veshti with a gold belt, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "எல்லோரும் உட்கார்ந்திருக்கிறார்கள். உங்களுக்கு மட்டும் இடம் இல்லை!",
+   "tone": "straight at the listener, a sting in it",
+   "gap": 0.8,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகனின் தூதர் வீரவாகு தேவர், அப்படித்தான் நின்றார். சூரபத்மனின் சபையில்.",
+   "tone": "low, proud of him",
+   "gap": 0.6,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நின்றுகொண்டே பேசலாமா? கூடாது. அவர் கொண்டு வந்தது, முருகனின் சொல்.",
+   "tone": "weighing it, firm",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "யாரையாவது எழுப்பிவிட்டு உட்காரலாமா? அதுவும் தப்பு.",
+   "tone": "weighing it again, gentler",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவர் முருகனை நினைத்தார். அவ்வளவுதான்.",
+   "tone": "very simple, quiet",
+   "gap": 1.0,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சபையின் நடுவே, தங்கமும் மணிகளும் மின்ன... ஒரு சிம்மாசனம்!",
+   "tone": "wonder growing, bursting on the last word",
+   "gap": 0.6,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அமைதியாக உட்கார்ந்தார். சூரபத்மனுக்குச் சமமாக!",
+   "tone": "calm, a deep satisfaction",
+   "gap": 0.7,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அதன் பிறகுதான், சிறையில் இருக்கும் தேவர்களை விடுவிக்கச் சொன்னார்.",
+   "tone": "steady, clear",
+   "gap": 0.7,
+   "facts": [
+    1,
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சூரபத்மன் மறுத்தான். போர், அதற்குப் பிறகுதான்.",
+   "tone": "heavy",
+   "gap": 0.9,
+   "facts": [
+    7
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகன் முதலில் அனுப்பியது... சமாதானம்.",
+   "tone": "soft and slow; stop there",
+   "gap": 2.7,
+   "facts": [
+    1,
+    7
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "A vast golden palace hall of old Indian legend: a long row of richly carved golden chairs with red cushions along the wall, and in front of them one bare empty circle of shining floor with a single shaft of light on it. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "vira"
+   ],
+   "prompt": "A vast golden palace hall by the sea, old Indian legend: {vira} stands alone in the middle of the shining floor, back straight, arms at his sides, head high. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 6,
+   "cast": [
+    "king"
+   ],
+   "prompt": "The vast golden palace hall: {king} leans back on his high golden throne with a cold amused smile, one hand on the armrest, looking down at someone outside the picture. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "vira"
+   ],
+   "prompt": "Close picture in golden lamplight: the face of {vira}, lips closed, steady proud eyes. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "The golden palace hall: one stout richly dressed courtier of old Indian legend sits stiffly in a carved golden chair, both hands gripping its armrests, looking sideways with worried eyes. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "vira"
+   ],
+   "prompt": "Close picture in the golden palace hall: {vira} with closed eyes and a peaceful face, his palms pressed together before his chest. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 2,
+   "cast": [],
+   "prompt": "In the middle of a vast palace hall a great throne of gold covered with rubies, emeralds and pearls rises out of a burst of white-gold light, sparks of light floating around it, its seat empty. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "vira"
+   ],
+   "prompt": "The vast golden palace hall: {vira} sits upright and calm on a glowing jewelled golden throne, both hands resting on its armrests. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "vira",
+    "king"
+   ],
+   "prompt": "The vast golden palace hall: on the left {vira} sits on a glowing jewelled throne, one open palm held out in front of him, speaking; on the right, at the same height, {king} sits on his own golden throne, listening with a dark face. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "king"
+   ],
+   "prompt": "The vast golden palace hall, darker now: {king} turns his face away on his throne, one hand raised flat in refusal. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Dawn on a calm seashore: {god} stands barefoot on the sand and holds out one open hand to the viewer with a gentle smile; his golden vel stands upright behind him, leaning against a tall rock, the blue peacock resting beside it. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "royal_judgment_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 5
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 8
+  }
+ ],
+ "ambience": "hall",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "வீரவாகு தேவர்",
+  "வீரவாகு தூது",
+  "சூரபத்மன் கதை",
+  "கந்தபுராணம் கதை",
+  "முருகன் தூது",
+  "veerabahu surapadman",
+  "veerabahu thoothu murugan",
+  "kanda puranam story tamil"
+ ]
+}

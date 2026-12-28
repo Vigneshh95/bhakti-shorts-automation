@@ -1,0 +1,200 @@
+{
+ "title": "எங்கேயும் போகாத தாத்தாவும், செருப்புல குடி வந்த சிலந்தியும்",
+ "description_ta": "நடக்கச் சொல்லியும் தாத்தா வீட்டை விட்டு நகரவே இல்லை. பழைய கிணற்றில் இருந்த ஒரு ஆமையின் பேச்சு எடுத்ததும் கதை மாறியது.",
+ "description_en": "A grandfather who will not go walking alone happens to mention the turtle in the old well, and his grandson hears it (Tamil comedy with baby Murugan).",
+ "hook": "செருப்புல சிலந்தி!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "thatha",
+   "name": "Grandfather",
+   "voice": "Algenib",
+   "who": "a village grandfather of seventy-two, gruff, a little lonely, a born storyteller with a rascal's streak",
+   "look": "Full-length portrait of a Tamil man of seventy-two: square wrinkled brown face, white stubble and white moustache, bald on top with white hair at the sides, plain white cotton veshti, plain light brown cotton shirt, bare feet. Plain pale background."
+  },
+  {
+   "id": "peran",
+   "name": "Grandson",
+   "voice": "Zephyr",
+   "who": "a boy of eight, bursting with excitement, breathless",
+   "look": "Full-length portrait of a small Tamil boy of eight: thin lively brown face, untidy black hair, plain green half-sleeved cotton shirt, plain brown knee-length shorts, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "murugan",
+   "text": "தாத்தா! உன் செருப்புல சிலந்தி வீடு கட்டியிருக்கு!",
+   "tone": "thrilled, calling out a great discovery",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "இருந்துட்டுப் போகட்டும். நான்தான் எங்கேயும் போறதில்லையே.",
+   "tone": "gruff, not turning his head",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "தினமும் நடக்கச் சொன்னாங்களே?",
+   "tone": "curious, no reproach",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "யாரு கூட நடக்க? தனியாப் போனா, பக்கத்துத் தெருவே பத்து மைல் மாதிரி இருக்கு.",
+   "tone": "grumbling, then quietly honest",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "முன்னாடி எங்க நடப்ப?",
+   "tone": "soft, settling down for a story",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "பழைய கிணத்துக்கு! அதுல ஒரு ஆமை இருந்துச்சு. இம்மாம் பெருசு!",
+   "tone": "comes alive, his voice grows younger",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "peran",
+   "text": "ஆமையா! எங்க தாத்தா? வாங்க, இப்பவே காட்டுங்க!",
+   "tone": "runs up shouting, tugging him with his voice",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "இப்பவேவா? சரி, சரி... சிலந்தியாரே, கொஞ்சம் வேற வீடு பாத்துக்கோங்க!",
+   "tone": "pretends to grumble, then very polite to the spider",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "peran",
+   "text": "தாத்தா! மெதுவா நடங்க... என்னால முடியல!",
+   "tone": "panting far behind",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "peran",
+   "text": "கிணறு இருக்கு. ஆமையைக் காணோமே?",
+   "tone": "puzzled, peering",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "thatha",
+   "text": "அதுவா? அது நாளைக்குத்தான் வரும்டா!",
+   "tone": "quick, sly, very happy",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture near the floor of an old Tamil village verandah, soft early morning light: one pair of dusty old brown leather sandals stands by the wall beside a wooden door frame, and a fine round spider web shining with light stretches from the sandals to the wall. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "thatha"
+   ],
+   "prompt": "On the raised verandah of an old Tamil village house with wooden pillars and a tiled roof, soft early morning light: {thatha} sits in an old wooden easy chair with a sulky face, looking away to the side, both hands resting on the arms of the chair. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "On the raised verandah of an old Tamil village house with wooden pillars and a tiled roof, soft early morning light: {god} squats on the floor, head tilted, looking up at the viewer with curious eyes, both hands on his knees; his tall golden vel leans against a wooden pillar beside him. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 3,
+   "cast": [],
+   "prompt": "A long empty red earth village street in early morning light, old tiled houses on both sides, one single palm tree far away, long quiet shadows. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "thatha"
+   ],
+   "prompt": "Close picture. On the raised verandah of an old Tamil village house with wooden pillars and a tiled roof, soft early morning light: {thatha} sits forward in his wooden easy chair with shining eyes and a big smile, both hands held apart in front of him as if showing the size of something big and round. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "peran"
+   ],
+   "prompt": "On the raised verandah of an old Tamil village house with wooden pillars and a tiled roof, soft early morning light: {peran} stands in the open doorway with wide excited eyes and an open mouth, both arms raised in joy. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 3,
+   "cast": [
+    "thatha"
+   ],
+   "prompt": "Close picture. On the raised verandah of an old Tamil village house with wooden pillars and a tiled roof, soft early morning light: {thatha} bends down with a polite amused smile, both hands resting on his knees, looking at a pair of old brown leather sandals on the floor by the wall. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "thatha",
+    "peran"
+   ],
+   "prompt": "A red earth path between green paddy fields, bright golden morning light: {thatha} walks in front with long happy steps, smiling, arms swinging; far behind him {peran} follows, tired, both hands on his knees. Only these two people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Bright morning under a big tamarind tree: an old round village well with a high chest-high wall of rough grey stones, moss and small ferns growing on it, green fields behind. Quiet and beautiful. No people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "thatha",
+    "peran"
+   ],
+   "prompt": "Bright golden morning beside an old round stone well under a big tamarind tree: {thatha} stands on the left with a sly happy smile, one finger on his own chin, the other arm hanging down; {peran} stands on the right, a step away from the well, looking up at him with a suspicious little grin, arms folded. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  }
+ ],
+ "ambience": "forest_day",
+ "quiet": [
+  3
+ ],
+ "search_words": [
+  "தாத்தா பேரன்",
+  "தாத்தா பேரன் பாசம்",
+  "கிராமத்து கிணறு",
+  "காலை நடை",
+  "thatha peran tamil",
+  "grandfather grandson tamil",
+  "tamil village comedy",
+  "baby murugan"
+ ]
+}

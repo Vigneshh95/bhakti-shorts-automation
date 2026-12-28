@@ -1,0 +1,249 @@
+{
+ "title": "நெருப்பிலிருந்து குதித்த முரட்டு ஆட்டுக்கடாவும் குட்டி முருகனும்",
+ "description_ta": "நாரதரின் யாகத்திலிருந்து வந்த முரட்டு ஆட்டுக்கடா, உலகமெல்லாம் ஓடியது. குட்டி முருகன் அதை என்ன செய்தார் என்ற கந்தபுராணக் கதையை, ஒரு சிறுமி அம்மாவிடம் சொல்கிறாள்.",
+ "description_en": "A girl tells her mother the Kandapuranam story of the wild ram that sprang from Narada's fire, and of what little Murugan did with it.",
+ "hook": "யாரு பிடிப்பா?",
+ "tag": "கந்தபுராணம்",
+ "cast": [
+  {
+   "id": "girl",
+   "name": "Yazhini",
+   "voice": "Zephyr",
+   "who": "an excited eight-year-old girl telling the best story in the world, breathless, acting it all out",
+   "look": "Full-length portrait of a lively Tamil girl of eight: round face, big bright eyes, black hair in two plaits with red ribbons, a small black bindi, a bright orange cotton pavadai skirt with a green border, a green blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "mother",
+   "name": "Selvi",
+   "voice": "Aoede",
+   "who": "a tired amused mother of thirty-four, dry humour, slowly caught by the story",
+   "look": "Full-length portrait of a Tamil mother of thirty-four: warm amused face, black hair in a loose bun, a red kumkum mark, a light blue cotton sari with a dark blue border, a dark blue blouse, glass bangles, bare feet. Plain pale background."
+  },
+  {
+   "id": "ram",
+   "name": "Ram",
+   "voice": "Orus",
+   "who": "",
+   "look": "Full-length portrait of one huge powerful red-brown ram, an animal on four legs: thick shining red-brown wool, two great curling golden-brown horns, fiery amber eyes, tiny golden sparks in its wool. Plain pale background."
+  },
+  {
+   "id": "vira",
+   "name": "Veerabahu",
+   "voice": "Charon",
+   "who": "",
+   "look": "Full-length portrait of Veerabahu, a noble young warrior chief of old Indian legend: strong, black moustache, short black beard, long black hair, sacred ash on the forehead, a gold crown and armlets, a deep blue silk veshti with a gold belt, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "girl",
+   "text": "அம்மா! நெருப்புக்குள்ள இருந்து ஒரு ஆட்டுக்கடா குதிச்சிடுச்சு!",
+   "tone": "breathless, wide-eyed, running in",
+   "gap": 0.2,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "mother",
+   "text": "என்னடி சொல்ற? எங்க?",
+   "tone": "alarmed, dropping everything",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "கந்தபுராணத்துலம்மா! நாரதர் பெரிய யாகம் பண்ணாரு. நெருப்புல இருந்து வந்தது, உலகம் பூரா தறிகெட்டு ஓடுச்சு!",
+   "tone": "giggling, then racing along",
+   "gap": 0.4,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "girl",
+   "text": "முனிவர்கள், தேவர்கள் எல்லாம் பயந்து ஓடினாங்க. யாருகிட்ட? குட்டி முருகன்கிட்ட!",
+   "tone": "thrilled, saving up the last words",
+   "gap": 0.4,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "mother",
+   "text": "அத்தனை பெரியவங்க, ஒரு குழந்தைகிட்டயா?",
+   "tone": "laughing, hooked now",
+   "gap": 0.4,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "girl",
+   "text": "ஆமா! அவரு வீரவாகு தேவரை அனுப்பினாரு. அவரு கடாவைப் பிடிச்சுட்டு வந்துட்டாரு.",
+   "tone": "serious and important",
+   "gap": 0.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "mother",
+   "text": "ஐயோ! அப்புறம்? முருகன் அதை அடிச்சாரா?",
+   "tone": "caught in the story, really wanting to know",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "இல்லம்மா. முதுகுல ஏறி உட்கார்ந்துட்டாரு! கடா சாதுவாயிடுச்சு.",
+   "tone": "a proud whisper, then delighted; the last words soft",
+   "gap": 0.3,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "girl",
+   "text": "அதுவே அவரு வாகனம் ஆயிடுச்சு!",
+   "tone": "triumphant",
+   "gap": 0.7,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "mother",
+   "text": "அப்போ, வீடு பூரா ஓடுறானே உன் அண்ணன். அவனை என்ன பண்றது?",
+   "tone": "dry, a crash heard in her voice",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "நான் ஏறிக்கிறேன்!",
+   "tone": "instantly, shrieking with joy",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "ram"
+   ],
+   "prompt": "Night in ancient India: {ram} leaps out of a tall roaring golden sacred fire in a square brick fire pit, front legs in the air, sparks flying all around. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "mother"
+   ],
+   "prompt": "Evening in the kitchen of a simple Tamil house: {mother} turns around in alarm, eyes wide, one hand on her chest, the other hand holding one wooden ladle. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Evening on the floor of a simple Tamil house: {girl} kneels, both arms thrown wide open, eyes huge, telling a story with her whole body. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 5,
+   "cast": [
+    "ram"
+   ],
+   "prompt": "{ram} gallops wildly across dark storm clouds in the sky, head down, sparks and dust streaming behind it, small mountains far below. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "A steep snowy mountain path at dusk: one old sage with a long white beard and ochre clothes runs uphill towards the viewer, looking back over his shoulder in fright, one hand holding up the edge of his robe. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 6,
+   "cast": [
+    "god"
+   ],
+   "prompt": "On snowy Mount Kailasa in golden light {god} sits on a rock, chin resting on one hand, looking at the viewer with calm curious eyes, his golden vel leaning against the rock, one blue peacock far behind. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "vira",
+    "ram"
+   ],
+   "prompt": "On a wide stony plain in evening light: {vira} stands firm with his feet apart, both hands holding the two curling horns of {ram}, which has stopped and lowers its head in front of him."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "mother",
+    "girl"
+   ],
+   "prompt": "Evening in the simple Tamil kitchen: {mother} sits on the floor beside {girl}, leaning towards her with open mouth, hands in her lap; the girl holds up one finger, keeping the secret. Only these two people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "god",
+    "ram"
+   ],
+   "prompt": "On snowy Mount Kailasa in golden light: {god} sits laughing on the back of {ram}, both his hands resting in its thick wool; the great ram stands quietly with gentle half-closed eyes."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening in the front room of a simple Tamil house: a clay water pot lies tipped on its side in a small puddle, a cushion and a pair of slippers thrown about, a wooden stool upside down. No people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Evening in the front room of a simple Tamil house: {girl} rides laughing on the back of a surprised Tamil boy of eleven in a white shirt and brown shorts, who is on his hands and knees on the floor; her hands rest on his shoulders. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "hero_motif_1",
+   "line": 3
+  },
+  {
+   "track": "childhood_1",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  6,
+  10
+ ],
+ "search_words": [
+  "முருகன் கதை குழந்தைகளுக்கு",
+  "ஆட்டுக்கடா வாகனம்",
+  "கந்தபுராணம் கதை",
+  "நாரதர் யாகம்",
+  "குட்டி முருகன்",
+  "murugan ram vahana story",
+  "murugan story for kids tamil",
+  "veerabahu murugan"
+ ]
+}

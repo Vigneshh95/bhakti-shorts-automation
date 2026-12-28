@@ -1,0 +1,221 @@
+{
+ "title": "அரசன் சபையில் அருணகிரிநாதருக்கு வந்த சவால்",
+ "description_ta": "முருகனை இந்தச் சபைக்கு வரவழைக்க முடியுமா என்று சவால் வந்தபோது, அருணகிரிநாதர் பாடினார் என்பது ஐதீகம். அந்தத் திருப்புகழில் அரசன் பிரபுடதேவ மகாராஜாவின் பெயரும் இருக்கிறது.",
+ "description_en": "Tradition tells how Arunagirinathar answered a challenge at a king's court with a song that carries the king's own name.",
+ "hook": "வருவாரா?",
+ "tag": "அருணகிரிநாதர்",
+ "cast": [
+  {
+   "id": "scholar",
+   "name": "Pulavar",
+   "voice": "Orus",
+   "who": "a learned scholar of the court, dignified and firm, a serious challenge without any sneer",
+   "look": "Full-length portrait of a dignified Tamil court scholar of the fifteenth century, about fifty: stern intelligent face, black and grey beard, red kumkum mark on the forehead, a cream veshti with a gold border, a deep red cloth over one shoulder, gold ear studs, bare feet. Plain pale background."
+  },
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Charon",
+   "who": "a deep-voiced storyteller of fifty-five; low, slow, the whole hall holding its breath with him",
+   "look": ""
+  },
+  {
+   "id": "poet",
+   "name": "Arunagirinathar",
+   "voice": "Algenib",
+   "who": "an old poet-saint singing from the heart, clear strong rhythm like a dance",
+   "look": "Full-length portrait of the poet-saint Arunagirinathar of fifteenth-century Tamil country, about fifty-five: lean serene face, white beard, white hair tied in a knot, three broad lines of sacred ash on the forehead, a rudraksha bead necklace, a plain white knee-length veshti, bare chest, bare feet. Plain pale background."
+  },
+  {
+   "id": "king",
+   "name": "Prabhudeva",
+   "voice": "Iapetus",
+   "who": "",
+   "look": "Full-length portrait of King Prabhudeva of the fifteenth-century Tamil country, about forty: calm noble face, black moustache, a small gold crown, sacred ash on the forehead, pearl necklace, a white silk veshti with a wide gold border, a red silk cloth at the waist, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "scholar",
+   "text": "உங்கள் முருகனை, இந்தச் சபைக்கு வரச் சொல்லுங்கள்!",
+   "tone": "ringing across a hall, firm and dignified",
+   "gap": 0.9,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பிரபுடதேவ மகாராஜாவின் சபை. எல்லோரும் அருணகிரிநாதரையே பார்த்தார்களாம்.",
+   "tone": "low, the air tight",
+   "gap": 0.6,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவர் வாதாடவில்லையாம். பாடினாராம்.",
+   "tone": "simple; a tiny smile on the last word",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "poet",
+   "text": "அதல சேடனாராட, அகில மேரு மீதாட...",
+   "tone": "chanted with a strong dancing beat, eyes closed, trailing off",
+   "gap": 0.8,
+   "facts": [
+    4,
+    7
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகா, நீ ஆடி வா. உன் மயிலும் ஆடட்டும். அரசன் மனமும் ஆடட்டும். இதுதான் அந்தப் பாட்டு.",
+   "tone": "the rhythm of the song still in his voice",
+   "gap": 0.8,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சபையில் ஒரு சத்தமும் இல்லையாம்.",
+   "tone": "almost a whisper",
+   "gap": 1.5,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அப்போது... ஒரு தோகை விரிந்ததாம்.",
+   "tone": "breath held, then the first wonder",
+   "gap": 0.9,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆடிக்கொண்டே மயில் வந்தது, அதனோடு முருகனும் வந்தார் என்பது ஐதீகம்.",
+   "tone": "full, glad, reverent",
+   "gap": 1.0,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அரசன் பெயர், இன்னும் அந்தப் பாட்டுக்குள்ளே இருக்கிறது. பாட்டு... இன்றும் ஆடுகிறது.",
+   "tone": "calm, far away, a smile on the last words",
+   "gap": 2.7,
+   "facts": [
+    5,
+    7
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "scholar"
+   ],
+   "prompt": "A great pillared royal hall of the fifteenth-century Tamil country, lamplight: {scholar} stands upright, one arm stretched out with an open palm towards the empty middle of the hall. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "king"
+   ],
+   "prompt": "The pillared royal hall in lamplight: {king} sits on a low golden throne with red cushions, leaning a little forward, his hands on his knees, waiting. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 4,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "Close picture in lamplight: the calm face of {poet}, eyes lowered, between two dark granite pillars. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "The pillared royal hall in lamplight: {poet} sings with closed eyes and head lifted, both open hands raised at shoulder height. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "A wild dancing sky over dark mountains: swirling golden clouds, rivers of light and bright stars turning in one great circle, as if the whole world were dancing. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "The wide empty stone floor in the middle of a dark pillared royal hall, one tall brass lamp burning, long shadows of pillars, complete stillness. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture in the dark: the shimmering blue-green eyes of a peacock's tail feathers opening like a fan, golden light breaking through between them. No people."
+  },
+  {
+   "line": 7,
+   "word": 3,
+   "cast": [
+    "god"
+   ],
+   "prompt": "The pillared royal hall flooded with golden light: a great blue peacock dances with its tail fully spread, and beside it {god} dances with one knee lifted and a joyful smile, his golden vel in one hand. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "king"
+   ],
+   "prompt": "Close picture in golden light: {king} on his throne, his palms pressed together, eyes wet, a smile of wonder. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 6,
+   "cast": [],
+   "prompt": "Early morning in the granite corridor of an old South Indian temple: one blue peacock dances alone with its tail spread in a long ray of sunlight. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "royal_judgment_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 6
+  }
+ ],
+ "ambience": "hall",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "அருணகிரிநாதர் கதை",
+  "திருப்புகழ்",
+  "அதல சேடனாராட",
+  "மயிலாடிய முருகன்",
+  "திருவண்ணாமலை முருகன்",
+  "arunagirinathar story tamil",
+  "athala sedanarada thiruppugazh",
+  "prabhudeva maharaja arunagirinathar"
+ ]
+}

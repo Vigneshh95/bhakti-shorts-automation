@@ -1,0 +1,217 @@
+{
+ "title": "விட்டுப் போவானோ என்று பயந்த பெண்ணும், மூன்று கேள்வியும்",
+ "description_ta": "தன்னை விட்டுப் போய்விடுவானோ என்று அஞ்சும் காதலியிடம், தலைவன் மூன்று கேள்விகள் கேட்கிறான். குறுந்தொகையின் நாற்பதாம் பாடல் காட்டும் காட்சி இது.",
+ "description_en": "In Kuruntokai 40 a young man answers the fear of the girl he loves with three strange questions and one image.",
+ "hook": "என்ன உறவு?",
+ "tag": "குறுந்தொகை",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of about fifty, low, warm, close to the ear, never hurried",
+   "look": ""
+  },
+  {
+   "id": "lad",
+   "name": "Thalaivan",
+   "voice": "Orus",
+   "who": "a young man of the ancient Tamil hills, gentle, sincere, speaking low to the girl he loves",
+   "look": "Full-length portrait of a young Tamil man of about twenty-three of the ancient hill country: warm brown face, short black beard, long black hair tied in a knot, a plain cream cotton veshti and a dark green cloth over one shoulder, one thin leather cord with a shell at the neck, bare feet. Plain pale background."
+  },
+  {
+   "id": "girl",
+   "name": "Thalaivi",
+   "voice": "Autonoe",
+   "who": "",
+   "look": "Full-length portrait of a young Tamil woman of about twenty-one of the ancient hill country: large anxious dark eyes, long black braid with small white flowers, an indigo cotton cloth wrapped as a full-length sari with a plain brown blouse, simple shell bangles, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "lad",
+   "text": "என் அம்மாவுக்கும் உன் அம்மாவுக்கும் என்ன உறவு?",
+   "tone": "quiet, direct, his face gives nothing away",
+   "gap": 0.8,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "lad",
+   "text": "என் அப்பாவும் உன் அப்பாவும், எந்த வகையில் சொந்தம்?",
+   "tone": "the same quiet voice, a little slower",
+   "gap": 0.8,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவள் நெஞ்சில் ஏற்கெனவே ஒரு பயம். இவன் என்னை விட்டுப் போய்விடுவானோ?",
+   "tone": "hushed, inside her worry",
+   "gap": 0.9,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "lad",
+   "text": "நீயும் நானும், எப்படி ஒருவரை ஒருவர் அறிந்தோம்?",
+   "tone": "softer, almost to himself",
+   "gap": 1.3,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "காய்ந்து கிடக்கும் செம்மண். அதன் மேல், மழை.",
+   "tone": "slow, the air changes",
+   "gap": 0.9,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கலந்த பிறகு, மண்ணின் நிறத்தை நீரிலிருந்து யாரால் பிரிக்க முடியும்?",
+   "tone": "wonder, warm",
+   "gap": 1.0,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பாடியவரின் சொந்தப் பெயர் தெரியவில்லை. இந்த மழையே அவர் பெயரானது. செம்புலப் பெயனீரார்.",
+   "tone": "quietly amazed",
+   "gap": 0.8,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "குறுந்தொகையில், அந்தக் காதலன் அவளுக்குச் சொன்ன பதில்.",
+   "tone": "leaning in, gentle",
+   "gap": 0.8,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "செம்புலப் பெயல் நீர் போல, அன்புடை நெஞ்சம் தாம் கலந்தனவே",
+   "tone": "very tender and slow, like the first smell of rain",
+   "gap": 2.6,
+   "facts": [
+    1,
+    3
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "lad"
+   ],
+   "prompt": "Late afternoon under a heavy grey sky, a hillside in the ancient Tamil country: {lad} stands and speaks with a serious, unreadable face, looking at the viewer, his arms at his sides. Dry red earth and green trees behind him. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "lad",
+    "girl"
+   ],
+   "prompt": "Under a grey sky on a dry red-earth hill path of the ancient Tamil country: on the left {lad} stands with his arms at his sides, speaking; on the right, two steps away, {girl} stands with her eyes lowered, both hands clasped before her. Only these two people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Close picture on a hill path under a dark grey sky: {girl} with worried, wet eyes, her lips closed, one hand resting at her throat, her braid with white flowers over her shoulder. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "lad"
+   ],
+   "prompt": "Close picture under a dark grey sky, green hills behind: {lad} looks at someone outside the picture with soft, full eyes, the first gentle hint of a smile. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "A wide valley of dry cracked red earth between green hills in the ancient Tamil country, huge dark rain clouds hanging low, one thin tree bending in the wind. No houses. No people."
+  },
+  {
+   "line": 4,
+   "word": 5,
+   "cast": [],
+   "prompt": "Close picture at ground level: the first big raindrops hit dry cracked red earth, tiny crowns of water and red dust, dark wet spots spreading. Soft grey light. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Heavy rain on a red-earth slope: rainwater runs down in small streams that have turned completely red-brown, water and earth one single colour, green grass at the edges. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Rain in the ancient Tamil country: an old poet is seen only from behind as a dark outline, sitting still under the low thatched eave of a mud hut, both hands resting on his knees, looking out at rain falling on red earth. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 4,
+   "cast": [],
+   "prompt": "Close picture: raindrops fall one after another from the edge of a palm-leaf thatched roof into a row of small red-brown puddles in the red earth, soft grey light. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "lad",
+    "girl"
+   ],
+   "prompt": "In soft rain on a red-earth hillside: on the left {lad} and on the right {girl} stand under one very large green teak leaf that he holds above them both with one hand; she looks up at him and her fear is gone, a small smile. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "After the rain, golden evening light: a still pool of red-brown rainwater on a red-earth path, in it the mirror image of two people standing close side by side, only their soft dark outlines seen in the water, small ripples. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 4
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  3
+ ],
+ "search_words": [
+  "குறுந்தொகை பாடல்",
+  "செம்புலப் பெயல் நீர் போல",
+  "யாயும் ஞாயும் விளக்கம்",
+  "kurunthogai 40",
+  "sembula peyal neer meaning",
+  "சங்க இலக்கிய காதல்",
+  "sangam love poem tamil"
+ ]
+}

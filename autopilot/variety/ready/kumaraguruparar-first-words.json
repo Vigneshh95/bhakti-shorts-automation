@@ -1,0 +1,234 @@
+{
+ "title": "ஐந்து வயது வரை பேசாத பிள்ளை, முதலில் சொன்னது என்ன?",
+ "description_ta": "ஐந்து வயது வரை பேசாத பிள்ளை, திருச்செந்தூர் முருகன் முன்னால் வாய் திறந்தார் என்பது வழிவழியாக வரும் செய்தி. அந்தப் பிள்ளைதான் பெரும் புலவர் குமரகுருபரர்.",
+ "description_en": "Tradition tells what came from the lips of the child Kumaraguruparar, who had not spoken for five years, before Murugan at Tiruchendur.",
+ "hook": "ஒரே ஒரு சொல்",
+ "tag": "திருச்செந்தூர்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Meena",
+   "voice": "Sulafat",
+   "who": "a warm woman storyteller of forty-five, a mother's patience in her voice, never tearful for show",
+   "look": ""
+  },
+  {
+   "id": "kid5",
+   "name": "Kumaran",
+   "voice": "Zephyr",
+   "who": "a five-year-old boy; clear, quiet, unhurried, as if the words had always been there",
+   "look": "Full-length portrait of a small Tamil boy of five in the seventeenth century: gentle round face, big dark eyes, black hair in a small knot, three lines of sacred ash on the forehead, a small white veshti, bare chest, a thin black thread around the neck, bare feet. Plain pale background."
+  },
+  {
+   "id": "amma",
+   "name": "Amma",
+   "voice": "Aoede",
+   "who": "",
+   "look": "Full-length portrait of a Tamil mother of thirty in the seventeenth century: soft tired face, black hair in a bun with jasmine, a red kumkum mark, a dark red cotton sari with a yellow border, a yellow blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "appa",
+   "name": "Appa",
+   "voice": "Orus",
+   "who": "",
+   "look": "Full-length portrait of a Tamil father of thirty-five in the seventeenth century: kind face, short black beard, hair in a knot, three lines of sacred ash on the forehead, a white veshti, a white cloth over one shoulder, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "ஐந்து வருடம். ஒரே ஒரு சொல்லுக்காகக் காத்திருந்தார்களாம்.",
+   "tone": "quiet, patient, an ache under it",
+   "gap": 0.8,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "தாமிரபரணிக் கரையில், ஸ்ரீவைகுண்டத்தில் பிறந்த பிள்ளை. ஐந்து வயது வரை பேசவில்லையாம்.",
+   "tone": "simple, loving",
+   "gap": 0.6,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பெற்றோர், திருச்செந்தூருக்கு அழைத்துப் போனார்களாம். முருகன் முன்னால் நின்று வேண்டினார்களாம்.",
+   "tone": "walking pace, the sea near",
+   "gap": 0.7,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அப்போது... அந்தச் சின்ன உதடுகள் அசைந்தனவாம்.",
+   "tone": "breath held",
+   "gap": 1.1,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "என்ன வரப் போகிறது? அம்மா என்றா?",
+   "tone": "a whisper full of hope",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "kid5",
+   "text": "பூமேவு செங்கமல...",
+   "tone": "clear, small and calm, like the first bird of the morning",
+   "gap": 1.3,
+   "facts": [
+    4,
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஒரு சொல் இல்லை. ஒரு பாட்டே வந்ததாம்! கந்தர் கலிவெண்பா.",
+   "tone": "astonished, laughing with wet eyes",
+   "gap": 0.8,
+   "facts": [
+    4,
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அந்தப் பிள்ளைதான் குமரகுருபரர். சின்ன வயதிலேயே, மதுரை மீனாட்சியம்மனையும் பாடினார்.",
+   "tone": "proud, bright",
+   "gap": 0.8,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவர்கள் காத்திருந்தது, ஒரு சொல்லுக்கு. வந்ததோ... வாழ்நாள் முழுக்கத் தமிழ்.",
+   "tone": "slow and warm; let the last word stand alone",
+   "gap": 2.7,
+   "facts": [
+    2,
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Evening in the doorway of a simple old Tamil house with a tiled roof, seventeenth century: {amma} sits on the step, her chin on one hand, watching someone small outside the picture with patient loving eyes. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "kid5"
+   ],
+   "prompt": "Morning on the green bank of a wide calm river in the Tamil country, coconut palms: {kid5} stands at the water's edge with closed lips, looking at the viewer, his hands at his sides. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "appa",
+    "kid5"
+   ],
+   "prompt": "A sandy shore at sunrise, seventeenth century: {appa} walks with {kid5} sitting on his shoulders, his hands holding the boy's ankles; far ahead a tall South Indian temple tower stands beside the sea. Only these two people."
+  },
+  {
+   "line": 2,
+   "word": 4,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Lamplight in a granite temple corridor by the sea: {amma} stands with closed eyes, her palms pressed together under her chin, praying. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "kid5"
+   ],
+   "prompt": "Very close picture in warm golden light: the face of {kid5}, eyes wide, looking up at something bright, his lips just beginning to open. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Close picture in golden lamplight: the face of {amma}, one hand at her lips, eyes wide with hope. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "kid5"
+   ],
+   "prompt": "Before the bright golden doorway of a stone shrine in a South Indian temple by the sea: {kid5} stands with his palms pressed together, singing, his small face shining with light. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "appa"
+   ],
+   "prompt": "The same bright golden shrine doorway: {appa} kneels on the granite floor, tears of joy on his cheeks, his palms pressed together, looking at someone small outside the picture. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Bright daylight in Madurai: a very tall South Indian temple tower covered with many painted sculptures rises behind a wide stone water tank full of pink lotuses. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture on a low wooden stand in lamplight: one bundle of old palm leaves tied with a red thread, a fresh pink lotus beside it. No people."
+  },
+  {
+   "line": 8,
+   "word": 4,
+   "cast": [
+    "kid5"
+   ],
+   "prompt": "Sunrise on the seashore: {kid5} walks along the wet sand singing with his arms open wide, golden light all around him, a tall temple tower far behind. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 6
+  }
+ ],
+ "ambience": "sea",
+ "quiet": [
+  4,
+  5
+ ],
+ "search_words": [
+  "குமரகுருபரர்",
+  "கந்தர் கலிவெண்பா",
+  "திருச்செந்தூர் முருகன் அற்புதம்",
+  "பூமேவு செங்கமல",
+  "kumaraguruparar story tamil",
+  "tiruchendur murugan story",
+  "kandar kalivenba",
+  "ஸ்ரீவைகுண்டம்"
+ ]
+}

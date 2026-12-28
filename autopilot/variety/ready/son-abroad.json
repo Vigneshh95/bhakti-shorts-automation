@@ -1,0 +1,195 @@
+{
+ "title": "போன் வருவதற்கு முன்னால் அம்மா தினமும் பார்க்கும் ஒத்திகை",
+ "description_ta": "வெளிநாட்டில் இருக்கும் மகன் கூப்பிடும் நேரம். நல்லா இருக்கோம் என்று சிரித்துக்கொண்டே சொல்ல, அம்மா பழகிக்கொண்டிருக்கிறாள்.",
+ "description_en": "Before her son calls from abroad, a mother practises saying that they are fine, and tonight she says something else (Tamil family short with baby Murugan).",
+ "hook": "நல்லா இருக்கோம்!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "amma",
+   "name": "Mother",
+   "voice": "Gacrux",
+   "who": "a mother of sixty, brave cheerful front, lonely underneath, simple home Tamil",
+   "look": "Full-length portrait of a Tamil woman of sixty: soft round wrinkled brown face, grey hair in a low bun, small red dot on her forehead, plain dark red cotton sari with a thin gold border, plain mustard blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "son",
+   "name": "Son",
+   "voice": "Iapetus",
+   "who": "her son of about thirty, heard on the phone from far away, cheerful by habit, then his voice gives way",
+   "look": "Full-length portrait of a Tamil man of thirty: lean brown face, short black beard and moustache, short black hair, plain dark blue woollen sweater, plain grey cotton trousers, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "amma",
+   "text": "நாங்க நல்லா இருக்கோம்! ம்ஹூம்... இன்னும் சிரிச்சுக்கிட்டே சொல்லணும்.",
+   "tone": "bright false cheer, then stops, critical of herself like an actress",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஐ, நாடகமா! யாருக்கு?",
+   "tone": "clapping, wants to join in",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "என் பையனுக்கு. வெளிநாட்டுல இருக்கான். இப்பக் கூப்பிடுவான்.",
+   "tone": "proud, glancing towards the phone",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "தோசை மணக்குது! யாருக்கு இத்தனை?",
+   "tone": "sniffing happily",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "எங்க ரெண்டு பேருக்குத்தான். ஆனா, கை தானா அவனுக்கும் சேர்த்து சுட்டுடுது.",
+   "tone": "light at first, then she hears herself",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "அம்மா! எப்படி இருக்கீங்க?",
+   "tone": "over the phone, loud, cheerful",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "நாங்க... நல்லா...",
+   "tone": "begins the practised line; it will not come",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "நீ இல்லாம வீடே வெறிச்சுன்னு இருக்கு. உன்னைப் பாக்கணும் போல இருக்குடா.",
+   "tone": "very quiet, plain, no tears in the voice, just true",
+   "gap": 1.4,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "அம்மா... எனக்கும்தாம்மா.",
+   "tone": "the cheer is gone; low, a breath",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "நானும் சிரிச்சுப் பழகிட்டுத்தான், தினமும் கூப்பிடுறேன்.",
+   "tone": "half laughing, half crying",
+   "gap": 2.7,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Evening inside a simple old Tamil house with whitewashed walls and wooden pillars, warm lamp light: {amma} stands facing the viewer with a very wide, stiff, practised smile, her two hands clasped in front of her. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Evening inside a simple old Tamil house with whitewashed walls and wooden pillars, warm lamp light: {god} sits cross-legged on the floor and claps his two hands together, laughing with delight; his tall golden vel leans against a wooden pillar beside him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture, warm lamp light: one small plain black mobile phone lies face down on a small old wooden stool beside a brass oil lamp, in an empty quiet room with a whitewashed wall. This phone is asked for. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture, warm lamp light on a red-oxide floor: three steel plates in a row, a golden round dosa on each of them, a small brass bowl of white chutney beside them. No people."
+  },
+  {
+   "line": 4,
+   "word": 3,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Close picture. Evening inside a simple old Tamil house with whitewashed walls and wooden pillars, warm lamp light: {amma} looks down with a fading smile and quiet eyes, one hand on her own cheek. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Evening inside a simple old Tamil house with whitewashed walls and wooden pillars, warm lamp light: {amma} sits on a wooden chair, holding one small plain black mobile phone to her right ear with her right hand, her left hand in her lap, eyes bright, a big smile. This phone is asked for. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Close picture. Evening inside a simple old Tamil house with whitewashed walls and wooden pillars, warm lamp light: {amma} holds one small plain black mobile phone to her ear with her right hand; her smile is gone, her lips are a little open, her wet eyes look far away. This phone is asked for. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 2,
+   "cast": [],
+   "prompt": "Night, the front of a simple old Tamil house: an empty wooden swing seat hangs by two chains from the wooden beam of the verandah, warm light falls through the open door, two pairs of sandals stand by the step. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Night in a small bare room in a far cold country, blue rainy light from one plain window, one small warm lamp: {son} sits on the edge of a narrow bed, holding one small plain black mobile phone to his ear with his right hand, his left hand on his knee, his head bowed. This phone is asked for. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Close picture in a small bare room at night, blue rainy window behind, one warm lamp: {son} smiles with one tear on his cheek, holding one small plain black mobile phone to his ear with his right hand. This phone is asked for. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "forgiveness_2",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "அம்மா மகன் பாசம்",
+  "வெளிநாட்டில் மகன்",
+  "அம்மா போன்",
+  "நல்லா இருக்கோம்",
+  "son abroad tamil",
+  "amma magan emotional tamil",
+  "nri parents tamil",
+  "baby murugan"
+ ]
+}

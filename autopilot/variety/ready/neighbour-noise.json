@@ -1,0 +1,199 @@
+{
+ "title": "பக்கத்து வீட்டுச் சத்தத்துக்கு ஒரு கிண்ணம் பாயாசம்",
+ "description_ta": "ராத்திரி ஒரு வீட்டில் சத்தம், விடிகாலையில் பதிலுக்கு அடுத்த வீட்டில் சத்தம். இரண்டு மாதம் கழித்து, பாயாசத்தோடு ஒரு கதவு தட்டப்பட்டது.",
+ "description_en": "Two houses answer each other's noise for two months, until one woman knocks with a bowl of payasam and talks about the jasmine first (Tamil comedy with baby Murugan).",
+ "hook": "கிரீச்! கிரீச்!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "woman",
+   "name": "Woman",
+   "voice": "Aoede",
+   "who": "a woman of thirty-three, hot-tempered, short of sleep, comic, soft inside",
+   "look": "Full-length portrait of a Tamil woman of thirty-three: round brown face, black hair in one thick plait, small red dot on her forehead, plain mustard yellow cotton sari, plain dark green blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "neighbour",
+   "name": "Neighbour",
+   "voice": "Sulafat",
+   "who": "the neighbour, a gentle tired woman of fifty-five, glad that somebody has come",
+   "look": "Full-length portrait of a Tamil woman of fifty-five: kind tired brown face, greying hair in a low bun, small red dot on her forehead, plain light blue cotton sari, plain white blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "woman",
+   "text": "ராத்திரி ஆனா போதும்! பக்கத்து வீட்டுல கிரீச்... கிரீச்!",
+   "tone": "furious, sleepless, acting out the squeak",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அது என்ன? ராட்சசப் பூனையா?",
+   "tone": "thrilled, half scared",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "woman",
+   "text": "யாருக்குத் தெரியும்! பதிலுக்கு, விடிகாலையில என் அம்மியில டொக், டொக், டொக்!",
+   "tone": "proud of her revenge",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "கிரீச், டொக்! கிரீச், டொக்! ஐ, நல்ல தாளம்!",
+   "tone": "turns it into a song, clapping",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "woman",
+   "text": "தாளம் இல்ல, சண்டை! இன்னைக்குப் போய்க் கேட்டுடப் போறேன்!",
+   "tone": "marching off",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "சண்டைக்கா? கையில பாயாசம் மணக்குதே!",
+   "tone": "sniffing, puzzled",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "woman",
+   "text": "அது... வெறுங்கையோட எப்படிப் போறது?",
+   "tone": "caught, gruff, embarrassed",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "woman",
+   "text": "அக்கா! உங்க மல்லிகை நல்லா பூத்திருக்கே!",
+   "tone": "at the neighbour's door, sweeter than she had planned",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "neighbour",
+   "text": "வாம்மா! எங்க தூளிக் கொக்கி ராத்திரி எல்லாம் கத்துது. பேரனைத் தூங்க வைக்கவே முடியல.",
+   "tone": "warm, tired, apologising without being asked",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "neighbour",
+   "text": "விடிகாலையில கண்ணை மூடுவான். உடனே யாரோ டொக் டொக்னு எழுப்பிடுறாங்க!",
+   "tone": "puzzled and weary, no suspicion at all",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "woman",
+   "text": "அப்படியா அக்கா? பாயாசம் ஆறுது. சாப்பிடுங்க!",
+   "tone": "swallows, tiny voice, then far too cheerful",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "woman"
+   ],
+   "prompt": "Night inside a simple old Tamil house, blue moonlight from a window: {woman} sits upright on a palm-leaf mat with an angry sleepless face, both hands pressed over her ears. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Night inside a simple old Tamil house, blue moonlight: {god} peeps over the edge of a big round clay pot with wide thrilled eyes, both hands on its rim; his tall golden vel leans against the wall behind him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 2,
+   "cast": [],
+   "prompt": "First pale light of dawn in the back yard of an old Tamil house: a flat black grinding stone (ammi) lies on the ground with its thick round stone roller resting on it, a few red chillies beside it, two neighbouring tiled houses with one low wall between them behind. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a sunny yard before an old tiled Tamil house: {god} claps his two hands together and dances on one foot, laughing; his tall golden vel leans against a wooden pillar behind him, one blue peacock stands beside the pillar. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "woman"
+   ],
+   "prompt": "Morning light, the low wall between two old tiled Tamil houses: {woman} walks towards the viewer with an angry determined face, holding one small brass bowl covered with a green leaf in both hands. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture in morning light: one small brass bowl full of creamy golden payasam with cashew nuts and raisins on a wooden window sill, thin steam rising. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "woman",
+    "neighbour"
+   ],
+   "prompt": "Morning light at the front door of an old tiled Tamil house with a jasmine creeper full of white flowers over the door: {woman} stands on the left with a stiff polite smile, holding one small brass bowl in both hands; {neighbour} stands on the right in the doorway with a kind tired smile, her arms at her sides. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Inside a simple old Tamil house, soft morning light: a cradle made of one long soft plain red cotton sari hangs in a deep curve by its two ends from one iron hook fixed in a thick wooden ceiling beam; the cloth is closed around a small round sleeping shape inside. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "neighbour"
+   ],
+   "prompt": "Close picture at the door of an old Tamil house, soft morning light, white jasmine flowers above: {neighbour} speaks with tired puzzled eyes, one hand on her cheek, the other arm hanging down. Only one person."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "woman"
+   ],
+   "prompt": "Close picture at the door of an old Tamil house, soft morning light, white jasmine flowers above: {woman} holds out one small brass bowl in both hands with a very guilty wide smile and round frightened eyes. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  10
+ ],
+ "search_words": [
+  "பக்கத்து வீடு",
+  "பக்கத்து வீட்டுச் சண்டை",
+  "பாயாசம்",
+  "குடும்ப நகைச்சுவை",
+  "neighbour comedy tamil",
+  "pakkathu veedu comedy",
+  "payasam",
+  "baby murugan"
+ ]
+}

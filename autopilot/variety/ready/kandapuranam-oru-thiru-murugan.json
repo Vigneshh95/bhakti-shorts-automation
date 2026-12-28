@@ -1,0 +1,200 @@
+{
+ "title": "சரவணப் பொய்கையில் ஒளி உருவெடுத்த நொடி",
+ "description_ta": "சரவணப் பொய்கையில் முருகன் தோன்றிய நொடியை, கச்சியப்ப சிவாச்சாரியாரின் கந்தபுராணம் பாடுகிறது. பிறந்தார் என்று அல்ல, உதித்தார் என்று சொல்லும் வரி அது.",
+ "description_en": "The Tamil Kandapuranam sings the moment Murugan rose into being at the Saravana lake.",
+ "hook": "ஒளி வருகிறது!",
+ "tag": "கந்தபுராணம்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Charon",
+   "who": "a deep-voiced storyteller, slow and full of awe, as if watching it happen",
+   "look": ""
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "ஓர் ஒளி, உடல் எடுக்கப் போகிறது.",
+   "tone": "hushed awe, straight in",
+   "gap": 1.0,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இடம், சரவணப் பொய்கை.",
+   "tone": "low, still",
+   "gap": 0.8,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "உருவம் உள்ளவர், இல்லாதவர். பலராக இருப்பவர், ஒருவராகவும் இருப்பவர்.",
+   "tone": "slow, mysterious",
+   "gap": 0.9,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவரே இப்போது, ஆறு முகத்தோடு வருகிறார். ஆறிலும் கருணை.",
+   "tone": "warmth breaking through",
+   "gap": 0.8,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பன்னிரண்டு கைகள்!",
+   "tone": "the voice opens in wonder",
+   "gap": 0.9,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வானத்தில் முரசு முழங்குகிறது. பிரமனும் திருமாலும் முனிவர்களும், பூக்களைத் தூவுகிறார்கள்.",
+   "tone": "joyful, rising like drums",
+   "gap": 1.1,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இதைப் பாடிய கவிஞரின் ஒரு சொல்லைக் கவனியுங்கள்.",
+   "tone": "dropping to a quiet, confiding voice",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "பிறந்தார் என்று அல்ல. உதித்தார் என்று. சூரியனுக்கு நாம் சொல்கிற அதே சொல்!",
+   "tone": "slow, then delighted",
+   "gap": 1.2,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "உய்ய என்றால், துன்பம் நீங்கி வாழ. கந்தபுராணத்தில், கச்சியப்ப சிவாச்சாரியாரின் வரி.",
+   "tone": "tender, clear",
+   "gap": 0.8,
+   "facts": [
+    1,
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஒரு திருமுருகன் வந்தாங்குதித்தனன் உலகமுய்ய",
+   "tone": "majestic and slow, full of wonder, the last word opened wide",
+   "gap": 2.6,
+   "facts": [
+    1
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Deep blue stillness over dark water: one small point of golden light floats just above the surface of a wide lake, its reflection a long golden line, thick reeds in shadow at the edges. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "A wide sacred lake among tall green reeds, with pink lotus buds and snow mountains far behind, deep blue light, a golden glow in the middle of the water. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "A great golden light over dark lake water breaks into many small golden sparks that float in a circle and flow back into one light, reflections on the ripples. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Six large pink lotus flowers in a circle on dark still water, each one opening, each with its own soft golden light inside, gentle mist. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Twelve long golden rays spread out like an open fan from one huge glowing pink lotus in the middle of a lake, the whole water turning gold. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "A glowing golden sky with parting clouds: large round temple drums stand upon the clouds in the light, nobody near them, the first flower petals drifting down. No people."
+  },
+  {
+   "line": 5,
+   "word": 4,
+   "cast": [],
+   "prompt": "Thousands of pink, white and yellow flower petals fall like rain from golden clouds onto a shining lake with lotus flowers. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dim lamplight in an old stone room at Kanchipuram: an old Tamil priest-poet, white hair in a knot, white veshti, sacred thread and white ash lines, sits cross-legged on the floor beside a brass oil lamp, looking up in thought, both hands resting on his knees. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Sunrise over a wide lake with reeds and lotus flowers: the edge of the golden sun just rises above the water, light pouring over everything. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning light spreads from a lake over a wide green land: fields, trees, cows on a path, small thatched villages, everything touched with gold. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In the middle of a golden lake {god} sits cross-legged on one huge open pink lotus, smiling at the viewer with great mercy, one small hand raised in blessing, the other resting on his knee, bright golden light around him, flower petals on the water. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 3
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "கந்தபுராணம்",
+  "முருகன் பிறப்பு கதை",
+  "சரவணப் பொய்கை",
+  "ஒரு திருமுருகன் வந்து உதித்தனன்",
+  "kandha puranam tamil",
+  "murugan birth story tamil",
+  "saravana poigai"
+ ]
+}

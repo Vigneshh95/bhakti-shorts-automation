@@ -1,0 +1,199 @@
+{
+ "title": "கடம்ப மரம் பேசினால் என்ன சொல்லும்?",
+ "description_ta": "உருண்டையாகப் பூத்து மணக்கும் கடம்பு, திருமுருகாற்றுப்படையின் தொடக்கத்திலேயே முருகனின் மாலையாக வருகிறது. அந்த மரமே பேசுவது போல ஒரு கற்பனை.",
+ "description_en": "A kadambu tree tells how its round, sweet-smelling flowers became Murugan's garland and gave him one of his old names.",
+ "hook": "பூவா? பந்தா?",
+ "tag": "திருமுருகாற்றுப்படை",
+ "cast": [
+  {
+   "id": "tree",
+   "name": "Kadambu tree",
+   "voice": "Sulafat",
+   "who": "the voice of an old flowering tree: a warm, slow, playful woman's voice with leaves in it",
+   "look": ""
+  }
+ ],
+ "lines": [
+  {
+   "who": "tree",
+   "text": "என் பூவைப் பார்த்தால், பந்து என்றே நினைப்பீர்கள்!",
+   "tone": "playful, slow, a chuckle in the leaves",
+   "gap": 0.5,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "tree",
+   "text": "உருண்டை உருண்டையாகப் பூப்பேன். பக்கத்தில் வந்தாலே மணக்கும்.",
+   "tone": "proud of herself",
+   "gap": 0.5,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "tree",
+   "text": "நான் ஒரு கடம்ப மரம்.",
+   "tone": "simple, introducing herself",
+   "gap": 0.6,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "tree",
+   "text": "திருமுருகாற்றுப்படை என்று ஒரு பழைய பாட்டு. அதன் தொடக்கத்திலேயே, முருகன் வருகிறார்.",
+   "tone": "gently opening a story",
+   "gap": 0.4,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "tree",
+   "text": "அவர் மார்பில் ஒரு மாலை உருள்கிறது. தங்கம் இல்லை. என் பூ!",
+   "tone": "building, then bursting with joy",
+   "gap": 0.8,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "tree",
+   "text": "வாடினால் மாலையைக் கழற்றிவிடுவார்கள் என்பீர்களா?",
+   "tone": "teasing",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "tree",
+   "text": "அதே பாட்டு இன்னும் ஒன்று சொல்கிறது. புதிதாகப் பூத்த கடம்பில், அவரே இருக்கிறாராம்!",
+   "tone": "hushed, hardly believing it",
+   "gap": 0.9,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "tree",
+   "text": "கதிர்காமத்தில், வள்ளி சன்னதிக்குப் பக்கத்தில், இன்றும் எங்களில் ஒருத்தி நிற்கிறாள்.",
+   "tone": "tender, of a sister far away",
+   "gap": 0.6,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "tree",
+   "text": "என் பெயர் கடம்பு.",
+   "tone": "quiet",
+   "gap": 0.8,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "tree",
+   "text": "அவர் பெயர்... கடம்பன்.",
+   "tone": "very soft, full of love",
+   "gap": 2.6,
+   "facts": [
+    2,
+    3
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one single round golden-orange kadambu flower, a perfect small ball covered with fine soft pale spikes, hangs from a green twig between broad leaves, morning sun behind it. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "A branch of a kadambu tree full of many round golden-orange ball flowers and broad green leaves, dew drops, two bees in the air, soft morning light. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Wide picture: one tall old kadambu tree with a thick trunk and a wide green crown full of round golden-orange ball flowers stands alone on a grassy hillside at sunrise. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dawn over dark green hills: the first golden light of the rising sun breaks through rain clouds, one blue peacock stands on a rock, looking into the light. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "{god} stands in golden morning light, smiling, wearing a thick garland of round golden-orange kadambu ball flowers on his chest, one hand touching the garland, the other holding his tall golden vel. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening: a single thick garland of round golden-orange kadambu ball flowers hangs from a wooden peg on a plain mud wall, soft low light. No people."
+  },
+  {
+   "line": 6,
+   "word": 5,
+   "cast": [
+    "god"
+   ],
+   "prompt": "{god} sits comfortably on a low thick branch of a kadambu tree among round golden-orange ball flowers, legs hanging down, laughing, one hand resting on the trunk; a soft golden glow around him; a blue peacock on the grass below. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "A small simple white shrine with a red tiled roof stands in a sandy forest yard in Sri Lanka; beside it one old kadambu tree with broad leaves and round golden-orange ball flowers; one oil lamp burning on a stone. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one round golden-orange kadambu flower lies on soft green grass at the foot of a thick tree trunk, golden evening light, a few broad leaves around it. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Evening light under the wide flowering kadambu tree: {god} stands leaning his back against the thick trunk, eyes closed, peaceful smile, the garland of round golden-orange flowers on his chest, his golden vel upright beside him against the tree. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 6
+  }
+ ],
+ "ambience": "forest_day",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "கடம்பன் பெயர் காரணம்",
+  "கடம்ப மரம் முருகன்",
+  "கடம்பு பூ",
+  "முருகன் பெயர்கள்",
+  "திருமுருகாற்றுப்படை கடம்பு",
+  "கதிர்காமம் முருகன்",
+  "Kadamban Murugan name meaning",
+  "Kadamba tree Murugan"
+ ]
+}

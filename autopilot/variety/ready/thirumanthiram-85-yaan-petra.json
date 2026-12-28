@@ -1,0 +1,207 @@
+{
+ "title": "சிறுவன் தெருவையே கூப்பிட்டான். அப்படி என்ன ஆச்சு?",
+ "description_ta": "தோப்புக்குள்ளிருந்து ஒரு சிறுவன் எல்லோரையும் அழைக்கிறான்; இது கற்பனைக் காட்சி. முடிவில் வருவது திருமூலரின் திருமந்திர வரி; அவர் சொன்னது ஆன்மிக இன்பம்.",
+ "description_en": "A boy who cannot keep a joy to himself leads us to Tirumular's line about sharing a spiritual joy with the whole world.",
+ "hook": "சீக்கிரம் வாங்க!",
+ "tag": "திருமந்திரம்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of about fifty, low, warm, close to the ear, never hurried",
+   "look": ""
+  },
+  {
+   "id": "kid1",
+   "name": "Mani",
+   "voice": "Zephyr",
+   "who": "a boy of about eight, breathless, bursting with excitement",
+   "look": "Full-length portrait of a Tamil boy of about eight: round brown face, big bright eyes, short messy black hair, a mustard-yellow cotton shirt and dark green knee-length shorts, bare feet. Plain pale background."
+  },
+  {
+   "id": "granny",
+   "name": "Paatti",
+   "voice": "Gacrux",
+   "who": "a grandmother of about seventy, worried and out of breath, then melting",
+   "look": "Full-length portrait of an old Tamil woman of about seventy: kind wrinkled face, grey hair in a small bun, three faint ash lines on the forehead, a plain maroon cotton sari with a cream blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "kid1",
+   "text": "பாட்டி! எல்லாரும் வாங்களேன்! சீக்கிரம்!",
+   "tone": "shouting, breathless, urgent",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "granny",
+   "text": "என்னடா ஆச்சு? விழுந்துட்டியா? அடி பட்டுச்சா?",
+   "tone": "alarmed, hurrying",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "kid1",
+   "text": "இல்ல பாட்டி. சத்தம் போடாம வாங்க.",
+   "tone": "suddenly whispering, secret",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "granny",
+   "text": "அடடா... மயில்!",
+   "tone": "her breath stops, delighted whisper",
+   "gap": 1.4,
+   "facts": []
+  },
+  {
+   "who": "granny",
+   "text": "சரி, இதுக்கா தெருவையே கூப்பிட்ட?",
+   "tone": "laughing softly, teasing",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "kid1",
+   "text": "இவ்வளவு அழகை, நான் மட்டும் எப்படிப் பாட்டி பாக்குறது?",
+   "tone": "simple, honest, a little surprised at the question",
+   "gap": 1.6,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "ஓர் இன்பம் கிடைத்தால், மனம் முதலில் தேடுவது இன்னொரு மனிதரை.",
+   "tone": "quiet, warm",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "திருமூலர் பேசுவது ஆன்மிக இன்பம். வேதத்தின் மறைபொருளைச் சொல்லும் இடத்தில், அவர் நினைத்தது உலகம் முழுவதையும்.",
+   "tone": "deeper and calmer, opening out",
+   "gap": 0.9,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "திருமந்திரத்தில், அவர் பாடுகிறார்.",
+   "tone": "simple, soft",
+   "gap": 0.7,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "யான் பெற்ற இன்பம் பெறுக இவ்வையகம்",
+   "tone": "wide, generous and calm, giving it away to everyone",
+   "gap": 2.6,
+   "facts": [
+    2
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "kid1"
+   ],
+   "prompt": "Early morning at the edge of a green mango grove beside a Tamil village: {kid1} runs towards the viewer with wide eyes and open mouth, calling out, one arm raised high and waving. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "granny"
+   ],
+   "prompt": "Early morning, the front of a simple tiled-roof Tamil village house: {granny} hurries down from the raised verandah with a worried face, one hand on the wooden pillar, the other hand holding up the edge of her sari a little. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "kid1",
+    "granny"
+   ],
+   "prompt": "Early morning on a narrow path in a mango grove: on the left {kid1} stands with one finger at his lips and shining eyes; on the right {granny} bends a little towards him, puzzled, both hands on her knees. Only these two people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Golden morning sunlight in a clearing of a mango grove: one large blue peacock dances with its whole tail opened into a huge shining green and blue fan, dew on the grass, light through the leaves. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "granny"
+   ],
+   "prompt": "Morning in a mango grove, close picture: {granny} laughs softly, her eyes shining, one hand on her cheek, golden light on her face. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "kid1"
+   ],
+   "prompt": "Close picture in a mango grove, golden morning light: {kid1} looks up with big honest eyes and a small wondering smile, his hands behind his back. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "granny",
+    "kid1"
+   ],
+   "prompt": "Morning in a mango grove, seen from behind: {granny} and {kid1} sit side by side on a fallen tree trunk, hands resting in their laps, watching one blue peacock with its open tail in the sunlit clearing far in front of them. Only these two people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dawn in an ancient Tamil forest: an old holy man with white matted hair tied on top of his head and a plain ochre cloth sits cross-legged under a huge banyan tree, seen from behind as a dark outline, hands resting on his knees, facing a soft golden light. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 8,
+   "cast": [],
+   "prompt": "A very wide view from a high hill at sunrise: golden light spreads over green fields, a river, small villages and far blue hills, all the way to the horizon. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night on a wide dark river in the Tamil country: one small clay oil lamp floats on a leaf in front, and behind it many more small lamps shine on the water far into the distance, warm golden reflections. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 3
+  }
+ ],
+ "ambience": "forest_day",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "யான் பெற்ற இன்பம் பெறுக இவ்வையகம்",
+  "திருமந்திரம் விளக்கம்",
+  "திருமூலர் பாடல்",
+  "thirumanthiram tamil",
+  "thirumoolar quotes",
+  "மயில் ஆட்டம்",
+  "yaan petra inbam meaning"
+ ]
+}

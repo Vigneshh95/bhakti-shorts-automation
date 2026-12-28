@@ -1,0 +1,226 @@
+{
+ "title": "திருத்தணியில் ஒரு கற்கண்டு. அதன் பிறகு பிறந்த பாட்டு",
+ "description_ta": "திருத்தணிக்கு வந்த முத்துசுவாமி தீட்சிதரின் நாக்கில், ஒரு முதியவர் கற்கண்டு வைத்தாராம். அவருடைய முதல் பாட்டு அப்படித்தான் பிறந்தது என்பார்கள்.",
+ "description_en": "Tradition tells how a piece of sugar candy at Tiruttani opened the first song of Muthuswami Dikshitar.",
+ "hook": "வாயைத் திற!",
+ "tag": "முத்துசுவாமி தீட்சிதர்",
+ "cast": [
+  {
+   "id": "old",
+   "name": "Periyavar",
+   "voice": "Algenib",
+   "who": "a cheerful old man, mischievous and kind, speaking as to a child",
+   "look": ""
+  },
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of fifty who loves music; light, close, wondering",
+   "look": ""
+  },
+  {
+   "id": "dik",
+   "name": "Dikshitar",
+   "voice": "Orus",
+   "who": "",
+   "look": "Full-length portrait of the young musician Muthuswami Dikshitar, about twenty-five, early nineteenth century: gentle thoughtful clean-shaven face, black hair tied in a knot at the back, three lines of sacred ash on the forehead, rudraksha beads, a plain white veshti and a white cloth over one shoulder, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "old",
+   "text": "வாயைத் திற!",
+   "tone": "a merry command, like a grandfather with a sweet",
+   "gap": 0.7,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "திருத்தணியில், ஒரு முதியவர் வந்து இப்படிச் சொன்னாராம்.",
+   "tone": "amused, surprised",
+   "gap": 0.5,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சொன்னது யாரிடம்? முத்துசுவாமி தீட்சிதரிடம். குரு சொன்னபடி, முருகனை வணங்க வந்தவராம்.",
+   "tone": "respectful, drawing the listener in",
+   "gap": 0.6,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவர் வாயைத் திறந்தாராம். நாக்கில் ஒரு கற்கண்டு!",
+   "tone": "light, a small sweet surprise",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நிமிர்ந்து பார்த்தால்... முதியவரைக் காணோமாம்.",
+   "tone": "hushed, stopping short",
+   "gap": 1.2,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இனிப்பு கரையும் முன்னே, பாட்டு வந்ததாம். ஸ்ரீநாதாதி குருகுஹோ. அவருடைய முதல் பாட்டு.",
+   "tone": "joy rising, the song title clear and slow",
+   "gap": 0.8,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பிறகு, கர்நாடக இசையின் மும்மூர்த்திகளில் ஒருவரானார்.",
+   "tone": "proud, calm",
+   "gap": 0.7,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆனால் கற்கண்டு கொடுத்தது யார்? பாட்டுக்குப் பாட்டு, தீட்சிதர் ஒரே பெயரை முத்திரையாக வைத்தார் என்பார்கள்.",
+   "tone": "curious, slowing",
+   "gap": 0.8,
+   "facts": [
+    3,
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "குருகுஹ.",
+   "tone": "clear and slow, almost sung",
+   "gap": 1.2,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அது, முருகனின் பெயர்.",
+   "tone": "very soft, a smile; stop there",
+   "gap": 2.7,
+   "facts": [
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture on a green hill in morning light: a white-haired old man seen from behind over his shoulder holds up one shining piece of sugar candy between finger and thumb, sunlight sparkling through it; his face is not seen. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning on the broad old stone steps of a green hill in the Tamil country: a smiling white-haired old man in a plain cream veshti stands with a wooden walking stick in one hand, looking kindly at the viewer; one blue peacock sits on a rock behind him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "dik"
+   ],
+   "prompt": "The old stone steps of a green hill: {dik} stands and looks up, surprised, his wooden veena with its strap over his shoulder, both hands holding the neck of the veena. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "dik"
+   ],
+   "prompt": "Close picture in soft morning light: the face of {dik}, eyes closed like a trusting child, mouth a little open, a warm sparkle of light falling on his lips. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "The old stone steps of the green hill, suddenly empty: a wooden walking stick leans alone against a rock, morning mist and golden dust floating where someone just stood. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "dik"
+   ],
+   "prompt": "On the stone steps of a green hill: {dik} sits cross-legged and sings with closed eyes and a radiant face, one hand resting on his knee, the other hand raised with an open palm, golden light around him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Lamplight in a pillared granite temple hall: one beautiful old wooden veena with a carved end lies on a red cloth, a brass lamp and jasmine flowers beside it. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "dik"
+   ],
+   "prompt": "Evening in a simple old Tamil house with a tiled roof: {dik} sits on a mat with his veena across his lap, both hands on its strings, looking up, lost in thought. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 6,
+   "cast": [],
+   "prompt": "Close picture: one shining piece of sugar candy lies on a green betel leaf on an old stone step, a blue-green peacock feather beside it, golden evening light. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "The green hill of Tiruttani at golden sunrise, long stone steps leading up to a South Indian temple with a stepped gopuram tower, rays of light behind it. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Among the rocks of a green hill {god} sits with a sweet mischievous smile, one hand open on his knee with one shining piece of sugar candy on the palm, his golden vel leaning against the rock, one blue peacock beside him. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 4
+  }
+ ],
+ "ambience": "forest_day",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "முத்துசுவாமி தீட்சிதர்",
+  "திருத்தணி முருகன்",
+  "ஸ்ரீநாதாதி குருகுஹோ",
+  "கர்நாடக இசை மும்மூர்த்திகள்",
+  "muthuswami dikshitar tiruttani",
+  "guruguha murugan",
+  "srinathadi guruguho story",
+  "திருத்தணி கதை"
+ ]
+}

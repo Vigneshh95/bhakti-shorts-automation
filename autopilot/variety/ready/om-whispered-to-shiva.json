@@ -1,0 +1,221 @@
+{
+ "title": "அப்பாவின் காதில் முருகன் சொன்ன ரகசியம்",
+ "description_ta": "ஓம் என்பதன் பொருளைச் சிவபெருமான் அன்போடு கேட்டார்; மடியில் இருந்த முருகன் அதைக் காதில் மட்டும் சொன்னார் என்கிறது கந்தபுராணம். சுவாமிமலையில் இது நடந்தது என்பது கோவில் ஐதீகம்.",
+ "description_en": "In Kandapuranam little Murugan will tell his father the meaning of Om only as a secret, in his ear.",
+ "hook": "ரகசியம்!",
+ "tag": "சுவாமிநாதன்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Meena",
+   "voice": "Sulafat",
+   "who": "a warm woman storyteller of forty-five, close to the ear, sharing a family secret",
+   "look": ""
+  },
+  {
+   "id": "shiva",
+   "name": "Shiva",
+   "voice": "Charon",
+   "who": "Lord Shiva as a loving father: deep, gentle, amused, never puzzled",
+   "look": "Full-length portrait of Lord Shiva as a calm loving father: fair skin smeared with sacred ash, long matted hair piled high with a small crescent moon in it, three lines of ash on the forehead, blue throat, rudraksha beads, a tiger skin around the waist, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "murugan",
+   "text": "ஷ்ஷ்! இதைச் சத்தமா சொல்லக் கூடாது, அப்பா!",
+   "tone": "a loud whisper, very important, finger at his lips",
+   "gap": 0.7,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அப்பா, சிவபெருமான். அவர் மடியில், குட்டி முருகன்.",
+   "tone": "smiling, setting the picture",
+   "gap": 0.5,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "shiva",
+   "text": "ஓம். இதன் பொருளை, எனக்குச் சொல்வாயா?",
+   "tone": "deep, slow, full of love, a father's game",
+   "gap": 0.7,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "murugan",
+   "text": "சொல்வேனே! ஆனா எல்லாருக்கும் கேக்கிற மாதிரி இல்ல. ரகசியமாதான் சொல்லணும்!",
+   "tone": "sweet and strict, like a tiny teacher",
+   "gap": 0.6,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சிவபெருமான் சிரித்தார். தலையைச் சாய்த்து, காதைக் கொடுத்தார்.",
+   "tone": "tender, slowing down",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகன்... சொன்னார்.",
+   "tone": "a bare whisper",
+   "gap": 1.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அப்பாவின் முகத்தில் அப்படி ஓர் ஆனந்தம்!",
+   "tone": "the joy breaks open",
+   "gap": 0.7,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கும்பகோணம் பக்கம், சுவாமிமலையில் இது நடந்ததாம். சுவாமிக்கே குரு. அதனால், சுவாமிநாதன்.",
+   "tone": "proud and warm; the name slowly",
+   "gap": 0.7,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சரி, அப்படி என்னதான் சொன்னார்? கந்தபுராணம்கூட அதை நமக்குச் சொல்லவில்லை.",
+   "tone": "playful curiosity, then a small shake of the head",
+   "gap": 0.9,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அது இன்னும்... அப்பாவுக்கும் மகனுக்கும் நடுவில்தான்.",
+   "tone": "whispering, smiling; stop there",
+   "gap": 2.7,
+   "facts": [
+    5
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture on a snowy mountain in soft golden light: {god} holds one finger to his lips, eyes wide and shining, looking at the viewer. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "shiva",
+    "god"
+   ],
+   "prompt": "On a snowy sacred mountain in golden light: {shiva} sits cross-legged on a rock and {god} sits in his lap with hands resting on his knees; father and child look at each other smiling. Only these two people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "shiva"
+   ],
+   "prompt": "Close picture: the face of {shiva}, looking down with gentle loving eyes and a small smile, the crescent moon glowing in his matted hair. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture on a snowy mountain in golden light: {god} sits upright like a little teacher, chin up, one finger raised, a serious face with a smile hiding in it. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "shiva",
+    "god"
+   ],
+   "prompt": "{shiva} sits cross-legged with closed eyes and a smile, his head bent low to one side, and {god} in his lap leans up towards his ear; soft golden light. Only these two people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god",
+    "shiva"
+   ],
+   "prompt": "Close picture, deep hush: {god} whispers with one cupped hand beside his mouth into the ear of {shiva}, whose eyes are closed. Warm golden glow around both faces. Only these two people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "shiva"
+   ],
+   "prompt": "Close picture: the face of {shiva} filled with bliss, eyes closed, a wide gentle smile, radiant white light around his matted hair and crescent moon. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening: a South Indian temple with a stepped gopuram tower stands on a low hill above green rice fields and coconut palms, lamps glowing along its stone steps. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "A quiet snowy mountain ledge under countless stars, a golden vel with a leaf-shaped blade standing upright in the snow beside a sleeping blue peacock. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "shiva",
+    "god"
+   ],
+   "prompt": "Seen from behind, small against a huge starry sky: {shiva} sits on a mountain ledge with {god} leaning against his side, both looking at the stars. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "forgiveness_2",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "சுவாமிமலை முருகன்",
+  "சுவாமிநாதன் பெயர் காரணம்",
+  "ஓம் பொருள் முருகன்",
+  "தகப்பன் சுவாமி",
+  "swamimalai murugan story",
+  "swaminathan om meaning",
+  "முருகன் சிவன் கதை",
+  "கந்தபுராணம்"
+ ]
+}

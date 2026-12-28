@@ -1,0 +1,195 @@
+{
+ "title": "மலைப்படி ஏற முடியாத பாட்டி, முருகனிடம் என்ன சொன்னார்?",
+ "description_ta": "முதல் படியிலேயே உட்கார்ந்துவிட்ட ஒரு பாட்டி, முருகனிடம் பேசுகிறார்; இது கற்பனைக் காட்சி. முடிவில் வருவது, சுப்பிரமணிய பாரதியாரின் பாட்டு.",
+ "description_en": "An old woman who can no longer climb the temple steps talks to Murugan, and Bharathi's song 'Muruga! Muruga!' answers.",
+ "hook": "இத்தனை படியா!",
+ "tag": "பாரதியார் பாட்டு",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of about fifty, low, warm, close to the ear, never hurried",
+   "look": ""
+  },
+  {
+   "id": "granny",
+   "name": "Paatti",
+   "voice": "Gacrux",
+   "who": "an old village woman of about seventy-eight, chatting with Murugan as with her own grandson; tired, humorous, then very tender",
+   "look": "Full-length portrait of a small old Tamil woman of about seventy-eight: deeply wrinkled lively face, white hair in a small bun with a few jasmine flowers, three ash lines on the forehead, a dark green cotton sari with a mustard border and a mustard blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "granny",
+   "text": "இத்தனை படியா! என் முழங்கால் ஏறாது, முருகா.",
+   "tone": "out of breath, a grumble to an old friend",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "granny",
+   "text": "சின்னப் பொண்ணா இருந்தப்போ, ஒரே ஓட்டத்துல மேல வந்துடுவேன்.",
+   "tone": "proud, smiling at the memory",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "granny",
+   "text": "அப்புறம், என் பிள்ளைய இடுப்புல தூக்கிட்டு வந்தேன்.",
+   "tone": "warm, slower",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "granny",
+   "text": "இப்போ பாரு, முதல் படியிலயே உட்கார்ந்துட்டேன்.",
+   "tone": "a small laugh that runs out",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "மேலே, கோவில் மணி. பாட்டி நிமிர்ந்து பார்த்தார்.",
+   "tone": "hushed",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "granny",
+   "text": "இத்தனை வருஷமா, நான்தானே உன்னைப் பாக்க வந்தேன்?",
+   "tone": "quiet, an idea arriving",
+   "gap": 1.1,
+   "facts": []
+  },
+  {
+   "who": "granny",
+   "text": "இன்னைக்கு ஒருநாள், நீ இறங்கி வாயேன்!",
+   "tone": "tender, coaxing a beloved child",
+   "gap": 1.7,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "கடவுளை இப்படிக் கூப்பிடலாமா?",
+   "tone": "soft, a real question",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "முருகா, முருகா என்ற பாட்டில், பாரதியார் கூப்பிடுகிறார்.",
+   "tone": "smiling, warm",
+   "gap": 0.7,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வருவாய் மயில் மீதினிலே வடிவேலுடனே வருவாய்!",
+   "tone": "a joyful, longing call to someone dearly loved, growing brighter",
+   "gap": 2.6,
+   "facts": [
+    1
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "granny"
+   ],
+   "prompt": "Early morning at the foot of a small rocky green hill with a South Indian temple: {granny} stands before a long stone stairway, bent a little, one hand on her knee, the other holding a plain wooden walking stick, looking up with a tired comic face. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Long ago, bright morning: a Tamil village girl of about nine with two black plaits and an orange cotton skirt and blouse runs up the long stone steps of a green temple hill, laughing, both arms swinging. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Many years ago, golden morning: a young Tamil mother of about twenty-five in a dark green cotton sari climbs the stone steps of a temple hill with a small boy sitting on her hip, held by one arm, her other arm at her side, smiling upwards. Only these two people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "granny"
+   ],
+   "prompt": "Morning at the foot of a temple hill: {granny} sits on the very first stone step with her walking stick leaning against the step beside her, both hands on her knees, smiling sadly, the long stairway rising behind her. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Seen from far below: a long empty stone stairway climbs a green rocky hill to a small South Indian temple with a stepped gopuram tower against the bright morning sky, one brass bell hanging from its stone arch, birds flying up. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "granny"
+   ],
+   "prompt": "Close picture: {granny} looks upwards, head tilted, wet eyes and the beginning of a mischievous smile, soft morning light on her wrinkled face. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "granny"
+   ],
+   "prompt": "Morning at the foot of a temple hill: {granny} sits on the first stone step and holds out one open palm towards the top of the stairway, calling with a loving, coaxing smile, her other hand on her knee. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "The long empty stone stairway of a temple hill in still morning light, flower petals lying on the steps, a light breeze, waiting silence. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one long blue and green peacock feather lies on the lowest stone step of a temple stairway in golden light, beside the end of a plain wooden walking stick. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Bright golden light on the stone stairway of a temple hill: {god} sits smiling on the back of one large blue peacock that stands on the lowest steps, one small hand holding his tall golden vel upright, looking lovingly at the viewer, petals in the air. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "hermitage_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 7
+  }
+ ],
+ "ambience": "wind",
+ "quiet": [
+  4,
+  6
+ ],
+ "search_words": [
+  "முருகா முருகா பாரதியார் பாடல்",
+  "வருவாய் மயில் மீதினிலே",
+  "பாரதியார் பக்தி பாடல்கள்",
+  "bharathiyar murugan song",
+  "varuvai mayil meethinile",
+  "முருகன் பாட்டு",
+  "bharathiyar songs tamil"
+ ]
+}

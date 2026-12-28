@@ -1,0 +1,217 @@
+{
+ "title": "சென்னையில் ஓர் ஓலைக் குடிசை, உள்ளே ஒரு முருகன் படம்",
+ "description_ta": "பத்தொன்பதாம் நூற்றாண்டில் அண்ணாசாமி என்ற பக்தர் ஓலைக் குடிசையில் முருகன் படம் வைத்து வழிபட்டார். அதே இடத்தில் வளர்ந்ததுதான் வடபழனி முருகன் கோவில்.",
+ "description_en": "How a thatched hut and one painted picture of Murugan became the Vadapalani temple in Chennai.",
+ "hook": "ஒரு குடிசை",
+ "tag": "சென்னையில் நடந்தது",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Arul",
+   "voice": "Iapetus",
+   "who": "a warm, unhurried storyteller of about fifty, tender towards the man he speaks of",
+   "look": ""
+  },
+  {
+   "id": "annasami",
+   "name": "Annasami",
+   "voice": "Orus",
+   "who": "not heard",
+   "look": "Full-length portrait of a simple devout Tamil man of the nineteenth century, about fifty: thin kind brown face, short grey hair, short grey moustache, three white ash lines on the forehead, bare chest with a plain white cotton cloth over one shoulder, a plain white cotton veshti, bare feet. Plain pale background."
+  },
+  {
+   "id": "friend",
+   "name": "Ratnasami",
+   "voice": "Charon",
+   "who": "not heard",
+   "look": "Full-length portrait of a devout Tamil man of the nineteenth century, about forty: broad calm brown face, black hair tied in a small knot at the back, thick black moustache, three white ash lines on the forehead, bare chest, a cream cotton veshti with a thin red border, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "கையில் காசு குறைவு. ஆனாலும் முருகனுக்கு ஒரு வீடு கட்டினார்!",
+   "tone": "straight in, quiet admiration",
+   "gap": 0.5,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பத்தொன்பதாம் நூற்றாண்டு. இன்றைய சென்னையில், அண்ணாசாமி என்று ஒரு பக்தர்.",
+   "tone": "settling in, easy pace",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவர் கட்டியது ஒரு சின்ன ஓலைக் குடிசை.",
+   "tone": "small, tender",
+   "gap": 0.4,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கல்லில் சிலை வைக்கவில்லை. உள்ளே வைத்தது, வரைந்த ஒரு முருகன் படம்.",
+   "tone": "opening the hut's door for us",
+   "gap": 0.5,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "தினமும் அதன் முன்னால் உட்காருவார். கும்பிடுவார். அவ்வளவுதான்.",
+   "tone": "simple, slow, nothing more to it",
+   "gap": 0.7,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "தன் முடிவுக்கு முன், நண்பர் இரத்தினசாமியிடம் அவர் கேட்டது ஒன்றுதான்.",
+   "tone": "lower, a hush",
+   "gap": 0.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இந்த வழிபாட்டை நீ தொடர வேண்டும்.",
+   "tone": "the friend's request, gentle and firm",
+   "gap": 1.0,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அந்தக் குடிசையைச் சுற்றி, மெல்ல மெல்ல ஒரு கோவில் எழுந்தது.",
+   "tone": "rising slowly, wonder",
+   "gap": 0.5,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இப்போது அங்கே, வருஷத்துக்கு ஆயிரக்கணக்கான கல்யாணம் நடக்கிறதாம்!",
+   "tone": "bright, festive",
+   "gap": 0.6,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "குடிசை இருந்த அந்த இடத்தின் பெயர், வடபழனி.",
+   "tone": "very quiet, letting the name land",
+   "gap": 2.7,
+   "facts": [
+    1,
+    5
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "annasami"
+   ],
+   "prompt": "The nineteenth century, early morning in open country near the Tamil coast: {annasami} kneels on bare ground beside a few bamboo poles and tidy bundles of dry palm leaves, both hands resting on one bundle, looking up with a gentle smile. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "The nineteenth century: wide quiet fields with palmyra palms and a narrow earth path under a big morning sky, a small pond shining, no buildings at all. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "The nineteenth century: one small hut with mud walls and a low roof of dry palm leaves standing alone among green fields, its little door open, warm light inside, morning mist. No people."
+  },
+  {
+   "line": 3,
+   "word": 3,
+   "cast": [],
+   "prompt": "Inside a small dark palm-thatched hut with mud walls: an old-fashioned framed painted picture of the child god Murugan with a golden vel and a blue peacock stands on a low wooden plank, a string of jasmine over the frame, one brass oil lamp burning before it. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "annasami"
+   ],
+   "prompt": "Inside a small palm-thatched hut with mud walls: {annasami} sits cross-legged on the earthen floor seen from the side, palms pressed together at his chest, eyes closed, the warm light of one oil lamp on his face. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "annasami",
+    "friend"
+   ],
+   "prompt": "Evening inside a small palm-thatched hut: {annasami}, now older and tired, sits on a palm mat on the left with both hands on his knees, and {friend} sits facing him on the right, listening with his head bowed. One oil lamp between them. Only these two people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Very close picture at night: the small steady flame of one brass oil lamp in a dark hut, a few jasmine flowers beside it on the earthen floor. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Around a small palm-thatched hut, new granite pillars and half-built stone walls rise on all sides, bamboo scaffolding, soft golden dust in the morning light; the hut stands untouched in the middle. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture of a South Indian wedding setting in a temple hall: two thick garlands of jasmine and red roses lie on a brass plate beside a coconut and turmeric, bright oil lamps behind. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening in Chennai: a tall colourful South Indian temple gopuram with many painted tiers glows in warm light against a deep blue sky, seen from below. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "forgiveness_2",
+   "line": 0
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "வடபழனி முருகன் கோவில்",
+  "வடபழனி கோவில் வரலாறு",
+  "வடபழனி முருகன்",
+  "சென்னை முருகன் கோவில்",
+  "அண்ணாசாமி வடபழனி",
+  "Vadapalani Murugan temple",
+  "Vadapalani temple history",
+  "Chennai Murugan temple"
+ ]
+}

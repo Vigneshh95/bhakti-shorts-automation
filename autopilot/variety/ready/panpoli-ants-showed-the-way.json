@@ -1,0 +1,226 @@
+{
+ "title": "எறும்புகளுக்குப் பின்னால் நடந்த ராஜா! பண்பொழி கதை",
+ "description_ta": "தென்காசி அருகே பண்பொழி மலைக்கோவில் முருகனை எறும்புகள் வழி காட்டிக் கண்டெடுத்தார்கள் என்பது தல வரலாறு. அவரை மக்கள் அன்போடு அழைக்கும் ஒரு பெயரும் இந்தக் கதையில் உண்டு.",
+ "description_en": "The temple legend of Panpoli near Tenkasi: a priest and a king follow a line of ants to find Murugan.",
+ "hook": "எறும்பு வரிசை!",
+ "tag": "பண்பொழி, தென்காசி",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Thatha",
+   "voice": "Algenib",
+   "who": "a sly old storyteller of seventy, low voice by a night fire, enjoying each step of the hunt",
+   "look": ""
+  },
+  {
+   "id": "king",
+   "name": "King",
+   "voice": "Orus",
+   "who": "not heard",
+   "look": "Full-length portrait of a king of old Kerala and Tamil country, about forty-five: strong brown face, black moustache, a small plain gold crown, gold earrings, one gold necklace, bare chest with a red silk cloth over one shoulder, a cream silk veshti with a broad gold border, bare feet. Plain pale background."
+  },
+  {
+   "id": "priest",
+   "name": "Poovan",
+   "voice": "Iapetus",
+   "who": "not heard",
+   "look": "Full-length portrait of a village temple priest of old Tamil country, about sixty: thin brown face, grey hair tied in a small knot at the back, short white beard, three white ash lines on the forehead, bare chest, brown beads, a plain saffron cotton veshti, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "ராஜாவே குனிந்து நடந்தாராம். முன்னால், ஓர் எறும்பு வரிசை!",
+   "tone": "hushed amusement, already on the trail",
+   "gap": 0.5,
+   "facts": [
+    4,
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவர் பந்தளம் ராஜா. கூடவே, மலைமேல் காளிக்குப் பூஜை செய்யும் பூவன் பட்டராம்.",
+   "tone": "introducing the two in a low voice",
+   "gap": 0.4,
+   "facts": [
+    1,
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பட்டர் கனவில் முருகன் வந்தாராம். மூங்கில் புதருக்குள் இருக்கிறேன் என்றாராம்.",
+   "tone": "dreamy, secret",
+   "gap": 0.4,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "எப்படிக் கண்டுபிடிப்பது? எறும்புகள் வழி காட்டும் என்றாராம்!",
+   "tone": "baffled, then delighted",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ராஜாவும் பட்டரும், அந்தச் சின்னக் கால்களின் பின்னால் நடந்தார்களாம்.",
+   "tone": "tiptoeing, slow",
+   "gap": 0.6,
+   "facts": [
+    4,
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வரிசை மூங்கில் புதருக்குள் போனதாம். அங்கே தோண்டினார்களாம்.",
+   "tone": "tension tightening",
+   "gap": 0.6,
+   "facts": [
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "டங்! கருவி எதன் மேலோ பட்டதாம்.",
+   "tone": "a sudden sound, then frozen",
+   "gap": 0.9,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மண்ணுக்குள், முருகன்! கருவி பட்டது, அவர் மூக்கில்தானாம்.",
+   "tone": "wonder, then a tender wince",
+   "gap": 0.7,
+   "facts": [
+    5,
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவரைத்தான் பண்பொழி மலைக்கோவிலில் வைத்தார்களாம். மக்கள் கொஞ்சிக் கூப்பிடும் பெயர்...",
+   "tone": "proud, then leaning in with a smile",
+   "gap": 0.8,
+   "facts": [
+    5,
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மூக்கன்.",
+   "tone": "like calling a beloved grandchild, soft",
+   "gap": 2.6,
+   "facts": [
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "king"
+   ],
+   "prompt": "A forest path in the green foothills long ago, morning: {king} bends forward with both hands resting on his knees and looks down with great attention at a thin line of black ants crossing the earth at his feet. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "priest"
+   ],
+   "prompt": "Early morning on a steep green hill near the Western Ghats: {priest} stands before a small old stone shrine, one hand holding a small brass oil lamp, looking out into the misty valley. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Night, dreamlike blue mist: {god} sits smiling among tall green bamboo stems, soft golden light around him, one hand holding his tall golden vel upright, the other hand resting on his knee. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 2,
+   "cast": [],
+   "prompt": "Very close picture at ground level: a long line of small black ants walking over brown earth and dry bamboo leaves, morning sun behind them, long tiny shadows. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "priest",
+    "king"
+   ],
+   "prompt": "In a deep green forest: {priest} walks in front holding a small brass oil lamp in one hand, looking down at the ground; {king} follows close behind him, bending a little, both hands behind his back. A thin line of ants on the earth before them. Only these two people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "A thick dark bamboo thicket in the forest, a thin line of black ants disappearing into the shadow between the stems, one shaft of light falling inside. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: a freshly dug small pit in dark brown earth among bamboo roots, a simple old iron digging bar standing upright in the loose soil, dust hanging in a ray of light. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "In a pit of dark earth among bamboo roots: the calm smiling face of an old grey stone sculpture of a young god half emerged from the soil, golden light on it, a few ants on the earth beside it. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Wide view: a steep green hill close to the Western Ghats mountains near Tenkasi, a stone stairway winding up to a South Indian temple with a small gopuram on top, monsoon clouds and sunlight. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture: {god} laughs with sparkling eyes and touches the tip of his own nose with one finger, the other hand holding his golden vel upright, warm morning light, green hills behind. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "childhood_1",
+   "line": 8
+  }
+ ],
+ "ambience": "forest_day",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "பண்பொழி முருகன் கோவில்",
+  "திருமலைக்கோயில் பண்பொழி",
+  "தென்காசி முருகன் கோவில்",
+  "திருமலைக்குமாரசுவாமி",
+  "பண்பொழி கோவில் வரலாறு",
+  "Panpoli Murugan temple",
+  "Thirumalai Kovil Tenkasi",
+  "Murugan temple near Tenkasi"
+ ]
+}

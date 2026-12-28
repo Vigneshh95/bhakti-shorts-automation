@@ -1,0 +1,201 @@
+{
+ "title": "புதுப் பாப்பாவைத் திருப்பிக் குடுக்கணுமாம் இந்த அண்ணனுக்கு",
+ "description_ta": "புதுசா ஒரு பாப்பா வந்ததிலிருந்து, அண்ணனை யாரும் கவனிக்கவே இல்லை. தாலாட்டு எது என்று அம்மா அவனிடம் கேட்டாள்.",
+ "description_en": "An elder brother wants to give the new baby back, until his mother asks him to choose the lullaby (Tamil comedy with baby Murugan).",
+ "hook": "திருப்பிக் குடு!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "anna",
+   "name": "Elder child",
+   "voice": "Zephyr",
+   "who": "a boy of six, offended, very serious about everything, tender when he forgets himself",
+   "look": "Full-length portrait of a small Tamil boy of six: chubby brown face, short straight black hair with a fringe, plain red half-sleeved cotton shirt, plain grey knee-length shorts, bare feet. Plain pale background."
+  },
+  {
+   "id": "amma",
+   "name": "Mother",
+   "voice": "Sulafat",
+   "who": "a young mother of about thirty, tired, soft, loving",
+   "look": "Full-length portrait of a Tamil woman of thirty: gentle tired brown face, black hair in one loose plait, small red dot on her forehead, plain light green cotton sari, plain brown blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "anna",
+   "text": "இந்தப் பாப்பாவைத் திருப்பிக் குடுத்துடலாம், முருகா!",
+   "tone": "firm, businesslike, arms folded",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஏன்? ஏதாவது உடைஞ்சிருக்கா?",
+   "tone": "concerned, like a shopkeeper",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "anna",
+   "text": "தெரியல. சத்தம் மட்டும்தான் வருது! எல்லாரும் பாப்பா பின்னாடியே ஓடுறாங்க.",
+   "tone": "complaining, then a little hurt",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "உன் பின்னாடி?",
+   "tone": "small and simple",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "anna",
+   "text": "யாருமே இல்ல. என் யானைப் பாட்டு கூட, இப்ப யாரும் பாடுறதில்ல.",
+   "tone": "voice drops, nearly crying, too proud to cry",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "கண்ணா, பாப்பா அழுகையை நிறுத்தவே மாட்டேங்குது. என்ன பாட்டு பாடலாம்? நீயே சொல்லேன்.",
+   "tone": "tired, asking him as an equal",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "anna",
+   "text": "ம்ம்... யானைப் பாட்டு. ஆனா அது என்னோடது! இன்னைக்கு மட்டும் கடன்!",
+   "tone": "thinks long, then strict about the terms",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "சரிங்க, பெரியவரே! நீங்களும் கூடப் பாடுங்க.",
+   "tone": "laughing softly, mock respect, full of love",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "இப்ப சொல்லு. பாப்பாவை எப்பத் திருப்பிக் குடுக்கலாம்?",
+   "tone": "whispering, teasing",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "anna",
+   "text": "ஷ்ஷ்! சத்தம் போடாத. என் பாப்பா தூங்குது!",
+   "tone": "fierce protective whisper, melting on the word my",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "anna"
+   ],
+   "prompt": "Inside a simple old Tamil house with whitewashed walls and red-oxide floor, soft evening light: {anna} stands facing the viewer with a stern offended face and folded arms; behind him a cradle made of one long soft plain yellow cotton sari hangs in a deep curve by its two ends from an iron hook in a wooden ceiling beam, closed around a small round shape. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Inside a simple old Tamil house with whitewashed walls and red-oxide floor, soft evening light: {god} sits cross-legged on the floor with a concerned serious little face, head tilted, one hand on his chin, the other on his knee; his tall golden vel leans against the wall beside him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "anna"
+   ],
+   "prompt": "Close picture. Inside a simple old Tamil house with whitewashed walls and red-oxide floor, soft evening light: {anna} makes a sour face with squeezed eyes, both hands pressed over his ears. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 4,
+   "cast": [],
+   "prompt": "Close picture, soft evening light on a red-oxide floor: a heap of new baby things, a small wooden rattle painted red and yellow, folded tiny white cotton cloths and a little brass bowl; far behind in shadow one lonely old wooden toy elephant stands by the wall. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "anna"
+   ],
+   "prompt": "Inside a simple old Tamil house with whitewashed walls and red-oxide floor, soft evening light: {anna} sits alone on the floor in a corner with his back to the wall and lowered wet eyes, one old wooden toy elephant in his lap, both hands resting on it. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "amma",
+    "anna"
+   ],
+   "prompt": "Inside a simple old Tamil house with whitewashed walls and red-oxide floor, soft evening light: {amma} kneels on the floor on the left beside a hanging cradle of yellow cotton cloth, one hand on the cradle, looking with a tired gentle smile at {anna}, who stands on the right with surprised round eyes, his arms at his sides. Only these two people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "anna"
+   ],
+   "prompt": "Close picture. Inside a simple old Tamil house with whitewashed walls and red-oxide floor, soft evening light: {anna} holds one finger up like a strict little teacher, chin raised, a smile hiding in his eyes, his other hand on his hip. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "amma",
+    "anna"
+   ],
+   "prompt": "Night inside a simple old Tamil house, warm golden light of one oil lamp: {amma} sits on the floor on the left and {anna} sits close beside her on the right, both looking up at a hanging cradle of yellow cotton cloth and singing softly, their hands in their laps. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Night inside a simple old Tamil house, warm golden light of one oil lamp: {god} peeps round a wooden pillar with a teasing smile, one hand on the pillar, the other arm at his side; his tall golden vel leans against the wall behind him. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "anna"
+   ],
+   "prompt": "Night, warm golden light of one oil lamp: {anna} stands guard before a hanging cradle of yellow cotton cloth, one finger on his own lips, a fierce tender look at the viewer, his other arm at his side. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 5
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "அண்ணன் தங்கை பாசம்",
+  "புதுப் பாப்பா",
+  "தாலாட்டு",
+  "அம்மா மகன் பாசம்",
+  "new baby elder brother tamil",
+  "thalattu",
+  "cute tamil short",
+  "baby murugan"
+ ]
+}

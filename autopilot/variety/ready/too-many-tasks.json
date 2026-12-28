@@ -1,0 +1,204 @@
+{
+ "title": "தண்ணி குடிக்கப் போன அம்மா கையில் துடைப்பம் எப்படி?",
+ "description_ta": "ஒரு வேலைக்குப் போனால் வழியிலேயே நாலு வேலை. காலையிலிருந்து ஓடும் ஒரு அம்மா, எல்லாவற்றிலும் சின்ன வேலையை மட்டும் முதலில் முடித்தாள்.",
+ "description_en": "A mother goes for a glass of water and ends up with a broom, four jobs begun and none finished (Tamil comedy with baby Murugan).",
+ "hook": "ஏன் துடைப்பம்?",
+ "tag": "",
+ "cast": [
+  {
+   "id": "amma",
+   "name": "Mother",
+   "voice": "Aoede",
+   "who": "a mother of thirty-six, breathless, funny, everything at once, then at last quiet",
+   "look": "Full-length portrait of a Tamil woman of thirty-six: slim brown face, black hair in a loose bun with a few loose strands, small red dot on her forehead, plain purple cotton sari with the end tucked in at her waist, plain orange blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "son",
+   "name": "Son",
+   "voice": "Zephyr",
+   "who": "a boy of nine shouting from the next room, always missing something",
+   "look": "Full-length portrait of a Tamil boy of nine: round brown face, short black hair, plain white cotton vest, plain blue knee-length shorts, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "amma",
+   "text": "தண்ணி குடிக்கப் போனேன். கையில ஏன் துடைப்பம் இருக்கு, முருகா?",
+   "tone": "stops dead, looking at her own hand, baffled",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "துடைப்பத்துல தண்ணி வருமா?",
+   "tone": "fascinated, hopeful",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "வழியில ஒரு சட்டை கிடந்துச்சு. எடுத்தா, பொத்தானைக் காணோம். தேடினா, கட்டிலுக்கு அடியில ஒரே தூசி!",
+   "tone": "faster and faster, one thing tumbling after another",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அதான் துடைப்பமா! தூசி போயிடுச்சா?",
+   "tone": "solving a great mystery",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "எங்க? பாதியில பூனை வந்து, காயப்போட்ட புடவையை இழுத்துட்டு ஓடுது!",
+   "tone": "throws up her hands, near laughing, near crying",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஐயோ! அப்போ, இதுல ரொம்பக் குட்டி வேலை எது?",
+   "tone": "giggles, then simply curious",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "குட்டி வேலையா? ...தண்ணி குடிக்கிறது.",
+   "tone": "starts to count, then slows down; it dawns on her, very quiet",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "son",
+   "text": "அம்மா! என் பொத்தான் எங்க? பூனை எங்க? அம்மா!",
+   "tone": "shouting from the next room",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "இருடா கண்ணா. அம்மா தண்ணி குடிச்சுட்டு இருக்கேன்.",
+   "tone": "perfectly calm, unhurried",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "amma",
+   "text": "அப்பாடா! காலையில கிளம்பினவ, இப்பத்தான் வந்து சேர்ந்தேன்.",
+   "tone": "one long happy breath out, then a small laugh at herself",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Inside a simple old Tamil house with red-oxide floor and wooden pillars, bright morning light from a window: {amma} stands still and stares with a puzzled face at one short grass broom that she holds in her right hand, her left arm hanging down. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Inside a simple old Tamil house with red-oxide floor and wooden pillars, bright morning light from a window: {god} squats on the floor, chin on both hands, looking up with fascinated round eyes; his tall golden vel leans against a wooden pillar beside him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture on a red-oxide floor in bright morning light: one small crumpled white cotton shirt lies on the floor in front of a low wooden cot. No people."
+  },
+  {
+   "line": 2,
+   "word": 7,
+   "cast": [],
+   "prompt": "Low view along a red-oxide floor under an old wooden cot: grey balls of dust in a ray of morning light, a small red ball and one wooden spinning top lost among them. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Inside a simple old Tamil house with red-oxide floor and wooden pillars, bright morning light from a window: {god} stands with one finger raised as if he has solved a mystery, a clever happy smile, his other hand on his hip; his tall golden vel leans against a wooden pillar behind him. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 2,
+   "cast": [],
+   "prompt": "The small open courtyard of an old Tamil house in bright morning light: one brown striped cat runs across the stone floor, pulling the end of a long plain yellow cotton sari in its mouth; the rest of the sari still hangs from a clothes rope between two pillars. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture. Inside a simple old Tamil house with red-oxide floor and wooden pillars, bright morning light from a window: {god} giggles, head tilted to one side, one hand on his cheek, the other hand on his knee. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "Close picture. Inside a simple old Tamil house with red-oxide floor and wooden pillars, bright morning light from a window: {amma} looks into the distance with softened tired eyes and slightly open lips, one hand on her cheek. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Inside a simple old Tamil house with red-oxide floor and wooden pillars, bright morning light from a window: {son} stands in a doorway shouting with his mouth wide open, both hands cupped around his mouth. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "amma"
+   ],
+   "prompt": "In a simple old Tamil kitchen with a big round clay water pot on a low stand, soft morning light: {amma} sits on a low wooden stool and drinks peacefully from one steel tumbler that she holds in both hands, her eyes closed. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "amma",
+    "son"
+   ],
+   "prompt": "In a simple old Tamil kitchen, warm golden morning light: {amma} sits on a low wooden stool, leaning back against the wall with a big relieved smile, one empty steel tumbler resting in her lap in both hands; {son} sits on the floor beside her and looks up at her with a smile, his hands on his knees. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 8
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "அம்மா வேலை",
+  "அம்மாவின் ஒரு நாள்",
+  "வீட்டு வேலை நகைச்சுவை",
+  "குட்டி முருகன்",
+  "amma comedy tamil",
+  "busy mother tamil",
+  "mother morning routine tamil",
+  "baby murugan"
+ ]
+}

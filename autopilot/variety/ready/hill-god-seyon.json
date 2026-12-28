@@ -1,0 +1,207 @@
+{
+ "title": "மலைகள் யார் பெயரில்? ஒரு பழைய இலக்கண நூலின் பதில்",
+ "description_ta": "மேகம் சூழ்ந்த மலை உலகம் சேயோன் இருக்கும் இடம் என்கிறது தொல்காப்பியம். சேயோன் என்பது முருகனின் பழைய பெயர்; அந்த மலை நிலம் குறிஞ்சி.",
+ "description_en": "Tolkappiyam, the oldest Tamil grammar we have, gives the cloud-covered hills to Seyon, an old name of Murugan.",
+ "hook": "யார் பெயரில்?",
+ "tag": "தொல்காப்பியம்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Storyteller",
+   "voice": "Aoede",
+   "who": "woman in her thirties, crisp and sly, like a clever village clerk opening an old file",
+   "look": ""
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "இந்த மலைகள் எல்லாம், ஒருவர் பெயரில் இருக்கின்றன!",
+   "tone": "sly, as if opening an old file",
+   "gap": 0.5,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பத்திரம் கேட்காதீர்கள். ஓர் இலக்கண நூலில் இருக்கிறது!",
+   "tone": "quick, amused",
+   "gap": 0.5,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நம்மிடம் இருக்கும் மிகப் பழைய தமிழ் இலக்கணம், தொல்காப்பியம்.",
+   "tone": "respect coming in",
+   "gap": 0.3,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பாட்டுக்காக, அது நிலத்தைப் பிரிக்கிறது. காடு. வயல். கடற்கரை. மலை.",
+   "tone": "like dealing out cards, one by one",
+   "gap": 0.5,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மேகம் சூழ்ந்த மலை, சேயோன் இருக்கும் இடமாம்.",
+   "tone": "slower, misty",
+   "gap": 0.5,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சேயோன் என்றால் சிவந்தவன். நம் முருகனின் பழைய பெயர்!",
+   "tone": "warm, a friend recognised",
+   "gap": 0.6,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அந்த மலை நிலத்துக்குப் பெயர், குறிஞ்சி. மலையில் பூக்கும் ஒரு பூவின் பெயர்.",
+   "tone": "soft, looking over blue slopes",
+   "gap": 0.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நக்கீரர், முருகனைக் குறிஞ்சிக் கிழவன் என்கிறார். கிழவனா? இந்தச் சின்னப் பிள்ளையா?",
+   "tone": "mock shock, eyebrows up",
+   "gap": 1.0,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பழந்தமிழில், கிழவன் என்றால் வயதானவர் இல்லை.",
+   "tone": "calm, enjoying the secret",
+   "gap": 0.7,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சொந்தக்காரர்.",
+   "tone": "one clear word, smiling",
+   "gap": 2.7,
+   "facts": [
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Wide view at dawn: range after range of high misty blue hills in South India, clouds lying in the valleys, one eagle in the sky. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: an old closed palm-leaf manuscript tied with red string lies on a dark wooden table beside a brass oil lamp and one small iron stylus. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "An old Tamil scholar with a white beard, white ash on his forehead and a plain cream cotton cloth sits cross-legged on a mat under a big tree, a closed palm-leaf book resting on his lap under both hands, looking far away. Ancient time, soft morning light. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 1,
+   "cast": [],
+   "prompt": "Bright green paddy fields with water shining between them, a white egret standing in the water, and right behind them the dark edge of a deep forest with tall trees. No people."
+  },
+  {
+   "line": 3,
+   "word": 6,
+   "cast": [],
+   "prompt": "A wide empty sandy sea shore with white waves, palmyra palms and one wooden boat resting on the sand. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dark high hills wrapped in heavy grey rain clouds, a thin white waterfall falling from the rock, a soft red glow on the highest peak. No people."
+  },
+  {
+   "line": 5,
+   "word": 3,
+   "cast": [
+    "god"
+   ],
+   "prompt": "{god} stands on a high rock above the clouds, glowing in warm red dawn light, smiling, one hand on his hip, the other holding his tall golden vel; a blue peacock beside him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "A whole hillside in the Western Ghats covered with purple-blue kurinji flowers, mist in the valley, soft morning light. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "An old Tamil poet with a short white beard, three plain white ash lines on his forehead, a cream cotton veshti and rudraksha beads stands on a grassy slope with joined palms, looking up lovingly at a high misty hill. Ancient time, morning light. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 5,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture on a hillside of purple-blue flowers: {god} looks at the viewer with raised eyebrows and a surprised, laughing face, one hand on his own cheek. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "{god} sits like a little king on a big rock at the top of a hill, both hands resting on his knees, chin up, happy smile, his golden vel upright beside him in a cleft of the rock; endless blue hills with purple-blue flowers all around in golden light. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "royal_judgment_1",
+   "line": 0
+  },
+  {
+   "track": "hermitage_1",
+   "line": 4
+  }
+ ],
+ "ambience": "wind",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "சேயோன்",
+  "சேயோன் பொருள்",
+  "குறிஞ்சி நிலக் கடவுள்",
+  "குறிஞ்சிக் கிழவன்",
+  "தொல்காப்பியம் முருகன்",
+  "மலைக் கடவுள் முருகன்",
+  "Seyon Murugan",
+  "why Murugan is god of the hills"
+ ]
+}

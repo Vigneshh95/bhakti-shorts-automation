@@ -1,0 +1,202 @@
+{
+ "title": "விளக்கு, மாலை, முழு நிலா: இது எந்த ஊர்த் தெரு?",
+ "description_ta": "மழை ஓய்ந்த வானம், முழு நிலா, தெருவெங்கும் விளக்கு: அகநானூற்றில் ஒரு பாட்டு கார்த்திகை விளக்குத் திருவிழாவை இப்படிக் காட்டுகிறது. மயிலாப்பூரில் திருஞானசம்பந்தரும் அதைப் பாடினார்.",
+ "description_en": "A Sangam song in Akananuru already describes the Karthigai lamps, the full moon beside the six stars and a whole town together.",
+ "hook": "எந்த ஊர் இது?",
+ "tag": "கார்த்திகை விளக்கு",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Storyteller",
+   "voice": "Aoede",
+   "who": "woman in her thirties, soft and wondering, as if standing in the street she describes",
+   "look": ""
+  },
+  {
+   "id": "lady",
+   "name": "Woman with lamp",
+   "voice": "Sulafat",
+   "who": "painted only, not heard",
+   "look": "Full-length portrait of a Tamil woman of forty: calm gentle face, black hair in a bun with jasmine, red pottu, a dark green cotton sari with a mustard border and a mustard blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "மழை நின்றுவிட்டது. தெரு முழுக்க விளக்கு. எங்கும் பூமாலை!",
+   "tone": "soft delight, looking around",
+   "gap": 0.5,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வானம் தெளிவு. முழு நிலா. அதன் பக்கத்தில், ஆறு நட்சத்திரங்கள்.",
+   "tone": "eyes going up, slower",
+   "gap": 0.5,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஊரே ஒன்றாகக் கூடியிருக்கிறது.",
+   "tone": "warm, happy",
+   "gap": 0.4,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கார்த்திகை அன்று உங்கள் தெரு மாதிரியே இருக்கிறதா?",
+   "tone": "friendly, a small smile",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "இது ஒரு சங்கப் பாட்டுக்குள் இருக்கும் ஊர்!",
+   "tone": "a hush of wonder, the secret out",
+   "gap": 0.9,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அகநானூற்றில் ஒரு பாட்டு, இந்த நாளுக்காகக் காத்திருக்கிறது.",
+   "tone": "tender, someone waiting",
+   "gap": 0.5,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பிறகு, குழந்தையாக இருந்த திருஞானசம்பந்தர், மயிலாப்பூரில் பாடினார். அதிலும் கார்த்திகை விளக்கு!",
+   "tone": "brightening, one more lamp found",
+   "gap": 0.5,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அந்த ஆறு நட்சத்திரங்கள், முருகனை வளர்த்த தாய்மார்கள் என்பார்கள்.",
+   "tone": "gentle, motherly",
+   "gap": 0.7,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "உங்கள் வாசலில், ஓர் அகல் ஏற்றும்போது...",
+   "tone": "slowly, almost a whisper",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "அந்தப் பழைய தெருவில், அடுத்த விளக்கு உங்களுடையது.",
+   "tone": "quiet and full, letting it glow",
+   "gap": 2.6,
+   "facts": [
+    3
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dusk after rain, close and low: one row of small clay oil lamps burning along a wet earthen street edge, their light shining in a small puddle, strings of orange and white flowers hanging from a wooden beam above. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Clear deep blue night sky: a bright full moon and close beside it a tight little cluster of six bright stars, the dark tops of coconut palms below. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night, an old street of low tiled houses glowing with rows of clay lamps on both sides, seen from the end of the street; far away a few small figures in simple cotton clothes stand together in the light."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night, the red-oxide doorstep of a simple Tamil house with a white rice-flour kolam of plain curved lines, three small clay lamps burning on the step. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Ancient Tamil town at night, long ago: thatched mud houses, a wide earthen street, clay lamps in a long row, a tall wooden post with a thick flower garland tied around it, full moon above. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Ancient time, evening: a young Tamil woman in a simple unbleached cotton sari with jasmine in her hair sits on the raised mud verandah of a thatched house, chin on one hand, looking up at the moon, waiting. One clay lamp beside her. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening before an ancient South Indian temple with a stepped stone tower and coconut palms: the child saint Sambandar, a small boy with a topknot, white ash on his forehead, pearl necklace and a white silk cloth, stands singing with joined palms beside one burning stone lamp. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Night: {god} sits on a rock on a grassy hill, seen a little from the side, looking up with a loving smile at a cluster of six bright stars, one hand on his knee, the other holding his small golden vel upright. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "lady"
+   ],
+   "prompt": "Night, a simple Tamil doorstep: {lady} kneels and sets down one small burning clay lamp with both hands on the step, its light on her calm face. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night, seen from the doorstep: one small burning clay lamp in front, and beyond it the long street with an endless row of clay lamps going far away into soft golden mist towards old thatched houses, full moon above. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_2",
+   "line": 0
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 6
+  }
+ ],
+ "ambience": "night",
+ "quiet": [
+  3
+ ],
+ "search_words": [
+  "கார்த்திகை விளக்கு",
+  "கார்த்திகை தீபம் வரலாறு",
+  "அகநானூறு கார்த்திகை",
+  "திருக்கார்த்திகை",
+  "சங்க இலக்கியம் திருவிழா",
+  "மயிலாப்பூர் திருஞானசம்பந்தர்",
+  "Karthigai Deepam history",
+  "Karthigai lamps in Sangam literature"
+ ]
+}

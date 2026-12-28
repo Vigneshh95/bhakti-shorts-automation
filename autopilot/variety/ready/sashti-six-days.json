@@ -1,0 +1,210 @@
+{
+ "title": "பாட்டிக்கும் முன்னால் கந்த சஷ்டி விரதம் இருந்தவர்கள்",
+ "description_ta": "ஐப்பசி மாத வளர்பிறையில் ஆறு நாள் விரதத்தைக் கந்தபுராணமும் சொல்கிறது. அங்கே முருகனை வணங்கி விரதம் இருப்பவர்கள் யார் என்பதே இந்தக் கதை.",
+ "description_en": "Families keep Kanda Sashti for six days, and Kandapuranam tells who kept the same six days in its story.",
+ "hook": "முன்னாடி யாரு?",
+ "tag": "கந்த சஷ்டி",
+ "cast": [
+  {
+   "id": "daughter",
+   "name": "Meena",
+   "voice": "Autonoe",
+   "who": "young Tamil woman of twenty-four, curious, talks to the viewer like to a friend; home Tamil",
+   "look": ""
+  },
+  {
+   "id": "mother",
+   "name": "Mother",
+   "voice": "Sulafat",
+   "who": "painted only, not heard",
+   "look": "Full-length portrait of a Tamil mother of fifty: gentle lined face, grey-black hair in a bun, white ash and red pottu on her forehead, a plain yellow cotton sari with a green border and a green blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "daughter",
+   "text": "பாட்டி விரதம் இருந்தாங்க. அம்மா இருக்காங்க. அதுக்கும் முன்னாடி யாரு?",
+   "tone": "fond, then truly curious",
+   "gap": 0.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "daughter",
+   "text": "கந்த சஷ்டி. சஷ்டின்னா, வளர்பிறையில ஆறாவது நாள்.",
+   "tone": "chatty, simple",
+   "gap": 0.3,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "daughter",
+   "text": "ஐப்பசி மாசம், ஆறு நாளும் எங்க வீட்டுல கந்த சஷ்டி கவசம் கேக்கும்.",
+   "tone": "cosy, remembering",
+   "gap": 0.4,
+   "facts": [
+    2,
+    4
+   ]
+  },
+  {
+   "who": "daughter",
+   "text": "ஆறாவது நாள் சூரசம்ஹாரம். திருச்செந்தூர் கடற்கரையில பாத்திருப்பீங்க!",
+   "tone": "excited",
+   "gap": 0.3,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "daughter",
+   "text": "மறுநாள் திருக்கல்யாணம். இதெல்லாம் நமக்குத் தெரிஞ்சதுதான்.",
+   "tone": "light, waving it away",
+   "gap": 0.5,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "daughter",
+   "text": "ஆனா கந்தபுராணத்துல, இதே ஆறு நாள் விரதம் வருது. யார் இருக்காங்கன்னு பாத்தேன்.",
+   "tone": "lower, sharing a find",
+   "gap": 0.9,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "daughter",
+   "text": "தேவர்கள்! முனிவர்கள்!",
+   "tone": "astonished whisper, the words apart",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "daughter",
+   "text": "பழையபடி அவங்க இடத்துல நிக்கணும்னு, முருகனைக் கும்பிட்டு விரதம் இருந்தாங்களாம்.",
+   "tone": "moved, slowing",
+   "gap": 0.7,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "daughter",
+   "text": "எங்க அம்மா உட்கார்ற வரிசையில, முன்னாடியே தேவர்கள் உட்கார்ந்திருக்காங்களாம்!",
+   "tone": "proud and tender, a smile in the voice",
+   "gap": 2.6,
+   "facts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "mother"
+   ],
+   "prompt": "Evening, before a small lamp-lit home shrine: {mother} sits cross-legged on a woven mat, eyes closed, palms joined at her chest, peaceful. Only one person."
+  },
+  {
+   "line": 0,
+   "word": 5,
+   "cast": [],
+   "prompt": "Evening inside a simple Tamil house: a small home shrine with one tall golden vel standing upright with a jasmine garland, one brass oil lamp burning, and an empty woven mat on the floor in front of it. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Early night sky over dark coconut palms: a slim bright growing half moon among a few stars, deep blue air. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "mother"
+   ],
+   "prompt": "Warm lamp light in a simple Tamil house: {mother} sits on a woven mat and sings softly, one small closed prayer book resting on her lap under both hands. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening at the sea shore of Tiruchendur: the tall pale South Indian gopuram tower of the temple beside the green-blue sea, orange sky, waves on the empty sand. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: two thick wedding garlands of jasmine and red roses lie side by side on a large brass plate with turmeric and betel leaves, lamp light. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night, close picture: an old closed bundle of brown palm-leaf manuscript tied with a red string on a carved wooden stand, one oil lamp, soft golden smoke of incense rising into the dark. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Mythical dawn in a forest clearing: a noble god with a gold crown and yellow silk sits cross-legged on the grass on the left, eyes closed, palms joined; an old sage with a white beard, matted hair and ochre cloth sits beside him on the right in the same way. Only these two people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Golden dawn light on a rock among clouds: {god} stands smiling, one hand raised in blessing, the other holding his tall golden vel, a blue peacock beside him; an empty golden throne far away in the clouds. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "mother"
+   ],
+   "prompt": "Close picture in warm lamp light: the calm face of {mother} from the side, eyes closed, palms joined, one oil lamp glowing before her. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 4,
+   "cast": [
+    "mother"
+   ],
+   "prompt": "Evening before a lamp-lit shrine: {mother} sits cross-legged on a woven mat with joined palms, eyes closed; beside her on another mat sits a noble god with a gold crown, made of soft transparent golden light, his palms joined and eyes closed in the same way. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "forgiveness_2",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "கந்த சஷ்டி விரதம்",
+  "கந்த சஷ்டி ஆறு நாள் ஏன்",
+  "சஷ்டி என்றால் என்ன",
+  "கந்த சஷ்டி கவசம்",
+  "சூரசம்ஹாரம் திருச்செந்தூர்",
+  "கந்தபுராணம் விரதம்",
+  "Kanda Sashti viratham story",
+  "why Kanda Sashti six days"
+ ]
+}

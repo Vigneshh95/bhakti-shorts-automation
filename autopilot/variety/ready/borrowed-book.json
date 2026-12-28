@@ -1,0 +1,197 @@
+{
+ "title": "ஒரு புத்தகம் வாங்கினதுக்கு மூணு தெரு சுத்திப் போறவர்",
+ "description_ta": "நண்பரிடம் வாங்கிய புத்தகத்தைத் திருப்பிக் கொடுக்காமல் ஆறு வருடம் ஓடிவிட்டது. ஒரு நாள் நேராகப் போய் உண்மையைச் சொன்னார்.",
+ "description_en": "For six years a man walks three streets out of his way to avoid the friend whose book he never returned (Tamil comedy with baby Murugan).",
+ "hook": "மூணு தெரு சுத்தி!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "man",
+   "name": "Man",
+   "voice": "Orus",
+   "who": "a man of thirty-five, guilty and comic, talks himself into a corner",
+   "look": "Full-length portrait of a Tamil man of thirty-five: round brown face, neat thin black moustache, black hair combed back, plain light green half-sleeved cotton shirt, plain white cotton veshti, bare feet. Plain pale background."
+  },
+  {
+   "id": "friend",
+   "name": "Friend",
+   "voice": "Iapetus",
+   "who": "his friend of the same age, easy-going, loud, warm, then suddenly horrified",
+   "look": "Full-length portrait of a stout Tamil man of thirty-six: broad brown face, big thick black moustache, curly black hair, plain dark red half-sleeved cotton shirt, plain cream cotton veshti, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "man",
+   "text": "என் சிநேகிதன் கண்ணுல படாம இருக்க, மூணு தெரு சுத்திப் போறேன்!",
+   "tone": "out of breath, confessing at a trot",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஏன்? அவன் கடிப்பானா?",
+   "tone": "worried for him, quite serious",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "man",
+   "text": "சேச்சே! அவன்கிட்ட ஒரு புத்தகம் வாங்கினேன். இன்னும் திருப்பிக் குடுக்கல.",
+   "tone": "ashamed, dropping his voice",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "எப்ப வாங்கின?",
+   "tone": "light, curious",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "man",
+   "text": "ஆறு... வருஷம் ஆச்சு.",
+   "tone": "very small",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அம்மாடி! அவ்வளவு பெரிய புத்தகமா? இன்னுமா படிக்கிற?",
+   "tone": "full of honest admiration",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "man",
+   "text": "படிக்கவே இல்ல, முருகா! முதல் பக்கத்துலயே தூங்கிட்டேன்.",
+   "tone": "groans, laughing at himself",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "man",
+   "text": "டேய்... குடுக்க வெக்கமா இருந்துச்சு. அதான் உன்னைப் பாக்காமலே சுத்தினேன்.",
+   "tone": "at the friend's door, plain and honest, a little hoarse",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "friend",
+   "text": "இதுக்காகவா? அட போடா! உள்ள வா... இரு, இரு. எந்தப் புத்தகம் இது?",
+   "tone": "big warm laugh, then slows down, suspicious",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "friend",
+   "text": "ஐயோ! இது லைப்ரரி புத்தகம்டா! இதுக்காக நான் நாலு தெரு சுத்திப் போறேன்!",
+   "tone": "horrified, then helpless with laughter",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "man"
+   ],
+   "prompt": "A quiet street of old tiled houses in a small Tamil town, warm late afternoon light: {man} walks quickly close to a wall, looking back over his shoulder with a guilty worried face, his arms swinging. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "A quiet street of old tiled houses in a small Tamil town, warm late afternoon light: {god} sits on a low stone wall with his chin on one hand and big worried eyes, his other hand on his knee; his tall golden vel leans against the wall beside him, one blue peacock stands behind. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 2,
+   "cast": [],
+   "prompt": "Close picture: one old thick book with a plain worn dark blue cloth cover, without any writing, lies on a dusty wooden shelf beside a small brass lamp; dust shines in a ray of afternoon light. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "man"
+   ],
+   "prompt": "Close picture on a street of old tiled houses, warm late afternoon light: {man} looks down with a very embarrassed face, biting his lower lip, one hand on the back of his neck, the other arm hanging down. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "A quiet street of old tiled houses in a small Tamil town, warm late afternoon light: {god} stands with his mouth open in amazement, both arms spread wide as if showing something enormous; his tall golden vel leans against a low stone wall behind him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 3,
+   "cast": [
+    "man"
+   ],
+   "prompt": "Evening inside a simple old Tamil house, warm oil lamp light: {man} sleeps sitting on the floor with his back against the wall, mouth a little open, his hands in his lap, one open old book with plain blank pages lying face down on his chest. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "man",
+    "friend"
+   ],
+   "prompt": "At the open wooden front door of an old Tamil house, warm evening light: {man} stands on the left with lowered eyes, holding one old dark blue book without any writing in both hands before his chest; {friend} stands on the right in the doorway, looking at him with raised eyebrows, arms hanging down. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "friend"
+   ],
+   "prompt": "Close picture at the front door of an old Tamil house, warm evening light: {friend} laughs warmly with his mouth open, one hand on his own chest, the other arm hanging down. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "friend"
+   ],
+   "prompt": "Close picture at the front door of an old Tamil house, warm evening light: {friend} stares with round horrified eyes and an open mouth at one old dark blue book without any writing that he holds in both hands. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 4,
+   "cast": [
+    "man",
+    "friend"
+   ],
+   "prompt": "On the steps of an old Tamil house, warm golden evening light: {man} on the left and {friend} on the right sit side by side and laugh with closed eyes, hands on their own knees; the old dark blue book lies on the step between them. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "நண்பர்கள் நகைச்சுவை",
+  "கடன் வாங்கின புத்தகம்",
+  "நண்பன்",
+  "குட்டி முருகன்",
+  "friends comedy tamil",
+  "borrowed book",
+  "nanbargal comedy",
+  "baby murugan"
+ ]
+}

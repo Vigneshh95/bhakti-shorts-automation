@@ -1,0 +1,198 @@
+{
+ "title": "பாட்டி நூறு தடவை சொன்ன கதை. அதோட முடிவு தெரியுமா?",
+ "description_ta": "பாட்டி சொல்ல ஆரம்பித்தாலே, பேத்தி முடித்துவிடுவாள். இன்று முதல் தடவையாக, பாட்டி சொல்லி முடிக்கும் வரை பொறுத்தாள்.",
+ "description_en": "A granddaughter always finishes her grandmother's slow sentences, until baby Murugan does the same to her (Tamil comedy).",
+ "hook": "தெரியும் பாட்டி!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "patti",
+   "name": "Grandmother",
+   "voice": "Gacrux",
+   "who": "a grandmother of seventy-five who speaks slowly with long pauses, twinkling, in no hurry",
+   "look": "Full-length portrait of a Tamil woman of seventy-five: thin wrinkled brown face, bright eyes, white hair in a small bun, small red dot on her forehead, plain maroon cotton sari, plain cream blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "girl",
+   "name": "Granddaughter",
+   "voice": "Autonoe",
+   "who": "a college girl of nineteen, quick, impatient, talks fast, good-hearted",
+   "look": "Full-length portrait of a Tamil girl of nineteen: oval brown face, long black hair in one plait, small black dot on her forehead, plain yellow cotton blouse, long plain blue cotton skirt and a plain white half-sari over her shoulder, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "patti",
+   "text": "அன்னைக்கு நல்ல மழை, கண்ணு. உங்க தாத்தா...",
+   "tone": "slow, happy, sinking into the memory, long pause at the end",
+   "gap": 0.2,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "குடை குடுத்தாரு! தெரியும் பாட்டி, நூறு தடவை சொல்லிட்ட!",
+   "tone": "cuts in at top speed",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "முருகா, எங்க பாட்டி ஒரு கதையை முடிக்கிறதுக்குள்ள...",
+   "tone": "complaining, quick, not yet finished",
+   "gap": 0.15,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "இட்லி வெந்துடும்!",
+   "tone": "cuts in, triumphant, helpful",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "அது இல்ல! எனக்கு காலேஜ் பஸ்ஸு...",
+   "tone": "annoyed, starting again, cut off",
+   "gap": 0.15,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "பஞ்சர் ஆயிடும்!",
+   "tone": "cuts in again, even more pleased",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "ஐயோ! என்னை முழுசாப் பேச விடேன்!",
+   "tone": "bursts out; then hears what she has just said",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "பாட்டி... அன்னைக்கு மழை. தாத்தா... அப்புறம்?",
+   "tone": "soft, slow for the first time, waiting",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "தாத்தா... நனைஞ்சுக்கிட்டே நின்னாரு. குடை குடுத்தது... நான்தான்!",
+   "tone": "very slow, enjoying each pause, then a girlish secret",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "நீயா! இத்தனை நாளா சொல்லவே இல்லையே?",
+   "tone": "astonished, delighted",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "patti",
+   "text": "நீ எங்கடி சொல்ல விட்ட?",
+   "tone": "dry, quick for once, then a chuckle",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "patti"
+   ],
+   "prompt": "On the raised red-oxide verandah of an old Tamil house with wooden pillars and a tiled roof, soft grey light of a rainy morning: {patti} sits leaning against a wooden pillar, looking far away with a dreamy smile, both hands resting in her lap; rain falls behind her. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "On the raised red-oxide verandah of an old Tamil house with wooden pillars and a tiled roof, soft grey light of a rainy morning: {girl} stands with one palm raised to say she knows it all, a hurried half-smile, a plain cloth bag hanging from her shoulder, the other arm at her side. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Close picture on the verandah of an old Tamil house, soft grey light of a rainy morning: {girl} looks at the viewer with raised eyebrows and an impatient face, one hand on her hip, the other arm hanging down. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "On the raised red-oxide verandah of an old Tamil house with wooden pillars and a tiled roof, soft grey light of a rainy morning: {god} sits on the edge of the verandah with swinging legs, laughing, both hands on the floor beside him; his tall golden vel leans against a wooden pillar and one blue peacock stands behind him. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "A quiet village road in the rain, seen from a verandah: wet red earth, puddles with rings of raindrops, coconut palms and green fields in grey morning light. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Close picture on the verandah of an old Tamil house, soft grey light: {girl} has stopped with wide eyes and one hand over her own mouth, the other arm hanging down. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "girl",
+    "patti"
+   ],
+   "prompt": "On the raised red-oxide verandah of an old Tamil house with wooden pillars and a tiled roof, soft grey light of a rainy morning: {girl} sits on the floor on the left, quiet, chin resting on her hand, looking up at {patti}, who sits on the right leaning against a wooden pillar, her hands in her lap, a slow smile beginning. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 3,
+   "cast": [],
+   "prompt": "Many years ago, like a golden misty memory: one old black cloth umbrella with a curved wooden handle stands open on the wet earth of a village path under a dripping green tree, a string of white jasmine lying beside it, soft rain all around. No people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "patti",
+    "girl"
+   ],
+   "prompt": "Close picture on the verandah of an old Tamil house, rain behind, warm soft light: {patti} on the right laughs with sparkling eyes and a mischievous look, one hand on her own cheek; {girl} on the left looks at her with an open laughing mouth, hands in her lap. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 7
+  }
+ ],
+ "ambience": "rain",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "பாட்டி கதை",
+  "பாட்டி பேத்தி",
+  "தாத்தா பாட்டி காதல் கதை",
+  "பெரியவங்க பேச்சு",
+  "குட்டி முருகன்",
+  "patti pethi comedy",
+  "grandmother story tamil",
+  "baby murugan"
+ ]
+}

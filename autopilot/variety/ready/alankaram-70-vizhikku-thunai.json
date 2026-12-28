@@ -1,0 +1,204 @@
+{
+ "title": "இருட்டில் தனியாக வீடு திரும்பும்போது யார் துணை?",
+ "description_ta": "இருட்டுச் சாலையில் தனியாக நடக்கும் ஒருவன்; இது கற்பனைக் காட்சி. முடிவில் வருவது, துணைகளைப் பற்றி அருணகிரிநாதர் பாடிய கந்தர் அலங்காரப் பாடல்.",
+ "description_en": "A frightened walk home in the dark leads to Arunagirinathar's verse in Kandar Alankaram about the companions Murugan gives.",
+ "hook": "பின்னாடி யாரு?",
+ "tag": "கந்தர் அலங்காரம்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of about fifty, low, warm, close to the ear, never hurried",
+   "look": ""
+  },
+  {
+   "id": "lad",
+   "name": "Kumar",
+   "voice": "Orus",
+   "who": "a young mill worker of about twenty-four, trying to be brave, frightened, then laughing at himself",
+   "look": "Full-length portrait of a slim Tamil young man of about twenty-four: thin moustache, short black hair, wide eyes, a checked maroon and white cotton shirt, dark grey trousers, a khaki cloth shoulder bag, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "lad",
+   "text": "பின்னாடி யாரோ வர்றாங்க!",
+   "tone": "a frightened whisper, walking fast",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "அவன் நின்றான். சத்தமும் நின்றது.",
+   "tone": "very low, tense",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "நடந்தான். கூடவே, சத்தமும் நடந்தது.",
+   "tone": "slower, creeping",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "lad",
+   "text": "யாரு? யாரது?",
+   "tone": "voice cracking",
+   "gap": 1.3,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "யாரும் இல்லை. பைக்குள், காலி டிபன் பாக்ஸில் ஒரு கரண்டி!",
+   "tone": "a beat, then amused",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "lad",
+   "text": "அட, கரண்டியா! முருகா... முருகா!",
+   "tone": "laughing with relief; the second name is quiet, half a prayer",
+   "gap": 1.2,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "இருட்டு அப்படியேதான் இருக்கிறது. ஆனால், நாக்கில் ஒரு பெயர் வந்துவிட்டது.",
+   "tone": "gentle, noticing it",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "பயம் தரும் தனி வழிக்கு, வேலும் மயிலும் துணை என்று கந்தர் அலங்காரம் பாடுகிறது.",
+   "tone": "warm, steady",
+   "gap": 0.7,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அதே பாடலில், அருணகிரிநாதர் அதற்கு முன் சொல்லும் துணைகள் இவை.",
+   "tone": "soft, leading in",
+   "gap": 0.7,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "விழிக்குத் துணை திரு மென்மலர்ப் பாதங்கள், மெய்ம்மை குன்றா மொழிக்குத் துணை முருகா எனும் நாமங்கள்",
+   "tone": "slow and safe, walking beside the listener",
+   "gap": 2.6,
+   "facts": [
+    2
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "lad"
+   ],
+   "prompt": "Dark night on a lonely country road between paddy fields and palmyra palms in Tamil Nadu: {lad} walks quickly towards the viewer, eyes turned sideways in fear, one hand gripping the strap of his khaki shoulder bag. Pale moonlight. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night, close picture near the ground: the two feet of a man in old brown sandals, standing still on a dusty country road, a long moon shadow behind them, darkness beyond. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night: a long empty country road between black palmyra palms, thin mist, pale moonlight, deep shadows, nobody on it. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "lad"
+   ],
+   "prompt": "Night, close picture on a dark country road: {lad} has turned his head to look back over his shoulder, eyes huge, mouth half open, moonlight on his face. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 2,
+   "cast": [],
+   "prompt": "Close picture in moonlight: one open khaki cloth shoulder bag, inside it a round empty steel lunch box with its lid open and one shining steel spoon lying in it. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "lad"
+   ],
+   "prompt": "Night on a moonlit country road: {lad} laughs at himself with relief, eyes squeezed, one hand on his chest, his khaki bag hanging from his shoulder. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "lad"
+   ],
+   "prompt": "Night, close picture: {lad} looks up at the starry sky, calm now, a small smile, his lips softly open as if saying a name. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night in the Tamil countryside: beside a lonely road one blue peacock sits on a low stone wall under a tree, and next to it a tall golden vel with a leaf-shaped blade stands upright in the ground, softly glowing. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night: a pale dusty country road runs under a sky full of stars towards one tiny lit window far away, paddy fields silver-green in the moonlight on both sides. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night, looking down at a dusty road in soft golden light: one line of big sandal prints, and close beside them, all the way, one line of a small child's bare footprints that glow gently golden. No people."
+  },
+  {
+   "line": 9,
+   "word": 6,
+   "cast": [
+    "lad",
+    "god"
+   ],
+   "prompt": "Night, seen from behind on a moonlit country road: {lad} walks home with easy steps, his arms loose; beside him, a little child, {god}, walks along with his tall golden vel in one hand, soft golden light around him; far ahead one small lit window of a house. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 5
+  }
+ ],
+ "ambience": "night",
+ "quiet": [
+  3,
+  4
+ ],
+ "search_words": [
+  "விழிக்குத் துணை திரு மென்மலர்ப் பாதங்கள்",
+  "கந்தர் அலங்காரம்",
+  "வேலும் மயிலும் துணை",
+  "kandar alankaram tamil",
+  "vizhikku thunai lyrics",
+  "அருணகிரிநாதர்",
+  "murugan thunai"
+ ]
+}

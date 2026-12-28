@@ -1,0 +1,222 @@
+{
+ "title": "போரில் வென்ற பாண்டியனிடம், பள்ளத்தைப் பற்றிப் பேசிய புலவர்",
+ "description_ta": "பாண்டியன் நெடுஞ்செழியனுக்குக் குடபுலவியனார் சொன்ன அறிவுரை, நீரைத் தேக்கி வைப்பது பற்றியது. புறநானூற்றின் பதினெட்டாம் பாடலில் உணவும் நீரும் உயிரும் ஒரே சங்கிலியாக வருகின்றன.",
+ "description_en": "In Purananuru 18 the poet Kudapulaviyanar advises the Pandiyan king Nedunchezhiyan, step by step, on food, land and water.",
+ "hook": "ஒரு பள்ளம்!",
+ "tag": "புறநானூறு",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of about fifty, low, warm, close to the ear, never hurried",
+   "look": ""
+  },
+  {
+   "id": "poet",
+   "name": "Kudapulaviyanar",
+   "voice": "Algenib",
+   "who": "an old court poet, fearless, kind, reasoning step by step with a king",
+   "look": "Full-length portrait of a dignified old Tamil poet of the Sangam age, about sixty-five: grey beard, grey hair tied in a knot, clear fearless eyes, a plain cream cotton veshti and a rust-brown cloth over one shoulder, bare feet. Plain pale background."
+  },
+  {
+   "id": "king",
+   "name": "Nedunchezhiyan",
+   "voice": "Charon",
+   "who": "",
+   "look": "Full-length portrait of a strong young Pandiyan king of the Sangam age, about thirty: black moustache, long black hair, a simple gold crown band, gold armlets, a pearl necklace, a deep red silk veshti with a gold border, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "பெரும் போரில் வென்ற அரசன். புலவர் பேசியதோ, பள்ளத்தைப் பற்றி!",
+   "tone": "grand, then puzzled and amused",
+   "gap": 0.8,
+   "facts": [
+    1,
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அரசன், பாண்டியன் நெடுஞ்செழியன். புலவர், குடபுலவியனார்.",
+   "tone": "quick, clear",
+   "gap": 0.6,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "poet",
+   "text": "அரசே, நீர் இல்லாமல் இந்த உடல் நிலைக்காது.",
+   "tone": "respectful, fearless",
+   "gap": 0.6,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "poet",
+   "text": "உடல் என்பது, உணவால் ஆனது.",
+   "tone": "one step further",
+   "gap": 0.6,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "poet",
+   "text": "உணவு என்பது, நிலமும் நீரும் சேர்ந்தது.",
+   "tone": "another step, slower",
+   "gap": 1.1,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஒரு பிடி சோற்றைத் தேடிப் போனால், கடைசியில் அங்கே தண்ணீர் நிற்கிறது.",
+   "tone": "quiet discovery",
+   "gap": 1.0,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "poet",
+   "text": "பள்ளம் கண்ட இடமெல்லாம், நீரைத் தேக்கி வை. உன் பெயர் நிலைக்கும்.",
+   "tone": "firm, warm, an old man's counsel",
+   "gap": 1.2,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "விருந்தைப் புகழும் பாட்டு இல்லை இது. ஓர் அரசனுக்குச் சொன்ன அறிவுரை.",
+   "tone": "soft, making it clear",
+   "gap": 0.7,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "புறநானூற்றில், அந்த அறிவுரைக்குள் இருக்கிறது இந்த வரி.",
+   "tone": "leaning in",
+   "gap": 0.8,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "உண்டி கொடுத்தோர் உயிர் கொடுத்தோரே",
+   "tone": "slow, clear, weighty and warm",
+   "gap": 2.6,
+   "facts": [
+    3
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "king"
+   ],
+   "prompt": "Evening light in a pillared hall of an ancient Tamil palace with wooden pillars and oil lamps: {king} sits proudly on a simple carved wooden throne, both hands resting on its arms, looking at the viewer. Only one person."
+  },
+  {
+   "line": 0,
+   "word": 5,
+   "cast": [],
+   "prompt": "A wide dry plain in the ancient Tamil country under a hot white sky: one large shallow hollow in the brown earth, empty and cracked, one thin tree at its edge. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "king",
+    "poet"
+   ],
+   "prompt": "In a pillared hall of an ancient Tamil palace, warm lamplight: on the left {king} sits on a carved wooden throne, listening, hands on its arms; on the right {poet} stands upright before him, one hand on his chest. Only these two people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "Close picture in warm palace lamplight: {poet} speaks calmly and fearlessly, holding one small round clay cup of water in both hands. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: steaming white rice in a simple clay bowl on a green leaf, warm lamplight, thin steam rising. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning in the ancient Tamil country: a young green paddy field standing in shallow shining water, dark wet earth at its edge, the sky mirrored between the plants. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one big drop of clear water hangs from the tip of a golden ripe ear of paddy, the morning sun shining through it, green field blurred behind. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Rain over the ancient Tamil plain: a wide hollow in the land with a curved earthen bank fills with brown rainwater, small streams running into it from all sides. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "king"
+   ],
+   "prompt": "In a pillared hall of an ancient Tamil palace: {king} sits on his carved wooden throne and listens, leaning a little forward, both hands resting on his knees, soft lamplight on his attentive face. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Golden morning over a great full lake in the Tamil country, a long earthen bank with palmyra palms, white egrets on the water, wide green paddy fields below the bank. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "An old Tamil farmer woman in a plain brown cotton sari, grey hair in a bun, stands and holds one clay bowl of steaming rice in both hands, smiling at the viewer, green fields and a shining lake soft behind her, golden light. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "royal_judgment_1",
+   "line": 0
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 5
+  }
+ ],
+ "ambience": "none",
+ "quiet": [],
+ "search_words": [
+  "உண்டி கொடுத்தோர் உயிர் கொடுத்தோரே",
+  "புறநானூறு 18",
+  "குடபுலவியனார்",
+  "purananuru tamil",
+  "பாண்டியன் நெடுஞ்செழியன்",
+  "சங்க கால நீர் மேலாண்மை",
+  "sangam poem water"
+ ]
+}

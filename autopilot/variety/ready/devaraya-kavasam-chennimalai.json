@@ -1,0 +1,226 @@
+{
+ "title": "கந்த சஷ்டி கவசத்துக்குள் ஒளிந்திருப்பது யார்?",
+ "description_ta": "கந்த சஷ்டி கவசத்தில் வரும் சிரகிரி என்ற சொல்லுக்குள் ஓர் இடம் ஒளிந்திருக்கிறது. தேவராய சுவாமிகள் அந்தக் கவசத்தை அங்கேதான் இயற்றினார் என்பார்கள்.",
+ "description_en": "One word in Kanda Sashti Kavasam, Siragiri, is the name of a real place near Erode.",
+ "hook": "யார் ஒளிந்திருக்கிறார்?",
+ "tag": "கந்த சஷ்டி கவசம்",
+ "cast": [
+  {
+   "id": "hill",
+   "name": "Periyavar",
+   "voice": "Algenib",
+   "who": "an ancient, patient, very deep old voice with a smile in it, as if stone could speak; never spooky",
+   "look": ""
+  },
+  {
+   "id": "singer",
+   "name": "Kavitha",
+   "voice": "Aoede",
+   "who": "a young mother softly chanting the hymn at her lamp, natural, devout, not performing",
+   "look": "Full-length portrait of a Tamil woman of thirty-two: kind tired face, black hair in a long plait with jasmine, a red kumkum mark, a mustard-yellow cotton sari with a maroon border, a maroon blouse, thin gold bangles, bare feet. Plain pale background."
+  },
+  {
+   "id": "swami",
+   "name": "Swamigal",
+   "voice": "Charon",
+   "who": "",
+   "look": "Full-length portrait of Devaraya Swamigal, a dignified Tamil poet-saint of the nineteenth century, about fifty: calm face, short grey beard, three broad lines of sacred ash on the forehead, a rudraksha bead necklace, plain white veshti and a white cloth over the shoulders, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "hill",
+   "text": "என் பெயரைப் பாடுகிறீர்கள். ஆனால் பலருக்கு என்னைத் தெரியாது!",
+   "tone": "old, deep, teasing; no complaint",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "hill",
+   "text": "கந்த சஷ்டி கவசத்தில் நான் ஒளிந்திருக்கிறேன். இதோ, இந்த வரியில்.",
+   "tone": "inviting, lowering the voice",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "singer",
+   "text": "சிரகிரி வேலவன் சீக்கிரம் வருக.",
+   "tone": "soft devout chant, steady rhythm",
+   "gap": 0.9,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "hill",
+   "text": "வேலவன் என்றால் முருகன். வா என்று கூப்பிடுகிறீர்கள். சரி, சிரகிரி யார்?",
+   "tone": "playful, one step at a time, then the question",
+   "gap": 1.3,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "hill",
+   "text": "அது நான்தான். ஒரு மலை!",
+   "tone": "broad and proud, a laugh deep inside",
+   "gap": 1.0,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "hill",
+   "text": "இன்று என்னைச் சென்னிமலை என்பார்கள். ஈரோட்டுக்குப் பக்கம்.",
+   "tone": "plain, friendly",
+   "gap": 0.6,
+   "facts": [
+    2,
+    4
+   ]
+  },
+  {
+   "who": "hill",
+   "text": "என் மேலே ஒரு முருகன் கோவில். தேவராய சுவாமிகள், இந்தக் கவசத்தை இங்கேதான் இயற்றினார் என்பார்கள்.",
+   "tone": "tender, remembering a guest",
+   "gap": 0.7,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "hill",
+   "text": "தலை முதல் கால் வரை, வேல் காக்க வேண்டும் என்று கேட்கும் பாட்டு.",
+   "tone": "quiet, reverent",
+   "gap": 0.7,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "hill",
+   "text": "இப்போது, அதே வரியை மறுபடி கேளுங்கள்.",
+   "tone": "gentle, leaning back",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "singer",
+   "text": "சிரகிரி வேலவன் சீக்கிரம் வருக.",
+   "tone": "the same chant, now slower, with a smile of recognition",
+   "gap": 2.7,
+   "facts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "singer"
+   ],
+   "prompt": "Before dawn in the prayer corner of a simple Tamil home: {singer} sits cross-legged on the floor before one lit brass lamp, eyes closed, lips a little open in song, palms pressed together. Deep blue shadows around her. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture in the dark: one brass oil lamp with a bright flame on a low wooden shelf, fresh jasmine and red hibiscus around it, a small golden vel with a leaf-shaped blade standing behind it. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "singer"
+   ],
+   "prompt": "Close picture in warm lamplight: the face of {singer}, eyes closed, singing softly. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "{god} runs happily along a sunlit cloud path towards the viewer, his golden vel in one hand, the other hand waving, one blue peacock running behind him. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 7,
+   "cast": [],
+   "prompt": "Thick white morning mist filling the whole picture, a warm golden light just beginning to show behind it, something very large and dark hidden inside. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dawn, wide picture: the mist has opened and one big quiet green hill with grey rocks stands in full golden light over flat fields, a small South Indian temple with a stepped gopuram tower on its top. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning on a green rocky hill in the Tamil country: a long flight of broad granite steps climbs between trees towards a small South Indian temple tower far above. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "swami"
+   ],
+   "prompt": "Morning on a green hilltop, nineteenth century: {swami} sits cross-legged under a wide old tree, a palm leaf resting on his knee, looking up with shining eyes; a small stone South Indian temple stands behind him. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "A tall golden vel with a leaf-shaped blade stands upright on a hilltop rock against the sunrise, wide calm rays of golden light spreading from it over the land. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "The green hill with its small temple on top at evening, seen through the open wooden window of a simple Tamil house, one lit brass lamp on the window sill. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "singer"
+   ],
+   "prompt": "{singer} sits on the threshold of her simple Tamil house in evening light, palms pressed together, singing with a happy surprised smile, looking up towards the viewer. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 4
+  }
+ ],
+ "ambience": "wind",
+ "quiet": [
+  2,
+  9
+ ],
+ "search_words": [
+  "கந்த சஷ்டி கவசம்",
+  "சென்னிமலை முருகன் கோவில்",
+  "சிரகிரி வேலவன்",
+  "தேவராய சுவாமிகள்",
+  "kanda sashti kavasam meaning",
+  "chennimalai murugan temple",
+  "siragiri velavan",
+  "ஈரோடு முருகன் கோவில்"
+ ]
+}

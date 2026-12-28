@@ -1,0 +1,214 @@
+{
+ "title": "ராத்திரி கொல்லைப்புறத்தில் நின்னு கையை ஆட்டினது யாரு?",
+ "description_ta": "கொல்லைப்புறத்தில் யாரோ நிற்பதாகத் தங்கை சொல்கிறாள். தனக்குப் பயமே இல்லை என்கிறான் அண்ணன்.",
+ "description_en": "A little girl sees somebody waving in the dark back yard, and her big brother says he is not afraid at all (Tamil comedy with baby Murugan).",
+ "hook": "யாரோ நிக்கிறாங்க!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "anna",
+   "name": "Brother",
+   "voice": "Orus",
+   "who": "a boy of seventeen with a newly deep voice, showing off, badly hiding that he is scared",
+   "look": "Full-length portrait of a tall thin Tamil boy of seventeen: long smooth brown face without any moustache, thick wavy black hair, plain sky-blue half-sleeved cotton shirt, plain white cotton veshti, bare feet. Plain pale background."
+  },
+  {
+   "id": "thangai",
+   "name": "Sister",
+   "voice": "Zephyr",
+   "who": "a girl of seven, whispering, curious, then enchanted",
+   "look": "Full-length portrait of a small Tamil girl of seven: round brown face, big eyes, two short black plaits with red ribbons, small red dot on her forehead, plain orange cotton blouse and long plain green cotton skirt, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "anna",
+   "text": "கொல்லைப்புறத்துல யாரோ நிக்கிறாங்களாம், முருகா! கையை வேற ஆட்டுறாங்களாம்!",
+   "tone": "a hushed, thrilling whisper",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "யாரு சொன்னது?",
+   "tone": "whispering back, delighted",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "anna",
+   "text": "என் தங்கச்சி. அவளுக்கு இருட்டுன்னா பயம். எனக்கெல்லாம் பயமே கிடையாது!",
+   "tone": "suddenly loud and manly, showing off",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்போ நீ போய்ப் பாத்துட்டியா?",
+   "tone": "simple, admiring",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "anna",
+   "text": "நானா? அது வந்து... எனக்குத் தூக்கம் வருது.",
+   "tone": "his voice cracks, then a very false yawn",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "இப்பத்தானே சாப்பிட உக்காந்த!",
+   "tone": "giggles, can't help it",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "thangai",
+   "text": "அண்ணா... நீ வந்தா, நானும் வரேன்.",
+   "tone": "small, shy, trusting",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "anna",
+   "text": "சரி... வா. யாரு அங்க? ...அட! வாழை இலையாடி!",
+   "tone": "gulps, calls out in a shaking voice, then breathes out and laughs",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "thangai",
+   "text": "அண்ணா, மேல பாரேன்! எவ்வளவு நட்சத்திரம்! ஒண்ணு, ரெண்டு, மூணு...",
+   "tone": "enchanted, forgetting all fear, counting slowly",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "thangai",
+   "text": "அண்ணா, என் கையை ஏன் இவ்வளவு இறுக்கிப் பிடிச்சிருக்க?",
+   "tone": "matter of fact, curious",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "anna",
+   "text": "நீ பயந்துடக் கூடாதுல்ல? அதான்!",
+   "tone": "too quick, trying to sound brave",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night in the back yard of an old Tamil village house, deep blue moonlight, seen from an open back door: a dark earthen yard with a stone washing slab and a clay pot, and at its far end the black outline of one tall leafy plant in deep shadow, too dark to be sure what it is. Mysterious, still. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "anna"
+   ],
+   "prompt": "Inside an old Tamil village house with red-oxide floor and wooden pillars, warm light of one small oil lamp: {anna} stands with his chest out and chin up, both hands on his hips, a proud boasting smile. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture. Inside an old Tamil village house with red-oxide floor and wooden pillars, warm light of one small oil lamp: {god} looks up with big admiring eyes and an innocent smile, chin resting on one hand, the other hand on his knee. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "anna"
+   ],
+   "prompt": "Close picture. Inside an old Tamil village house with red-oxide floor and wooden pillars, warm light of one small oil lamp: {anna} looks sideways with wide nervous eyes and a crooked false smile, one hand scratching the back of his neck, the other arm hanging down. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Inside an old Tamil village house with red-oxide floor and wooden pillars, warm light of one small oil lamp: {god} laughs with his whole face, eyes squeezed shut, both hands on his belly; his tall golden vel leans against a wooden pillar behind him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "thangai"
+   ],
+   "prompt": "Inside an old Tamil village house with red-oxide floor and wooden pillars, warm light of one small oil lamp: {thangai} stands in front of a dark open back door and looks up with big trusting eyes, her two hands clasped in front of her. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "anna",
+    "thangai"
+   ],
+   "prompt": "At the open back door of an old Tamil village house at night, warm lamp light behind, blue moonlight in front: {anna} on the left and small {thangai} on the right stand side by side on the doorstep, holding hands, both looking out with wide eyes. Only these two people."
+  },
+  {
+   "line": 7,
+   "word": 4,
+   "cast": [],
+   "prompt": "Night in the back yard of an old Tamil village house, deep blue moonlight: one tall green banana plant stands by a mud wall in the full light of the moon, one long torn leaf hanging out to the side like an arm waving in the breeze. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "thangai"
+   ],
+   "prompt": "Night in the back yard of an old Tamil village house, deep blue moonlight under a huge clear sky full of bright stars: {thangai} stands with her head tipped back and her mouth open in wonder, one hand pointing up at the stars, the other hand at her side. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "thangai",
+    "anna"
+   ],
+   "prompt": "Night in the back yard of an old Tamil village house under a sky full of stars, soft moonlight: {thangai} on the right looks up at her tall brother with a puzzled little smile; {anna} on the left looks up at the stars with a stiff brave face; they stand side by side and hold hands. Only these two people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "anna"
+   ],
+   "prompt": "Close picture at night under a sky full of stars, soft moonlight: {anna} looks at the viewer with raised chin and a very unconvincing brave smile, eyes a little too wide, one hand on his own chest, the other arm at his side. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "childhood_1",
+   "line": 8
+  }
+ ],
+ "ambience": "night",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "இருட்டு பயம்",
+  "அண்ணன் தங்கை",
+  "அண்ணன் தங்கை பாசம்",
+  "குட்டி முருகன்",
+  "fear of dark tamil",
+  "annan thangai comedy",
+  "tamil family comedy",
+  "baby murugan"
+ ]
+}

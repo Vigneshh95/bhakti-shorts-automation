@@ -1,0 +1,216 @@
+{
+ "title": "முந்நூற்றுப் பதினேழு வரிகளில் நக்கீரர் காட்டிய வழி",
+ "description_ta": "பத்துப்பாட்டில் முதலாவதாக நிற்கும் திருமுருகாற்றுப்படை, ஒரு பக்தருக்கு முருகனிடம் போக வழி காட்டும் பாட்டு. திருப்பரங்குன்றம் முதல் பழமுதிர்சோலை வரை அந்த வழி நீள்கிறது.",
+ "description_en": "Tirumurugatruppadai by Nakkeerar is an old Tamil guide poem of 317 lines, showing a devotee the road to Murugan.",
+ "hook": "வழி எங்கே?",
+ "tag": "திருமுருகாற்றுப்படை",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Storyteller",
+   "voice": "Iapetus",
+   "who": "man, storyteller, warm and unhurried, as if walking beside you",
+   "look": ""
+  },
+  {
+   "id": "poet",
+   "name": "Nakkeerar",
+   "voice": "Algenib",
+   "who": "old Tamil poet, kind and certain, speaks like a grandfather at a crossroads",
+   "look": "Full-length portrait of a dignified old Tamil poet: calm kind face, short white beard, white hair tied in a small knot, three plain horizontal white ash lines on his forehead, a plain cream cotton veshti and a cream cloth over one shoulder, brown rudraksha beads, bare feet. Plain pale background."
+  },
+  {
+   "id": "seeker",
+   "name": "Seeker",
+   "voice": "Orus",
+   "who": "painted only, not heard",
+   "look": "Full-length portrait of a Tamil devotee of twenty-five: slim, honest face, short black beard, black hair tied back, white ash on his forehead, a plain faded brown cotton veshti, a small cloth bundle on one shoulder, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "ஒரு வழி சொல்ல, முந்நூற்றுப் பதினேழு வரிகள்!",
+   "tone": "amused amazement, straight in",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அந்தக் காலத்தில், பரிசு வாங்கி வரும் புலவர், ஏழைப் புலவரைப் பார்த்தால் சொல்வாராம்.",
+   "tone": "easy, painting an old road",
+   "gap": 0.3,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "poet",
+   "text": "அந்த அரசரிடம் போ. வாரிக் கொடுப்பார்!",
+   "tone": "hearty, a good tip passed to a friend",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இப்படி வழி காட்டும் பாட்டை, ஆற்றுப்படை என்பார்கள்.",
+   "tone": "simple, clear",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நக்கீரரும் வழி காட்டினார். ஆனால், அரசரிடம் இல்லை. முருகனிடம்!",
+   "tone": "slowing down, then a glow on the last word",
+   "gap": 0.7,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "திருப்பரங்குன்றம். கடலோரம் திருச்சீரலைவாய். திருவாவினன்குடி. திருவேரகம். மலைகள். பழமுதிர்சோலை.",
+   "tone": "step by step, each name a new view",
+   "gap": 0.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இவ்வளவு தூரம் நடக்கும் பக்தருக்கு, முருகனைப் பார்க்கக் கிடைக்குமா?",
+   "tone": "quieter, the doubt of a tired walker",
+   "gap": 0.9,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பாட்டின் முடிவில், நக்கீரர் சொல்கிறார்...",
+   "tone": "hushed, leaning in",
+   "gap": 0.6,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "poet",
+   "text": "அவரே உன்னிடம் வருவார். அன்பாகப் பேசுவார்.",
+   "tone": "very gentle, sure, almost smiling",
+   "gap": 2.6,
+   "facts": [
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Early morning, ancient Tamil country: a long red earth road winds from the foreground through green fields and forest towards far blue hills, soft mist, one big banyan tree beside the road. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Ancient Tamil country road in golden morning light: a cheerful middle-aged poet in a fine cream cotton veshti with a red border and one gold necklace walks towards the viewer, a small full cloth bag hanging from his shoulder, one hand resting on the bag. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: a plain bronze plate with a small heap of gold coins, a folded red silk cloth and one lotus flower on a carved wooden seat in an ancient palace hall, warm lamp light. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "Under a big banyan tree at a fork of two red earth roads: {poet} stands and points down one road with one arm stretched out, the other hand resting at his side. Morning light. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "poet",
+    "seeker"
+   ],
+   "prompt": "Forest road in soft light: {poet} stands on the left with one arm stretched out, pointing to a far hill with a small stone shrine; {seeker} stands on the right with joined palms, looking where he points. Only these two people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "A great rounded bare rock hill in Tamil country at sunrise, a small ancient stone shrine at its foot, coconut palms. No people."
+  },
+  {
+   "line": 5,
+   "word": 2,
+   "cast": [],
+   "prompt": "Ancient sea shore at sunrise: a small old stone shrine with a red rooster flag on a wooden pole stands above the sand, white waves rolling in. No people."
+  },
+  {
+   "line": 5,
+   "word": 5,
+   "cast": [],
+   "prompt": "Green forest hills one behind another, a waterfall, tall trees heavy with ripe fruit, a blue peacock on a rock. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "seeker"
+   ],
+   "prompt": "Dusk on a stony path below dark hills: {seeker} sits on a flat rock, tired, both hands resting on his knees, looking up at the far hill where one small light glows. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night, close picture: an old closed palm-leaf book tied with string rests on a low wooden stand, one small brass oil lamp burning beside it, golden light. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "seeker",
+    "god"
+   ],
+   "prompt": "Night in a forest clearing filled with soft golden light: {seeker} kneels on the left with joined palms and wet, happy eyes; {god} stands before him on the right, smiling kindly, one hand raised in blessing, his other hand holding his tall golden vel. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hermitage_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "திருமுருகாற்றுப்படை",
+  "திருமுருகாற்றுப்படை பொருள்",
+  "நக்கீரர் முருகன்",
+  "ஆற்றுப்படை என்றால் என்ன",
+  "பத்துப்பாட்டு",
+  "முருகன் அறுபடை வீடுகள்",
+  "Tirumurugatruppadai meaning",
+  "Nakkeerar Murugan poem"
+ ]
+}

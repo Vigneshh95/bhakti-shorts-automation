@@ -1,0 +1,216 @@
+{
+ "title": "கந்தர் அநுபூதியின் நிறைவுப் பாடலில் கேட்டது என்ன?",
+ "description_ta": "உருவமாகவும் அருவமாகவும் இருக்கும் முருகனிடம், அருணகிரிநாதர் ஒன்றே ஒன்று கேட்கிறார். ஐம்பத்தோரு பாடல் கொண்ட கந்தர் அநுபூதியின் நிறைவுப் பாடல் இது.",
+ "description_en": "In the closing verse of Kandar Anubhuti, Arunagirinathar names all that Murugan is and then asks him for one thing.",
+ "hook": "ஒன்றே ஒன்று",
+ "tag": "கந்தர் அநுபூதி",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Selvi",
+   "voice": "Sulafat",
+   "who": "a warm woman storyteller of about forty-five, hushed and devout, as beside a lamp",
+   "look": ""
+  },
+  {
+   "id": "poet",
+   "name": "Arunagirinathar",
+   "voice": "Algenib",
+   "who": "",
+   "look": "Full-length portrait of the Tamil saint-poet Arunagirinathar as a dignified man of about fifty: calm deep eyes, trimmed grey-black beard, long hair tied in a knot on top of his head, white sacred ash lines on forehead and arms, brown rudraksha beads, a plain saffron-brown veshti and cloth over one shoulder, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "ஐம்பது பாடல் முடிந்தது. இன்னும் ஒன்றே ஒன்று.",
+   "tone": "very quiet, the last page is near",
+   "gap": 0.9,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இந்தப் பாடலில், முருகனிடம் எதைக் கேட்பது?",
+   "tone": "a real question, slow",
+   "gap": 0.9,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "உருவம் உள்ளவன் நீ. உருவம் இல்லாதவனும் நீ.",
+   "tone": "starting to call him, soft wonder",
+   "gap": 0.7,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கண்ணுக்குத் தெரிபவன் நீ. தெரியாமல் இருப்பவனும் நீ.",
+   "tone": "closer, wonder growing",
+   "gap": 0.8,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மலர் நீ. அந்த மலரின் மணமும் நீ.",
+   "tone": "tender, as if smelling the flower",
+   "gap": 0.8,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மணி நீ. அந்த மணிக்குள் இருக்கும் ஒளியும் நீ.",
+   "tone": "brighter, the voice shines",
+   "gap": 1.1,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இப்படி எல்லாமாகவும் இருப்பவர், எதிரே நின்றால்... நாம் எவ்வளவோ கேட்டிருப்போம்!",
+   "tone": "a small human smile",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "அருணகிரிநாதர் பட்டியல் போடவில்லை. ஒன்றுதான் கேட்டார்.",
+   "tone": "stopping, simple",
+   "gap": 1.0,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "குகன் என்று முருகனை அழைத்து, இப்படி.",
+   "tone": "almost a whisper",
+   "gap": 0.8,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கருவாய் உயிராய்க் கதியாய் விதியாய்க் குருவாய் வருவாய் அருள்வாய் குகனே!",
+   "tone": "slow and flowing like a prayer; the voice softens and pleads on the last three words",
+   "gap": 2.6,
+   "facts": [
+    2,
+    3
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "Night in a pillared stone hall of an old South Indian temple: {poet} sits cross-legged on the stone floor beside one tall brass oil lamp, eyes closed, both hands resting on his knees, warm golden light on his face. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night: the empty stone corridor of an old South Indian temple, carved pillars on both sides, one single oil lamp burning at the far end, deep blue shadows, stillness. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Before dawn over a dark green hill: morning mist glows golden, and in the glowing mist the soft shape of one tall golden vel with a leaf-shaped golden blade is half seen, half melting into light. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Night, soft golden light between two dark stone pillars of a South Indian temple: {god} peeps out from behind one pillar with a sweet smile, half of him hidden, one small hand resting on the stone. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one fresh pale golden round kadambu flower with dew drops lies on a dark green leaf, soft morning light, a faint golden haze around it like its fragrance. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one deep red gem on dark grey stone, lit from inside, its warm red and golden light falling on the stone around it. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "{god} stands in soft golden light looking straight at the viewer with a loving, waiting smile, one hand holding his tall golden vel, the other hand open towards the viewer; one blue peacock behind him, dark blue night around. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "Close picture, warm lamplight: {poet} with his palms pressed together at his chest, face lifted, eyes closed, one quiet tear on his cheek, utterly peaceful. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dawn: the empty stone steps of an old South Indian temple, one small oil lamp burning on the higher step, blue mist, the first gold in the sky. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one tiny green seedling with two leaves breaks out of its seed in dark wet soil, a warm golden light on it. No people."
+  },
+  {
+   "line": 9,
+   "word": 4,
+   "cast": [
+    "poet",
+    "god"
+   ],
+   "prompt": "Dawn on the stone steps of an old South Indian temple: {poet} sits on the lower step looking up with folded palms like a pupil; {god} sits on the higher step in golden light, one small hand raised in blessing, the other resting on his knee. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_2",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 5
+  }
+ ],
+ "ambience": "night",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "கந்தர் அநுபூதி",
+  "உருவாய் அருவாய் பாடல்",
+  "குருவாய் வருவாய் அருள்வாய் குகனே",
+  "kandar anubhuti tamil",
+  "uruvai aruvai lyrics meaning",
+  "அருணகிரிநாதர் பாடல்கள்",
+  "murugan songs meaning"
+ ]
+}

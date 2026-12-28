@@ -1,0 +1,195 @@
+{
+ "title": "வயலூரில் முருகன் ஏன் பின்னால் நிற்கிறார்?",
+ "description_ta": "குமார வயலூரில் முக்கிய சன்னதி சிவபெருமானுடையது; முருகன் சன்னதி அதற்குப் பின்னால் இருக்கிறது. தன் தாய் தந்தையை வழிபட முருகன் இங்கே வந்தார் என்பது ஐதீகம்; அப்பா, மகன் பயணம் கற்பனை.",
+ "description_en": "At Kumara Vayalur near Tiruchirappalli, a famous Murugan temple, the main shrine is his father Shiva's and Murugan stands behind it.",
+ "hook": "அப்பா முன்னாடி!",
+ "tag": "குமார வயலூர்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Senthil",
+   "voice": "Orus",
+   "who": "a man in his thirties telling something that quietly changed him, home Tamil, light at first, moved at the end",
+   "look": "Full-length portrait of a Tamil man of about thirty-five: friendly brown face, short black hair, trimmed black beard, a small line of white ash on the forehead, a light blue cotton shirt with sleeves folded to the elbow, a white cotton veshti, bare feet. Plain pale background."
+  },
+  {
+   "id": "father",
+   "name": "Appa",
+   "voice": "Algenib",
+   "who": "not heard",
+   "look": "Full-length portrait of a Tamil father of about seventy: thin brown face, white hair, white moustache, three white ash lines on the forehead, a plain white cotton shirt, a white cotton veshti with a thin green border, a folded cream towel on one shoulder, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "முருகனைப் பார்க்க வந்தா, முன்னாடி அவங்க அப்பா இருக்காரு!",
+   "tone": "amused surprise, straight in",
+   "gap": 0.5,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "திருச்சிராப்பள்ளி பக்கம், குமார வயலூர். நானும் என் அப்பாவும் போயிருந்தோம்.",
+   "tone": "easy, telling a friend",
+   "gap": 0.3,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அப்பா மெதுவாதான் நடப்பாரு. நான் வழக்கம்போல, முன்னாடி போயிட்டேன்.",
+   "tone": "offhand, not noticing what he admits",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "ஊரே இதை முருகன் கோவில்னுதான் சொல்லுது. ஆனா முக்கியமான சன்னதி, சிவபெருமானுக்கு.",
+   "tone": "puzzled",
+   "gap": 0.4,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அப்போ முருகன்? அப்பாவுக்குப் பின்னாடி நிக்கிறாரு!",
+   "tone": "looking around, then finding him, smiling",
+   "gap": 0.6,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இங்க முருகன் வந்ததே, தன் அப்பா அம்மாவைக் கும்பிடத்தானாம்.",
+   "tone": "gentler now",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அருணகிரிநாதருக்குத் திருப்புகழ் பாட ஆசி குடுத்ததும் இங்கதானாம். அவ்வளவு பெரிய சாமி!",
+   "tone": "with awe",
+   "gap": 0.7,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கும்பிட்டுட்டு வெளிய வந்தோம். வாசல்ல, நான் கொஞ்சம் நின்னேன்.",
+   "tone": "slow, something has shifted",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "அப்பா முன்னாடி நடந்தாரு. நான் பின்னாடியே நடந்தேன்.",
+   "tone": "very quiet, warm, no explanation",
+   "gap": 2.7,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "teller"
+   ],
+   "prompt": "At the entrance of a dim granite temple hall in Tamil Nadu: {teller} has stopped in mid-step, eyebrows raised in surprise, looking at a warm light in front of him outside the picture, both arms hanging down. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Wide view: a village temple with a colourful five-tier South Indian gopuram among bright green paddy fields, coconut palms, a square stone-stepped temple tank shining beside it, morning light. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "teller",
+    "father"
+   ],
+   "prompt": "On a narrow path between green paddy fields: {teller} walks briskly in front, looking ahead, arms swinging; far behind him, small, {father} follows slowly, one hand holding a wooden walking stick. Only these two people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Inside a lamp-lit granite sanctum seen through a stone doorway: a black Shiva lingam on a round stone base, three white ash lines on it, a garland of white flowers and green leaves, a brass lamp burning. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a lamp-lit granite temple: in front the dark rounded shape of a Shiva lingam with a garland, and just behind it, peeping out with a sweet smile, stands {god}, one hand holding his tall golden vel upright, the other hand resting on the stone doorway. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a golden forest clearing long ago: {god} kneels with palms pressed together and eyes closed before a small Shiva lingam of dark stone covered with white flowers; a tall golden vel stands upright by itself behind him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening beside a stone-stepped temple tank with still green water: a palm-leaf manuscript bundle tied with a string and a pair of small brass hand cymbals rest on the top step, a blue peacock stands near them, golden reflections. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "teller"
+   ],
+   "prompt": "At the tall stone gateway of a village temple, late afternoon: {teller} stands still beside the stone pillar, one hand resting on it, looking back over his shoulder with a thoughtful tender face. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "father",
+    "teller"
+   ],
+   "prompt": "Golden sunset on a narrow path between green paddy fields, seen from the side: {father} walks slowly in front with one hand holding a wooden walking stick and a peaceful smile; {teller} walks a few steps behind him at the same slow pace, both arms hanging down, smiling softly. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 5
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "வயலூர் முருகன் கோவில்",
+  "குமார வயலூர்",
+  "திருச்சி முருகன் கோவில்",
+  "வயலூர் கோவில் வரலாறு",
+  "அருணகிரிநாதர் வயலூர்",
+  "Vayalur Murugan temple",
+  "Trichy Murugan temple",
+  "Kumara Vayalur history"
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "title": "அம்மா தினமும் முணுமுணுத்த திருப்புகழ்: அதற்கு என்ன அர்த்தம்?",
+ "description_ta": "வீட்டு வேலையின் நடுவே அம்மா பாடும் ஒரு திருப்புகழ்; இது கற்பனைக் காட்சி. பழநி அடிவாரத்து ஆவினன்குடி முருகன் மீது அருணகிரிநாதர் பாடிய பாட்டு அது.",
+ "description_en": "A daughter finally asks what the Thiruppugazh her mother sings all day means: a song to Murugan of Avinankudi, at the foot of the Palani hill.",
+ "hook": "அதே பாட்டு!",
+ "tag": "பழநி திருப்புகழ்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of about fifty, low, warm, close to the ear, never hurried",
+   "look": ""
+  },
+  {
+   "id": "girl",
+   "name": "Divya",
+   "voice": "Autonoe",
+   "who": "a young woman of about nineteen, remembering home, light and affectionate, then moved",
+   "look": "Full-length portrait of a Tamil young woman of about nineteen: bright round face, long black plait, a small red pottu, a parrot-green cotton half-sari with a cream blouse and a dark pink skirt, bare feet. Plain pale background."
+  },
+  {
+   "id": "mum",
+   "name": "Amma",
+   "voice": "Aoede",
+   "who": "a busy, contented mother of about forty-five; answers simply, as if it were nothing special",
+   "look": "Full-length portrait of a Tamil mother of about forty-five: calm smiling face, black hair with a little grey in a bun, red pottu and an ash line on the forehead, a brick-orange cotton sari with a dark blue blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "girl",
+   "text": "இந்தப் பாட்டை எனக்கு யாரும் சொல்லித் தரல.",
+   "tone": "light, puzzled at herself",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "ஆனா, மனப்பாடம்! காலையில அம்மா கோலம் போடுறப்போ கேக்கும்.",
+   "tone": "smiling",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "பாத்திரம் தேய்க்கிறப்போ, அதே பாட்டு. எனக்குத் தலை பின்னுறப்போவும், அதே பாட்டு!",
+   "tone": "playful, mock complaint",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "வேலை அலுப்பு தெரியாம இருக்கப் பாடுறாங்கன்னு நினைச்சேன்.",
+   "tone": "shrugging",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "ஒருநாள் கேட்டேன். அம்மா, நமோநம அப்படின்னா என்ன?",
+   "tone": "casual, curious",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "mum",
+   "text": "போற்றி, போற்றின்னு அர்த்தம்மா.",
+   "tone": "simple, not stopping her work",
+   "gap": 1.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "girl",
+   "text": "வேலைக்கு நடுவுல அம்மா பாடல. பாட்டுக்கு நடுவுல, வேலை செஞ்சிருக்காங்க!",
+   "tone": "slow, understanding it as she says it; moved",
+   "gap": 1.6,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "பழநி மலை அடிவாரத்தில், ஆவினன்குடி முருகனுக்கு அருணகிரிநாதர் பாடிய திருப்புகழ்.",
+   "tone": "warm, low",
+   "gap": 0.8,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நாத விந்து கலாதீ நமோநம வேத மந்த்ர சொரூபா நமோநம",
+   "tone": "spoken, not sung: rhythmic, reverent and clear, each praise like a small bow",
+   "gap": 2.6,
+   "facts": [
+    1
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Morning in a simple Tamil home with a red-oxide floor: {girl} sits on the raised wooden threshold, looking at the viewer with a puzzled smile, one finger on her cheek, the other hand in her lap. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 2,
+   "cast": [
+    "mum"
+   ],
+   "prompt": "Dawn in front of a simple tiled-roof Tamil house: {mum} bends over the wet ground, dropping white rice flour from the fingers of one hand onto a white flower-shaped kolam, her lips softly open in song. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "mum"
+   ],
+   "prompt": "Morning in the sunny backyard of a Tamil house: {mum} squats beside a stone washing place, scrubbing one round brass pot with one hand, singing to herself, water shining around her. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 5,
+   "cast": [
+    "girl",
+    "mum"
+   ],
+   "prompt": "Morning light on a verandah: {girl} sits in front, eyes rolled up in a playful sigh, hands in her lap; {mum} sits behind her, both hands on the girl's long plait, singing. Only these two people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Midday: a neat row of shining washed brass and steel pots drying upside down on a stone ledge in a Tamil backyard, a tulsi plant in a square brick pot beside them, sunlight. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Evening in a simple Tamil kitchen: {girl} leans against the door frame with her arms folded, asking something with a curious look. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "mum"
+   ],
+   "prompt": "Evening in a simple Tamil kitchen, warm light: {mum} looks up from the low wooden board where she sits, one hand resting on a small basket of green beans, with a calm, simple smile. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Close picture, warm evening light: {girl} stands quite still, eyes wet and shining, lips a little open, understanding something for the first time. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 5,
+   "cast": [
+    "mum"
+   ],
+   "prompt": "Evening in a simple Tamil home: {mum} lights one small brass oil lamp in a wall niche where a small golden vel stands upright, one hand near the flame, her lips open in song, golden light on her face. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Golden dawn at the foot of the green rocky Palani hill in Tamil Nadu: a South Indian temple with one stepped gopuram tower stands on level ground among coconut palms, the hill rising behind it. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "{god} sits cross-legged on a flat rock in golden morning light, eyes closed, head tilted, listening to a song with a blissful smile, both hands resting on his knees; one blue peacock beside him, a green hill behind. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 5
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "நாத விந்து கலாதீ நமோநம",
+  "திருப்புகழ் பாடல் விளக்கம்",
+  "பழநி திருப்புகழ்",
+  "naadha vindhu kalaadhi lyrics meaning",
+  "thiruppugazh tamil",
+  "அருணகிரிநாதர் திருப்புகழ்",
+  "palani murugan songs"
+ ]
+}

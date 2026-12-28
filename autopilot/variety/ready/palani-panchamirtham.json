@@ -1,0 +1,201 @@
+{
+ "title": "பழனி பஞ்சாமிர்தத்தை வீட்டில் செய்தேன். எதை மறந்தேன்?",
+ "description_ta": "வாழைப்பழம், வெல்லம், பசு நெய், தேன், ஏலக்காய் சேரும் பழனி பஞ்சாமிர்தம், முருகனின் அபிஷேகப் பிரசாதம். இரண்டாயிரத்துப் பத்தொன்பதில் இதற்குப் புவிசார் குறியீடு கிடைத்தது; சமையல்கட்டுக் கதை மட்டும் கற்பனை.",
+ "description_en": "Palani panchamirtham, made with banana, jaggery, cow's ghee, honey and cardamom, is first of all an offering in Murugan's sacred bath.",
+ "hook": "டப்பா காலி!",
+ "tag": "பழனி பஞ்சாமிர்தம்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Meena",
+   "voice": "Aoede",
+   "who": "a lively mother in her thirties telling a kitchen story on herself, quick and funny, home Tamil",
+   "look": "Full-length portrait of a lively Tamil woman of about thirty-five: warm brown face, black hair in a long plait with jasmine, a small red dot on the forehead, a parrot-green cotton sari with a red border, a red blouse with elbow-length sleeves, bare feet. Plain pale background."
+  },
+  {
+   "id": "mami",
+   "name": "Mamiyar",
+   "voice": "Gacrux",
+   "who": "not heard",
+   "look": "Full-length portrait of a gentle Tamil mother-in-law of about sixty-five: soft wrinkled brown face, grey hair in a bun, a red kumkum dot, gold ear studs, a dark blue cotton sari with a yellow border, a yellow blouse with elbow-length sleeves, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "டப்பா காலி! விரலால வழிச்சே சாப்பிட்டாச்சு!",
+   "tone": "caught in the act, laughing",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "பழனி பஞ்சாமிர்தம். அப்படி என்னதான் இருக்கு இதுல?",
+   "tone": "licking her lips, curious",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "வாழைப்பழம். வெல்லம். பசு நெய்.",
+   "tone": "counting slowly, tasting each word",
+   "gap": 0.3,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "தேன். அப்புறம், ஏலக்காய்!",
+   "tone": "two more, the last one like a scent in the air",
+   "gap": 0.4,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இதெல்லாம் நம்ம வீட்டுலயே இருக்கே! நானே செஞ்சேன்.",
+   "tone": "bold, rolling up her sleeves",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "நல்லாதான் இருந்துச்சு. ஆனா, அந்த நிறைவு வரல.",
+   "tone": "a small honest drop",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "பழனி பஞ்சாமிர்தத்துக்குப் புவிசார் குறியீடே குடுத்திருக்காங்க. அது பழனியோட அடையாளம்!",
+   "tone": "throwing up her hands, impressed",
+   "gap": 0.4,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மாமியார் சிரிச்சுக்கிட்டே சொன்னாங்க. நீ ஒண்ணை மறந்துட்டியேம்மா!",
+   "tone": "imitating a soft old voice, teasing",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "அஞ்சும் போட்டேனே! எதை மறந்தேன்?",
+   "tone": "indignant, then unsure",
+   "gap": 1.0,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முதல்ல இது முருகனுக்கு அபிஷேகம். அப்புறம்தான் நமக்குப் பிரசாதம்.",
+   "tone": "the mother-in-law's answer: slow, soft, full of love",
+   "gap": 2.7,
+   "facts": [
+    1
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "teller"
+   ],
+   "prompt": "In a simple old Tamil kitchen: {teller} sits on the floor with one finger at her smiling lips, eyes wide like a child caught in the act; an empty small round plain steel tin with a few dark golden smears inside stands on the floor in front of her. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Very close picture: thick dark golden panchamirtham, a glossy fruit sweet with soft banana pieces, in a small round brass bowl, a wooden spoon resting in it, warm light. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "On a dark wooden table: a small bunch of short ripe yellow hill bananas, a round block of dark brown jaggery, and a small brass pot of golden ghee, morning window light. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: golden honey in a small brass bowl shining in the light, and beside it a little heap of green cardamom pods on a banana leaf. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "teller"
+   ],
+   "prompt": "In a simple Tamil kitchen: {teller} sits cross-legged on the floor before a big brass vessel, one hand on its rim, the other hand holding a wooden ladle inside it, a confident smile. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "teller"
+   ],
+   "prompt": "In a simple Tamil kitchen: {teller} sits with a small steel bowl in her lap, head tilted, one eyebrow raised, looking thoughtfully at the bowl, not quite satisfied. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning view of the rocky green Palani hill in Tamil Nadu with a long stone stairway climbing to a South Indian temple with a stepped gopuram on top; ripe banana plants in the foreground. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "mami"
+   ],
+   "prompt": "In the doorway of a simple Tamil kitchen: {mami} stands with one hand resting on the wooden door frame and laughs kindly, warm light on her face. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "teller"
+   ],
+   "prompt": "In a simple Tamil kitchen: {teller} looks up puzzled, both empty palms turned up, a brass vessel on the floor before her. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "In a lamp-lit granite temple hall: a shining brass vessel full of dark golden panchamirtham stands on a low stone before a tall golden vel with a broad leaf-shaped blade standing upright, garlanded with marigolds, rows of small oil lamps, a small leaf cup beside the vessel. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 9
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "பழனி பஞ்சாமிர்தம்",
+  "பஞ்சாமிர்தம் செய்வது எப்படி",
+  "பழனி முருகன் பிரசாதம்",
+  "பழனி முருகன் கோவில்",
+  "பஞ்சாமிர்தம் புவிசார் குறியீடு",
+  "Palani panchamirtham",
+  "Palani Murugan prasadam",
+  "panchamirtham GI tag"
+ ]
+}

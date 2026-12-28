@@ -1,0 +1,226 @@
+{
+ "title": "மருதமலையில் பாம்பைத் தேடி அலைந்த சித்தரின் குகை",
+ "description_ta": "மருதமலையில் பாம்பாட்டிச் சித்தரின் குகைச் சன்னதி இருக்கிறது. முருகன் அவர் முன் பாம்பு வடிவில் தோன்றினார் என்பது ஐதீகம்.",
+ "description_en": "The legend of Pambatti Siddhar, the snake-charmer saint whose cave shrine is on the Marudhamalai hill near Coimbatore.",
+ "hook": "பாம்பு எங்கே?",
+ "tag": "மருதமலை, கோயம்புத்தூர்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Velan",
+   "voice": "Charon",
+   "who": "a deep-voiced night storyteller, hushed, close to the ear, never hurried",
+   "look": ""
+  },
+  {
+   "id": "siddhar",
+   "name": "Siddhar",
+   "voice": "Algenib",
+   "who": "not heard",
+   "look": "Full-length portrait of an old Tamil Siddhar saint of about sixty: lean strong brown body, long grey beard, matted grey hair tied on top of the head, three white ash lines on the forehead, brown rudraksha beads, a plain ochre cloth around the waist, bare feet. Plain pale background."
+  },
+  {
+   "id": "sage",
+   "name": "Sage",
+   "voice": "Iapetus",
+   "who": "not heard",
+   "look": "Full-length portrait of a very old serene Hindu sage: thin, fair brown skin, long snow-white beard and white hair down to the shoulders, three white ash lines on the forehead, a plain white cotton cloth over one shoulder and around the body, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "மலை முழுக்கத் தேடி அலைந்தாராம். அவருக்கு வேண்டியது, ஒரு பாம்பு!",
+   "tone": "a hushed, dangerous secret",
+   "gap": 0.5,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கோயம்புத்தூர் அருகே மருதமலை. அவர் பெயர், பாம்பாட்டிச் சித்தர்.",
+   "tone": "laying the place and name down slowly",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஒரு முனிவர் அவரிடம் சொன்னாராம். வெளியே தேடாதே.",
+   "tone": "lower, the search is stopped",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "உனக்குள்ளேயே ஒரு பாம்பு இருக்கிறது. அதைத் தேடு!",
+   "tone": "the sage's voice: calm, piercing",
+   "gap": 0.9,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அலைச்சல் நின்றதாம். கண்களை மூடித் தியானத்தில் அமர்ந்தாராம்.",
+   "tone": "slowing down, a breath out",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அப்போது, அவர் முன்னால் ஒரு பாம்பு வந்ததாம்.",
+   "tone": "almost a whisper",
+   "gap": 0.8,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அந்த வடிவில் வந்தது முருகன் என்பார்கள்.",
+   "tone": "awe, soft and warm",
+   "gap": 1.0,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இன்றும் அவர் குகைப் பாறையில் ஒரு பாம்பு வடிவம் இருக்கிறதாம். பக்தர்கள் அதை முருகனாகவே வணங்குகிறார்களாம்.",
+   "tone": "walking us into the cave, quiet wonder",
+   "gap": 0.7,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மலையில் முருகனுக்குப் பூஜை முடிந்ததும், இன்னொரு பூஜை.",
+   "tone": "holding something back",
+   "gap": 0.7,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பாம்பைத் தேடிய அந்தச் சித்தருக்கு.",
+   "tone": "tender, final",
+   "gap": 2.6,
+   "facts": [
+    2,
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "siddhar"
+   ],
+   "prompt": "Dusk on a rocky green hill in the Tamil country long ago: {siddhar} bends forward beside a big boulder and looks into the dark gap under it, one hand resting on the rock, the other hand holding a snake-charmer's gourd pipe. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Wide evening view of a green forested hill near Coimbatore in Tamil Nadu with a small South Indian temple gopuram on its slope, big grey boulders in front, blue mountains behind. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "sage",
+    "siddhar"
+   ],
+   "prompt": "On a forest path among boulders at dusk: {sage} stands on the left with one hand raised in a calm gesture to stop; {siddhar} stands on the right, listening, both arms hanging down, his gourd pipe tucked in his waist cloth. Only these two people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "sage"
+   ],
+   "prompt": "Close picture: the calm face of {sage} in soft golden light, eyes deep and kind, one open palm resting on his own chest. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "siddhar"
+   ],
+   "prompt": "Inside a small rock cave lit by one oil lamp: {siddhar} sits cross-legged in meditation, eyes closed, both hands resting on his knees, a snake-charmer's gourd pipe lying on the floor far beside him. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Inside a dark cave: a graceful golden-brown cobra with raised open hood stands calmly on the rock floor, soft golden light glowing around it, peaceful and majestic. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a dark rock cave filled with golden light: {god} stands on a flat stone smiling gently, one hand holding his tall golden vel upright, the other hand raised in blessing, one blue peacock beside him. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Inside a small cave shrine among boulders: on the natural rock wall a long raised curve of stone shaped by nature like a snake, smeared with yellow turmeric, red kumkum dots and marigold flowers, small oil lamps below. No people."
+  },
+  {
+   "line": 7,
+   "word": 8,
+   "cast": [],
+   "prompt": "Very close picture of a small oil lamp flame and fresh jasmine and marigold flowers lying on rough grey cave rock dusted with yellow turmeric, deep shadows. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening on the Marudhamalai hill: warm lamp light streams from the open stone doorway of a South Indian temple, granite steps lead down from it towards dark boulders. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "The mouth of a small cave shrine among big boulders on a green hill at nightfall, one brass lamp burning inside, and on the stone ledge before it a snake-charmer's gourd pipe with a fresh marigold garland laid over it. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 6
+  }
+ ],
+ "ambience": "night",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "மருதமலை முருகன் கோவில்",
+  "பாம்பாட்டிச் சித்தர்",
+  "பாம்பாட்டிச் சித்தர் குகை",
+  "மருதமலை வரலாறு",
+  "கோயம்புத்தூர் முருகன் கோவில்",
+  "Marudhamalai Murugan temple",
+  "Pambatti Siddhar cave",
+  "Marudhamalai history"
+ ]
+}

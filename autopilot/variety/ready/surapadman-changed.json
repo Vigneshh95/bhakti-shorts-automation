@@ -1,0 +1,193 @@
+{
+ "title": "சூரசம்ஹாரத்தின் கடைசி நொடியில் காணாமல் போனது என்ன?",
+ "description_ta": "போரின் கடைசியில், அடங்காத கோபத்தோடு எழுந்த சூரபத்மனை முருகன் ஒரு முறை பார்த்தார். அந்த நொடியில் நடந்ததைக் கந்தபுராணம் சொல்கிறது.",
+ "description_en": "The last moment of the great war in Kandapuranam, told by Surapadman himself.",
+ "hook": "காணோம்!",
+ "tag": "கந்தபுராணம்",
+ "cast": [
+  {
+   "id": "sura",
+   "name": "Surapadman",
+   "voice": "Charon",
+   "who": "a once terrible king, deep and strong, now astonished at his own peace; honest, no self-pity",
+   "look": "Full-length portrait of Surapadman, a mighty proud asura king of old Indian legend: tall and powerful, dark skin, thick black curled moustache, long black hair, a high golden crown, heavy gold necklaces, a royal purple silk veshti with a gold belt, bare feet. Plain pale background."
+  },
+  {
+   "id": "teller",
+   "name": "Meena",
+   "voice": "Sulafat",
+   "who": "a warm woman storyteller, calm, bringing in the old poem",
+   "look": ""
+  }
+ ],
+ "lines": [
+  {
+   "who": "sura",
+   "text": "கண்ணைத் திறந்தேன். என் கோபத்தைக் காணோம்!",
+   "tone": "waking, baffled, searching himself",
+   "gap": 0.9,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "sura",
+   "text": "ஒரு நொடி முன்னால்கூட, நான் முருகனின் எதிரி. சூரபத்மன்.",
+   "tone": "the old thunder comes back into the name",
+   "gap": 0.7,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "sura",
+   "text": "கடலுக்குள், பெரிய மாமரமாக ஒளிந்து நின்றேன். வேல் வந்தது. மரம் பிளந்தது.",
+   "tone": "fast, tight, three blows",
+   "gap": 0.7,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "sura",
+   "text": "நான் விடவில்லை! சேவலும் மயிலுமாக எழுந்தேன். அதே கோபம்!",
+   "tone": "roaring, unbeaten",
+   "gap": 0.8,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "sura",
+   "text": "அப்போது முருகன்... என்னைப் பார்த்தார். அன்போடு.",
+   "tone": "all the noise falls away; the last word in wonder",
+   "gap": 1.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கறுத்த இரும்பு, செம்பொன்னாக மாறியதுபோல, அவன் பகை போனது என்கிறது கந்தபுராணம்.",
+   "tone": "soft, reciting an old image",
+   "gap": 0.8,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "murugan",
+   "text": "சேவலே, என் கொடியில் நில்லு! மயிலே, என்னைச் சுமந்துட்டு வா!",
+   "tone": "bright and sweet, inviting two new friends to play",
+   "gap": 0.9,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "sura",
+   "text": "எதிரே நின்றவன் நான். இன்று எந்தச் சன்னதியிலும், முருகனுக்குப் பக்கத்திலேயே நிற்கிறேன்.",
+   "tone": "humble, deeply happy; slow to the end",
+   "gap": 2.7,
+   "facts": [
+    2,
+    7
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Very close picture: one large bright eye of a peacock just opening, blue feathers around it, soft golden morning light reflected in the eye. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "sura"
+   ],
+   "prompt": "Night, storm and lightning over a dark sea: {sura} stands on a black rock, fists closed at his sides, burning eyes, his long hair blowing in the wind. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night: one gigantic mango tree with golden leaves stands in the middle of a dark stormy sea, waves breaking against its trunk. No people."
+  },
+  {
+   "line": 2,
+   "word": 5,
+   "cast": [],
+   "prompt": "A gigantic mango tree with golden leaves in a dark sea opens down the middle in a wall of brilliant white-gold light, golden leaves flying; one golden vel with a leaf-shaped blade shines upright in the heart of the light. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Out of brilliant light over a dark sea burst a great red rooster and a great blue peacock with wide open wings, side by side, fierce eyes, beaks open. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture against a calm deep blue sky: the face of {god}, large kind eyes looking straight at the viewer with quiet love, a very small smile, soft golden light. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "A rough piece of black iron on a dark stone, one half of it already changed into glowing reddish gold, warm light spreading along it. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Sunrise on a calm seashore: {god} stands laughing with both arms open wide; a red rooster and a blue peacock stand on the sand in front of him with their heads bowed. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Golden morning by the calm sea: {god} sits smiling on the back of a great blue peacock, his golden vel in one hand; behind him a red flag with a rooster on it flies on a tall pole. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 6,
+   "cast": [],
+   "prompt": "A small South Indian stone shrine in lamplight: a stone sculpture of a peacock kneels before the glowing golden doorway, its head turned lovingly towards the light, fresh jasmine around its neck. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hero_motif_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 4
+  }
+ ],
+ "ambience": "sea",
+ "quiet": [
+  4
+ ],
+ "search_words": [
+  "சூரசம்ஹாரம்",
+  "சூரபத்மன் கதை",
+  "சேவல் மயில் முருகன்",
+  "கந்த சஷ்டி கதை",
+  "soorasamharam story tamil",
+  "surapadman peacock rooster",
+  "கந்தபுராணம்",
+  "திருச்செந்தூர் சூரசம்ஹாரம்"
+ ]
+}

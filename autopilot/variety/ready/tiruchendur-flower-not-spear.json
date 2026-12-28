@@ -1,0 +1,198 @@
+{
+ "title": "சூரனை வென்ற பிறகு, முருகன் என்ன செய்தார்?",
+ "description_ta": "திருச்செந்தூர் மூலவரின் வலது கையில் மலர் இருக்கிறது. வெற்றிக்குப் பின் முருகன் தன் தந்தை சிவபெருமானை நன்றியோடு வழிபட்டார் என்பது ஐதீகம்.",
+ "description_en": "The main stone image at Tiruchendur holds a flower: by legend, after the battle Murugan worshipped his father Shiva in thanks.",
+ "hook": "வெற்றி விழா?",
+ "tag": "திருச்செந்தூர்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Arul",
+   "voice": "Iapetus",
+   "who": "a grave, tender storyteller by the sea at dusk; the war is over and he speaks softly",
+   "look": ""
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "சூரபத்மன் தோற்றுவிட்டானாம். இனி வெற்றி விழாதானே?",
+   "tone": "the hush after a battle, expectant",
+   "gap": 0.6,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "திருச்செந்தூர்க் கடற்கரை. முருகன் சூரனை வென்ற இடம் இது என்பார்கள்.",
+   "tone": "looking out at the waves, respectful",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆனால் அவர் தன் வெற்றியைக் கொண்டாடவில்லையாம்.",
+   "tone": "a quiet surprise",
+   "gap": 0.7,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கருவறைக்கு வாருங்கள். மூலவரின் வலது கையைப் பாருங்கள்.",
+   "tone": "leading us inside, close",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அலங்காரத்தில் வேல் உண்டு. உற்சவர் கையிலும் வேல் உண்டு.",
+   "tone": "granting what everyone has seen",
+   "gap": 0.4,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆனால் இந்தக் கல் திருமேனியின் கையில்... ஒரு மலர்.",
+   "tone": "slowing down; the last two words nearly breathed",
+   "gap": 1.0,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இந்தப் பூ யாருக்கு?",
+   "tone": "simple, wondering",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "அவருக்குப் பின்னால், ஒரு சிவலிங்கம் இருக்கிறதாம். தீபம் முதலில் அங்கே. அப்புறம்தான் முருகனுக்கு.",
+   "tone": "pointing into the shadow, step by step",
+   "gap": 0.7,
+   "facts": [
+    5,
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "போர் முடிந்ததும் அவர் செய்தது, ஒரு நன்றி வழிபாடு என்பார்கள்.",
+   "tone": "understanding dawns",
+   "gap": 0.7,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அந்தப் பூ, அப்பாவுக்குத்தானாம்.",
+   "tone": "very soft, a son's love, final",
+   "gap": 2.7,
+   "facts": [
+    2,
+    3
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dusk after a great storm: an empty wide sandy shore, dark clouds breaking open over a calm sea, a single golden beam of light on the wet sand. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening at Tiruchendur on the Tamil Nadu coast: a tall cream-coloured nine-tier South Indian temple gopuram stands beside the sea, waves on the sand before it. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "On an empty sandy shore at golden dusk: {god} stands seen from behind, looking quietly at the sea, one hand holding his tall golden vel upright, the other arm hanging down, one blue peacock sitting beside him. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "A dark pillared granite temple passage leading to a small glowing sanctum doorway far away, brass lamps hanging by chains from the ceiling. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: a tall golden vel with a broad leaf-shaped blade standing upright, wound with jasmine and red flowers, rich gold ornaments and silk behind it, bright lamp light. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dim lamp light in a stone sanctum: the calm smiling face and shoulders of a stone sculpture of a young god in smooth dark granite, a small crown, soft shadow below. No people."
+  },
+  {
+   "line": 5,
+   "word": 5,
+   "cast": [],
+   "prompt": "Close picture of the right hand of a dark granite stone sculpture, raised at chest height and holding one small lotus flower carved from the same dark stone, golden lamp light on the petals. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "In the deep shadow of a stone sanctum: a small plain black Shiva lingam on a round stone base, three white ash lines on it, one burning brass oil lamp in front. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Golden evening by the sea: {god} sits on his knees on the sand before a small Shiva lingam of dark stone, palms pressed together, eyes closed; his tall golden vel stands upright by itself beside a rock, one blue peacock behind him. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one fresh pink lotus flower lies before a small black Shiva lingam, a drop of water on its petals, warm light of one oil lamp, darkness around. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_2",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 8
+  }
+ ],
+ "ambience": "sea",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "திருச்செந்தூர் முருகன் கோவில்",
+  "திருச்செந்தூர் மூலவர்",
+  "செந்திலாண்டவர்",
+  "சூரசம்ஹாரம் திருச்செந்தூர்",
+  "திருச்செந்தூர் வரலாறு",
+  "Tiruchendur Murugan temple",
+  "Senthilandavar",
+  "Soorasamharam story"
+ ]
+}

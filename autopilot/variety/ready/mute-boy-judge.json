@@ -1,0 +1,231 @@
+{
+ "title": "மதுரைப் புலவர்களின் சண்டையைத் தீர்த்த, பேசாத சிறுவன்",
+ "description_ta": "யார் எழுதியது சிறந்தது என்று மதுரைச் சங்கப் புலவர்களுக்குள் சண்டை. ஒரு சொல்லும் பேசாமல் உருத்திரசன்மர் என்ற சிறுவன் அதைத் தீர்த்த கதை இது என்பார்கள்.",
+ "description_en": "Legend tells how the quarrelling poets of the Madurai Sangam were judged by Rudrasarman, a little boy who did not speak.",
+ "hook": "யார் நடுவர்?",
+ "tag": "உருத்திரசன்மர்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of fifty with a warm grave voice, enjoying the puzzle, growing quieter and quieter",
+   "look": ""
+  },
+  {
+   "id": "poeta",
+   "name": "Pulavar",
+   "voice": "Algenib",
+   "who": "a proud old court poet, sure of himself",
+   "look": "Full-length portrait of a dignified old Tamil court poet of the ancient Pandya country, about sixty-five: long white beard, white hair tied in a knot, three lines of sacred ash on the forehead, a cream veshti with a dark red border, a dark red cloth over one shoulder, bare feet. Plain pale background."
+  },
+  {
+   "id": "poetb",
+   "name": "Arignar",
+   "voice": "Orus",
+   "who": "a younger poet, quick and just as proud",
+   "look": "Full-length portrait of a dignified Tamil poet of the ancient Pandya country, about forty: neat black beard, black hair tied in a knot, sacred ash on the forehead, a white veshti with a green border, a green cloth over one shoulder, bare feet. Plain pale background."
+  },
+  {
+   "id": "child",
+   "name": "Rudrasarman",
+   "voice": "Zephyr",
+   "who": "",
+   "look": "Full-length portrait of a small Tamil boy of five in the ancient Pandya country: round gentle face, very bright calm eyes, soft black hair in a small side knot, three thin lines of sacred ash on the forehead, a plain cream cotton veshti, a thin gold chain, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "poeta",
+   "text": "நான் எழுதியதுதான் சிறந்தது!",
+   "tone": "proud, thumping it down",
+   "gap": 0.2,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "poetb",
+   "text": "இல்லை! நான் எழுதியதுதான்!",
+   "tone": "cutting in at once, just as proud",
+   "gap": 0.5,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மதுரையில், சங்கப் புலவர்களுக்குள் பெரிய சண்டையாம். யார் தீர்த்து வைப்பது?",
+   "tone": "amused, leaning in",
+   "gap": 0.5,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கோவிலில் இருந்த இறைவனே ஒருவரைக் காட்டினாராம். ஒரு சின்னப் பையன். பேசவே மாட்டானாம்!",
+   "tone": "building up, then real surprise on the last words",
+   "gap": 0.9,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பெயர் உருத்திரசன்மர். அவரை உயரமான ஆசனத்தில் உட்கார வைத்து, புலவர்கள் கீழே அமர்ந்தார்களாம்.",
+   "tone": "respectful, a hush falling over the hall",
+   "gap": 0.5,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஒவ்வொருவராக வாசித்தார்களாம். பலர் வாசித்தும், அவர் அசையவே இல்லையாம்.",
+   "tone": "slow, tense",
+   "gap": 0.9,
+   "facts": [
+    3,
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நக்கீரர் வாசித்தாராம். அந்தச் சின்ன முகம் மலர்ந்ததாம்! சண்டை அங்கேயே முடிந்ததாம்.",
+   "tone": "low at first, then the joy opens up",
+   "gap": 1.0,
+   "facts": [
+    4,
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அந்தப் பிள்ளை, மனிதனாகப் பிறந்த முருகனே என்கிறது ஒரு பழைய உரை.",
+   "tone": "very quiet, telling the secret",
+   "gap": 1.1,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நல்ல தமிழைக் கேட்டு, முருகனின் கண்களே கலங்கினவாம்.",
+   "tone": "moved, almost a whisper; stop there",
+   "gap": 2.7,
+   "facts": [
+    4,
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "poeta"
+   ],
+   "prompt": "Daylight in a pillared granite hall of ancient Madurai: {poeta} stands with his chin high, holding one bundle of palm leaves up in one hand, his other hand on his chest. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "poetb"
+   ],
+   "prompt": "Daylight in the same kind of pillared granite hall of ancient Madurai: {poetb} leans forward, eyebrows raised, holding one bundle of palm leaves against his chest with one hand, the other palm open. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Daylight in a pillared granite hall of ancient Madurai: many bundles of palm leaves lie in untidy heaps on a woven grass mat, a brass lamp between them, dust floating in the sunbeams. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dusk: the tall carved stone gopuram tower of an ancient South Indian temple, a warm golden light glowing out of its open doorway, first stars above. No people."
+  },
+  {
+   "line": 3,
+   "word": 3,
+   "cast": [
+    "child"
+   ],
+   "prompt": "Close picture, soft morning light at the doorway of a simple old Tamil house with a tiled roof: {child} stands alone, his lips closed, hands at his sides, looking straight at the viewer with very bright calm eyes. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "child",
+    "poeta"
+   ],
+   "prompt": "A pillared granite hall of ancient Madurai, lamplight: {child} sits cross-legged and upright on a high carved wooden seat with a red cushion, his hands resting on his knees; far below him on the floor {poeta} sits cross-legged with a palm-leaf bundle in his lap, looking up. Only these two people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "child"
+   ],
+   "prompt": "Close picture in lamplight: {child} on a high carved wooden seat, perfectly still, lips closed, calm blank face, hands resting on his knees. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Lamplight in a pillared granite hall: an old Tamil poet seen from behind, white hair in a knot, a white cloth over one shoulder, sits on the floor bent over one long open palm-leaf book on a low wooden stand, one oil lamp beside him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 2,
+   "cast": [
+    "child"
+   ],
+   "prompt": "Close picture in warm lamplight: {child} on a high carved wooden seat leans a little forward, his whole face lit up with a wide joyful closed-mouth smile, eyes shining, hands resting on his knees. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 2,
+   "cast": [],
+   "prompt": "The same high carved wooden seat with a red cushion in a dark pillared granite hall, now empty; a tall golden vel with a leaf-shaped blade stands upright beside it in a golden glow, one blue peacock feather lies on the cushion. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "child"
+   ],
+   "prompt": "Very close picture: the face of {child}, soft golden light on his skin, a tender smile, one clear tear running down his cheek. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "royal_judgment_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 6
+  }
+ ],
+ "ambience": "hall",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "உருத்திரசன்மர்",
+  "நக்கீரர் கதை",
+  "மதுரை தமிழ்ச் சங்கம்",
+  "திருவிளையாடல் கதை",
+  "முருகன் தமிழ் கடவுள்",
+  "rudrasarman murugan story",
+  "madurai tamil sangam story",
+  "nakkeerar murugan"
+ ]
+}

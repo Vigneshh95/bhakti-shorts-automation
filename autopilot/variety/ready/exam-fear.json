@@ -1,0 +1,204 @@
+{
+ "title": "பரீட்சை எழுத உட்கார்ந்ததும் படிச்சதெல்லாம் எங்க போகுது?",
+ "description_ta": "வீட்டில் எல்லாம் தெரியும். பரீட்சை ஹாலில் உட்கார்ந்ததும் ஒன்றுமே ஞாபகம் வரவில்லை; அப்போது குட்டி முருகன் கல்யாணப் பந்தியைப் பற்றிக் கேட்டான்.",
+ "description_en": "A boy forgets everything in the exam hall until baby Murugan asks him about a wedding feast (Tamil comedy).",
+ "hook": "பறந்து போச்சு!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "boy1",
+   "name": "Boy",
+   "voice": "Zephyr",
+   "who": "a schoolboy of eleven, panicking in whispers, then bouncing with relief",
+   "look": "Full-length portrait of a Tamil boy of eleven: round brown face, short neat black hair with a side parting, small ash mark on his forehead, plain white half-sleeved cotton shirt, plain dark blue knee-length shorts, bare feet. Plain pale background."
+  },
+  {
+   "id": "father",
+   "name": "Father",
+   "voice": "Orus",
+   "who": "the boy's father, late thirties, anxious at first, then helplessly amused",
+   "look": "Full-length portrait of a Tamil man of thirty-eight: lean brown face, thick black moustache, short black hair, plain light yellow half-sleeved cotton shirt, plain white cotton veshti, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "boy1",
+   "text": "படிச்சது எல்லாம் பறந்து போச்சு, முருகா!",
+   "tone": "a desperate whisper, eyes wide, already in panic",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "எங்க பறந்துச்சு? ஜன்னல் வழியாவா?",
+   "tone": "whispering too, truly looking for it",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "தெரியல! நேத்து தூக்கத்துல கூட பதில் சொன்னேன். இங்க முதல் கேள்வியைப் பாத்ததும், எல்லாம் காலி!",
+   "tone": "fast miserable whisper, ends in a small wail",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "சரி, கல்யாணப் பந்தியில நீ முதல்ல எதைச் சாப்பிடுவ?",
+   "tone": "sudden, dreamy, thinking of food",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "அப்பளம்! ஆனா, இப்போ எதுக்கு அது?",
+   "tone": "answers before he can think, then confused",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "சாம்பார் வர்ற வரைக்கும், அப்பளம் காத்திருக்குமா?",
+   "tone": "all innocence",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "சேச்சே! கைக்கு வந்ததும் நொறுக்கிடுவேன்... ஓ!",
+   "tone": "proud, then the thought hits him: a long delighted oh",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "ஆறாவது கேள்வி... மழை எப்படி வருது? ஐ! இது எனக்குத் தெரியுமே!",
+   "tone": "murmuring slowly as he looks down the paper, then a joyful whisper",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "என்னடா, முதல் கேள்வி எப்படி இருந்துச்சு?",
+   "tone": "outside afterwards, trying to sound calm",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "boy1",
+   "text": "அதைக் கடைசியில பாத்துக்கிட்டேன்பா. நான் அப்பளத்துல ஆரம்பிச்சேன்!",
+   "tone": "bright, proud, full voice at last",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "father",
+   "text": "டேய்! நீ போனது பரீட்சைக்கா, பந்திக்கா?",
+   "tone": "baffled, then a laugh breaks out",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "In a simple old Tamil village school room with whitewashed walls and wooden shutters, bright morning light: {boy1} sits alone behind an old wooden desk, facing the viewer with wide frightened eyes, both hands flat on a plain blank sheet of paper on the desk. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a simple old Tamil village school room with whitewashed walls and wooden shutters, bright morning light: {god} sits on the wide sill of a wide open window with green trees outside, one hand shading his eyes, looking up into the sky, the other hand resting on his knee; his tall golden vel leans against the wall beside the window. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Close picture. In a simple old Tamil village school room with whitewashed walls and wooden shutters, bright morning light: {boy1} behind an old wooden desk holds his head with both hands, mouth turned down, looking down in despair. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In a simple old Tamil village school room with whitewashed walls and wooden shutters, bright morning light: {god} sits cross-legged on top of an empty wooden desk, chin resting on one hand, a dreamy hungry smile, the other hand on his knee; his tall golden vel leans against the desk. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Bright daylight at a Tamil village wedding feast: close picture from above of one fresh green banana leaf spread on a long low wooden table, with a mound of white rice, two small heaps of vegetables, and one big round golden crisp appalam on top. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Close picture. In a simple old Tamil village school room with whitewashed walls and wooden shutters, bright morning light: {boy1} behind an old wooden desk looks up with round shining eyes and an open smiling mouth, both hands resting on the desk. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Close picture. In a simple old Tamil village school room with whitewashed walls and wooden shutters, bright morning light: {boy1} bends happily over the wooden desk and writes with one plain wooden pencil in his right hand, his left hand resting on the paper, a small smile on his face; the paper lies flat and only its plain pale edge is seen. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "father",
+    "boy1"
+   ],
+   "prompt": "Bright noon under a big neem tree outside a small whitewashed village school with a tiled roof: {father} stands on the left with worried raised eyebrows, his arms hanging down, looking down at {boy1}, who stands on the right with a wide proud smile, his arms at his sides. Only these two people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "boy1"
+   ],
+   "prompt": "Close picture, bright noon under a big neem tree: {boy1} speaks with a wide proud smile and sparkling eyes, one hand on his own chest, the other arm at his side. Only one person."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "father",
+    "boy1"
+   ],
+   "prompt": "Bright noon under a big neem tree: {father} throws his head back a little and laughs with closed eyes, one hand on his own forehead, the other arm hanging down; {boy1} beside him laughs up at him, hands at his sides. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "பரீட்சை பயம்",
+  "தேர்வு பயம்",
+  "படிச்சது மறந்து போகுது",
+  "குட்டி முருகன்",
+  "exam fear tamil",
+  "exam hall comedy tamil",
+  "appa magan comedy",
+  "baby murugan"
+ ]
+}

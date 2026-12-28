@@ -1,0 +1,189 @@
+{
+ "title": "வேலின் வடிவத்தில் பக்தர்கள் படிக்கும் மூன்று பாடங்கள்",
+ "description_ta": "கூர்மையான முனை, அகன்ற இலை, நீண்ட தண்டு: வேலின் வடிவத்தைப் பக்தர்கள் அறிவோடு சேர்த்துப் பார்க்கிறார்கள். வேலுக்கு ஞானவேல் என்ற பெயரும் உண்டு.",
+ "description_en": "Devotees read the shape of Murugan's vel, sharp, broad and long, as the shape understanding should have.",
+ "hook": "ஏன் நிற்கிறது?",
+ "tag": "வேலின் பொருள்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Storyteller",
+   "voice": "Iapetus",
+   "who": "man, storyteller, low and close, a slow walk of the eyes down the golden vel",
+   "look": ""
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "இப்போது போர் இல்லை. வேல் மட்டும் ஏன் நிமிர்ந்து நிற்கிறது?",
+   "tone": "low, puzzled, already looking at it",
+   "gap": 0.7,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முனையைப் பாருங்கள். கூர்மை.",
+   "tone": "close, precise",
+   "gap": 0.4,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நம் அறிவும் இப்படிக் கூர்மையாக இருக்க வேண்டும் என்பார்கள்.",
+   "tone": "thoughtful",
+   "gap": 0.4,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆனால் கூர்மை மட்டும் போதுமா? ஊசியும் கூர்மைதான்!",
+   "tone": "a sudden dry smile",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "கொஞ்சம் கீழே வாருங்கள். இலை போல விரிகிறது. அறிவும் அப்படி விரிய வேண்டுமாம்.",
+   "tone": "opening, widening the voice",
+   "gap": 0.5,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இன்னும் கீழே. நீண்டு நிற்கும் தண்டு. அறிவும் அதுபோல உயர வேண்டுமாம்.",
+   "tone": "longer, taller, steady",
+   "gap": 0.6,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கூர்மை. அகலம். உயரம். அதனால்தான், ஞானவேல் என்றும் ஒரு பெயர்.",
+   "tone": "gathering it, with respect",
+   "gap": 0.7,
+   "facts": [
+    3,
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "போர் முடிந்தாலும், ஓர் எதிரி மிச்சம் இருக்கிறது.",
+   "tone": "darker, almost a whisper",
+   "gap": 1.0,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நமக்குள் இருக்கும் அறியாமை என்ற இருட்டு.",
+   "tone": "very quiet, honest, no threat",
+   "gap": 2.7,
+   "facts": [
+    4
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night in a dark pillared stone hall of a South Indian temple: one tall all-golden vel with a broad leaf-shaped blade stands upright on a stone base with a simple jasmine garland, one oil lamp burning before it. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Very close picture of only the pointed tip of an all-golden leaf-shaped vel blade, bright lamp light shining on its edge, dark background. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening lamp light: a Tamil girl of fourteen with two black plaits, a white blouse and a dark blue skirt sits cross-legged on the floor, chin on one hand, thinking hard, a closed notebook on her lap. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one small shining steel sewing needle with red thread stuck in a red pincushion on a wooden table, soft window light. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture of the full broad leaf-shaped golden blade of a vel, three white lines of sacred ash and one red dot on its middle, warm lamp light, dark background. No people."
+  },
+  {
+   "line": 4,
+   "word": 6,
+   "cast": [],
+   "prompt": "Morning, a big peepal tree with wide spreading green branches; close in front one broad fresh green leaf shining in the sun. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Seen from low on the ground, looking up: a very tall all-golden vel with a long slim golden shaft stands upright, its leaf-shaped blade high above against the blue dawn sky. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "{god} stands in soft golden light, calm and wise smile, holding his tall golden vel upright in one hand, the other hand open at his side. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "A deep dark empty old stone corridor of a South Indian temple, only faint blue light on the pillars, the far end lost in black shadow. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "The same kind of dark stone corridor at night: far at its end one tall golden vel stands upright and shines like a flame, its golden light spreading along the floor and pillars and pushing the darkness back. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 6
+  }
+ ],
+ "ambience": "hall",
+ "quiet": [
+  3,
+  7
+ ],
+ "search_words": [
+  "வேலின் பொருள்",
+  "வேல் தத்துவம்",
+  "ஞானவேல்",
+  "முருகன் வேல்",
+  "வேல் எதைக் குறிக்கிறது",
+  "வேல் வழிபாடு",
+  "meaning of Vel",
+  "Murugan Vel symbolism"
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "title": "சுவாமிமலையில் ஒரு படி ஏறினால், ஒரு வருஷம்!",
+ "description_ta": "கும்பகோணம் அருகே சுவாமிமலையில் முருகனைக் காண அறுபது படிகள் ஏற வேண்டும். அவை தமிழ் ஆண்டுகள் அறுபதையும் குறிக்கின்றன என்பது மரபு.",
+ "description_en": "The sixty steps of the Swamimalai Murugan temple near Kumbakonam stand for the sixty years of the Tamil calendar.",
+ "hook": "ஒரே படி!",
+ "tag": "சுவாமிமலை",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Paatti",
+   "voice": "Gacrux",
+   "who": "a cheerful grandmother of about seventy climbing temple steps, a little out of breath, laughing at herself, home Tamil",
+   "look": "Full-length portrait of a cheerful Tamil grandmother of about seventy: round wrinkled brown face, white hair in a small bun, a red kumkum dot, small gold nose stud, a maroon cotton sari with a thin mustard border worn in the traditional way, a plain mustard blouse with elbow-length sleeves, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "ஒரு படி ஏறினேன். ஒரு வருஷம் போயிடுச்சு!",
+   "tone": "one small effort, then comic astonishment",
+   "gap": 0.4,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இன்னொரு படி. இன்னொரு வருஷம்! முருகா, இது என்ன கணக்கு?",
+   "tone": "puffing, then a mock complaint to the Lord",
+   "gap": 0.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இது கும்பகோணம் பக்கம், சுவாமிமலை. சுத்தி எங்க பார்த்தாலும் வயல்தான்.",
+   "tone": "catching her breath, looking around fondly",
+   "gap": 0.3,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இயற்கையா இங்க மலையே கிடையாது. இந்தக் குன்றே, மனுஷங்க கட்டினது!",
+   "tone": "sharing a surprise, proud",
+   "gap": 0.4,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மேல முருகன். அவரைப் பார்க்க, சரியா அறுபது படி.",
+   "tone": "looking up, warm",
+   "gap": 0.4,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "தமிழ் வருஷமும் அறுபது. அதான், ஒரு படிக்கு ஒரு வருஷம்!",
+   "tone": "the riddle opens, delighted",
+   "gap": 0.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வருஷப் பிறப்புக்கு, இந்தப் படிங்களுக்கே பூஜை நடக்கும். தேங்காய், பழம், பாட்டு எல்லாம் உண்டு.",
+   "tone": "listing happily, like family news",
+   "gap": 0.4,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அறுபது வருஷத்தையும் ஏறிட்டேன். நடுவுல ரெண்டு தடவைதான் உட்கார்ந்தேன்!",
+   "tone": "triumphant and out of breath, chuckling",
+   "gap": 0.8,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சரி, அறுபதும் முடிஞ்சுது. அடுத்தது எந்த வருஷம்?",
+   "tone": "quiet, really wondering",
+   "gap": 1.2,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மறுபடியும், முதல் வருஷம்.",
+   "tone": "slow, a smile in the voice, very soft",
+   "gap": 2.6,
+   "facts": [
+    4
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "teller"
+   ],
+   "prompt": "Early morning at the foot of a broad granite temple stairway in Tamil Nadu: {teller} has just put one bare foot on a step and looks down at it in comic surprise, one hand resting on the low stone side wall. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close low view of three worn grey granite temple steps in warm morning sun, a small clay oil lamp and one yellow marigold on the middle step. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Wide view: flat bright green paddy country in the Kaveri delta of Tamil Nadu with coconut palms, and in the middle one small steep temple hillock walled with granite, a South Indian temple with a stepped gopuram on its top; the land is completely flat to the horizon. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close view of a small steep temple hillock faced with neatly laid big granite blocks, clearly a built stone mound, a coloured South Indian gopuram above it against a blue sky, a coconut palm beside it. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Looking up from below: one long straight granite stairway between low stone walls climbs to the bright doorway of a South Indian temple at the top, morning light at the end of the steps. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Granite temple steps seen from the side in golden light, one small burning clay oil lamp on every step, a long rising row of little flames. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture of one granite temple step decorated for worship: a broken coconut in two white halves, two bananas, a heap of marigold flowers, red kumkum and yellow turmeric dots on the stone, one brass oil lamp. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "teller"
+   ],
+   "prompt": "{teller} sits at the top of a granite temple stairway, both hands resting on her knees, laughing with her eyes squeezed, the green paddy fields far below behind her, warm light. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Inside a dim granite temple hall at the top of the steps: {god} stands beside a stone pillar with a curious playful smile, one hand holding his tall golden vel upright, the other arm hanging down, warm lamp light. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dawn, view down at the very first lowest step of a granite temple stairway: a single freshly lit clay oil lamp glows on it, soft pink light on the empty path in front. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 8
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "சுவாமிமலை முருகன் கோவில்",
+  "சுவாமிமலை அறுபது படிகள்",
+  "தமிழ் வருடங்கள் அறுபது",
+  "கும்பகோணம் முருகன் கோவில்",
+  "அறுபடை வீடு சுவாமிமலை",
+  "Swamimalai Murugan temple",
+  "Swamimalai 60 steps",
+  "sixty Tamil years"
+ ]
+}

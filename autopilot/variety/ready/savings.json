@@ -1,0 +1,208 @@
+{
+ "title": "மாசம் இருபதாம் தேதி பர்ஸ் காலி! யார் அந்தத் திருடன்?",
+ "description_ta": "ஒவ்வொரு மாதமும் இருபதாம் தேதிக்குள் பர்ஸ் காலியாகிறது. திருடனைப் பிடிக்க, கணவனும் மனைவியும் ஒரு வாரம் சின்னச் செலவுகளை மட்டும் எழுதினார்கள்.",
+ "description_en": "A husband is sure there is a thief in his purse, so for one week the couple write down only the small spends (Tamil comedy with baby Murugan).",
+ "hook": "பர்ஸுல திருடன்!",
+ "tag": "",
+ "cast": [
+  {
+   "id": "man",
+   "name": "Husband",
+   "voice": "Orus",
+   "who": "a husband of about forty, theatrical, indignant, sure he has been robbed",
+   "look": "Full-length portrait of a plump Tamil man of forty: round brown face, very big thick curled black moustache, short black hair, plain sky-blue half-sleeved cotton shirt, plain white cotton veshti, bare feet. Plain pale background."
+  },
+  {
+   "id": "wife",
+   "name": "Wife",
+   "voice": "Aoede",
+   "who": "his wife, late thirties, dry, amused, misses nothing",
+   "look": "Full-length portrait of a Tamil woman of thirty-seven: calm oval brown face, black hair in a bun with a string of white jasmine, small red dot on her forehead, plain pink cotton sari with a thin green border, plain green blouse, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "man",
+   "text": "என் பர்ஸுக்குள்ள ஒரு திருடன் இருக்கான், முருகா!",
+   "tone": "outraged, a crime reported at the top of his voice",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "ஐ! எப்படி இருப்பான்? மீசை இருக்கா?",
+   "tone": "thrilled, a tiny detective",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "man",
+   "text": "யாருக்குத் தெரியும்? மாசாமாசம் இருபதாம் தேதிக்குள்ள காலி பண்ணிடுறான்!",
+   "tone": "throws up his hands",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அவன் பெரிய பெரிய காசா எடுக்குறானா?",
+   "tone": "thinking hard",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "man",
+   "text": "பெரிய செலவு எல்லாம் எனக்குத் தெரியுமே. வாடகை, அரிசி, பள்ளிக்கூடம்...",
+   "tone": "counting off, sure of himself, then slowing down",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "அப்போ, குட்டிக் காசு?",
+   "tone": "tiny innocent voice",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "wife",
+   "text": "ஏங்க, ஒரு வாரம் சின்னச் செலவை மட்டும் எழுதிப் பாக்கலாமா?",
+   "tone": "practical, kind, already smiling a little",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "wife",
+   "text": "திங்கள், பஜ்ஜி. செவ்வாய், பஜ்ஜி. புதன், டீ... கூட ரெண்டு பஜ்ஜி!",
+   "tone": "a week later, reading out slowly like a judge, eyebrows rising",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "man",
+   "text": "வியாழன் நான் சாப்பிடவே இல்ல!",
+   "tone": "quick, hurt dignity",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "wife",
+   "text": "ஆமா. வியாழன், போண்டா.",
+   "tone": "flat, deadly calm",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "man",
+   "text": "முருகா... திருடனைப் பிடிச்சுட்டேன். மீசை இருக்கு!",
+   "tone": "a very small confession, then he starts to laugh at himself",
+   "gap": 2.5,
+   "facts": []
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "man"
+   ],
+   "prompt": "Inside a simple old Tamil house with whitewashed walls and red-oxide floor, evening light of one brass oil lamp: {man} stands facing the viewer with an outraged face, holding one small open empty brown leather purse upside down in his right hand, his left hand open at his side. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Inside a simple old Tamil house with whitewashed walls and red-oxide floor, evening light of one brass oil lamp: {god} leans forward from behind a wooden pillar like a little detective, eyes narrowed with a big smile, one hand on the pillar, the other hand on his hip; his tall golden vel leans against the wall behind him. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "man"
+   ],
+   "prompt": "Inside a simple old Tamil house with whitewashed walls and red-oxide floor, evening light of one brass oil lamp: {man} stands with raised shoulders and both open palms turned up at his sides, a helpless comic face. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 2,
+   "cast": [],
+   "prompt": "Close picture by the light of a brass oil lamp: one small worn brown leather purse lies wide open and empty on a wooden stool, a single tiny copper coin beside it. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture by the light of a brass oil lamp: on a red-oxide floor stand one jute sack of white rice, open at the top, and a child's plain cloth school bag beside it. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture. Inside a simple old Tamil house with whitewashed walls and red-oxide floor, evening light of one brass oil lamp: {god} holds up one tiny round copper coin between his thumb and one finger and looks at it with one eye shut, his other hand on his knee. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "wife",
+    "man"
+   ],
+   "prompt": "Inside a simple old Tamil house with whitewashed walls and red-oxide floor, evening light of one brass oil lamp: {wife} sits cross-legged on the floor on the left with one small plain notebook lying closed in her lap and her hands resting on it, smiling; {man} sits cross-legged on the right and listens with raised eyebrows, his hands on his knees. Only these two people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: a street tea stall in a small Tamil town at dusk, warm lantern light: a big round brass tray heaped with golden crisp bajjis on a wooden counter, one small glass of milky tea beside it, steam rising. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "man"
+   ],
+   "prompt": "Close picture. Inside a simple old Tamil house with whitewashed walls and red-oxide floor, evening light of one brass oil lamp: {man} lifts his chin with hurt dignity, one hand on his chest, the other arm hanging down. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "wife"
+   ],
+   "prompt": "Close picture. Inside a simple old Tamil house with whitewashed walls and red-oxide floor, evening light of one brass oil lamp: {wife} looks at the viewer over the edge of one small open notebook that she holds in both hands, its plain cover towards the viewer, one eyebrow raised, lips pressed together so as not to laugh. Only one person."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [
+    "man",
+    "wife"
+   ],
+   "prompt": "Close picture. Inside a simple old Tamil house with whitewashed walls and red-oxide floor, evening light of one brass oil lamp: {man} smiles with a guilty, caught face, one hand touching the curled tip of his own big black moustache, the other hand on his knee; {wife} sits beside him and laughs with one hand on her own cheek. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  9
+ ],
+ "search_words": [
+  "கணவன் மனைவி நகைச்சுவை",
+  "மாசக் கடைசி",
+  "சின்னச் செலவு",
+  "வீட்டுக் கணக்கு",
+  "husband wife comedy tamil",
+  "month end comedy tamil",
+  "bajji comedy",
+  "baby murugan"
+ ]
+}

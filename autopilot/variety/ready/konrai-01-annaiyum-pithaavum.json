@@ -1,0 +1,224 @@
+{
+ "title": "இன்னும் பேசவே வராத ஒரு குழந்தை சொன்ன ரகசியம்",
+ "description_ta": "பேச வராத ஒரு குழந்தை, தனக்குத் தெரிந்த இரண்டு பேரைப் பற்றிச் சொல்கிறது; இது கற்பனைக் காட்சி. முடிவில் வருவது, ஔவையார் எழுதிய கொன்றை வேந்தனின் முதல் வரி.",
+ "description_en": "A baby who cannot yet talk tells us whom it already knows, and Avvaiyar's first saying in Konrai Vendhan answers.",
+ "hook": "நான் குட்டிப் பாப்பா!",
+ "tag": "கொன்றை வேந்தன்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Selvi",
+   "voice": "Sulafat",
+   "who": "a warm woman storyteller of about forty-five, gentle, unhurried",
+   "look": ""
+  },
+  {
+   "id": "baby",
+   "name": "Paappa",
+   "voice": "Zephyr",
+   "who": "the inner voice of a baby: tiny, bright, very sure of itself, funny without knowing it",
+   "look": "Full-length portrait of a chubby Tamil baby girl of about eight months, sitting: big round dark eyes, soft short black curls, a black pottu dot on one cheek, a small lemon-yellow cotton frock, bare feet. Plain pale background."
+  },
+  {
+   "id": "mum",
+   "name": "Amma",
+   "voice": "Aoede",
+   "who": "",
+   "look": "Full-length portrait of a young Tamil mother of about twenty-seven: gentle tired face, black hair in a loose plait, a small red pottu, a rose-pink cotton sari with a dark green blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "dad",
+   "name": "Appa",
+   "voice": "Orus",
+   "who": "",
+   "look": "Full-length portrait of a young Tamil father of about thirty-two: kind sleepy face, short black hair, neat black moustache, a white veshti and a light blue cotton shirt, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "baby",
+   "text": "எனக்கு இன்னும் ஒரு வார்த்தைகூடப் பேச வராது.",
+   "tone": "confiding, very serious, tiny",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "baby",
+   "text": "ஆனா, எனக்கு ரெண்டு பேரை நல்லாத் தெரியும்.",
+   "tone": "proud of it",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "baby",
+   "text": "ஒருத்தங்க, பசிச்சு அழுதா ஓடி வருவாங்க.",
+   "tone": "warm, sure",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "baby",
+   "text": "ஒருத்தர், ராத்திரி முழுக்கத் தூக்கிட்டு நடப்பார். பாட்டுதான் கொஞ்சம் சுமார்!",
+   "tone": "fond, then a cheeky little complaint",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "baby",
+   "text": "நான் சிரிச்சா மட்டும், ரெண்டு பேருக்கும் கண்ணுல தண்ணி வருது. ஏன்னே தெரியல!",
+   "tone": "honestly puzzled",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "baby",
+   "text": "இன்னைக்கு முதல் தடவையா, கோவிலுக்குக் கூட்டிட்டுப் போனாங்க.",
+   "tone": "excited",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "baby",
+   "text": "அதோ சாமி பாரு, சாமி பாருன்னு காட்டினாங்க.",
+   "tone": "imitating grown-ups' coaxing",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "baby",
+   "text": "நான், அவங்களையேதான் பாத்துட்டு இருந்தேன்.",
+   "tone": "soft, simple, no joke at all",
+   "gap": 1.7,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "கோவிலுக்குப் போகச் சொல்வது, இரண்டாம் வரி. கொன்றை வேந்தனில், ஔவையாரின் முதல் வரி இது.",
+   "tone": "tender, slow",
+   "gap": 0.8,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அன்னையும் பிதாவும் முன்னறி தெய்வம்",
+   "tone": "slow, clear and simple, with love",
+   "gap": 2.6,
+   "facts": [
+    2,
+    3
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "baby"
+   ],
+   "prompt": "Morning light inside a simple Tamil home: {baby} sits on a red and yellow cotton mat on the floor, looking straight at the viewer with big serious eyes, both small hands resting on her knees. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "baby"
+   ],
+   "prompt": "Close picture, morning light: {baby} with a proud, knowing little smile, one small finger near her mouth, a cloth cradle hanging from a wooden roof beam softly blurred behind her. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "mum"
+   ],
+   "prompt": "Inside a simple Tamil home by day: {mum} comes hurrying through a doorway towards the viewer with a loving worried smile, one hand on the door frame, the other arm reaching out. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "dad",
+    "baby"
+   ],
+   "prompt": "Deep night in a simple Tamil home, blue moonlight and one small oil lamp: {dad} walks slowly across the room, very sleepy, {baby} lying wide awake against his shoulder, held safely with both his arms, his mouth open in a soft song. Only these two people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "baby"
+   ],
+   "prompt": "Close picture, daylight: {baby} laughs with her whole face, two tiny teeth showing, eyes squeezed with joy. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 5,
+   "cast": [
+    "mum",
+    "dad"
+   ],
+   "prompt": "Inside a simple Tamil home by day: {mum} on the left and {dad} on the right kneel side by side on the floor, hands on their knees, smiling down at the viewer with wet shining eyes. Only these two people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening, the front of a South Indian village temple: a colourful stepped gopuram tower, stone steps with a row of small burning oil lamps, a flower seller's basket of jasmine, golden sky. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening inside a South Indian temple: a dim stone corridor of carved pillars leading to a far doorway bright with golden lamplight, a brass bell hanging from a chain, thin incense smoke. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "baby"
+   ],
+   "prompt": "Close picture in golden temple lamplight: {baby} rests against a shoulder in a light blue shirt, not looking at the bright doorway behind her but up at the viewer, with calm, completely trusting eyes. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night, a simple Tamil home: an empty cloth cradle hangs from a wooden roof beam, one small oil lamp glows before a small golden vel standing upright in a wall niche, soft warm stillness. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "mum",
+    "dad"
+   ],
+   "prompt": "Seen from below, as a baby would see them: {mum} on the left and {dad} on the right bend their faces down side by side towards the viewer, smiling with endless love, golden temple lamplight behind their heads like a glow. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "அன்னையும் பிதாவும் முன்னறி தெய்வம்",
+  "கொன்றை வேந்தன்",
+  "ஔவையார் வரிகள்",
+  "konrai vendhan",
+  "annaiyum pithavum",
+  "அம்மா அப்பா பாசம்",
+  "avvaiyar konrai vendhan meaning"
+ ]
+}

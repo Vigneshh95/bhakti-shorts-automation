@@ -1,0 +1,201 @@
+{
+ "title": "எல்லாமே தப்பாகப் போகும் நாளுக்கு ஒரு குறள்",
+ "description_ta": "பஸ், மழை, செருப்பு, குடை: எதுவுமே ஒத்துழைக்காத ஒரு மாலை; இது கற்பனைக் காட்சி. முடிவில் வருவது திருவள்ளுவரின் குறள், பரிமேலழகர் உரையின்படி.",
+ "description_en": "On an evening when everything goes wrong, a tired young woman finds the inner gladness that Tirukkural 621 speaks of.",
+ "hook": "எல்லாமே போச்சு!",
+ "tag": "திருக்குறள்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Selvi",
+   "voice": "Sulafat",
+   "who": "a warm woman storyteller of about forty-five, amused, close to the ear",
+   "look": ""
+  },
+  {
+   "id": "meena",
+   "name": "Meena",
+   "voice": "Aoede",
+   "who": "a tired office worker of about twenty-eight, dry humour, talking to herself in the rain",
+   "look": "Full-length portrait of a Tamil woman of about twenty-eight: expressive brown face, long black hair in a loose plait, a small black pottu, a sky-blue cotton salwar kameez with a white dupatta, a brown cloth shoulder bag, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "meena",
+   "text": "பஸ் போயிடுச்சு. மழை வந்துடுச்சு. செருப்பும் அறுந்துடுச்சு!",
+   "tone": "counting her disasters, each one flatter and more annoyed",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "meena",
+   "text": "பரவாயில்ல. குடை இருக்கே!",
+   "tone": "brave, a little proud",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "meena",
+   "text": "...அதுவும் போச்சு.",
+   "tone": "flat, after the umbrella has flipped",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "meena",
+   "text": "இன்னும் ஏதாவது பாக்கி இருக்கா?",
+   "tone": "shouting up at the sky",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "இருந்தது. ஒரு லாரி. ஒரு பெரிய பள்ளம்.",
+   "tone": "deadpan, amused, a small pause after each piece",
+   "gap": 1.3,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "அவள் அழவில்லை. திட்டவும் இல்லை. தலை முதல் கால் வரை பார்த்தாள்.",
+   "tone": "quieter, watching her",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "meena",
+   "text": "சரி. முழுசா நனைஞ்சாச்சு. இனிமே மழை என்னை என்ன பண்ணும்?",
+   "tone": "a slow discovery, the smile arrives in the voice",
+   "gap": 1.3,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "சத்தமான சிரிப்பு அல்ல. உள்ளுக்குள் ஒரு மகிழ்ச்சி. பரிமேலழகர் சொல்லும் சிரிப்பு அதுதான்.",
+   "tone": "soft and warm",
+   "gap": 0.8,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "துன்பம் வரும்போது என்ன செய்வது? திருவள்ளுவர் சொல்கிறார்.",
+   "tone": "simple, clear",
+   "gap": 0.8,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இடுக்கண் வருங்கால் நகுக அதனை அடுத்தூர்வது அஃதொப்பது இல்",
+   "tone": "clear and steady, a small smile underneath",
+   "gap": 2.6,
+   "facts": [
+    1
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "meena"
+   ],
+   "prompt": "Rainy evening at a simple roadside bus stop in a Tamil town: {meena} stands at the edge of the wet road, shoulders dropped, holding one brown sandal with a broken strap in one hand, her other arm hanging down; far away the red tail lights of a bus leaving. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "meena"
+   ],
+   "prompt": "Rainy evening on a Tamil roadside: {meena} holds one closed black umbrella upright in front of her in both hands with a brave little smile, raindrops on her face. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "meena"
+   ],
+   "prompt": "Rainy, windy evening on a Tamil roadside: {meena} stands with a blank face, holding with one hand the handle of a black umbrella that the wind has turned completely inside out, its cloth pointing up like a cup. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "meena"
+   ],
+   "prompt": "Rainy evening, seen from a little above: {meena} looks straight up at the dark sky, mouth open in a complaint, one palm turned up, rain falling on her face. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Rainy evening: the big front wheel of an old orange lorry rolls into a deep puddle on a Tamil road, a huge sheet of brown water rises high into the air. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "meena"
+   ],
+   "prompt": "Rainy evening on a Tamil roadside: {meena} stands perfectly still, soaked from head to foot, brown splashes on her sky-blue clothes, wet hair on her cheeks, arms held a little away from her body, eyes wide. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "meena"
+   ],
+   "prompt": "Close picture in the rain, warm yellow street light: {meena}, dripping wet, looks at the viewer, and a small smile begins at one corner of her mouth, her eyes brightening. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "meena"
+   ],
+   "prompt": "Rainy evening on an empty Tamil road with yellow street lamps: {meena} walks barefoot through the shining puddles with her chin up and a quiet happy smile, her two sandals held in one hand, the other arm swinging free. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one small green plant with a single yellow flower stands upright at the edge of a wet road, raindrops bouncing off its leaves, golden street light shining in the puddle behind. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "The rain thins over a quiet Tamil street at dusk: wet tiled roofs, a long shining road, a strip of golden light opening under the dark clouds; far away one small figure in blue walks on. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 6
+  }
+ ],
+ "ambience": "rain",
+ "quiet": [
+  2,
+  4
+ ],
+ "search_words": [
+  "இடுக்கண் வருங்கால் நகுக",
+  "திருக்குறள் 621",
+  "துன்பம் வரும்போது குறள்",
+  "thirukkural about problems",
+  "thirukkural 621 meaning",
+  "இடுக்கண் அழியாமை",
+  "tamil motivation"
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "title": "மலைக் கடவுள் முருகன், கடலோரம் குடி வந்த கதை",
+ "description_ta": "முருகன் கோவில்கள் பெரும்பாலும் மலையிலும் காட்டிலும் இருக்கும்; திருச்செந்தூர் கடற்கரையில் இருக்கிறது. அதற்குப் பெரியவர்கள் சொல்லும் தல வரலாறு இது.",
+ "description_en": "A fisherman tells the legend of why the god of the hills has a great home on the seashore at Tiruchendur.",
+ "hook": "மலைச்சாமி, கடலோரம்!",
+ "tag": "திருச்செந்தூர்",
+ "cast": [
+  {
+   "id": "fisher",
+   "name": "Fisherman",
+   "voice": "Charon",
+   "who": "Tamil fisherman of fifty-five, deep easy voice, proud of his shore; coastal home Tamil",
+   "look": "Full-length portrait of a Tamil fisherman of fifty-five: sun-dark weathered face, grey stubble, short grey curly hair, a red cotton towel tied around his head, bare chest, a checked blue lungi folded to the knee, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "fisher",
+   "text": "எங்க கடலோரத்துக்கு, ஒரு மலைச்சாமி குடி வந்திருக்காரு!",
+   "tone": "proud, as if speaking of a grand new neighbour",
+   "gap": 0.5,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "fisher",
+   "text": "முருகன் கோவில்னா, பெரும்பாலும் மலை, இல்லன்னா காடு.",
+   "tone": "easy, everybody knows this",
+   "gap": 0.3,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "fisher",
+   "text": "எங்க திருச்செந்தூர்ல, வாசல்லயே கடல்!",
+   "tone": "spreading his arms in the voice",
+   "gap": 0.5,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "fisher",
+   "text": "ஏன் வந்தாரு? சூரபத்மனோட கோட்டை, நடுக்கடல்ல இருந்துச்சாம்.",
+   "tone": "lower, the story begins",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "fisher",
+   "text": "அதனால முருகன், படையோட வந்து, இந்தக் கரையில தங்கினாராம்.",
+   "tone": "steady, seeing the tents on the sand",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "fisher",
+   "text": "சரி, ஜெயிச்சுட்டாராம். வந்த வேலை முடிஞ்சது. மலைக்குத் திரும்ப வேண்டியதுதானே?",
+   "tone": "plain man's logic, a shrug",
+   "gap": 0.9,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "fisher",
+   "text": "இங்கேயே சிவபெருமானைக் கும்பிட்டாராம்.",
+   "tone": "quiet, respectful",
+   "gap": 0.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "fisher",
+   "text": "நக்கீரர் பாடின பழைய பாட்டுல, முருகனோட வீடுகள்ல எங்க கரையும் ஒண்ணு. திருச்சீரலைவாய்!",
+   "tone": "proud, tasting the old name",
+   "gap": 0.8,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "fisher",
+   "text": "போருக்குன்னு வந்த கரை. அவருக்கு வீடாவே ஆயிடுச்சாம்.",
+   "tone": "slow, content, looking at the waves",
+   "gap": 2.6,
+   "facts": [
+    3,
+    5
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "fisher"
+   ],
+   "prompt": "Early morning on a wide sandy shore: {fisher} sits on the edge of a wooden fishing boat, one hand resting on a heap of brown net, the other hand pointing back over his shoulder with his thumb, a proud smile; the sea behind him. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "A green forest hill in Tamil country in morning mist, a long stone stairway climbing to a small South Indian temple tower on the top. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Sunrise at Tiruchendur: the tall pale South Indian gopuram tower of the temple rises beside the green-blue sea, white waves running up the sand near its wall. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Mythical dusk far out at sea: a dark fortress with many towers rises from the stormy ocean, a few red lights in its windows, heavy clouds. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Mythical evening on an empty wide beach: many plain cream cloth tents with small red flags stand in rows on the sand, campfires glowing, calm sea in front. No people."
+  },
+  {
+   "line": 4,
+   "word": 4,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Evening on the wide beach: {god} stands on the sand looking out to the dark sea, calm and brave, his tall golden vel upright in one hand, a blue peacock beside him. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "fisher"
+   ],
+   "prompt": "Bright morning after the storm: {fisher} sits on his wooden boat and shrugs with both palms turned up, eyebrows raised. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Golden dawn on the sea shore: {god} kneels on the sand before one small black stone lingam with white flowers on it, his palms joined, eyes closed; his golden vel stands upright in the sand behind him. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Ancient time, morning: a small old stone shrine with a red rooster flag on a wooden pole stands on a sandy rise above white rolling waves, palmyra palms beside it. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Quiet evening on the shore: {god} sits at ease on the top step of an old stone stairway above the sand, chin on one hand, smiling at the waves, his tall golden vel leaning on the stone wall beside him, a blue peacock resting next to him, lamp light behind. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "hero_motif_1",
+   "line": 0
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 6
+  }
+ ],
+ "ambience": "sea",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "திருச்செந்தூர் முருகன் கோவில்",
+  "திருச்செந்தூர் வரலாறு",
+  "கடற்கரை முருகன் கோவில்",
+  "திருச்சீரலைவாய்",
+  "சூரபத்மன் கதை",
+  "அறுபடை வீடு கடல்",
+  "Tiruchendur temple story",
+  "why Tiruchendur is by the sea"
+ ]
+}

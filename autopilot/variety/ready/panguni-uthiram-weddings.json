@@ -1,0 +1,197 @@
+{
+ "title": "பங்குனி உத்திரம்: நாதஸ்வரக்காரர் எண்ணிய கல்யாணங்கள்",
+ "description_ta": "பங்குனி உத்திர முழு நிலா நாளில், கோவில்கள் பல தெய்வத் திருமணங்களை நினைவுகூர்கின்றன. முருகன், தெய்வானை திருமணம் திருப்பரங்குன்றத்தில் நடந்தது என்கிறது கந்தபுராணம்; இந்த நாளில் கொண்டாடுவது கோவில் வழக்கம்.",
+ "description_en": "An old temple musician counts the divine weddings remembered on the one full moon day of Panguni Uthiram.",
+ "hook": "மூணு கல்யாணம்!",
+ "tag": "பங்குனி உத்திரம்",
+ "cast": [
+  {
+   "id": "piper",
+   "name": "Nadaswaram player",
+   "voice": "Algenib",
+   "who": "temple nadaswaram player of sixty-five, humorous, warm, a little out of breath; home Tamil",
+   "look": "Full-length portrait of an old Tamil temple musician of sixty-five: cheerful wrinkled face, white moustache, white hair combed back, white ash and a sandal dot on his forehead, a white silk veshti with a gold border, a red shawl over one shoulder, bare chest with one gold chain, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "piper",
+   "text": "ஒரே நாளு. ஆனா நான் வாசிக்கிறது மூணு கல்யாணத்துக்கு!",
+   "tone": "mock complaint, clearly enjoying it",
+   "gap": 0.5,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "piper",
+   "text": "பங்குனி உத்திரம்! பங்குனி மாசம், முழு நிலா, உத்திர நட்சத்திரம்.",
+   "tone": "announcing it with relish",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "piper",
+   "text": "முதல் கல்யாணம், இராமபிரானுக்கும் சீதாதேவிக்கும்.",
+   "tone": "respectful, counting one",
+   "gap": 0.4,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "piper",
+   "text": "ரெண்டாவது மாப்பிள்ளை, போர் முடிச்சுட்டு வந்தவரு!",
+   "tone": "teasing, lowering his voice",
+   "gap": 0.6,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "piper",
+   "text": "நம்ம முருகன்தான். பொண்ணு, தெய்வானை.",
+   "tone": "love in the voice",
+   "gap": 0.3,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "piper",
+   "text": "போர் முடிஞ்ச பிறகு, திருப்பரங்குன்றத்துல கல்யாணம்னு கந்தபுராணம் சொல்லுது.",
+   "tone": "storytelling, calm after a storm",
+   "gap": 0.4,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "piper",
+   "text": "அதனால இது போரோட நாள் இல்ல. குடும்பம் தொடங்குற நாள்.",
+   "tone": "slow, tender",
+   "gap": 0.7,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "piper",
+   "text": "மூணாவது, சிவபெருமானுக்கும் பார்வதிக்கும்!",
+   "tone": "grand, counting three",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "piper",
+   "text": "அட, யோசிச்சுப் பாருங்க. அப்பா அம்மா கல்யாண நாள்லதான், பிள்ளைக்கும் கல்யாணம்!",
+   "tone": "it dawns on him, a delighted chuckle",
+   "gap": 2.6,
+   "facts": [
+    2,
+    3
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "piper"
+   ],
+   "prompt": "Morning in the pillared stone hall of a South Indian temple: {piper} sits cross-legged on a red mat, laughing, one long dark wooden nadaswaram pipe resting across his lap, both hands lying on it. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Evening, a huge golden full moon rises behind a South Indian gopuram tower, a gateway of green banana plants and mango leaf strings tied to two wooden posts in front. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Ancient royal wedding hall in soft light: the prince Rama, blue-skinned, gold crown, yellow silk, stands on the left with joined palms; the bride Sita in a red silk sari with gold jewels stands on the right, eyes lowered, holding one flower garland in both hands. Only these two people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dawn after a storm on an empty plain: a tall golden vel with a leaf-shaped blade stands upright, one blue peacock stands beside it, the dark clouds opening to golden light. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "A wedding seat of carved wood under a canopy of jasmine and marigold: a tall golden vel stands upright beside it with a thick bridal flower garland hung on it, a blue peacock sits in front, lamp light. No people."
+  },
+  {
+   "line": 4,
+   "word": 2,
+   "cast": [],
+   "prompt": "The goddess Deivanai as a bride: a graceful young woman with gold crown, red and gold silk sari, jasmine in her long black hair, holds one thick garland of white and red flowers in both hands, eyes lowered, smiling. Golden light. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "The great bare rounded rock hill of Tirupparankundram at golden evening, a South Indian temple with a gopuram tower at its foot, a string of flowers across the entrance. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture on a wooden threshold: two pairs of small wet red kumkum footprints lead into a simple house, a brass pot of rice and one burning oil lamp beside the door. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Snowy mountains in golden light: the god Shiva, matted hair with a crescent moon, tiger skin cloth, flower garland, stands on the left smiling; the goddess Parvati as a bride in green and gold silk stands on the right, palms joined. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "piper"
+   ],
+   "prompt": "Close picture in the pillared temple hall in warm lamp light: {piper} laughs in sudden delight, eyebrows raised, one hand on his cheek, the long dark pipe resting upright against his shoulder. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 3,
+   "cast": [],
+   "prompt": "Night under a huge full moon in the courtyard of a South Indian temple: two carved wooden wedding seats side by side with thick flower garlands on them, and between them one tall golden vel standing upright with a small bridal garland; a blue peacock sits in front, rows of lamps all around. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  7
+ ],
+ "search_words": [
+  "பங்குனி உத்திரம்",
+  "பங்குனி உத்திரம் சிறப்பு",
+  "முருகன் தெய்வானை திருமணம்",
+  "திருப்பரங்குன்றம் கல்யாணம்",
+  "பங்குனி உத்திரம் ஏன் கொண்டாடுகிறோம்",
+  "தெய்வத் திருமணம்",
+  "Panguni Uthiram story",
+  "Murugan Deivanai wedding"
+ ]
+}

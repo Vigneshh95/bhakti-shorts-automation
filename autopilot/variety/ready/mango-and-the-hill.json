@@ -1,0 +1,225 @@
+{
+ "title": "முருகனைத் தேடி வந்த பெற்றோர் சொன்ன இரண்டு சொற்கள்",
+ "description_ta": "ஒரு பழத்துக்காக உலகையே சுற்றி வந்த முருகனிடம், பெற்றோர் சொன்னது இரண்டே சொற்கள் என்பார்கள். பழனி என்ற பெயரைப் பலர் அந்தச் சொற்களில் கேட்கிறார்கள்.",
+ "description_en": "Tradition tells what Shiva and Parvati said to Murugan when they came after him to the hill of Palani.",
+ "hook": "இரண்டே சொற்கள்",
+ "tag": "பழனி",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Meena",
+   "voice": "Sulafat",
+   "who": "a warm woman storyteller of forty-five, a mother herself, simple and near",
+   "look": ""
+  },
+  {
+   "id": "parvati",
+   "name": "Parvati",
+   "voice": "Aoede",
+   "who": "a mother's voice, soft and full of love, smiling through tears",
+   "look": "Full-length portrait of Goddess Parvati as a tender mother: gentle face, large kind eyes, long black hair with jasmine, a red kumkum mark, a gold crown, a deep green silk sari with a red border, a red blouse, simple gold ornaments, bare feet. Plain pale background."
+  },
+  {
+   "id": "shiva",
+   "name": "Shiva",
+   "voice": "Charon",
+   "who": "",
+   "look": "Full-length portrait of Lord Shiva as a calm loving father: fair skin smeared with sacred ash, long matted hair piled high with a small crescent moon in it, three lines of ash on the forehead, blue throat, rudraksha beads, a tiger skin around the waist, bare feet. Plain pale background."
+  },
+  {
+   "id": "ganesha",
+   "name": "Ganesha",
+   "voice": "Orus",
+   "who": "",
+   "look": "Full-length portrait of Lord Ganesha as a small sweet child god: elephant head with a curled trunk, large ears, round belly, a small gold crown, a yellow silk veshti, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "மகனைத் தேடி, அம்மாவும் அப்பாவும் மலைக்கு வந்தார்களாம்.",
+   "tone": "quiet, worried, already on the way",
+   "gap": 0.6,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மேலே தனியாக நிற்கும் அந்த மகன், முருகன்.",
+   "tone": "soft; the name with love",
+   "gap": 0.7,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "எல்லாம் ஒரு பழத்தில் தொடங்கியதாம். முதலில் உலகைச் சுற்றி வருபவருக்கே அந்தப் பழமாம்.",
+   "tone": "telling it as every family tells it",
+   "gap": 0.5,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகன் மயிலில் பறந்தாராம். விநாயகரோ, நீங்கள்தான் என் உலகம் என்று, பெற்றோரைச் சுற்றினாராம்.",
+   "tone": "quick and bright, then slow and loving",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பழம் விநாயகருக்குக் கிடைத்ததாம். முருகன் எல்லாவற்றையும் விட்டுவிட்டு, இங்கே வந்து நின்றாராம்.",
+   "tone": "no blame at all, only quiet",
+   "gap": 0.9,
+   "facts": [
+    3,
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அம்மா அருகில் வந்தாராம். என்ன சொல்லியிருப்பார்?",
+   "tone": "holding her breath",
+   "gap": 1.2,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "parvati",
+   "text": "பழம்... நீ.",
+   "tone": "very tender and slow, a small smile between the two words",
+   "gap": 1.5,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "எதைத் தேடி உலகைச் சுற்றினாரோ, அதுவே அவர்தானாம்!",
+   "tone": "wonder, the voice warming",
+   "gap": 0.8,
+   "facts": [
+    3,
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பழம் நீ... பழனி. பலருக்கு அந்த மலையின் பெயரே, இப்படித்தான் கேட்கிறது.",
+   "tone": "letting the words melt into the name, unhurried",
+   "gap": 2.7,
+   "facts": [
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "shiva",
+    "parvati"
+   ],
+   "prompt": "Early morning, a rocky hillside path in the old Tamil country: {shiva} and {parvati} walk up side by side, looking up ahead with anxious love, her one hand held to her heart, his arms at his sides. Only these two people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Sunrise on a bare rocky hilltop: {god} stands alone and calm, seen from the side, one hand holding a plain wooden staff that stands on the rock, looking out over the wide plain. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture: one single golden ripe mango glowing with soft divine light on a round gold plate, on a white stone seat among snowy mountains. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "High in a bright blue sky {god} rides on the back of a great blue peacock with wide wings, laughing into the wind, his golden vel in one hand, green hills and rivers far below. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 3,
+   "cast": [
+    "ganesha"
+   ],
+   "prompt": "On snowy Mount Kailasa in golden light: {ganesha} walks with folded palms and a sweet smile around a white stone seat, where two warm golden glows shine side by side. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "A great blue peacock stands with folded feathers at the foot of a rocky hill at dusk, looking up; a golden crown and a heap of jewels lie on a flat rock beside it. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "parvati"
+   ],
+   "prompt": "Sunrise on the rocky hilltop: {parvati} comes closer with one open hand held out in front of her, her eyes full of love, looking down at someone small outside the picture. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "parvati",
+    "god"
+   ],
+   "prompt": "Close picture in soft sunrise light on a rocky hilltop: {parvati} kneels and touches the cheek of {god} with one hand; he looks up at her with wide surprised eyes, his hands at his sides. Only these two people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Close picture in golden sunrise light: {god} smiles brightly, his whole face glowing gold like a ripe fruit, one hand resting on his own chest. Only one person."
+  },
+  {
+   "line": 8,
+   "word": 2,
+   "cast": [],
+   "prompt": "Sunrise over the Palani hill in Tamil Nadu: one broad rocky green hill with a long stone stairway and a South Indian temple with one stepped gopuram tower on top, golden light spreading over the whole sky. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 5
+  }
+ ],
+ "ambience": "wind",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "பழனி முருகன் கதை",
+  "ஞானப்பழம் கதை",
+  "பழம் நீ பழனி",
+  "முருகன் விநாயகர் மாம்பழம்",
+  "palani murugan story tamil",
+  "gnana pazham story",
+  "palani name meaning",
+  "பழனி பெயர் காரணம்"
+ ]
+}

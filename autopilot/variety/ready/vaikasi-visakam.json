@@ -1,0 +1,205 @@
+{
+ "title": "கோவில் வாசல் சாத்திய பிறகு வந்த ஒரு சின்னப் பையன்",
+ "description_ta": "வைகாசி விசாகம் முருகனின் பிறந்தநாளாகக் கொண்டாடப்படுகிறது. விசாக நட்சத்திரக் கூட்டம் தோரண வாசல் போல இருக்கும் என்பார்கள்; அதைச் சொல்லும் ஒரு சின்னக் கற்பனைக் காட்சி.",
+ "description_en": "A temple watchman, a little boy and a gateway of stars: an imagined scene about Vaikasi Visakam, kept as Murugan's birthday.",
+ "hook": "இன்னொரு வாசல்!",
+ "tag": "வைகாசி விசாகம்",
+ "cast": [
+  {
+   "id": "guard",
+   "name": "Watchman",
+   "voice": "Orus",
+   "who": "temple watchman of forty-five, gruff outside, soft inside; home Tamil",
+   "look": "Full-length portrait of a Tamil temple watchman of forty-five: round friendly face, thick black moustache, short greying hair, white ash on his forehead, a khaki half-sleeve cotton shirt, a white veshti folded to the knee, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "guard",
+   "text": "தம்பி, வாசல் சாத்தியாச்சு. நாளைக்கு வா!",
+   "tone": "gruff, tired, end of the day",
+   "gap": 0.4,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "என் வாசல் இன்னும் திறந்தே இருக்கே!",
+   "tone": "bright, quite sure of himself",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "guard",
+   "text": "இருபது வருஷமா இந்த வாசலைச் சாத்துறது நான்தான். உன் வாசல் எங்க இருக்கு?",
+   "tone": "amused, playing along",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "murugan",
+   "text": "மேல பாருங்க! நிலா பக்கத்துல.",
+   "tone": "excited whisper",
+   "gap": 0.8,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "guard",
+   "text": "அது நட்சத்திரம்தானே? அட! தோரணம் கட்டின வாசல் மாதிரியே இருக்கு!",
+   "tone": "dismissive, then his breath catches",
+   "gap": 0.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "murugan",
+   "text": "அந்த நட்சத்திரத்துக்குப் பேர் என்ன?",
+   "tone": "sweet, testing him",
+   "gap": 0.3,
+   "facts": []
+  },
+  {
+   "who": "guard",
+   "text": "விசாகம். வைகாசி மாசம், நிலா அதுகிட்ட வர்ற நாள், எங்க முருகனுக்குப் பிறந்தநாள்!",
+   "tone": "proud of his own god",
+   "gap": 0.4,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "murugan",
+   "text": "அந்த நட்சத்திரத்தை வெச்சு, முருகனுக்கு ஒரு பேர் இருக்காமே?",
+   "tone": "too innocent, holding back a giggle",
+   "gap": 0.3,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "guard",
+   "text": "ஏன் இல்ல? கந்தபுராணத்துலயே இருக்கே. விசாகன்!",
+   "tone": "happy to know; says the name out loud into the night",
+   "gap": 1.0,
+   "facts": [
+    3,
+    5
+   ]
+  },
+  {
+   "who": "murugan",
+   "text": "கூப்பிட்டீங்களா?",
+   "tone": "soft, smiling, very near",
+   "gap": 2.7,
+   "facts": [
+    3
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "guard"
+   ],
+   "prompt": "Night outside a South Indian temple: {guard} stands before a tall closed old wooden temple door with brass knobs, one hand raised with the palm open to say stop, the other hand holding one big iron key. A lantern hangs from a hook on the wall. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "kid"
+   ],
+   "prompt": "Night on the stone steps of a South Indian temple: {boy} seen from behind, standing on the lowest step, head tilted back, looking up at the sky. Soft moonlight. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "guard"
+   ],
+   "prompt": "Close picture, lantern light: {guard} bends forward with a teasing smile under his moustache, both hands on his knees. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "kid"
+   ],
+   "prompt": "Night: {boy} stands beside a stone pillar, his face in soft shadow, one arm stretched up, pointing to the bright sky above the temple tower. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Clear night sky above the dark outline of a South Indian gopuram tower: a big bright full moon, and close beside it a few bright stars that together curve like an arched gateway. No people."
+  },
+  {
+   "line": 4,
+   "word": 3,
+   "cast": [
+    "guard"
+   ],
+   "prompt": "Close picture, moonlight on his face: {guard} looks up with wide eyes and open mouth, one hand on his chest. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Full moon over a South Indian temple tower at evening, a row of small brass pots full of milk with mango leaves and yellow flowers stands on the stone steps. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "guard",
+    "kid"
+   ],
+   "prompt": "Night on the temple steps: {guard} sits on the left with the big key resting in his lap, smiling proudly; {boy} sits on the right with his hands on his knees, looking up at him with mischievous eyes. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "guard"
+   ],
+   "prompt": "Night, seen from below: {guard} stands on the temple steps with his face raised to the starry sky, eyes closed, one hand on his heart, calling out a name with joy. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Night on the same temple steps, now bright with golden light: {god} stands before the closed wooden temple door, smiling sweetly at the viewer, his tall golden vel in one hand, a blue peacock beside him, the arch of stars and full moon above. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 9
+  }
+ ],
+ "ambience": "night",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "வைகாசி விசாகம்",
+  "விசாகன் பெயர் காரணம்",
+  "முருகன் பிறந்தநாள்",
+  "விசாக நட்சத்திரம் முருகன்",
+  "வைகாசி விசாகம் சிறப்பு",
+  "முருகன் பெயர்கள்",
+  "Vaikasi Visakam story",
+  "Murugan birthday star"
+ ]
+}

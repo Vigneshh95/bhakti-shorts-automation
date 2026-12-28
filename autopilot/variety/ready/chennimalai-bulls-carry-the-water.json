@@ -1,0 +1,204 @@
+{
+ "title": "சென்னிமலைப் படிகளில் தினமும் ஏறும் தண்ணீர்க் குடங்கள்",
+ "description_ta": "சென்னிமலை முருகனின் அபிஷேகத் தண்ணீரை மலையடிவாரத்திலிருந்து தினமும் கோவில் காளைகள் சுமந்து வருகின்றன. கந்த சஷ்டி கவசம் இந்தக் கோவிலில்தான் முதலில் பாடப்பட்டது என்பது மரபு.",
+ "description_en": "The water for Murugan's sacred bath at Chennimalai is carried up the hill every day by the temple's own bulls.",
+ "hook": "லீவே கிடையாது!",
+ "tag": "சென்னிமலை, ஈரோடு",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Selvi",
+   "voice": "Sulafat",
+   "who": "a warm village woman of about forty-five talking about dear colleagues, teasing, home Tamil",
+   "look": ""
+  },
+  {
+   "id": "priest",
+   "name": "Priest",
+   "voice": "Iapetus",
+   "who": "not heard",
+   "look": "Full-length portrait of a South Indian temple priest of about fifty: calm brown face, grey hair tied in a small knot at the back, clean-shaven, three white ash lines on the forehead, bare chest, a white cotton veshti with a thin red border, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "இன்னைக்கும் வேலைக்குக் கிளம்பிட்டாங்க. லீவே கிடையாது!",
+   "tone": "fond gossip, a little proud",
+   "gap": 0.4,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஈரோடு பக்கம், சென்னிமலை. மேல முருகன் கோவில்.",
+   "tone": "pointing up the hill",
+   "gap": 0.3,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஏறிப் போக, ஆயிரத்து முந்நூற்று இருபது படி. கேட்டாலே மூச்சு வாங்குதுல்ல?",
+   "tone": "slowly on the number, then laughing",
+   "gap": 0.4,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இவங்க சும்மாவும் ஏறல. முருகனோட அபிஷேகத்துக்குத் தண்ணி சுமந்துக்கிட்டு ஏறுறாங்க.",
+   "tone": "respect creeping in",
+   "gap": 0.4,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஒரு வார்த்தை பேச மாட்டாங்க. சம்பளமும் கேட்க மாட்டாங்க.",
+   "tone": "teasing, a hint",
+   "gap": 0.5,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "காலடிச் சத்தம் கேளுங்க. ரெண்டு கால் இல்ல. நாலு கால்!",
+   "tone": "whispering, then delighted",
+   "gap": 0.8,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆமா, கோவில் காளைங்க! கோவிலே இவங்களைப் பார்த்துக்குது.",
+   "tone": "laughing out loud, affectionate",
+   "gap": 0.5,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நாம பாடுற கந்த சஷ்டி கவசம், முதல்ல பாடப்பட்டதும் இந்தக் கோவில்லதான்னு சொல்வாங்க.",
+   "tone": "softer, devout",
+   "gap": 0.6,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகனுக்கு நாம, பாட்டு கொண்டு போறோம்.",
+   "tone": "simple",
+   "gap": 0.6,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "இவங்க, தண்ணி கொண்டு போறாங்க.",
+   "tone": "tender, equal weight, final",
+   "gap": 2.6,
+   "facts": [
+    2
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "First light at the foot of a rocky green hill in Tamil Nadu: a wide empty stone stairway climbs up into the mist, a small oil lamp burning on a stone at its side. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Wide dawn view of a long rocky green hill in the Erode country of Tamil Nadu with a South Indian temple and its stepped gopuram small on the top, dry farmland and palmyra palms below. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Looking up a very long wide granite stairway on a rocky hill, hundreds of steps vanishing into the bright sky, neem trees on both sides, early sun. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture at a round old stone well at the foot of a hill: two full round brass water pots stand on the wet stone rim, clear water dripping from them, a few jasmine flowers floating inside, dawn light. No people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "priest"
+   ],
+   "prompt": "On a wide granite stairway on a hill at dawn: {priest} walks up slowly and smiles sideways at someone beside him outside the picture, one hand hanging down, the other hand holding a small brass bell. Only one person."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Very close low picture of worn granite steps splashed with fresh drops of water, small dust and golden dawn light, a long soft shadow falling across the steps from outside the picture. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Front view on a wide granite stairway at sunrise: two strong white bulls with gently painted horns, marigold garlands around their necks and round brass water pots tied on both sides of their backs with thick ropes climb towards the viewer, calm kind eyes. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "In a pillared granite temple hall with oil lamps: a pair of small brass hand cymbals and a palm-leaf manuscript bundle rest on a low wooden stand, marigold flowers around them, a warm glow from the sanctum doorway behind. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "In front of a hilltop temple doorway at sunrise: {god} sits on a stone step, chin in one hand, listening happily with closed eyes, the other hand holding his tall golden vel upright, one blue peacock beside him. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Morning on a hilltop before a South Indian temple: {god} stands beside one big white bull with a marigold garland and a round brass water pot tied on its side, one small hand resting on the bull's forehead, the other hand holding his golden vel upright, both looking at each other lovingly. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "childhood_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_2",
+   "line": 7
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "சென்னிமலை முருகன் கோவில்",
+  "சென்னிமலை காளைகள்",
+  "ஈரோடு முருகன் கோவில்",
+  "கந்த சஷ்டி கவசம் சென்னிமலை",
+  "சென்னிமலை வரலாறு",
+  "Chennimalai Murugan temple",
+  "Chennimalai bulls water",
+  "Kanda Sashti Kavacham origin"
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "title": "பத்துமலை குகை வாசலில் ஒரு தமிழ் வியாபாரி கண்டது",
+ "description_ta": "மலேசியாவின் பத்துமலை குகை வாசல் வேல் போல இருப்பதைத் தம்புசாமி பிள்ளை கவனித்தார். அந்த வடிவமே குகைக்குள் முருகனுக்குச் சன்னதி அமைக்க அவரைத் தூண்டியது.",
+ "description_en": "Why there is a Murugan shrine inside Batu Caves in Malaysia: a Tamil trader noticed the shape of the cave mouth.",
+ "hook": "குகையின் வாசல்",
+ "tag": "பத்துமலை, மலேசியா",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kumaran",
+   "voice": "Orus",
+   "who": "a storyteller in his thirties, a traveller's eager low voice, building towards a discovery",
+   "look": ""
+  },
+  {
+   "id": "trader",
+   "name": "Thamboosamy",
+   "voice": "Charon",
+   "who": "not heard",
+   "look": "Full-length portrait of a dignified Tamil trader of the late nineteenth century, about forty: broad brown face, neat thick black moustache, three white ash lines on the forehead, a white turban, a long buttoned cream cotton coat, a white cotton veshti, plain leather sandals. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "தைப்பூசம் வந்தால், ஒரு குகையை நோக்கி மக்கள் வெள்ளம்!",
+   "tone": "swept along, excited",
+   "gap": 0.4,
+   "facts": [
+    7
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மலேசியாவில், கோலாலம்பூர் அருகே இருக்கிறது பத்துமலை.",
+   "tone": "placing us there",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அந்தக் காலத்தில் இங்கே படிகள் கூட இல்லை. வெறும் பாறை. இருட்டுக் குகை.",
+   "tone": "rewinding, quieter and quieter",
+   "gap": 0.5,
+   "facts": [
+    1,
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பத்தொன்பதாம் நூற்றாண்டின் கடைசியில், தம்புசாமி பிள்ளை என்ற தமிழ் வியாபாரி நிமிர்ந்து பார்த்தார்.",
+   "tone": "a figure steps in; slow lift at the end",
+   "gap": 0.4,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அவர் கவனித்தது குகையை அல்ல. அதன் வாசலை.",
+   "tone": "leaning in",
+   "gap": 0.7,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மேலே கூர்மை. கீழே அகலம். இந்த வடிவம்...",
+   "tone": "tracing it in the air, recognising it bit by bit",
+   "gap": 1.0,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வேல்!",
+   "tone": "one breath, struck with awe",
+   "gap": 1.0,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அந்த வடிவம் அவர் மனதைத் தொட்டது. குகைக்குள் முருகனுக்கு ஒரு சன்னதி அமைத்தார்.",
+   "tone": "warm, moved",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முதலில் பாறை மேல் ஏறினார்கள். பிறகுதான் மரப் படிகள் வந்தன.",
+   "tone": "climbing rhythm",
+   "gap": 0.5,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "இன்றும் பக்தர்கள் முருகனைப் பார்க்க, ஒரு வேலுக்குள் நுழைந்துதான் போகிறார்கள்.",
+   "tone": "slow, the wonder of it, hushed at the end",
+   "gap": 2.7,
+   "facts": [
+    2,
+    3,
+    7
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Seen from far behind and above: a broad river of tiny pilgrims in yellow and orange clothes climbing a long rainbow-coloured stairway up a pale limestone cliff in bright morning light, the upper end lost in mist."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Wide view of a huge pale limestone hill with sheer cliffs and thick tropical green forest on top, near Kuala Lumpur in Malaysia, morning clouds drifting across the upper part of the cliff. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "The nineteenth century: dense tropical jungle with giant ferns and hanging roots at the foot of a bare pale limestone cliff, no steps, no path, dim green light. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "trader"
+   ],
+   "prompt": "The late nineteenth century, a clearing in tropical jungle: {trader} stands and looks up in wonder at something high above, outside the picture, one hand shading his eyes, the other arm hanging down, a shaft of sunlight on his face. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close view upwards along a rough pale limestone cliff with stone teeth and small ferns, the edge of a great dark opening just beginning at the top of the picture, its shape not visible. No people."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "High in a huge pale limestone cliff, one great dark cave opening whose outline is exactly a broad leaf-shaped spearhead, pointed at the top, wide in the lower middle; golden sunlight glows along its edges, jungle around it. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Inside a vast limestone cave with stalactites, a shaft of daylight falling from high above: a very small simple shrine of rough stones on the cave floor with one golden vel standing upright in it, marigold flowers and one oil lamp. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "The early twentieth century: a long steep simple wooden stairway with a plain wooden handrail climbing a pale limestone cliff among jungle trees, morning light. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning: a long steep stairway in many bright rainbow colours climbs a pale limestone cliff towards a great dark cave opening high above, green jungle on both sides. No people."
+  },
+  {
+   "line": 9,
+   "word": 4,
+   "cast": [],
+   "prompt": "Looking out from inside a great dark limestone cave: the cave mouth glows with golden light in the shape of a broad leaf-shaped spearhead, pointed at the top, and two tiny pilgrims seen from far away as small dark figures walk in through it."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 6
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  5
+ ],
+ "search_words": [
+  "பத்துமலை முருகன் கோவில்",
+  "பத்துமலை வரலாறு",
+  "மலேசியா முருகன் கோவில்",
+  "பத்துமலை தைப்பூசம்",
+  "தம்புசாமி பிள்ளை",
+  "Batu Caves Murugan",
+  "Batu Caves history Tamil",
+  "Thaipusam Malaysia"
+ ]
+}
