@@ -1,0 +1,211 @@
+{
+ "script": {
+  "title": "கல்யாண வீட்டுக்குப் போற வழியில திரும்பத் திரும்ப வந்த ஆலமரம்",
+  "description_ta": "கல்யாணத்துக்குக் கிளம்பியவருக்கு வழி நல்லாத் தெரியுமாம். ஆனா சிவப்பு மணி கட்டின அதே ஆடு ஏன் மறுபடியும் நிக்குது?",
+  "description_en": "A man on his way to a wedding refuses to ask the way, although the same banyan tree keeps coming back (Tamil comedy with baby Murugan).",
+  "hook": "வழி தெரியும்!",
+  "tag": "",
+  "cast": [
+   {
+    "id": "man",
+    "name": "Man",
+    "voice": "Orus",
+    "who": "a man of forty-five, sure of himself, sweating, comic, too proud to ask",
+    "look": "Full-length portrait of a Tamil man of forty-five: round brown face, thick black moustache, short black hair, a cream cotton shirt with the sleeves rolled up, a white veshti with a thin green border, a folded maroon towel on his left shoulder, bare feet. Plain pale background."
+   },
+   {
+    "id": "thatha",
+    "name": "Thatha",
+    "voice": "Algenib",
+    "who": "an old villager of seventy-five, patient, dry, enjoying himself",
+    "look": "Full-length portrait of a thin Tamil man of seventy-five: wrinkled kind brown face, short white hair, white stubble, bare chest with a pale yellow cotton towel over one shoulder, a plain white veshti, bare feet. Plain pale background."
+   }
+  ],
+  "lines": [
+   {
+    "who": "man",
+    "text": "கல்யாண வீட்டுக்கு வழி எனக்குத் தெரியும்! யாரையும் கேக்க வேண்டாம்!",
+    "tone": "striding ahead, very sure",
+    "gap": 0.3,
+    "facts": []
+   },
+   {
+    "who": "murugan",
+    "text": "சரி! ஆனா, இந்த ஆலமரம் ஏன் நம்ம பின்னாடியே வருது?",
+    "tone": "innocent, looking back at the tree",
+    "gap": 0.4,
+    "facts": []
+   },
+   {
+    "who": "man",
+    "text": "மரம் எப்படிப்பா பின்னாடி வரும்? இது வேற மரம்!",
+    "tone": "brushing it away",
+    "gap": 0.3,
+    "facts": []
+   },
+   {
+    "who": "murugan",
+    "text": "அப்போ, சிவப்பு மணி கட்டின ஆடு? அதுவும் வேறயா?",
+    "tone": "pointing, really curious",
+    "gap": 0.4,
+    "facts": []
+   },
+   {
+    "who": "man",
+    "text": "அது... அந்த ஆட்டோட அண்ணன்!",
+    "tone": "caught, inventing quickly",
+    "gap": 0.6,
+    "facts": []
+   },
+   {
+    "who": "murugan",
+    "text": "அந்தத் தாத்தா மறுபடியும் கை காட்டுறாரு!",
+    "tone": "delighted",
+    "gap": 0.3,
+    "facts": []
+   },
+   {
+    "who": "man",
+    "text": "நல்ல மனுஷன்! போகும்போதெல்லாம் டாட்டா காட்டுறாரு. டாட்டா, தாத்தா!",
+    "tone": "pleased, waving back, calling out",
+    "gap": 0.6,
+    "facts": []
+   },
+   {
+    "who": "murugan",
+    "text": "நாலாவது டாட்டா! கல்யாணச் சாப்பாடு தீர்ந்துடுமா?",
+    "tone": "counting happily, then worried about the food",
+    "gap": 1.0,
+    "facts": []
+   },
+   {
+    "who": "man",
+    "text": "ஐயா... கல்யாண வீடு எந்தப் பக்கம்?",
+    "tone": "stops, swallows his pride, small voice",
+    "gap": 0.6,
+    "facts": []
+   },
+   {
+    "who": "thatha",
+    "text": "அப்பாடா, கேட்டுட்டீங்களா! இதோ, இந்தச் சந்துக்குள்ள.",
+    "tone": "huge relief, pointing",
+    "gap": 0.5,
+    "facts": []
+   },
+   {
+    "who": "thatha",
+    "text": "நாலு தடவை கை நீட்டி வழி காட்டினேன்! நீங்கதான் டாட்டா காட்டிட்டுப் போயிட்டீங்க!",
+    "tone": "dry, patient, near laughing",
+    "gap": 2.0,
+    "facts": []
+   }
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "word": 0,
+    "cast": [
+     "man"
+    ],
+    "prompt": "Bright late morning on a dusty red village road between green fields in Tamil Nadu: {man} strides towards the viewer with his chin high and a proud smile, carrying one shiny brass pot under his right arm, his left arm swinging. Only one person."
+   },
+   {
+    "line": 1,
+    "word": 0,
+    "cast": [
+     "god"
+    ],
+    "prompt": "Bright late morning on a dusty red village road: {god} stands and looks up with a puzzled face, one finger on his chin, at a huge old banyan tree with hanging roots beside the road; his tall golden vel leans against the thick trunk. Only one person."
+   },
+   {
+    "line": 2,
+    "word": 0,
+    "cast": [
+     "man"
+    ],
+    "prompt": "Close picture on a dusty village road, bright daylight: {man} looks back over his shoulder with one eyebrow raised and a sure smile, both arms around one shiny brass pot held against his chest. Only one person."
+   },
+   {
+    "line": 3,
+    "word": 1,
+    "cast": [],
+    "prompt": "Bright daylight on a dusty red village road: one white goat with a small red bell hanging from a cord around its neck stands beside the thick trunk of a huge banyan tree and looks straight at the viewer, chewing a green leaf. No people."
+   },
+   {
+    "line": 4,
+    "word": 0,
+    "cast": [
+     "man"
+    ],
+    "prompt": "Close picture, bright daylight, a dusty village road: {man} looks sideways with round embarrassed eyes and a stiff smile, scratching his head with one hand, sweat on his forehead. Only one person."
+   },
+   {
+    "line": 5,
+    "word": 0,
+    "cast": [
+     "thatha"
+    ],
+    "prompt": "Bright daylight in front of a small whitewashed village house with a red tiled roof beside a huge banyan tree: {thatha} sits on the raised earthen veranda and holds one arm stretched out to the side with an open hand, his other hand on his knee, looking at the viewer. Only one person."
+   },
+   {
+    "line": 6,
+    "word": 0,
+    "cast": [
+     "man"
+    ],
+    "prompt": "A dusty red village road in bright daylight: {man} walks past and waves one hand high with a broad friendly smile, one shiny brass pot under his other arm. Only one person."
+   },
+   {
+    "line": 7,
+    "word": 0,
+    "cast": [
+     "god"
+    ],
+    "prompt": "Close picture, bright daylight under a huge banyan tree: {god} looks up with big worried eyes, both hands resting on his round stomach; his tall golden vel leans against the thick tree trunk behind him. Only one person."
+   },
+   {
+    "line": 8,
+    "word": 0,
+    "cast": [
+     "man",
+     "thatha"
+    ],
+    "prompt": "Hot midday light in front of a small whitewashed village house with a red tiled roof: {man} stands with bent shoulders and a shy face, wiping his forehead with one hand, one shiny brass pot under the other arm; {thatha} sits on the raised earthen veranda and looks up at him with a wide smile, hands on his knees. Only these two people."
+   },
+   {
+    "line": 9,
+    "word": 2,
+    "cast": [],
+    "prompt": "Midday light: a narrow shady lane between two whitewashed village houses in Tamil Nadu, seen from its mouth; far inside, at the other end of the lane, a small wedding entrance of two green banana trees with hanging fruit tied to wooden posts, with strings of mango leaves and orange marigolds tied between the posts. No people."
+   },
+   {
+    "line": 10,
+    "word": 0,
+    "cast": [
+     "thatha"
+    ],
+    "prompt": "Close picture, warm daylight on the veranda of a village house: {thatha} laughs with his eyes nearly closed, one arm stretched out to the side with an open hand, the other hand on his knee. Only one person."
+   }
+  ],
+  "music": [
+   {
+    "track": "childhood_1",
+    "line": 0
+   }
+  ],
+  "ambience": "forest_day",
+  "quiet": [
+   8
+  ],
+  "search_words": [
+   "வழி தெரியும்",
+   "கல்யாண வீடு",
+   "குடும்ப நகைச்சுவை",
+   "கிராமத்து நகைச்சுவை",
+   "tamil comedy",
+   "asking directions comedy",
+   "baby murugan",
+   "kutti murugan"
+  ]
+ }
+}
