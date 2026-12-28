@@ -1,0 +1,229 @@
+{
+ "title": "தோற்றால் காதை இழக்க வேண்டிய ஒரு பாட்டுப் போட்டி",
+ "description_ta": "வில்லிபுத்தூராருக்கும் அருணகிரிநாதருக்கும் நடந்த ஒரு பாட்டுப் போட்டியைப் பற்றி மரபு சொல்லும் கதை. அதில் ஜெயித்தவர், தோற்றவரிடம் கேட்டது என்ன?",
+ "description_en": "Tradition tells of a contest between the poets Villiputturar and Arunagirinathar in which the loser was to pay with his ears.",
+ "hook": "தோற்றால் காது!",
+ "tag": "அருணகிரிநாதர்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of fifty, low, tense, then very warm",
+   "look": ""
+  },
+  {
+   "id": "villi",
+   "name": "Villiputturar",
+   "voice": "Algenib",
+   "who": "a brilliant, proud, dignified poet of sixty; at the end quiet and honest",
+   "look": "Full-length portrait of a dignified Tamil scholar-poet of old times, about sixty: sharp proud face, white hair in a knot, short white beard, a cream silk veshti with a dark blue border, a dark blue cloth over one shoulder, a string of brown beads, bare feet. Plain pale background."
+  },
+  {
+   "id": "aruna",
+   "name": "Arunagiri",
+   "voice": "Orus",
+   "who": "the saint-poet, calm, tender, no triumph in his voice",
+   "look": "Full-length portrait of a Tamil saint-poet of old times, about forty-five: calm kind brown face, three lines of sacred ash on the forehead, black hair in a knot, short black beard, a plain ochre veshti, a string of rudraksha beads around the neck, bare chest, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "villi",
+   "text": "தோற்றவர், தன் காதை இழக்க வேண்டும்!",
+   "tone": "proud, cold, announcing the rule",
+   "gap": 0.5,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வாள் சண்டை இல்லை. பாட்டுப் போட்டிக்குத்தான், இப்படி ஒரு பந்தயமாம்!",
+   "tone": "amazed, low",
+   "gap": 0.3,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பெரும் புலவர் வில்லிபுத்தூரார் வைக்கும் பந்தயமாம். இந்த முறை எதிரே, அருணகிரிநாதர்.",
+   "tone": "introducing two giants",
+   "gap": 0.4,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "அருணகிரிநாதர் பாடப் பாட, அவர் பொருள் சொல்லிக்கொண்டே வந்தாராம்.",
+   "tone": "quick, back and forth",
+   "gap": 0.3,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பிறகு, கந்தர் அந்தாதியில் ஒரு பாட்டாம். முழுக்க, தகர வரிசை எழுத்துகள் மட்டும்!",
+   "tone": "slowing down, wonder",
+   "gap": 0.6,
+   "facts": [
+    2,
+    3
+   ]
+  },
+  {
+   "who": "villi",
+   "text": "இதற்குப் பொருள்... எனக்குத் தெரியவில்லை.",
+   "tone": "long pause, honest, broken",
+   "gap": 1.2,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "தோற்றுவிட்டாராம். இனி, அவர் வைத்த பந்தயம்... அவருக்கே.",
+   "tone": "very quiet, dread",
+   "gap": 1.2,
+   "facts": [
+    1,
+    4
+   ]
+  },
+  {
+   "who": "aruna",
+   "text": "உங்கள் காது எனக்கு வேண்டாம். இந்த வழக்கத்தை விட்டுவிடுங்கள். அது போதும்.",
+   "tone": "gentle, near, no triumph",
+   "gap": 1.0,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஜெயித்தவர் கேட்டது, அவ்வளவுதானாம். பெரியவர்கள் இன்றும் சொல்வார்கள்...",
+   "tone": "moved, soft",
+   "gap": 0.7,
+   "facts": [
+    5,
+    6
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "கருணைக்கு அருணகிரி.",
+   "tone": "slow, with love; stop there",
+   "gap": 2.7,
+   "facts": [
+    6
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "villi"
+   ],
+   "prompt": "Lamplight in a pillared granite hall of an old South Indian temple: {villi} sits upright on a mat with his chin high and a cold proud look at the viewer, one hand resting on a closed palm-leaf bundle in his lap. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Lamplight in a pillared granite temple hall: two empty woven grass mats lie opposite each other on the stone floor, a palm-leaf bundle on each, one tall brass oil lamp burning between them. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "villi",
+    "aruna"
+   ],
+   "prompt": "Lamplight in a pillared granite temple hall of old times: {villi} sits cross-legged on a mat on the left with a proud face, hands on his knees; {aruna} sits cross-legged on a mat on the right with a calm face, hands in his lap; a tall brass oil lamp between them. Only these two people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "aruna"
+   ],
+   "prompt": "Close picture in warm lamplight: {aruna} sings with his eyes closed and a gentle face, one hand resting on his chest. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dark pillared granite temple hall at night: one tall brass oil lamp with a high bright flame, golden sparks of light rising from it into the dark between the carved pillars, a closed palm-leaf bundle beside its foot. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "villi"
+   ],
+   "prompt": "Very close picture in low lamplight: the face of {villi}, his eyes wide and lost, his mouth half open, a drop of sweat on his forehead. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "villi"
+   ],
+   "prompt": "Low lamplight, deep shadows in a pillared granite temple hall: {villi} sits with his head bowed low and his shoulders bent, both hands lying open in his lap. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [
+    "aruna",
+    "villi"
+   ],
+   "prompt": "Warm lamplight in a pillared granite temple hall: {aruna} leans forward with a tender face and holds out one open empty hand to {villi}, who sits opposite and slowly lifts his head in surprise. Only these two people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [],
+   "prompt": "First golden dawn light falls between the carved granite pillars of a temple hall onto two woven grass mats lying side by side on the floor, the brass lamp still burning. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "aruna"
+   ],
+   "prompt": "Soft golden dawn light in a pillared granite temple hall: {aruna} stands with folded hands and lowered eyes, a quiet smile on his face, a tall all-gold vel with a leaf-shaped blade standing upright in a stone base behind him. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "royal_judgment_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 7
+  }
+ ],
+ "ambience": "hall",
+ "quiet": [
+  5,
+  6
+ ],
+ "search_words": [
+  "அருணகிரிநாதர்",
+  "வில்லிபுத்தூரார்",
+  "கந்தர் அந்தாதி",
+  "கருணைக்கு அருணகிரி",
+  "முருகன் கதை",
+  "arunagirinathar story",
+  "villiputhurar",
+  "murugan devotee story"
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "title": "நரைத்த தலைகளைப் பார்த்து ஒரு புலவர் சொன்ன எச்சரிக்கை",
+ "description_ta": "நரைத்த தலையும் சுருங்கிய கன்னமுமான பெரியவர்களை, புறநானூற்றில் ஒரு புலவர் எச்சரிக்கிறார். கடைசியில் அவர் அவர்களிடம் வேண்டுவது, எதிர்பாராத ஒன்று.",
+ "description_en": "In an old poem of the Purananuru, Nariveruuth Thalaiyar warns a group of grey-haired men, and then asks only one small thing of them.",
+ "hook": "என்ன பயன்?",
+ "tag": "புறநானூறு",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Meena",
+   "voice": "Sulafat",
+   "who": "a storyteller of forty-five, warm, amused at first, then very quiet",
+   "look": ""
+  },
+  {
+   "id": "poet",
+   "name": "Pulavar",
+   "voice": "Charon",
+   "who": "a stern old-time poet of fifty-five, blunt but not cruel; grows gentle at the end",
+   "look": "Full-length portrait of a Tamil poet of the ancient Tamil country, about fifty-five: strong brown face, short grey beard, grey hair tied in a knot, a plain white veshti with a brown border, a brown cotton cloth over one shoulder, bare feet. Plain pale background."
+  },
+  {
+   "id": "elder",
+   "name": "Elder",
+   "voice": "Algenib",
+   "who": "",
+   "look": "Full-length portrait of a dignified old man of the ancient Tamil country, about seventy-five: white hair in a small knot, long white moustache, wrinkled cheeks, a cream veshti with a red border, a cream cloth over both shoulders, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "poet",
+   "text": "இத்தனை வருடம் வாழ்ந்தீர்களே! யாருக்கு என்ன பயன்?",
+   "tone": "stern, straight at them",
+   "gap": 1.0,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஒரு புலவர் இப்படிக் கேட்டது, நரைத்த தலையும் சுருங்கிய கன்னமுமான பெரியவர்களிடம்!",
+   "tone": "half shocked, half amused",
+   "gap": 0.7,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "poet",
+   "text": "ஒருநாள் எமன் வருவான். அன்று வருந்துவீர்கள்!",
+   "tone": "grave, slow warning",
+   "gap": 1.3,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சரி. இனி என்ன செய்வது?",
+   "tone": "honest question, soft",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "குளம் வெட்ட வேண்டுமா? ஊருக்கே சோறு போட வேண்டுமா?",
+   "tone": "counting the big deeds",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "அப்படி எதையும் அவர் கேட்கவில்லை.",
+   "tone": "smiling, quiet",
+   "gap": 1.0,
+   "facts": [
+    3,
+    4
+   ]
+  },
+  {
+   "who": "poet",
+   "text": "நல்லது செய்ய முடியவில்லையா? ஒன்றை மட்டும் தவிர்த்துவிடுங்கள்.",
+   "tone": "gentle now, almost a request",
+   "gap": 0.9,
+   "facts": [
+    3,
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "எல்லோருக்கும் பிடிப்பதும் அதுதான். நல்ல வழியில் சேர்ப்பதும் அதுதான்.",
+   "tone": "warm, quiet",
+   "gap": 0.9,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பழைய தமிழில், அல்லது என்றால் நல்லது அல்லாதது. புறநானூற்றில், நரிவெரூஉத் தலையார் சொல்கிறார்.",
+   "tone": "quiet, then reverent",
+   "gap": 1.0,
+   "facts": [
+    3,
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "நல்லது செய்தல் ஆற்றீர் ஆயினும், அல்லது செய்தல் ஓம்புமின்",
+   "tone": "reads the old line slowly and clearly; stops",
+   "gap": 2.7,
+   "facts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "Daylight under a huge old tree in a village of the ancient Tamil country: {poet} stands and looks sternly straight at the viewer, one open hand held out in front of him, the other arm at his side. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "elder"
+   ],
+   "prompt": "Daylight on a round stone platform under a huge old tree in a village of the ancient Tamil country: {elder} sits cross-legged with raised eyebrows and a startled face, both hands on his knees. Only one person."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Dusk over an empty dusty road in the ancient Tamil country, a single bare black tree, a dark orange sky with heavy clouds, long shadows on the ground. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "elder"
+   ],
+   "prompt": "Evening light under a huge old tree: {elder} sits alone on a round stone platform, his hands resting in his lap, and looks down at his open palms. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning light: a wide square village pond of the ancient Tamil country with stone steps on all sides, still blue water, coconut palms behind. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "poet"
+   ],
+   "prompt": "Soft evening light under a huge old tree: {poet} looks ahead with a small gentle smile, one hand resting on his chest, the other arm at his side. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "poet",
+    "elder"
+   ],
+   "prompt": "Soft evening light: {poet} sits on a round stone platform and leans a little towards {elder}, who sits beside him and listens with a calm face; both rest their hands on their knees. Only these two people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Golden evening light: a quiet straight path of clean sand between two rows of flowering trees leads to a small village of the ancient Tamil country with thatched roofs. No people."
+  },
+  {
+   "line": 8,
+   "word": 2,
+   "cast": [],
+   "prompt": "Close picture in lamplight: one long closed bundle of brown palm leaves tied with a cord lies on a dark wooden stand beside a burning brass oil lamp. No people."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "elder"
+   ],
+   "prompt": "Golden evening light under a huge old tree: {elder} looks at the viewer with a soft, relieved smile, his hands resting in his lap. Only one person."
+  }
+ ],
+ "music": [
+  {
+   "track": "royal_judgment_1",
+   "line": 0
+  },
+  {
+   "track": "wise_ending_1",
+   "line": 5
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  2
+ ],
+ "search_words": [
+  "புறநானூறு",
+  "நரிவெரூஉத் தலையார்",
+  "பழந்தமிழ் வரிகள்",
+  "நல்லது செய்தல் ஆற்றீராயினும்",
+  "சங்க இலக்கியம்",
+  "purananuru",
+  "tamil wisdom",
+  "sangam poem"
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "title": "பானையில் ஒரு பிடிச் சோறு. வாசலில் பசியோடு ஒரு பாட்டி",
+ "description_ta": "கொடுக்க நினைக்கும்போது, இருப்பது மிகக் கொஞ்சம் என்றால்? கந்தர் அலங்காரத்தில் அருணகிரிநாதர் பாடிய ஒரு வரிக்கு, ஒரு சின்னக் கற்பனைக் காட்சி.",
+ "description_en": "An invented scene about a nearly empty pot and a hungry old woman at the door leads to a line of Arunagirinathar's Kandar Alankaram.",
+ "hook": "வாசலில் ஒரு பாட்டி",
+ "tag": "கந்தர் அலங்காரம்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Charon",
+   "who": "a storyteller of fifty, low, tender, with much silence between the sentences",
+   "look": ""
+  },
+  {
+   "id": "mother",
+   "name": "Mother",
+   "voice": "Aoede",
+   "who": "a poor village mother of thirty-two, tired, kind, ashamed of how little she has",
+   "look": "Full-length portrait of a thin Tamil village woman of thirty-two: gentle tired brown face, black hair in a low bun, small red dot on her forehead, a faded plain maroon cotton sari, a plain brown blouse, bare feet. Plain pale background."
+  },
+  {
+   "id": "girl",
+   "name": "Girl",
+   "voice": "Zephyr",
+   "who": "a little girl of seven, open-hearted",
+   "look": "Full-length portrait of a Tamil village girl of seven: round brown face, big eyes, black hair in two short plaits, a plain faded yellow cotton blouse and a long plain green cotton skirt, bare feet. Plain pale background."
+  },
+  {
+   "id": "old",
+   "name": "Old woman",
+   "voice": "Gacrux",
+   "who": "",
+   "look": "Full-length portrait of a very thin old Tamil woman of seventy-five: deeply wrinkled gentle face, white hair in a small knot, a worn plain off-white cotton sari wrapped around her, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "girl",
+   "text": "அம்மா! வாசல்ல ஒரு பாட்டி. பசிக்குதாம்!",
+   "tone": "running in, a little out of breath",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "அம்மா பானையைத் திறந்தாள். அடியில், ஒரே ஒரு பிடிச் சோறு.",
+   "tone": "quiet, slow",
+   "gap": 0.8,
+   "facts": []
+  },
+  {
+   "who": "mother",
+   "text": "இவ்ளோ கொஞ்சமா, எப்படிம்மா குடுக்கிறது?",
+   "tone": "ashamed, almost to herself",
+   "gap": 1.0,
+   "facts": []
+  },
+  {
+   "who": "girl",
+   "text": "கொஞ்சமாக் குடுத்தா, வாங்க மாட்டாங்களா?",
+   "tone": "honestly asking, small voice",
+   "gap": 1.3,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "அம்மா அந்த ஒரு பிடியை, அப்படியே கொண்டுபோய்க் கொடுத்தாள்.",
+   "tone": "soft",
+   "gap": 0.7,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "பாட்டி அதை இரண்டாகப் பிரித்தார்.",
+   "tone": "slower, as if watching",
+   "gap": 0.9,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "ஒரு பாதியை, பக்கத்தில் படுத்திருந்த நாய்க்கு வைத்தார்.",
+   "tone": "almost a whisper",
+   "gap": 1.8,
+   "facts": []
+  },
+  {
+   "who": "teller",
+   "text": "நொய் என்றால், உடைந்த அரிசி. அதன் பிளவு என்றால், அதிலும் பாதி.",
+   "tone": "very quiet, as if holding one grain",
+   "gap": 0.8,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகனை வாழ்த்தச் சொல்லும் அதே மூச்சில், கந்தர் அலங்காரத்தில் அருணகிரிநாதர் சொல்கிறார்.",
+   "tone": "warm, reverent",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "வையின் கதிர் வடிவேலோனை வாழ்த்தி வறிஞர்க்கு என்றும் நொய்யின் பிளவு அளவேனும் பகிர்மின்கள்",
+   "tone": "reads the old line slowly and clearly, with love; stops",
+   "gap": 2.7,
+   "facts": [
+    1,
+    3
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [
+    "girl"
+   ],
+   "prompt": "Evening light in the doorway of a poor old Tamil village hut with mud walls and a palm-leaf roof: {girl} stands in the doorway and looks at the viewer with big worried eyes, one hand on the wooden door frame. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture from above in dim firelight: the inside of a round black clay cooking pot, nearly empty, with one small handful of cooked white rice at the bottom. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [
+    "mother"
+   ],
+   "prompt": "Dim firelight in the kitchen of a poor mud-walled hut: {mother} kneels beside a round black clay pot on the floor and looks down into it with a sad ashamed face, both hands on its rim. Only one person."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "girl",
+    "mother"
+   ],
+   "prompt": "Dim firelight in a poor mud-walled hut: {girl} looks up with an honest questioning face, both hands behind her back; {mother} kneels in front of her and looks at her in silence, hands in her lap. Only these two people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [
+    "mother",
+    "old"
+   ],
+   "prompt": "Evening light at the doorstep of a poor mud-walled hut: {mother} bends down and holds out one green leaf with a small heap of white rice on it in both hands to {old}, who sits on the ground and looks up at her. Only these two people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture in soft evening light: one green leaf on the bare earth with two very small separate heaps of white cooked rice on it, side by side. No people."
+  },
+  {
+   "line": 6,
+   "word": 4,
+   "cast": [
+    "old"
+   ],
+   "prompt": "Soft evening light on the bare earth beside a mud wall: {old} sits on the ground and smiles gently at a thin brown dog that eats a little white rice from a piece of green leaf before her; her hands rest in her lap. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture in warm lamplight: a few tiny broken grains of raw white rice lie on a dark wooden plank beside one small burning clay oil lamp. No people."
+  },
+  {
+   "line": 8,
+   "word": 2,
+   "cast": [],
+   "prompt": "Dawn light in a small niche of an old South Indian stone temple: a tall golden vel with a leaf-shaped blade stands upright in a stone base, a garland of white jasmine around its shaft, one brass oil lamp burning before it. No people."
+  },
+  {
+   "line": 9,
+   "word": 3,
+   "cast": [
+    "girl",
+    "old"
+   ],
+   "prompt": "Soft evening lamplight at the doorstep of a poor old Tamil village hut with mud walls and a palm-leaf roof: {girl} sits on the step close beside {old}, both smiling quietly, their hands resting in their laps; a thin brown dog sleeps on the ground at their feet, one small clay oil lamp burns on the step. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "lonely_grief_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 4
+  }
+ ],
+ "ambience": "none",
+ "quiet": [
+  6
+ ],
+ "search_words": [
+  "கந்தர் அலங்காரம்",
+  "அருணகிரிநாதர்",
+  "நொய்யின் பிளவு",
+  "முருகன் பாடல்",
+  "அன்னதானம்",
+  "kandar alankaram",
+  "arunagirinathar",
+  "murugan tamil lines"
+ ]
+}

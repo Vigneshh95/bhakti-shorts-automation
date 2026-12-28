@@ -1,0 +1,214 @@
+{
+ "title": "முதல் வணக்கம் யாருக்கு? திருத்தணிப் படிகளில் ஒரு புத்தாண்டு இரவு",
+ "description_ta": "ஆயிரத்துத் தொள்ளாயிரத்துப் பதினேழில், வள்ளிமலை சச்சிதானந்த சுவாமிகள் சில சீடர்களோடு திருத்தணி மலை ஏறினார். ஒவ்வொரு படியிலும் ஒரு திருப்புகழ் பாடினார்கள்.",
+ "description_en": "On the last night of December 1917 Sachidananda Swami of Vallimalai began to climb Tiruttani hill with a few disciples, singing a Tiruppugazh on every step.",
+ "hook": "யார் பாடுவது?",
+ "tag": "திருத்தணி",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Kathir",
+   "voice": "Iapetus",
+   "who": "a storyteller of fifty, low, close, smiling at the end",
+   "look": ""
+  },
+  {
+   "id": "swami",
+   "name": "Swami",
+   "voice": "Algenib",
+   "who": "a swami of about fifty, simple, glad and sure",
+   "look": "Full-length portrait of a South Indian swami of about fifty in the year 1917: warm brown face, long grey beard, long grey hair tied up, three lines of sacred ash on the forehead, a plain faded ochre cloth around the waist and another over the shoulders, a string of rudraksha beads, bare feet. Plain pale background."
+  },
+  {
+   "id": "lad",
+   "name": "Boy",
+   "voice": "Zephyr",
+   "who": "",
+   "look": "Full-length portrait of a Tamil boy of eight: bright clever brown face, short black hair, a thin line of sacred ash on the forehead, a plain white cotton veshti, bare chest, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "டிசம்பர் மாதத்தின் கடைசி இரவு. மலைப்படியில் பாட்டுச் சத்தம்!",
+   "tone": "low, already there, listening",
+   "gap": 0.7,
+   "facts": [
+    3,
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆயிரத்துத் தொள்ளாயிரத்துப் பதினேழு. திருத்தணி. பாடுவது, வள்ளிமலை சச்சிதானந்த சுவாமிகளும் சில சீடர்களும்.",
+   "tone": "setting the scene",
+   "gap": 0.6,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "விடிந்தால் ஜனவரி ஒன்று. பலர் மாலையோடு அதிகாரிகளைப் பார்க்கப் போவார்களாம். சுவாமிகள் நினைத்தது வேறாம்.",
+   "tone": "plain and friendly, no mockery",
+   "gap": 0.4,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "swami",
+   "text": "வருடத்தின் முதல் வணக்கம், முருகனுக்கு!",
+   "tone": "glad, simple, sure",
+   "gap": 0.7,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முந்நூற்று அறுபத்தைந்து படி. ஒவ்வொரு படியிலும், ஒரு திருப்புகழ்!",
+   "tone": "counting up, wonder",
+   "gap": 0.8,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆனால் படியேறிய சுவாமிகளின் தாய்மொழி, தமிழே இல்லையாம்!",
+   "tone": "turns it round, delighted",
+   "gap": 1.1,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மைசூர் அரண்மனையில் சமைத்தவராம். திருப்புகழ் புரிய வேண்டும் என்று, தமிழ் கற்றாராம்.",
+   "tone": "warm, slower",
+   "gap": 0.7,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சொல்லிக்கொடுத்தது யார்? பெரிய பண்டிதரா?",
+   "tone": "leaning in",
+   "gap": 1.1,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஒரு சின்னப் பையனாம்!",
+   "tone": "smiling, almost a whisper; stop there",
+   "gap": 2.7,
+   "facts": [
+    5
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night on a South Indian hill: a long flight of old stone steps climbs into the dark, small clay oil lamps burn on the steps, stars above, a small temple tower far up at the top. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [
+    "swami"
+   ],
+   "prompt": "Night on lamp-lit stone steps of a hill: {swami} stands on a step and sings with closed eyes and a joyful face, holding one small pair of brass cymbals together in front of his chest with both hands. Only one person."
+  },
+  {
+   "line": 1,
+   "word": 5,
+   "cast": [],
+   "prompt": "Night: the long lamp-lit stone steps of a hill seen from below, two small distant figures in simple white cotton cloth, seen from behind, climb slowly side by side with their arms at their sides, warm lamplight on their backs. Only these two people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "First grey light of morning on the veranda of a large old whitewashed house with round pillars, about 1917: a brass plate with a thick orange marigold garland and yellow bananas stands on a small wooden table. No people."
+  },
+  {
+   "line": 2,
+   "word": 8,
+   "cast": [
+    "swami"
+   ],
+   "prompt": "Close picture at night in warm lamplight: {swami} looks up with a happy sure face and folded hands, behind him a tall all-gold vel with a leaf-shaped blade stands upright in a stone base. Only one person."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Close picture at night: three old worn stone steps, on each one a small burning clay oil lamp and one red hibiscus flower. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "swami"
+   ],
+   "prompt": "Deep blue light before dawn: {swami} climbs the stone steps of a hill, seen from the side, one foot on the next step, one hand on his knee, a thin orange light on the horizon behind him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [],
+   "prompt": "Morning light in the large old kitchen of a South Indian palace, about 1900: one big round brass pot steams on a clay stove with a wood fire, copper vessels on a stone shelf, a long wooden ladle rests across the pot. No people."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Soft daylight on the floor of a simple old house: one open palm-leaf book lies on a low wooden stand, two small woven grass mats lie on either side of it, both empty. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "lad",
+    "swami"
+   ],
+   "prompt": "Soft daylight in a simple old house: {lad} sits on a grass mat with one finger raised like a strict little teacher; {swami} sits on the floor before him with folded legs and listens with a humble smile, hands in his lap. Only these two people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_2",
+   "line": 0
+  },
+  {
+   "track": "miracle_1",
+   "line": 4
+  },
+  {
+   "track": "childhood_1",
+   "line": 7
+  }
+ ],
+ "ambience": "night",
+ "quiet": [
+  8
+ ],
+ "search_words": [
+  "திருத்தணி படித்திருவிழா",
+  "வள்ளிமலை சுவாமிகள்",
+  "திருப்புகழ்",
+  "திருத்தணி முருகன்",
+  "புத்தாண்டு முருகன்",
+  "tiruttani padi vizha",
+  "vallimalai swamigal",
+  "thiruppugazh new year"
+ ]
+}

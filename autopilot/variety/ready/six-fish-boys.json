@@ -1,0 +1,234 @@
+{
+ "title": "சரவணப் பொய்கையில் காத்திருந்த ஆறு மீன்கள் யார்?",
+ "description_ta": "சரவணப் பொய்கையில் ஆறு மீன்கள் காத்திருந்ததாகக் கந்தபுராணம் சொல்கிறது. அவர்களின் காத்திருப்பு ஒரு மலையடிவாரம் வரை நீண்டது.",
+ "description_en": "Kandapuranam tells of six sons of a sage who waited as fish in Saravanam pond, and then waited again at the foot of a hill.",
+ "hook": "ஆறு மீன்கள்",
+ "tag": "கந்தபுராணம்",
+ "cast": [
+  {
+   "id": "teller",
+   "name": "Meena",
+   "voice": "Sulafat",
+   "who": "a storyteller of forty-five, warm, wondering, as if at a child's bedside",
+   "look": ""
+  },
+  {
+   "id": "son",
+   "name": "Son",
+   "voice": "Zephyr",
+   "who": "a young sage's son of about ten, shining with joy, pleading",
+   "look": "Full-length portrait of a young Tamil hermit boy of ten in ancient times: thin bright brown face, black hair in a topknot, three lines of sacred ash on the forehead, a plain pale orange cotton veshti, a string of small brown beads, bare feet. Plain pale background."
+  },
+  {
+   "id": "uma",
+   "name": "Uma",
+   "voice": "Aoede",
+   "who": "",
+   "look": "Full-length portrait of the goddess Uma as a gentle South Indian mother: calm beautiful brown face, a small gold crown, long black hair, a red dot on her forehead, a dark green silk sari with a gold border, a red blouse, gold necklaces, bare feet. Plain pale background."
+  }
+ ],
+ "lines": [
+  {
+   "who": "teller",
+   "text": "அந்தக் குளத்தில் ஆறு மீன்கள். ஆனால், அவை மீன்களே இல்லை!",
+   "tone": "leaning in with a secret",
+   "gap": 0.6,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆறு சிறுவர்கள். பராசர முனிவரின் பிள்ளைகள். ஒரு சாபத்தால், மீன்களானார்கள்.",
+   "tone": "quiet, a little sad",
+   "gap": 0.4,
+   "facts": [
+    1
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சரவணப் பொய்கையில் காத்திருந்தார்கள் என்கிறது கந்தபுராணம்.",
+   "tone": "slow",
+   "gap": 0.6,
+   "facts": [
+    1,
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஒருநாள், உமாதேவி கரைக்கு வந்தார். குழந்தை முருகனுக்குப் பால் கொடுத்தார்.",
+   "tone": "tender",
+   "gap": 0.4,
+   "facts": [
+    2
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "சில துளிகள் தண்ணீரில் விழுந்தன. ஆறு மீன்களும் குடித்தன.",
+   "tone": "holding the breath",
+   "gap": 0.8,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "மறுபடியும், ஆறு சிறுவர்கள்!",
+   "tone": "joy bursts out",
+   "gap": 0.5,
+   "facts": [
+    3
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "ஆனால், மறுபடியும் காத்திருப்பு. திருப்பரங்குன்றத்தில், இந்த முறை முருகனுக்காக.",
+   "tone": "the joy goes quiet",
+   "gap": 0.6,
+   "facts": [
+    4
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "பெரும் போர் முடியும் வரை, காத்திருந்தார்கள்.",
+   "tone": "long, patient",
+   "gap": 0.8,
+   "facts": [
+    5
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "திருச்செந்தூரிலிருந்து திரும்பும் வழியில், முருகன் வந்தார்!",
+   "tone": "light breaks in",
+   "gap": 0.4,
+   "facts": [
+    6
+   ]
+  },
+  {
+   "who": "son",
+   "text": "எங்களோடு இங்கேயே இருங்கள்!",
+   "tone": "hands folded, pleading with his whole heart",
+   "gap": 0.9,
+   "facts": [
+    7
+   ]
+  },
+  {
+   "who": "teller",
+   "text": "முருகன், அங்கேயே தங்கிவிட்டார்.",
+   "tone": "very soft; stop there",
+   "gap": 2.5,
+   "facts": [
+    7
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "word": 0,
+   "cast": [],
+   "prompt": "Soft green morning light: a clear lotus pond in a forest seen from above, six golden fish close together just under the surface, all looking up, pink lotus flowers around them. No people."
+  },
+  {
+   "line": 1,
+   "word": 0,
+   "cast": [],
+   "prompt": "Early morning at an empty hermitage in an ancient South Indian forest: a small hut of leaves, six small wooden water pots standing in a row on the ground before it, mist between the trees. No people."
+  },
+  {
+   "line": 2,
+   "word": 0,
+   "cast": [],
+   "prompt": "Blue moonlight on a wide still lotus pond in a forest, closed lotus buds, six small golden shapes glowing faintly under the dark water. No people."
+  },
+  {
+   "line": 3,
+   "word": 0,
+   "cast": [
+    "uma",
+    "god"
+   ],
+   "prompt": "Golden morning light on the grassy bank of a lotus pond: {uma} sits on the grass and holds {god} in her lap, both her arms around him, looking down at him with love. Only these two people."
+  },
+  {
+   "line": 4,
+   "word": 0,
+   "cast": [],
+   "prompt": "Very close picture in golden light: three shining white drops fall onto the green surface of a pond and make small round ripples, golden fish rise towards them from below. No people."
+  },
+  {
+   "line": 5,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Golden morning light in a lotus pond: {son} stands waist-deep in the water among pink lotus flowers, laughing with wonder, water running from his hair, both hands open in front of him. Only one person."
+  },
+  {
+   "line": 6,
+   "word": 0,
+   "cast": [
+    "son"
+   ],
+   "prompt": "Evening light at the foot of a huge bare rock hill: {son} sits cross-legged on a flat stone with folded hands and closed eyes, one small clay lamp burning on the ground before him. Only one person."
+  },
+  {
+   "line": 7,
+   "word": 0,
+   "cast": [],
+   "prompt": "Night at the foot of a huge bare rock hill in ancient South India: six small clay lamps burn low in a row on a flat stone, behind them an empty sandy path leads away in blue moonlight. No people."
+  },
+  {
+   "line": 8,
+   "word": 0,
+   "cast": [
+    "god"
+   ],
+   "prompt": "Golden sunrise at the foot of a huge bare rock hill: {god} sits on a large blue peacock on a sandy path and smiles at the viewer, holding his tall golden vel upright in one hand. Only one person."
+  },
+  {
+   "line": 9,
+   "word": 0,
+   "cast": [
+    "son",
+    "god"
+   ],
+   "prompt": "Golden sunrise at the foot of a huge bare rock hill: {son} kneels on the sandy path with folded hands and looks up with shining eyes at {god}, who stands before him with a smile and his arms at his sides; the golden vel stands upright in the ground behind him. Only these two people."
+  },
+  {
+   "line": 10,
+   "word": 0,
+   "cast": [],
+   "prompt": "Peaceful golden evening light: a tall golden vel with a leaf-shaped blade stands upright, its shaft planted firmly in the sandy ground at the foot of a huge bare rock hill, a blue peacock rests beside it, six small clay lamps burn in a row on a flat stone before it. No people."
+  }
+ ],
+ "music": [
+  {
+   "track": "hiding_1",
+   "line": 0
+  },
+  {
+   "track": "forgiveness_1",
+   "line": 8
+  }
+ ],
+ "ambience": "none",
+ "quiet": [],
+ "search_words": [
+  "சரவணப் பொய்கை",
+  "ஆறு மீன்கள்",
+  "திருப்பரங்குன்றம்",
+  "கந்தபுராணம் கதை",
+  "பராசர முனிவர்",
+  "kandapuranam story",
+  "saravana poigai",
+  "thiruparankundram murugan"
+ ]
+}
