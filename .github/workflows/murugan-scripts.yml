@@ -1,0 +1,40 @@
+name: Murugan Shorts - take in new scripts
+# Every day: looks for a branch claude/murugan-scripts-<date> of the last week (pushed by the weekly Claude task, autopilot/variety/AUTHOR.md),
+# checks its scripts again (autopilot/variety/intake.py opens every source page) and puts the good ones into the stock on main.
+# Only the code of main runs here; of the other branch only the files in autopilot/variety/incoming/ are read.
+run-name: Murugan Shorts - take in new scripts
+on:
+  schedule:
+    - cron: "20 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  scripts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency: {group: murugan-scripts, cancel-in-progress: false}
+    env:
+      PYTHONIOENCODING: utf-8
+      PYTHONPATH: ${{ github.workspace }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, fetch-depth: 0}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q numpy pillow soundfile
+      - name: Check and take
+        run: |
+          set -eo pipefail
+          touch intake.log
+          week_ago=$(date -d "8 days ago" +%s)
+          git for-each-ref --format="%(committerdate:unix) %(refname)" "refs/remotes/origin/claude/murugan-scripts-*" | while read -r at ref; do
+            if [ "$at" -gt "$week_ago" ]; then python -m autopilot.variety.intake take "$ref" </dev/null 2>&1 | tee -a intake.log; fi
+          done
+          echo "::notice title=murugan-scripts::$(tail -n 40 intake.log | sed ':a;N;$!ba;s/\n/%0A/g')"
+          git add autopilot/variety/bank/weekly.json autopilot/variety/ready 2>/dev/null || git add autopilot/variety/ready
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          python -m autopilot.variety.write > checked.log || { tail -n 20 checked.log; exit 1; }
+          git -c user.name=cloud -c user.email=cloud@users.noreply.github.com commit -q -m "Murugan Shorts: new checked scripts"
+          for wait in 0 10 30; do sleep $wait; git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; done
+          exit 1

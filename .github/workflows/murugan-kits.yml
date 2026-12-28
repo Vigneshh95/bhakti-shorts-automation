@@ -115,6 +115,14 @@ jobs:
               gh issue create --repo $env:GITHUB_REPOSITORY --title $title --assignee $env:GITHUB_REPOSITORY_OWNER --body "Only $ready are waiting. Days without one get the usual Murugan Short, so the channel is never empty. What happened: https://github.com/$env:GITHUB_REPOSITORY/actions/runs/$env:GITHUB_RUN_ID"
             }
           }
+          $scripts = Get-Content kits.log | Select-String "(\d+) prepared scripts left$" | Select-Object -Last 1
+          if ($scripts -and [int]$scripts.Matches.Groups[1].Value -lt 40) {
+            $title = "Few Murugan scripts are left"
+            $open = gh issue list --repo $env:GITHUB_REPOSITORY --state open --json title --jq ".[].title"
+            if ($open -notcontains $title) {
+              gh issue create --repo $env:GITHUB_REPOSITORY --title $title --assignee $env:GITHUB_REPOSITORY_OWNER --body "Fewer than 40 prepared scripts are left (about 80 days). The weekly Claude task that writes them has probably stopped: https://claude.ai/code/routines"
+            }
+          }
           $global:LASTEXITCODE = 0
 
       - name: The new Shorts (kept 14 days, to look at)

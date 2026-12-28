@@ -216,6 +216,7 @@ def refill(ahead: int = 6, most: int = 2, minutes: float = 100, keep_here: bool 
             save([name], f"Murugan Shorts: {name}")
     if not keep_here and (M.KITS / "ledger.json").exists():
         save([], "Murugan Shorts: the ledger")
+    log.info("▶ %d prepared scripts left", sum((write.READY / f"{e['id']}.json").exists() for v in bank().values() for e in v if ledger.free(e)))
     log.info("✅ %d made now, %d Shorts ready", made, ready := shelf.left(settings, history))
     return ready
 
