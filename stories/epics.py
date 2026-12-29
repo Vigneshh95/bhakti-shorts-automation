@@ -893,7 +893,14 @@ def _tidy(data: dict, source: str) -> None:
             t["book_look"] = ""
     for scene in data.get("scenes", []):
         for line in scene.get("lines", []):
-            line["text"] = tamil_letters(line.get("text", ""))
+            text = re.sub(r"\s*[:\u2013\u2014]\s*", ", ", tamil_letters(line.get("text", "")))      # a colon or a quote mark is no foreign word
+            line["text"] = re.sub(r"[\"'()\u2018\u2019\u201c\u201d]", "", text).strip(" ,")
+    ideas = data.get("thumb_pictures", [])
+    true = [i for i, t in enumerate(ideas, 1) if in_book(t.get("book_moment", ""), source)]
+    if 2 <= len(true) < len(ideas):      # two true pictures are enough: on 29 Dec 2026 a whole draft was lost for the third one's quote
+        data["thumb_pictures"] = [ideas[i - 1] for i in true]
+        for o in data.get("offers", []):      # 0: its picture is gone, so this offer goes too
+            o["picture"] = true.index(o["picture"]) + 1 if o.get("picture") in true else 0
     offers, pictures = data.get("offers", []), len(data.get("thumb_pictures", []))
     good = [o for o in offers if not any(e.startswith("offer ") for e in offer_errors([o], len(data.get("scenes", [])), pictures))]
     if len(good) >= 3:        # three good offers of five are enough to choose from

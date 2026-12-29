@@ -249,7 +249,8 @@ def _run(series: str, upload: bool, interactive: bool, settings: dict, make, Voi
         except writer.GoodModelsUsedUp as e:
             return f"{series}: the next story is waiting to be written tomorrow ({e})"
         except epics.NotGoodEnough:
-            tries[(k := epics.next_story(told)[0])] = tries.get(k, 0) + 1
+            refused = epics.next_story(told)[0]
+            tries[refused] = tries.get(refused, 0) + 1
             path.write_text(json.dumps(tries), encoding="utf-8")
             raise
         script["voice_per"] = settings.get("acting", {}).get("per", "turn")

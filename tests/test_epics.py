@@ -783,3 +783,40 @@ def test_a_long_rest_is_shortened_and_the_words_keep_their_places(tmp_path):
     assert abs(slow.duration - got.duration - (M.FELT_S - M.REST_S) * (1 - M.REST_KEEP) / M.EPIC_PACE) < .03      # after a question he waits longer
     assert M._quicker(line, "no ffmpeg", M.Cache(tmp_path / "cache")).words == got.words            # kept, not made twice
 
+
+def test_one_untrue_thumbnail_idea_does_not_cost_the_draft():
+    source = "The sage sat silent under the tree. The king came with joined palms to the forest."
+    good = {"title": "ஒரு முனிவர் கால் வைத்ததும் என்ன நடந்தது?", "line1": "யமனுக்கே", "line2": "சாபம்!", "answered_in_scene": 1}
+    ideas = [{"book_moment": "the sage sat silent under"}, {"book_moment": "words that nobody ever wrote"}, {"book_moment": "The king came with joined palms"}]
+    data = {"offers": [{**good, "picture": p} for p in (1, 2, 3, 3)], "scenes": [{}], "thumb_pictures": list(ideas)}
+    X._tidy(data, source)
+    assert data["thumb_pictures"] == [ideas[0], ideas[2]]
+    assert [o["picture"] for o in data["offers"]] == [1, 2, 2]          # still each on its own picture
+    data = {"offers": [], "scenes": [], "thumb_pictures": [ideas[0], ideas[1]]}
+    X._tidy(data, source)
+    assert len(data["thumb_pictures"]) == 2                             # one true idea is not enough: the draft is mended
+
+
+def test_a_colon_or_quote_mark_is_mended():
+    data = {"scenes": [{"lines": [{"text": "வால்மீகி எழுதியது இது: அங்க நாட்டில் \u201cவறட்சி\u201d வந்தது."}, {"text": "king வந்தான்."}]}]}
+    X._tidy(data, "")
+    first, second = (l["text"] for l in data["scenes"][0]["lines"])
+    assert first == "வால்மீகி எழுதியது இது, அங்க நாட்டில் வறட்சி வந்தது." and X.S._TAMIL.match(first)
+    assert not X.S._TAMIL.match(second)                                 # a foreign word is still refused
+
+
+def test_a_story_refused_by_every_check_is_counted(tmp_path, monkeypatch):
+    from stories import __main__ as M
+
+    def refuse(*a):
+        raise X.NotGoodEnough("no")
+    monkeypatch.setattr(X, "write", refuse)
+    monkeypatch.setattr(M, "_records", lambda *a: [])
+    monkeypatch.setattr(M, "_here", lambda: "laptop")
+    settings = writer.load_settings()
+    settings["paths"] = {**settings["paths"], "episodes": tmp_path}
+    for _ in range(2):
+        with pytest.raises(X.NotGoodEnough):
+            M._run("epics", False, False, settings, None, writer.GoodModelsUsedUp)
+    tries = json.loads(next(tmp_path.glob("epics-*/write_tries.json")).read_text(encoding="utf-8"))
+    assert tries == {X.next_story([])[0]: 2}
