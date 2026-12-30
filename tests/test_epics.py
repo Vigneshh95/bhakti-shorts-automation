@@ -798,7 +798,7 @@ def test_a_film_starts_at_once():
     from stories import make as M
 
     voice, fade = M.EPIC_VIDEO["voice"], M.EPIC_VIDEO["effects"]["fade"]
-    assert voice["lead_in_ms"] <= 500 and fade["in_s"] <= .2 and M.TITLE_S <= 1.6
+    assert voice["lead_in_ms"] <= 500 and fade["in_s"] == 0 and M.TITLE_S <= 1.6
 
 
 def test_one_untrue_thumbnail_idea_does_not_cost_the_draft():

@@ -218,6 +218,6 @@ Small numbers of one day: compare them with the retention graph the owner sends 
   still there at 0:10 about 80%, 0:15 62%, 0:30 50%, 1:20 35%, 4:06 32%, the last minute 26%. The story holds people; the first 80 seconds lose them. The only rise is
   at about 3:30 (he does not die, the sages come as birds). About three views of four were not "engaged": probably silent previews on the home page.
   Changed: `hook_errors` (a person speaks in the first two lines, scenes 1-2 at most 180 letters and four pictures or more, scene 3 at most 150), scene 1 is the thumbnail's moment in
-  large faces, no black start (fade 0.15 s, voice after 0.45 s), the title waits 1.6 s and stays over the first words. Goal for the second film: 60% at 0:30.
+  large faces, no black start (no fade in at all, voice after 0.45 s), the title waits 1.6 s and stays over the first words. Goal for the second film: 60% at 0:30.
 - Under 8 minutes YouTube allows no advertisement in the middle of a video: only matters once the channel earns.
 

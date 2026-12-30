@@ -64,7 +64,7 @@ EPIC_VIDEO = {
     # 84 px at 0.83: readable on a phone and clear of YouTube's own bar (Netflix, BBC and Google guidance, Dec 2026)
     "captions": {"hold_s": 0.9, "size": 84, "outline": 6, "position_y": 0.83, "max_chars": 56},
     "effects": {"kenburns": {"headroom": cinema.HEADROOM}, "watermark": {"size": 35}, "particles": {"enabled": False}, "hook": {"enabled": False},
-                "outro": {"enabled": False}, "transition": {"duration_s": 0.9}, "fade": {"in_s": 0.15, "out_s": 1.8}}}      # on the home page a film plays silently from its first frame: never from black
+                "outro": {"enabled": False}, "transition": {"duration_s": 0.9}, "fade": {"in_s": 0, "out_s": 1.8}}}      # on the home page a film plays silently from its first frame: never from black
 BREATH_S = 2.6      # the music alone after a scene the writer marked ("breath")
 # The owner, 27 Dec 2026: the telling is slightly slow, 8 minutes should be 7 to 7.3. Of the first film's 435 s of voice 116 s were
 # silence (up to 2.2 s between two sentences), so the long rests are shortened first and the voice itself hardly quickened.

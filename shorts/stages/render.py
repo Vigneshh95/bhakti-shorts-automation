@@ -51,7 +51,7 @@ def render(segments: list[visuals.Segment], effects: list[Effect], ass_path: Pat
     fx = cfg["effects"]
     vf = [f"ass={ass_path.name}:fontsdir=fonts"]
     if fx["fade"]["enabled"]:
-        vf += [f"fade=t=in:st=0:d={fx['fade']['in_s']}",
+        vf += [*([f"fade=t=in:st=0:d={fx['fade']['in_s']}"] if fx['fade']['in_s'] else []),
                f"fade=t=out:st={max(0, duration - fx['fade']['out_s']):.3f}:d={fx['fade']['out_s']}"]
     af = [audio.loudnorm_filter, f"aresample={cfg['audio']['sample_rate']}"]
     if fx["fade"]["enabled"]:
