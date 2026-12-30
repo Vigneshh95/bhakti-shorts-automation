@@ -24,6 +24,7 @@ kits = "murugan_kits"                # Shorts made in advance (autopilot/variety
 
 [variety]                           # four everyday problems, then one checked fact (temple, question, old line, story)
 enabled = true                      # false = every day the usual Short (one picture, Murugan's message)
+usual_between = 1                   # usual Shorts between two ready-made ones (0 = none), to compare how many people each kind reaches
 
 [content]
 channel_name = "BrahmaNadagam"

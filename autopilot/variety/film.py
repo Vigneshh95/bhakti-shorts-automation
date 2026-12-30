@@ -45,8 +45,18 @@ def _frame(path: Path, size: tuple[int, int]) -> np.ndarray:
     return im[y:y + H, x:x + W].astype(np.float32) / 255
 
 
-def render(kit: Path, out: Path, work: Path) -> Path:
-    """Raises if the kit is incomplete or the finished film isn't right."""
+OPENING = (1.8, 2.6)          # seconds that Murugan is seen first, while the first words are said
+
+
+def with_opening(shots: list, first_line_ends: float) -> list:
+    """The kit's pictures after the opening one; a picture that would be left under a second is not shown."""
+    until = round(min(max(first_line_ends, OPENING[0]), OPENING[1]), 2)
+    ends = [at for _, at in shots[1:]] + [float("inf")]
+    return [(None, 0.0)] + [(n, max(at, until)) for (n, at), end in zip(shots, ends) if end - max(at, until) >= 1]
+
+
+def render(kit: Path, out: Path, work: Path, opening: Path | None = None) -> Path:
+    """opening: a picture of Murugan shown first. Raises if the kit is incomplete or the finished film isn't right."""
     info = json.loads((kit / "kit.json").read_text(encoding="utf-8"))
     cfg = _look(load_config())
     W, H, dur = cfg["video"]["width"], cfg["video"]["height"], info["dur"]
@@ -57,9 +67,10 @@ def render(kit: Path, out: Path, work: Path) -> Path:
     out.parent.mkdir(parents=True, exist_ok=True)
 
     effects, segments = enabled_effects(cfg["effects"]), []
-    ends = [at for _, at in info["shots"][1:]] + [dur]
-    for (name, at), end in zip(info["shots"], ends):
-        f = _frame(kit / name, (W, H))
+    shots = with_opening(info["shots"], info["spans"][0][1]) if opening else info["shots"]
+    ends = [at for _, at in shots[1:]] + [dur]
+    for (name, at), end in zip(shots, ends):
+        f = _frame(kit / name if name else opening, (W, H))
         for e in effects:
             if e.has_bake:
                 f = e.bake(f)

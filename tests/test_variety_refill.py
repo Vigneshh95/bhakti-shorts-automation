@@ -297,3 +297,30 @@ def test_a_third_hand_is_found_by_majority(monkeypatch, tmp_path):
         answers = iter(counts)
         monkeypatch.setattr(look, "ask", lambda *a: dict(people=1, hands=[hand] * next(answers), feet=[]))
         assert bool(look.extra_hand(tmp_path / "p.png")) == bad
+
+
+def test_what_cannot_be_in_a_picture_is_found(monkeypatch, tmp_path):
+    """The Short of 30 Dec 2026: a blade three times his face, rain on a sunny day, a girl standing on a seesaw. All were approved."""
+    from PIL import Image
+
+    Image.new("RGB", (64, 112)).save(tmp_path / "p.png")
+    child = dict(who="child", posture="sits", on="seesaw", head=[265, 400, 453, 600])
+    blade = lambda size: [dict(box=[100, 100, 100 + size, 180])]
+    for order, seen, fault in (
+            ("{god} on a seesaw, his vel by him", dict(people=[child], blades=blade(542)), "blade"),
+            ("{god} on a seesaw, his vel by him", dict(people=[child], blades=blade(210)), ""),
+            ("noon under a big rain tree", dict(people=[child], falling="rain"), "rains"),
+            ("a rainy evening", dict(people=[child], falling="rain"), ""),
+            ("{girl} sits on the high end", dict(people=[{**child, "posture": "stands"}]), "stands on"),
+            ("{god} with his vel", dict(people=[child], objects=["golden bow held by child"]), "bow"),
+            ("an empty lane", dict(people=[]), "")):
+        monkeypatch.setattr(look, "ask", lambda *a: dict(dict(blades=[], falling="none", objects=[]), **seen))
+        why, fix = look.odd_scene(tmp_path / "p.png", order)
+        assert (fault in why and bool(fix)) if fault else not why
+
+
+def test_a_rain_tree_does_not_make_it_rain():
+    s = write.finished(draft(), ENTRY, "n")
+    s["shots"][0]["prompt"] = "Noon under one big rain tree. No people."
+    s["shots"][0]["cast"] = []
+    assert "rain" not in make._prompt(s, s["shots"][0])

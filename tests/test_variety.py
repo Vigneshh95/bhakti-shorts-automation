@@ -34,6 +34,7 @@ def _kit(settings, name, kind="story", dur=30.0):
 
 def test_four_everyday_problems_then_one_fact(settings, tmp_path):
     h, told = History(tmp_path / "h.json"), []
+    settings["variety"]["usual_between"] = 0
     for i in range(12):
         _kit(settings, f"p{i:02}", "problem")
     for i in range(3):
@@ -46,6 +47,7 @@ def test_four_everyday_problems_then_one_fact(settings, tmp_path):
 
 
 def test_shelf_goes_in_order_but_not_the_same_kind_twice_running(settings, tmp_path):
+    settings["variety"]["usual_between"] = 0
     h = History(tmp_path / "h.json")
     assert shelf.next_kit(DAY, settings, h) is None                       # no shelf at all
     for name, kind in (("01", "story"), ("02", "story"), ("03", "temple")):
@@ -68,12 +70,44 @@ def test_no_kit_on_a_festival_or_when_switched_off(settings, tmp_path):
     assert shelf.next_kit(DAY, settings, h) is None
 
 
+def test_the_usual_short_and_the_ready_made_ones_take_turns(settings, tmp_path):
+    h = History(tmp_path / "h.json")
+    for n in ("01", "02"):
+        _kit(settings, n, "problem")
+    assert shelf.next_kit(DAY, settings, h).name == "01"
+    h.add({"date": "2026-12-29", "kit": "01", "kind": "problem", "video_id": "x"})
+    assert shelf.next_kit(DAY, settings, h) is None
+    h.add({"date": "2026-12-31", "image": "b.png"})                         # a preview: the usual one's turn is not over
+    assert shelf.next_kit(DAY, settings, h) is None
+    h.add({"date": "2026-12-31", "image": "b.png", "video_id": "y"})
+    assert shelf.next_kit(DAY, settings, h).name == "02"
+
+
+def test_murugan_is_seen_first_and_named_in_the_title(settings, tmp_path):
+    h = History(tmp_path / "h.json")
+    _fake = settings["paths"]["image_folder"]
+    _fake.mkdir(parents=True)
+    for n in ("a.png", "b.png", "c.png"):
+        Image.new("RGB", (90, 160), "gold").save(_fake / n)
+    h.runs = [{"image": "a.png"}, {"opening": "b.png"}]
+    assert shelf.opening(settings, h).name == "c.png"                        # never shown
+    h.runs.append({"image": "c.png"})
+    assert shelf.opening(settings, h).name == "a.png"                        # not shown for longest
+    # he stays until the first words are said, not longer than 2.6 s; a picture left with under a second goes
+    shots = [["a.jpg", 0.0], ["b.jpg", 3.0], ["c.jpg", 9.0]]
+    assert film.with_opening(shots, 4.0) == [(None, 0.0), ("b.jpg", 3.0), ("c.jpg", 9.0)]
+    assert film.with_opening([["a.jpg", 0.0], ["b.jpg", 7.0]], 1.0) == [(None, 0.0), ("a.jpg", 1.8), ("b.jpg", 7.0)]
+    assert shelf.title(dict(id="x", kind="problem", title="முருகா, உதவு")) == "முருகா, உதவு"
+    for kind in KINDS:
+        assert "முருகன்" in shelf.title(dict(id="x", kind=kind, title="பையன் பேசல"))
+
+
 def test_daily_run_posts_the_kit_once(settings, monkeypatch):
     st = _fake_world(monkeypatch, settings)
     _kit(settings, "01")
-    monkeypatch.setattr(film, "render", lambda kit, out, work: out.parent.mkdir(parents=True, exist_ok=True) or out.write_bytes(b"mp4"))
+    monkeypatch.setattr(film, "render", lambda kit, out, work, opening=None: out.parent.mkdir(parents=True, exist_ok=True) or out.write_bytes(b"mp4"))
     rec = run_mod.run(DAY, interactive=False)
-    assert rec["kit"] == "01" and rec["video_id"] == "VID123" and st["renders"] == 0 and len(st["uploads"]) == 1
+    assert rec["kit"] == "01" and rec["opening"] == "a.png" and rec["image_digest"] and rec["video_id"] == "VID123" and st["renders"] == 0 and len(st["uploads"]) == 1
     run_mod.run(DAY, interactive=False)
     assert len(st["uploads"]) == 1                                         # never twice a day
 
@@ -88,7 +122,7 @@ def test_a_broken_kit_gives_the_usual_short(settings, monkeypatch):
 def test_a_failed_upload_does_not_post_a_second_short(settings, monkeypatch):
     st = _fake_world(monkeypatch, settings)
     _kit(settings, "01")
-    monkeypatch.setattr(film, "render", lambda kit, out, work: out.parent.mkdir(parents=True, exist_ok=True) or out.write_bytes(b"mp4"))
+    monkeypatch.setattr(film, "render", lambda kit, out, work, opening=None: out.parent.mkdir(parents=True, exist_ok=True) or out.write_bytes(b"mp4"))
     monkeypatch.setattr("autopilot.youtube.upload", lambda *a: (_ for _ in ()).throw(RuntimeError("network")))
     with pytest.raises(RuntimeError, match="network"):
         run_mod.run(DAY, interactive=False)
@@ -102,7 +136,7 @@ def test_film_from_a_kit_is_the_right_size_length_and_loudness(settings, tmp_pat
     from shorts import ffmpeg
 
     ffmpeg.run(load_config()["paths"]["ffmpeg"], ["-i", str(tmp_path / "s.wav"), "-c:a", "aac", str(folder / "sound.m4a")])
-    out = film.render(folder, tmp_path / "film.mp4", tmp_path / "work")    # raises unless check() is satisfied
+    out = film.render(folder, tmp_path / "film.mp4", tmp_path / "work", folder / "b.jpg")    # raises unless check() is satisfied
     assert out.stat().st_size > 20_000
 
 

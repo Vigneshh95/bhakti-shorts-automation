@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import io
 import json
+import re
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -76,6 +77,35 @@ def extra_hand(p: Path) -> str:
     return bad[0] if len(bad) >= 2 else ""
 
 
+SCENE_SYSTEM = """You describe a painting exactly as it is, for someone who cannot see it. Report only what is painted, never what would make sense; paintings often contain mistakes.
+people: every person: who (child, girl, man ...), posture (one of: sits, stands, squats, kneels, lies, walks, rides, other), on (exactly what is under the feet or the seat),
+head = box of the head from chin to the top of the hair. blades: box of every spear blade: only the broad flat metal part, without its pole (empty list if there is none).
+Boxes are [ymin, xmin, ymax, xmax] in 0-1000. falling: rain, snow or none: look for thin pale streaks or drops across the whole picture. objects: every spear, bow, pole, stick
+and plank, and what holds or supports each."""
+SCENE_SCHEMA = _obj(people=_list(_obj(who=_S, posture=_S, on=_S, head=_list(_I))), blades=_list(_obj(box=_list(_I))), falling=_S, objects=_list(_S))
+BLADE = 1.6                  # times the height of the head: good pictures have 0.9 to 1.2, the giant one of 30 Dec 2026 had 2.9
+
+
+def odd_scene(p: Path, order: str) -> tuple[str, str]:
+    """(what cannot be right, what to paint instead). Asked "is it right?" the models say yes to a giant vel, rain on a
+    sunny day or a girl standing on a seesaw (30 Dec 2026); made to describe the picture first they report all three."""
+    r = ask(SCENE_SYSTEM, "Describe this painting.", SCENE_SCHEMA, [("1", _jpeg(p, 1024))], LIGHT)
+    order = order.lower().replace("rain tree", "tree")
+    heads = [h["head"][2] - h["head"][0] for h in r["people"] if len(h["head"]) == 4]
+    blades = [max(b["box"][2] - b["box"][0], b["box"][3] - b["box"][1]) for b in r["blades"] if len(b["box"]) == 4]
+    if heads and blades and max(blades) > BLADE * max(heads):
+        return "the blade of the vel is far too big", "The spear is slim and its small blade is no longer than the child's face."
+    falling = r["falling"].lower()
+    if ("rain" in falling or "snow" in falling) and not re.search(r"rain|snow|storm|monsoon|drizzl|wet|drops", order):
+        return "it rains in the picture", "Dry clear weather with a clean bright sky."
+    for h in r["people"]:
+        if h["posture"] == "stands" and (on := re.search(r"seesaw|see-saw|swing|chair|stool|scooter|bicycle", h["on"].lower())) and not re.search(r"stands? on", order):
+            return f"{h['who']} stands on the {on[0]}", f"Everyone on the {on[0]} is seated on it, with bent knees."
+    if any(re.search(r"\bbow\b", o.lower()) for o in r["objects"]) and not re.search(r"\bbow\b", order):
+        return "there is a bow", "His only weapon is one slim golden spear; his hands are otherwise free."
+    return "", ""
+
+
 def _judge(s: dict, todo: list[tuple[str, str]], people: dict[str, Path]) -> dict[str, dict]:
     """todo: (label, what it should show)."""
     folder, out = M.WORK / s["id"] / "pics", {}
@@ -90,6 +120,10 @@ def _judge(s: dict, todo: list[tuple[str, str]], people: dict[str, Path]) -> dic
         for n, why in zip(fine, pool.map(lambda n: extra_hand(folder / f"{n}.png"), fine)):
             if why:
                 out[n] |= dict(ok=False, fault=why, fix="Exactly one left hand and one right hand for each person, both clearly joined to their arms.")
+        orders, fine = dict(todo), [n for n in fine if out[n]["ok"]]
+        for n, (why, fix) in zip(fine, pool.map(lambda n: odd_scene(folder / f"{n}.png", orders[n]), fine)):
+            if why:
+                out[n] |= dict(ok=False, fault=why, fix=fix)
     return out
 
 

@@ -206,7 +206,7 @@ def style(s: dict, figures: str = FIGURES) -> str:
 
 
 def _prompt(s: dict, shot: dict) -> str:
-    text, uses = shot["prompt"], shot.get("cast", [])
+    text, uses = shot["prompt"].replace("rain tree", "shade tree"), shot.get("cast", [])       # the painter paints rain around a "rain tree"
     for n, who in enumerate(uses, 1):
         if who in ("god", "kid"):
             text = text.replace("{god}", GOD.format(n=n)).replace("{boy}", BOY.format(n=n))

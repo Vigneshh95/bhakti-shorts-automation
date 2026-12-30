@@ -234,7 +234,9 @@ def _ready_kit(settings: dict, day: date, history, timer: StageTimer) -> tuple[d
             log.warning("  only %d ready-made Shorts left; after them every day gets the usual one", left)
         out = _free_output_path(settings["paths"]["output"] / f"{settings['series']['output_prefix']}_{day.isoformat()}.mp4")
         with timer.stage("video"):
-            film.render(folder, out, settings["paths"]["episodes"] / day.isoformat() / "kit")
+            first = shelf.opening(settings, history)
+            film.render(folder, out, settings["paths"]["episodes"] / day.isoformat() / "kit", first)
+            info["opening"] = first
         out.with_suffix(".fingerprint").unlink(missing_ok=True)    # this file is no longer the usual Short's
         return info, out
     except Exception as e:  # noqa: BLE001 -- never lose a day over it
@@ -251,6 +253,7 @@ def _post_kit(kit: tuple[dict, Path], settings: dict, day: date, history, upload
     log.info("  title: %s", script.youtube_title)
     record = {"date": day.isoformat(), "theme": f"kit: {info['id']}", "title": script.youtube_title, "writer": "kit",
               "kit": info["id"], "kind": info["kind"], "video": str(out),
+              **({"opening": info["opening"].name, "image_digest": library._digest(info["opening"])} if info.get("opening") else {}),
               "made_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
     return _finish(record, script, out, settings, history, upload, signed_in, publish_now, interactive, timer)
 
