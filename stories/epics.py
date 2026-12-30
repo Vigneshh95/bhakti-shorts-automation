@@ -415,7 +415,7 @@ a palace in the next picture):
 - Scenes come in sequences: 2-5 neighbouring scenes in ONE place at ONE time of day. The place, the
   light, who is there, and how they are (seated, bound, wounded) stay the same until the story moves
   them. People caught or present are still there in the next scene.
-- A new place opens wide, so that the viewer sees where everyone is; then the camera comes closer; the
+- A new place opens wide (never scene 1), so that the viewer sees where everyone is; then the camera comes closer; the
   strongest line is a close-up.
 - When the place or the time changes, the first line says or clearly implies where we are and why.
   Coming back from the hook needs a bridge ("இந்தக் கோபம் தொடங்கியது... பல ஆண்டுகளுக்கு முன்").
@@ -434,17 +434,26 @@ a palace in the next picture):
 HOW IT IS TOLD, {smin}-{smax} scenes (about 7 to 7.5 minutes, {lmin} to {lmax} Tamil letters spoken in all). The shape of this episode, as far as the
 chapters allow it: {shape}
 The parts below are its bones; let the shape decide their length and what is held back:
-1. The hook (scenes 1 and 2, at most three SHORT lines each, about 20 seconds together): open on the most striking moment or question of the story (a curse
+1. The hook decides the film: of the first film's viewers HALF left in the first 30 seconds and a sixth more in the next minute; almost all who were still
+   there stayed to the end. It opened on a wide, quiet picture, and a person spoke only after 19 seconds. On the phone's home page it also plays WITHOUT SOUND.
+   (scenes 1 and 2, at most three SHORT lines each, {hook} letters together, under 20 seconds): start in the middle of the hottest quarrel. The first or
+   second line is SPOKEN by a person of the story, at most 45 letters, in anger, fear or pain. Scene 1's picture is the very moment of the best
+   thumbnail picture: two large faces against each other (or one, stunned), in strong light and colour, so that who is against whom is understood without sound; never a wide
+   hall, an empty place or people standing quietly. Scenes 1 and 2 have at least four pictures together (shots), each nearer or stronger than the last. Open on the most striking moment or question of the story (a curse
    spoken, a god in disguise, an impossible demand) before going back to how it began. The very
    first line says the paradox of the title; and one line of scene 1 says which epic and whose, in a few
    words ("வியாசர் எழுதிய மகாபாரதத்தில் உள்ள கதை இது." / "வால்மீகி எழுதிய ராமாயணத்தில்..."): the viewer must know it within 15 seconds; no greeting, no invitation, no introduction. Raise the question, never answer it: if the secret is
    WHY someone was cursed, the hook shows the curse and asks why. When the hottest moment is something a person SAYS, that person's
-   line comes first. A person of the story speaks in scene 1 or 2. (The title appears after scene 2.)
+   line comes first. (The title appears after scene 2.)
+   Scene 3 goes back to the beginning in at most {bridge} letters, and trouble is already on its way there: no calm description of a place, a habit or a
+   virtue before something happens. By scene 4 someone is in danger or must choose.
 PACE (the first film's average viewer left at 3:15 of 8:14: its quiet beginning took 2.5 minutes, the meeting its title promised came at 5:49):
 - first_blow_scene: the first great blow of the story (the verdict, the loss, the curse, the impossible demand) falls before a quarter of the
   film is over (about 1:45). What only leads up to it is told in a few lines: who comes, what is found, who is accused is ONE scene each, not three.
 - promise_scene: the meeting or deed that the title and thumbnail promise BEGINS soon after the middle (before 55% of the
   film) and then gets room; if the chapters bring it later, let the title promise something that comes earlier. Never pad the way there; never change the order of the chapters for it.
+- What brought the first film's viewers back was a wonder: he does not die on the stake; sages come as birds in the night. Give each wonder of the chapters its own
+  scene and picture, right after the darkest line before it.
 - Never sound like an ending before the end: no "is his story over?", no wise closing line, no long calm in the middle. A scene
   that closes one thing opens the next in its last line.
 2. The world and the people (2-4 scenes): who they are and what they want, in a few vivid strokes.
@@ -610,7 +619,8 @@ ANY of these hold:
   that the look leaves out; book_look = "" although the chapters describe the person;
 - a thumbnail picture that is not the moment of its book_moment: other people, another place, another gesture;
 - an offer (title, thumbnail words) that promises something the script does not tell, or gives the answer away;
-- a dull opening: the first two scenes must hook a viewer at once;
+- a dull opening: with the sound off, scene 1's picture must show at once who is against whom, in large faces; the first two lines must make a stranger ask
+  "why?"; scene 3 or 4 spends its lines on a calm description instead of trouble: say what to cut;
 - a slow stretch: two neighbouring scenes that bring no new fact, choice or danger (quote them and say what to cut), or a line in the
   middle that sounds like the end of the story;
 - first_blow_scene or promise_scene names a scene in which that does not happen. (The narrator's one short question to the viewer in
@@ -689,6 +699,7 @@ def _words() -> str:
     return "; ".join(f"{k} ({v[0]})" for k, v in CANON.items())
 
 
+HOOK, BRIDGE = 180, 150      # letters: scenes 1 and 2 together; scene 3 (the first film: 209 and 198, 58 seconds, and 58% of its viewers were gone)
 LETTERS = (3600, 4400)      # spoken in one film: about 6.5 to 8 minutes at make.EPIC_PACE
 
 
@@ -811,12 +822,28 @@ def validate(data: dict, settings: dict, entry: tuple) -> list[str]:
     if data.get("thumb_theme") not in THEMES:
         errors.append(f"thumb_theme must be one of {', '.join(THEMES)}")
     errors += offer_errors(data.get("offers", []), len(scenes), len(data.get("thumb_pictures", [])))
-    errors += pace_errors(data)
+    errors += pace_errors(data) + hook_errors(scenes)
     return errors
 
 
 FIRST_BLOW, PROMISE = 0.30, 0.60      # of the film; a little more than the writer is told, so that a good script does not fall for one line
 _FALSE_END = re.compile(r"கதை.{0,20}முடி(ந்த|வு)")
+
+
+def hook_errors(scenes: list[dict]) -> list[str]:
+    """The first minute, where the first film lost 58% of its viewers (YouTube's retention graph, 30 Dec 2026)."""
+    if len(scenes) < 3:
+        return []
+    errors, size = [], [sum(len(l.get("text", "")) for l in sc.get("lines", [])) for sc in scenes[:3]]
+    if size[0] + size[1] > HOOK:
+        errors.append(f"scenes 1 and 2 have {size[0] + size[1]} letters together; at most {HOOK} are wanted: say the hook shorter")
+    if size[2] > BRIDGE:
+        errors.append(f"scene 3 has {size[2]} letters; at most {BRIDGE} are wanted: go to the trouble at once")
+    if not any(l.get("speaker") != "narrator" and l.get("text", "").strip() for l in scenes[0].get("lines", [])[:2]):
+        errors.append("the first or second line of scene 1 must be spoken by a person of the story")
+    if (seen := 2 + sum(len(sc.get("shots", [])) for sc in scenes[:2])) < 4:
+        errors.append(f"scenes 1 and 2 have {seen} pictures; give them at least four together (shots)")
+    return errors
 
 
 def pace_errors(data: dict) -> list[str]:
@@ -874,7 +901,7 @@ def to_story(data: dict, entry: tuple) -> dict:
 
 
 DRAFTS = 5          # drafts the reviewer reads
-FORM_FAULTS = 4     # drafts sent back before that for their form (too few pictures, a missing place)
+FORM_FAULTS = 6     # drafts sent back before that for their form (too few pictures, a missing place)
 _CHILLU = {"\u0d7a": "\u0ba3\u0bcd", "\u0d7b": "\u0ba9\u0bcd", "\u0d7c": "\u0bb0\u0bcd", "\u0d7d": "\u0bb2\u0bcd", "\u0d7e": "\u0bb3\u0bcd"}
 
 
@@ -929,7 +956,7 @@ def write(settings: dict, told: list[str], keep: Path | None = None) -> dict:
              "next_about": next_story([*told, entry[0]])[5],
              "translation": written.split("(")[-1].rstrip(")"), "citation_spoken": spoken}
     system = SYSTEM.format(about=entry[5], smin=smin, smax=smax, maxc=settings["content"]["max_line_chars"],
-                           canon=_words(), n=EPIC_CHARS, title_max=TITLE_MAX, lmin=LETTERS[0], lmax=LETTERS[1],
+                           canon=_words(), n=EPIC_CHARS, title_max=TITLE_MAX, hook=HOOK - 20, bridge=BRIDGE - 10, lmin=LETTERS[0], lmax=LETTERS[1],
                            themes="; ".join(f"{k}: {t['for']}" for k, t in THEMES.items()), **names)
     text = source_text(entry)
     if entry[6].lower() not in text.lower():

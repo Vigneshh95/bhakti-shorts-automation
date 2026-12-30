@@ -214,5 +214,10 @@ Small numbers of one day: compare them with the retention graph the owner sends 
 - One question to the viewer in the middle (`ask_scene`), because few pressed like and nobody was asked before 7:44.
 - Slow telling: 116 of the 435 seconds of voice were silence inside the clips. `make._quicker` shortens plain rests to about 0.4 s, those after "..." or a question only to about 0.7 s (the music rises there), then speeds the voice by 6%; the
   first film's own voices come to 7:08 so. Finished voices are reused. Trial: `.cache/pace.py`.
+- **The retention graph of 30 Dec 2026** (927 views, 237 engaged, 183 people; shown 8,265 times to 663 people, clicked 2.55%; 2:52 = 35% watched; phone 90%, new viewers 96%):
+  still there at 0:10 about 80%, 0:15 62%, 0:30 50%, 1:20 35%, 4:06 32%, the last minute 26%. The story holds people; the first 80 seconds lose them. The only rise is
+  at about 3:30 (he does not die, the sages come as birds). About three views of four were not "engaged": probably silent previews on the home page.
+  Changed: `hook_errors` (a person speaks in the first two lines, scenes 1-2 at most 180 letters and four pictures or more, scene 3 at most 150), scene 1 is the thumbnail's moment in
+  large faces, no black start (fade 0.15 s, voice after 0.45 s), the title waits 1.6 s and stays over the first words. Goal for the second film: 60% at 0:30.
 - Under 8 minutes YouTube allows no advertisement in the middle of a video: only matters once the channel earns.
 

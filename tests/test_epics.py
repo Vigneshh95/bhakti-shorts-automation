@@ -784,6 +784,23 @@ def test_a_long_rest_is_shortened_and_the_words_keep_their_places(tmp_path):
     assert M._quicker(line, "no ffmpeg", M.Cache(tmp_path / "cache")).words == got.words            # kept, not made twice
 
 
+def test_the_first_films_opening_would_be_sent_back():
+    """Half of its viewers left in 30 seconds: a slow narrator, a wide hall, a person's voice only after 19 seconds."""
+    line = lambda n, who="narrator": {"speaker": who, "text": "அ" * n}
+    old = [{"lines": [line(42), line(50), line(54)], "shots": [{}]}, {"lines": [line(37, "tale_1"), line(26)], "shots": []}, {"lines": [line(66)] * 3, "shots": [{}]}]
+    said = " ".join(X.hook_errors(old))
+    assert all(w in said for w in ("209 letters", "scene 3 has 198", "spoken by a person", "3 pictures"))
+    new = [{"lines": [line(37, "tale_1"), line(45), line(40)], "shots": [{}, {}]}, {"lines": [line(30)], "shots": []}, {"lines": [line(45)] * 3, "shots": [{}]}]
+    assert X.hook_errors(new) == []
+
+
+def test_a_film_starts_at_once():
+    from stories import make as M
+
+    voice, fade = M.EPIC_VIDEO["voice"], M.EPIC_VIDEO["effects"]["fade"]
+    assert voice["lead_in_ms"] <= 500 and fade["in_s"] <= .2 and M.TITLE_S <= 1.6
+
+
 def test_one_untrue_thumbnail_idea_does_not_cost_the_draft():
     source = "The sage sat silent under the tree. The king came with joined palms to the forest."
     good = {"title": "ஒரு முனிவர் கால் வைத்ததும் என்ன நடந்தது?", "line1": "யமனுக்கே", "line2": "சாபம்!", "answered_in_scene": 1}

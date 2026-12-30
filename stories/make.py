@@ -60,17 +60,17 @@ VIDEO = {
 
 EPIC_VIDEO = {
     "audio": {"true_peak_db": -2.0},      # room for what AAC adds
-    "voice": {"line_gap_ms": 300, "lead_in_ms": 1200, "tail_ms": 4500},
+    "voice": {"line_gap_ms": 300, "lead_in_ms": 450, "tail_ms": 4500},      # half of the first film's viewers left in 30 s: no waiting at the start
     # 84 px at 0.83: readable on a phone and clear of YouTube's own bar (Netflix, BBC and Google guidance, Dec 2026)
     "captions": {"hold_s": 0.9, "size": 84, "outline": 6, "position_y": 0.83, "max_chars": 56},
     "effects": {"kenburns": {"headroom": cinema.HEADROOM}, "watermark": {"size": 35}, "particles": {"enabled": False}, "hook": {"enabled": False},
-                "outro": {"enabled": False}, "transition": {"duration_s": 0.9}, "fade": {"in_s": 1.2, "out_s": 1.8}}}
+                "outro": {"enabled": False}, "transition": {"duration_s": 0.9}, "fade": {"in_s": 0.15, "out_s": 1.8}}}      # on the home page a film plays silently from its first frame: never from black
 BREATH_S = 2.6      # the music alone after a scene the writer marked ("breath")
 # The owner, 27 Dec 2026: the telling is slightly slow, 8 minutes should be 7 to 7.3. Of the first film's 435 s of voice 116 s were
 # silence (up to 2.2 s between two sentences), so the long rests are shortened first and the voice itself hardly quickened.
 EPIC_PACE, REST_S, REST_KEEP = 1.06, 0.38, 0.35     # speed; a rest up to REST_S stays, of what is longer REST_KEEP stays
 FELT_S = 0.7        # ... and up to this after "..." or a question: there the listener waits, and the music rises
-TITLE_AFTER, TITLE_S = 2, 2.8      # the epics' title stands after the two opening scenes
+TITLE_AFTER, TITLE_S = 2, 1.6      # the epics' title comes after the two opening scenes: this long alone, then on over the first words
 
 # The one Short of each epic (stories/teaser.py) is a small upright film of its own, made by the same steps.
 SHORT_SIZE = (768, 1344)
@@ -869,7 +869,7 @@ def _epic_scenes(script: dict, aud, scene_of: list[int], bounds: list[float], im
     if len(scenes) > TITLE_AFTER and not script.get("vertical"):      # the title stands in the pause before that scene speaks
         first = aud.line_spans[scene_of.index(TITLE_AFTER)][0]
         bounds[TITLE_AFTER] = first - TITLE_S - 0.3
-        title = (first - TITLE_S, first - 0.5)
+        title = (first - TITLE_S, first - 0.3)
     starts = _line_starts(scenes, aud, scene_of)
     hits = [(s.get("hit", "none"), starts[i][min(max(int(s.get("hit_line", 1)), 1), len(starts[i])) - 1] - 0.35)
             for i, s in enumerate(scenes)]
@@ -917,8 +917,11 @@ def _epic_scenes(script: dict, aud, scene_of: list[int], bounds: list[float], im
                 names.append((known[who], speaks or starts[i][0]))
     behind = next((v["name"] for v, s in zip(shown, shots) if title and s.start <= title[1] <= s.end), "")
     faces = [q["box"] for q in script.get("seen", {}).get(behind, {}).get("people", [])]
+    low = any(b[1] < .42 for b in faces)
+    if title and not low:      # it may stay over the first words; a low title would stand on their captions
+        title = (title[0], title[1] + 1.4)
     cinema.titles(ass, H, W, script["title_ta"], script.get("series_name_ta", ""), title, names, aud.duration,
-                  script.get("source_name_ta", ""), script.get("author_line_ta", ""), low=any(b[1] < .42 for b in faces))
+                  script.get("source_name_ta", ""), script.get("author_line_ta", ""), low=low)
     return shots
 
 
