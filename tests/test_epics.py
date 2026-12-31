@@ -735,6 +735,9 @@ def test_a_refused_draft_is_mended_and_not_begun_again(tmp_path, monkeypatch):
     assert json.loads(keep.read_text(encoding="utf-8"))["story_id"] == entry[0]
     assert X.write(settings, [], keep)["scenes"][0]["lines"][0]["text"] == "அவன்"
     assert "scene 5 tells the end" in asked[4][1]              # the next day goes on from there
+    assert "MEND the previous answer" in asked[4][1]            # one fault costs one line, not a new script
+    before = asked[4][1].split("Earlier drafts were refused for these")[1]
+    assert "too few pictures" in before and "scene 5 tells the end" not in before.split("\nMEND")[0]
 
 
 def test_three_good_offers_of_five_are_enough():

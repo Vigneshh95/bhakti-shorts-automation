@@ -963,12 +963,21 @@ def write(settings: dict, told: list[str], keep: Path | None = None) -> dict:
         raise RuntimeError(f"the chapters for {entry[0]} ({written}) do not mention {entry[6]!r}: check STORIES")
     log.info("  %s, from %s (%d letters of source)", entry[0], written, len(text))
     user, feedback = "Write the episode from these chapters.\n\n" + text, ""
+    past: list[str] = []      # what earlier drafts were refused for
+
     def faults(data: dict, problems: list[str]) -> str:
+        """Mend, do not rewrite: on 31 Dec 2026 nine drafts were refused, the last ones each for one new fault."""
+        before = [p for p in past if p not in problems][-12:]
         return ("\n\nYour previous answer had these problems; fix all of them:\n- " + "\n- ".join(problems)
+                + ("\nEarlier drafts were refused for these; none of them may come back:\n- " + "\n- ".join(before) if before else "")
+                + "\nMEND the previous answer, do not write a new one: change only the lines, pictures and fields that these problems name, and what must "
+                "change with them (scene numbers, a count of letters or scenes). Copy everything else word for word."
                 + "\nPrevious answer:\n" + json.dumps(data, ensure_ascii=False))
 
     if keep and keep.exists() and (old := json.loads(keep.read_text(encoding="utf-8"))).get("story_id") == entry[0]:
+        past = old.get("past", [])
         feedback = faults(old["data"], old["problems"])
+        past += old["problems"]
         log.info("  going on from the last refused draft")
     reviews = form = 0
     while reviews < DRAFTS and form < FORM_FAULTS:
@@ -990,7 +999,8 @@ def write(settings: dict, told: list[str], keep: Path | None = None) -> dict:
             log.warning("  draft rejected: %s", "; ".join(problems)[:400])
         feedback = faults(data, problems)
         if keep:
-            keep.write_text(json.dumps({"story_id": entry[0], "problems": problems, "data": data}, ensure_ascii=False), encoding="utf-8")
+            keep.write_text(json.dumps({"story_id": entry[0], "problems": problems, "past": past[-12:], "data": data}, ensure_ascii=False), encoding="utf-8")
+        past += [p for p in problems if p not in past]
     raise NotGoodEnough(f"No epic story passed the checks and review after {reviews + form} drafts")
 
 
